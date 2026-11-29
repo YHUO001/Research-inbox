@@ -476,6 +476,15 @@
       "summary_record_sha256": "d9b44bb0aa6a0a2ec11e7ce7043e629783ffa6c5b300d199b342fe341d2025f7",
       "title": "Programmable diffractive neural networks enabled by microfluidic refractive-index encoding"
     },
+    "58d8c9b41ad1aabc1edc9450": {
+      "digest_date": "2026-11-29",
+      "doi": "10.48550/arxiv.2611.34313",
+      "matched_projects": [
+        "optical-neural-networks"
+      ],
+      "summary_record_sha256": "54f6db577aa63d7510cc72324ef23a390abc1b9ff42ffb5c20a938d178c9c4a7",
+      "title": "Cross-chip transfer in quantum photonic neural networks"
+    },
     "5a8286fab9ab8fe52bf114fa": {
       "digest_date": "2026-11-07",
       "doi": "10.48550/arxiv.2610.41615",
@@ -1581,6 +1590,9 @@
       "2b7ef6139e7a54382d357653",
       "be4f32539948d47eadbd18c0",
       "cc966b67931977a5d14f4380"
+    ],
+    "2026-11-29": [
+      "58d8c9b41ad1aabc1edc9450"
     ]
   },
   "by_doi": {
@@ -1710,6 +1722,7 @@
     "10.48550/arxiv.2611.25400": "66a3dfd38d666af70d0ac4a7",
     "10.48550/arxiv.2611.28476": "2b7ef6139e7a54382d357653",
     "10.48550/arxiv.2611.30352": "cc966b67931977a5d14f4380",
+    "10.48550/arxiv.2611.34313": "58d8c9b41ad1aabc1edc9450",
     "10.5281/zenodo.22849810": "4b1739e45289d2156d3b1ed3",
     "10.5281/zenodo.23337932": "c9dee369fd4e64c2389af927",
     "10.5281/zenodo.23422324": "1bbef7ba5398ff216f60580f",
@@ -1767,6 +1780,7 @@
       "557b41cb542bf10e84da81f2",
       "56dc775d182273c3cd77748e",
       "5779863299dcab370c05c0ca",
+      "58d8c9b41ad1aabc1edc9450",
       "5e8f619911f39f5434b3167d",
       "5ec8e35ad02131d8ed156970",
       "61dad77fe7c2ef7687ce5b21",
@@ -1893,6 +1907,9 @@
     "application:cifar-10图像分类": [
       "7e9d9924bce580000ddda36d"
     ],
+    "application:cnot合成": [
+      "58d8c9b41ad1aabc1edc9450"
+    ],
     "application:fashion-mnist图像分类": [
       "7e9d9924bce580000ddda36d"
     ],
@@ -1901,6 +1918,9 @@
     ],
     "application:iris数据集分类": [
       "fb9e976eb7e8f5a651e59b29"
+    ],
+    "application:ising动力学模拟": [
+      "58d8c9b41ad1aabc1edc9450"
     ],
     "application:local ai inference": [
       "4b1739e45289d2156d3b1ed3"
@@ -2049,7 +2069,8 @@
       "5779863299dcab370c05c0ca"
     ],
     "application:分类任务": [
-      "028de8014a2b67fd147a28e7"
+      "028de8014a2b67fd147a28e7",
+      "58d8c9b41ad1aabc1edc9450"
     ],
     "application:分类（mednist、rsscn7、yin–yang基准）": [
       "93f3ffb1741a00e1480b8ab2"
@@ -2537,6 +2558,7 @@
       "541094f286db8902f2fe6077",
       "56dc775d182273c3cd77748e",
       "5779863299dcab370c05c0ca",
+      "58d8c9b41ad1aabc1edc9450",
       "5ec8e35ad02131d8ed156970",
       "6584a28300e4e24252061ccc",
       "6fb09da00d0f94c49f1e76ff",
@@ -2638,6 +2660,7 @@
       "3520b216d2d106e9b55c56bc",
       "380b726618cccff0a9e5514f",
       "541094f286db8902f2fe6077",
+      "58d8c9b41ad1aabc1edc9450",
       "61dad77fe7c2ef7687ce5b21",
       "6dc0459f08567bbd051cc579",
       "790fd87bc9a673947dfbaac6",
@@ -2709,6 +2732,7 @@
       "557b41cb542bf10e84da81f2",
       "56dc775d182273c3cd77748e",
       "5779863299dcab370c05c0ca",
+      "58d8c9b41ad1aabc1edc9450",
       "5e8f619911f39f5434b3167d",
       "5ec8e35ad02131d8ed156970",
       "61dad77fe7c2ef7687ce5b21",
@@ -3248,6 +3272,7 @@
     ],
     "arXiv": [
       "2b7ef6139e7a54382d357653",
+      "58d8c9b41ad1aabc1edc9450",
       "cc966b67931977a5d14f4380"
     ],
     "arXiv (Cornell University)": [
@@ -3349,6 +3374,7 @@
       "557b41cb542bf10e84da81f2",
       "56dc775d182273c3cd77748e",
       "5779863299dcab370c05c0ca",
+      "58d8c9b41ad1aabc1edc9450",
       "5a8286fab9ab8fe52bf114fa",
       "5ce553b88d26d1296b379174",
       "5e49047e7ce2004f7954debb",
@@ -3445,7 +3471,7 @@
       "c01ea24e589c31ebd4af01d6"
     ]
   },
-  "paper_count": 144,
+  "paper_count": 145,
   "schema_version": 1,
-  "updated_at": "2026-11-28T00:42:05.769637Z"
+  "updated_at": "2026-11-29T00:45:49.685325Z"
 }

@@ -10730,6 +10730,12 @@
       "retrieved_at": "2026-11-12T00:42:18.650180Z",
       "status": "not_found"
     },
+    "crossref:doi:10.5281/zenodo.24575051": {
+      "expires_at": "2026-12-29T00:45:23.576573Z",
+      "record": null,
+      "retrieved_at": "2026-11-29T00:45:23.576573Z",
+      "status": "not_found"
+    },
     "crossref:doi:10.58168/pbht2026_225-229": {
       "expires_at": "2026-11-29T00:48:53.535481Z",
       "record": {
@@ -11892,6 +11898,12 @@
       "expires_at": "2026-10-04T01:11:34.657223Z",
       "record": null,
       "retrieved_at": "2026-09-27T01:11:34.657223Z",
+      "status": "not_found"
+    },
+    "crossref:title:1565701eecead624eda7881acacb9e72a7660c34a63554591149ef480235d760": {
+      "expires_at": "2026-12-06T00:45:22.142223Z",
+      "record": null,
+      "retrieved_at": "2026-11-29T00:45:22.142223Z",
       "status": "not_found"
     },
     "crossref:title:162e79b8034d15e0d018d25c22458bb6a70db891208b379c51b0b58a2ff57d76": {
@@ -14114,6 +14126,12 @@
       "retrieved_at": "2026-11-17T00:42:26.063156Z",
       "status": "not_found"
     },
+    "crossref:title:484ff81195c4e5acb2557500342d1bcc4fa3a4a36ae453f347c3d6b724ec2058": {
+      "expires_at": "2026-12-06T00:45:21.087009Z",
+      "record": null,
+      "retrieved_at": "2026-11-29T00:45:21.087009Z",
+      "status": "not_found"
+    },
     "crossref:title:4865ecefca8be1ebc9fae963a445022de379579af7813f9c1ee05527e3bb658b": {
       "expires_at": "2026-11-13T00:41:06.113214Z",
       "record": null,
@@ -15440,6 +15458,12 @@
       "expires_at": "2026-11-19T00:42:19.005876Z",
       "record": null,
       "retrieved_at": "2026-11-12T00:42:19.005876Z",
+      "status": "not_found"
+    },
+    "crossref:title:76561bfd8fb29a4fdcfb722e5e8630685deafbc0d79670dd43f05ea1fffb9946": {
+      "expires_at": "2026-12-06T00:45:22.713684Z",
+      "record": null,
+      "retrieved_at": "2026-11-29T00:45:22.713684Z",
       "status": "not_found"
     },
     "crossref:title:775047231877a44a503e74e00b4c35bf0db5a2a4930ffcf9c949b135b27af7cc": {
@@ -19346,6 +19370,44 @@
       "retrieved_at": "2026-09-09T01:02:03.064819Z",
       "status": "found"
     },
+    "crossref:title:ddefad87969606406a2bcd207b77077d7d7d7523c89f5a72cd3f86ae0b065b85": {
+      "expires_at": "2026-12-06T00:45:23.195247Z",
+      "record": {
+        "abstract": "This study applies surrogate-model-based and Bayesian optimization to aeroelastic tailoring of composite laminates, aiming to maximize the critical aeroelastic instability velocity. A solver-coupled workflow integrates MSC Nastran analysis with MATLAB optimization, enabling comparative benchmarks across unidirectional (UD) laminates and curvature-constrained tow-steered designs. For all optimized configurations, flutter remained the governing aeroelastic instability. The results show that both optimization strategies recovered essentially the same optimum for UD tailoring, demonstrating cross-method consistency. For the composite plate wing, the optimized UD configuration increased flutter velocity from 26.48 to 46.30 m/s, while tow steering provided only a 0.11% increase (46.30 to 46.35 m/s), indicating no meaningful additional flutter benefit. For the AGARD 445.6 wing, UD optimization increased flutter velocity from 305.38 m/s to 378.32 m/s, with tow steering increasing flutter velocity to 390.0 m/s (+3.09%). These findings indicate that the benefit of tow steering is geometry-dependent: negligible for the composite plate wing but modest for the swept AGARD wing. Surrogate-model-based optimization proved effective in low-dimensional UD problems, whereas Bayesian optimization reduced evaluation counts in higher-dimensional tow-steering cases by automatically identifying coefficient bounds. Overall, this study demonstrates that both optimization workflows recovered consistent aeroelastic tailoring solutions, with tow steering offering limited incremental benefit beyond optimized UD laminates.",
+        "arxiv_id": null,
+        "authors": [
+          {
+            "name": "Junaid Najmi",
+            "orcid": "https://orcid.org/0000-0002-0081-7817"
+          },
+          {
+            "name": "Melike Nikbay",
+            "orcid": "https://orcid.org/0000-0002-0857-2834"
+          },
+          {
+            "name": "Ali Tatar",
+            "orcid": "https://orcid.org/0000-0002-4375-5118"
+          },
+          {
+            "name": "Asad Hameed",
+            "orcid": "https://orcid.org/0000-0001-8766-9863"
+          }
+        ],
+        "cited_by_count": 0,
+        "doi": "10.3390/app162311706",
+        "landing_page": "https://doi.org/10.3390/app162311706",
+        "open_access_url": null,
+        "openalex_id": null,
+        "provider": "crossref",
+        "provider_id": "10.3390/app162311706",
+        "publication_date": "2026-11-25",
+        "title": "Aeroelastic Tailoring of Composite Plate Wings via Surrogate Modeling and Bayesian Optimization",
+        "venue": "Applied Sciences",
+        "year": 2026
+      },
+      "retrieved_at": "2026-11-29T00:45:23.195247Z",
+      "status": "found"
+    },
     "crossref:title:ddf259cc4bb0f0403463758018fa34dc0bb7b8d066c2e7c0eac07f3a2d348750": {
       "expires_at": "2026-11-27T00:40:28.806473Z",
       "record": null,
@@ -19490,6 +19552,12 @@
       "expires_at": "2026-09-25T01:02:13.947880Z",
       "record": null,
       "retrieved_at": "2026-09-18T01:02:13.947880Z",
+      "status": "not_found"
+    },
+    "crossref:title:e2d4ded71373d387f729812e7e3c08959f7b795fe77120de92870b464031e1a4": {
+      "expires_at": "2026-12-06T00:45:17.506230Z",
+      "record": null,
+      "retrieved_at": "2026-11-29T00:45:17.506230Z",
       "status": "not_found"
     },
     "crossref:title:e2eda3c826891e465c8e95a747652000447dbb4edf15c8fadf98bbc0df09b926": {
@@ -19884,6 +19952,12 @@
       "retrieved_at": "2026-09-25T01:02:49.966400Z",
       "status": "found"
     },
+    "crossref:title:e916a70a4fa509d807507a47a209be54686982c4a934383c4442a6b946b1aed6": {
+      "expires_at": "2026-12-06T00:45:21.570213Z",
+      "record": null,
+      "retrieved_at": "2026-11-29T00:45:21.570213Z",
+      "status": "not_found"
+    },
     "crossref:title:ea6b6b2c8309b225f9384a509377cd21ad0744bc11c33c7ded0bb21d32b50b94": {
       "expires_at": "2026-10-28T01:00:33.258837Z",
       "record": {
@@ -20257,6 +20331,12 @@
       },
       "retrieved_at": "2026-09-15T01:03:35.043496Z",
       "status": "found"
+    },
+    "crossref:title:f36bf0c82752b671158d2dd987786859fb4c828a1343979578795fc6c2857607": {
+      "expires_at": "2026-12-06T00:45:18.247915Z",
+      "record": null,
+      "retrieved_at": "2026-11-29T00:45:18.247915Z",
+      "status": "not_found"
     },
     "crossref:title:f38aff59d0904b3c9de930313132fd35a45ac6e4bd20a566957f428d04a7fa40": {
       "expires_at": "2026-11-13T00:40:55.313008Z",
@@ -37398,6 +37478,44 @@
       "retrieved_at": "2026-11-24T00:38:45.566802Z",
       "status": "found"
     },
+    "openalex:doi:10.3390/app162311706": {
+      "expires_at": "2026-12-29T00:45:23.340454Z",
+      "record": {
+        "abstract": "This study applies surrogate-model-based and Bayesian optimization to aeroelastic tailoring of composite laminates, aiming to maximize the critical aeroelastic instability velocity. A solver-coupled workflow integrates MSC Nastran analysis with MATLAB optimization, enabling comparative benchmarks across unidirectional (UD) laminates and curvature-constrained tow-steered designs. For all optimized configurations, flutter remained the governing aeroelastic instability. The results show that both optimization strategies recovered essentially the same optimum for UD tailoring, demonstrating cross-method consistency. For the composite plate wing, the optimized UD configuration increased flutter velocity from 26.48 to 46.30 m/s, while tow steering provided only a 0.11% increase (46.30 to 46.35 m/s), indicating no meaningful additional flutter benefit. For the AGARD 445.6 wing, UD optimization increased flutter velocity from 305.38 m/s to 378.32 m/s, with tow steering increasing flutter velocity to 390.0 m/s (+3.09%). These findings indicate that the benefit of tow steering is geometry-dependent: negligible for the composite plate wing but modest for the swept AGARD wing. Surrogate-model-based optimization proved effective in low-dimensional UD problems, whereas Bayesian optimization reduced evaluation counts in higher-dimensional tow-steering cases by automatically identifying coefficient bounds. Overall, this study demonstrates that both optimization workflows recovered consistent aeroelastic tailoring solutions, with tow steering offering limited incremental benefit beyond optimized UD laminates.",
+        "arxiv_id": null,
+        "authors": [
+          {
+            "name": "Junaid Najmi",
+            "orcid": "https://orcid.org/0000-0002-0081-7817"
+          },
+          {
+            "name": "Melike Nikbay",
+            "orcid": "https://orcid.org/0000-0002-0857-2834"
+          },
+          {
+            "name": "Ali Tatar",
+            "orcid": "https://orcid.org/0000-0002-4375-5118"
+          },
+          {
+            "name": "Asad Hameed",
+            "orcid": "https://orcid.org/0000-0001-8766-9863"
+          }
+        ],
+        "cited_by_count": 0,
+        "doi": "10.3390/app162311706",
+        "landing_page": "https://doi.org/10.3390/app162311706",
+        "open_access_url": "https://doi.org/10.3390/app162311706",
+        "openalex_id": "https://openalex.org/W7239866024",
+        "provider": "openalex",
+        "provider_id": "https://openalex.org/W7239866024",
+        "publication_date": "2026-11-25",
+        "title": "Aeroelastic Tailoring of Composite Plate Wings via Surrogate Modeling and Bayesian Optimization",
+        "venue": "Applied Sciences",
+        "year": 2026
+      },
+      "retrieved_at": "2026-11-29T00:45:23.340454Z",
+      "status": "found"
+    },
     "openalex:doi:10.3390/asi9110222": {
       "expires_at": "2026-11-30T00:40:11.055034Z",
       "record": {
@@ -39638,6 +39756,32 @@
       "retrieved_at": "2026-11-12T00:42:18.745948Z",
       "status": "found"
     },
+    "openalex:doi:10.5281/zenodo.24575051": {
+      "expires_at": "2026-12-29T00:45:23.692875Z",
+      "record": {
+        "abstract": "Code, data and trained neural networks reproducing the main results of “Arbitrary Spectral Synthesis with Neural-Network-Controlled Photonic Integrated Circuits: A Numerical Study” (C. Deleau, N. Bouajina, J. Chemin, Y. K. Kato). The package is organised in five parts: Targets: the 1,024 test target spectra and the training spectra. Physical model: the differentiable model of the ring-loaded MZI cascade and the other circuit families. Optimization: least-squares fitting and the benchmark of descent and metaheuristic optimizers. Neural networks: training scripts, the trained networks of Fig. 6, and a script that takes a target and a network and returns modulator settings, with or without least-squares refinement. Calibration: simulated chips with fabrication errors, model calibration and network fine-tuning. Each script that produces a number or figure of the paper is listed in README.md. Usage: download and unzip package_clean.zip, then follow README.md (Quick start). Python, CPU only; no GPU or cluster needed for the examples. Licences: code under MIT (LICENSE-CODE); data and trained networks under CC BY 4.0 (LICENSE-DATA). If the package README names the circuit families or Python version differently, adjust those two words. Everything else matches the package.",
+        "arxiv_id": null,
+        "authors": [
+          {
+            "name": "Clément Deleau",
+            "orcid": "https://orcid.org/0000-0001-6063-9453"
+          }
+        ],
+        "cited_by_count": 0,
+        "doi": "10.5281/zenodo.24575051",
+        "landing_page": "https://doi.org/10.5281/zenodo.24575051",
+        "open_access_url": "https://doi.org/10.5281/zenodo.24575051",
+        "openalex_id": "https://openalex.org/W7240234700",
+        "provider": "openalex",
+        "provider_id": "https://openalex.org/W7240234700",
+        "publication_date": "2026-11-27",
+        "title": "Arbitrary Spectral Synthesis with Neural-Network-Controlled Photonic Integrated Circuits: A Numerical Study — Code and Data",
+        "venue": "Zenodo (CERN European Organization for Nuclear Research)",
+        "year": 2026
+      },
+      "retrieved_at": "2026-11-29T00:45:23.692875Z",
+      "status": "found"
+    },
     "openalex:doi:10.58168/pbht2026_225-229": {
       "expires_at": "2026-11-29T00:48:54.002926Z",
       "record": {
@@ -40973,6 +41117,12 @@
       "expires_at": "2026-10-04T01:11:35.174416Z",
       "record": null,
       "retrieved_at": "2026-09-27T01:11:35.174416Z",
+      "status": "not_found"
+    },
+    "openalex:title:1565701eecead624eda7881acacb9e72a7660c34a63554591149ef480235d760": {
+      "expires_at": "2026-12-06T00:45:22.488137Z",
+      "record": null,
+      "retrieved_at": "2026-11-29T00:45:22.488137Z",
       "status": "not_found"
     },
     "openalex:title:171b66c86091b501fd4ee54f1c47c48974dab74b42e41b5a2a53933aecd2587b": {
@@ -42747,6 +42897,12 @@
       "retrieved_at": "2026-11-17T00:42:26.478709Z",
       "status": "found"
     },
+    "openalex:title:484ff81195c4e5acb2557500342d1bcc4fa3a4a36ae453f347c3d6b724ec2058": {
+      "expires_at": "2026-12-06T00:45:21.365006Z",
+      "record": null,
+      "retrieved_at": "2026-11-29T00:45:21.365006Z",
+      "status": "not_found"
+    },
     "openalex:title:4865ecefca8be1ebc9fae963a445022de379579af7813f9c1ee05527e3bb658b": {
       "expires_at": "2026-11-13T00:41:06.499672Z",
       "record": {
@@ -43875,6 +44031,12 @@
       "expires_at": "2026-11-19T00:42:19.274941Z",
       "record": null,
       "retrieved_at": "2026-11-12T00:42:19.274941Z",
+      "status": "not_found"
+    },
+    "openalex:title:76561bfd8fb29a4fdcfb722e5e8630685deafbc0d79670dd43f05ea1fffb9946": {
+      "expires_at": "2026-12-06T00:45:22.962241Z",
+      "record": null,
+      "retrieved_at": "2026-11-29T00:45:22.962241Z",
       "status": "not_found"
     },
     "openalex:title:775047231877a44a503e74e00b4c35bf0db5a2a4930ffcf9c949b135b27af7cc": {
@@ -47913,6 +48075,48 @@
       "retrieved_at": "2026-09-18T01:02:15.226167Z",
       "status": "not_found"
     },
+    "openalex:title:e2d4ded71373d387f729812e7e3c08959f7b795fe77120de92870b464031e1a4": {
+      "expires_at": "2026-12-06T00:45:17.833507Z",
+      "record": {
+        "abstract": "Physics-informed digital twins fitted to output powers increasingly program photonic processors, but these powers do not fix the implemented phase, which determines how light from different inputs interferes. Here we show that a twin trained on intensities alone predicts the gauge-invariant phase of programmed transformations, and that this prediction can be used to program the phase. On a $12\\times12$ mesh, with phases measured by interference protocols formed by the mesh itself, intensity-only and phase-aware programs from random starts reach the same intensity fidelity but phase fidelities of 0.690 and 0.996, both as predicted by the twin. The prediction holds for blocks up to $10\\times10$. With coherent inputs, the programmed phase determines the outputs: phase-aware programming reduces the direction-of-arrival error of an on-chip Butler matrix from 29 degrees to 2.0 degrees. Power measurements alone thus yield a phase-calibrated model of the mesh, without phase data in training or optics beyond the chip.",
+        "arxiv_id": "https://arxiv.org/abs/2611.34384",
+        "authors": [
+          {
+            "name": "Huiwen Li",
+            "orcid": null
+          },
+          {
+            "name": "Andrea Cataldo",
+            "orcid": "https://orcid.org/0009-0006-6671-6396"
+          },
+          {
+            "name": "Rohan Yadgirkar",
+            "orcid": null
+          },
+          {
+            "name": "Jun Gao",
+            "orcid": null
+          },
+          {
+            "name": "Ali W. Elshaari",
+            "orcid": "https://orcid.org/0000-0002-7004-9665"
+          }
+        ],
+        "cited_by_count": 0,
+        "doi": "10.48550/arxiv.2611.34384",
+        "landing_page": "https://arxiv.org/abs/2611.34384",
+        "open_access_url": "https://arxiv.org/abs/2611.34384",
+        "openalex_id": "https://openalex.org/W7240027534",
+        "provider": "openalex",
+        "provider_id": "https://openalex.org/W7240027534",
+        "publication_date": "2026-11-25",
+        "title": "Unveiling gauge-invariant on-chip phases from light intensity",
+        "venue": "arXiv",
+        "year": 2026
+      },
+      "retrieved_at": "2026-11-29T00:45:17.833507Z",
+      "status": "found"
+    },
     "openalex:title:e3f4f9cb54a3f56c597d3b8b3fae9f75b147e9871db128ab320858cb9116aa9e": {
       "expires_at": "2026-10-19T01:18:09.545863Z",
       "record": {
@@ -48068,6 +48272,12 @@
       },
       "retrieved_at": "2026-11-14T00:39:40.437996Z",
       "status": "found"
+    },
+    "openalex:title:e916a70a4fa509d807507a47a209be54686982c4a934383c4442a6b946b1aed6": {
+      "expires_at": "2026-12-06T00:45:21.951049Z",
+      "record": null,
+      "retrieved_at": "2026-11-29T00:45:21.951049Z",
+      "status": "not_found"
     },
     "openalex:title:eb09b8187914e28cf1b2ead8987eda5d5f4f6d9435ce03e2bbef87cf6d682749": {
       "expires_at": "2026-10-13T01:07:13.007837Z",
@@ -48358,6 +48568,44 @@
       "record": null,
       "retrieved_at": "2026-09-30T01:10:12.168810Z",
       "status": "not_found"
+    },
+    "openalex:title:f36bf0c82752b671158d2dd987786859fb4c828a1343979578795fc6c2857607": {
+      "expires_at": "2026-12-06T00:45:18.479026Z",
+      "record": {
+        "abstract": "Fabrication variability makes it difficult to reuse one set of trained parameters across a batch of quantum photonic chips without additional chip-specific optimization. We examine how device-specific compensation and task tolerance shape cross-chip performance. For squared operator loss, local analysis predicts that reducing own-chip error through compensation incurs an increase in expected loss on independent chips. We use Monte Carlo ensemble training (MC-ENS), informed by an available statistical model of fabrication-induced parameter errors. It optimizes one shared parameter set for each task or target at a given fabrication scale by averaging losses over simulated chip realizations resampled from this model. Numerical simulations of a quantum photonic neural network compare MC-ENS with single-chip training, sharpness-aware training and a covariance-informed variant. For CNOT synthesis and Ising dynamics, MC-ENS reduces mean conditional process infidelity and increases mean postselection probability on unseen chips. In classification, high accuracy can persist despite substantial changes in the optical transformation. The decision-margin analysis shows when fabrication-induced score shifts are likely to change predicted labels. The trained shared parameters can be reused without device-specific retraining on unseen chips drawn from the same fabrication distribution.",
+        "arxiv_id": "https://arxiv.org/abs/2611.34313",
+        "authors": [
+          {
+            "name": "Iqra Bashir",
+            "orcid": null
+          },
+          {
+            "name": "Bikash K. Behera",
+            "orcid": "https://orcid.org/0000-0003-2629-3377"
+          },
+          {
+            "name": "Qi Qin",
+            "orcid": null
+          },
+          {
+            "name": "Keren Li",
+            "orcid": null
+          }
+        ],
+        "cited_by_count": 0,
+        "doi": "10.48550/arxiv.2611.34313",
+        "landing_page": "https://arxiv.org/abs/2611.34313",
+        "open_access_url": "https://arxiv.org/abs/2611.34313",
+        "openalex_id": "https://openalex.org/W7240094614",
+        "provider": "openalex",
+        "provider_id": "https://openalex.org/W7240094614",
+        "publication_date": "2026-11-25",
+        "title": "Cross-chip transfer in quantum photonic neural networks",
+        "venue": "arXiv",
+        "year": 2026
+      },
+      "retrieved_at": "2026-11-29T00:45:18.479026Z",
+      "status": "found"
     },
     "openalex:title:f38aff59d0904b3c9de930313132fd35a45ac6e4bd20a566957f428d04a7fa40": {
       "expires_at": "2026-11-13T00:40:55.969439Z",

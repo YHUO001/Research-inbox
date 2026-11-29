@@ -1,10 +1,18 @@
 # Research Inbox 长期知识库索引
 
-- 论文数：`144`
-- 更新时间：`2026-11-28T00:42:05.769637Z`
+- 论文数：`145`
+- 更新时间：`2026-11-29T00:45:49.685325Z`
 - 正文原文：`不保存`
 
 ## optical-neural-networks
+
+### Cross-chip transfer in quantum photonic neural networks
+
+- DOI/链接：[10.48550/arxiv.2611.34313](https://doi.org/10.48550/arxiv.2611.34313)
+- 期刊/年份：arXiv，2026
+- 摘要日期：`2026-11-29`
+- 候选 ID：`58d8c9b41ad1aabc1edc9450`
+- 标签：application:cnot合成, application:ising动力学模拟, application:分类任务, architecture:unclear, hardware_validation:simulation_only, project:optical-neural-networks
 
 ### Mechanically programmable bidirectional spectral operators in rotating diffractive neural networks
 

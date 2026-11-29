@@ -1,17 +1,15 @@
 {
   "accepted_candidate_ids": [
-    "21de8d4774c4614e4db1babe",
-    "aa7375f2587d5bf2445689ea"
+    "f6a034aa986d09baa3886bb9"
   ],
-  "accepted_count": 2,
-  "built_at": "2026-11-28T00:40:42.999851Z",
+  "accepted_count": 1,
+  "built_at": "2026-11-29T00:45:13.437730Z",
   "discovery_version": 1,
-  "duplicate_count": 5,
+  "duplicate_count": 2,
   "duplicate_reasons": {
-    "normalized_title_year": 2,
-    "openalex_work_id": 3
+    "openalex_work_id": 2
   },
-  "filtered_count": 72,
+  "filtered_count": 75,
   "invalid_count": 0,
   "query_error_count": 0,
   "query_summaries": [
@@ -36,10 +34,10 @@
       "raw_results": 10
     },
     {
-      "accepted": 1,
-      "duplicates": 1,
+      "accepted": 0,
+      "duplicates": 0,
       "error": null,
-      "filtered": 8,
+      "filtered": 10,
       "invalid": 0,
       "project_id": "optical-neural-networks",
       "query_id": "diffractive-optical-neural-network",
@@ -77,9 +75,9 @@
     },
     {
       "accepted": 0,
-      "duplicates": 2,
+      "duplicates": 0,
       "error": null,
-      "filtered": 8,
+      "filtered": 10,
       "invalid": 0,
       "project_id": "zeroth-order-optimization",
       "query_id": "zeroth-order-neural-network",
@@ -89,11 +87,11 @@
       "accepted": 0,
       "duplicates": 1,
       "error": null,
-      "filtered": 6,
+      "filtered": 5,
       "invalid": 0,
       "project_id": "zeroth-order-optimization",
       "query_id": "zeroth-order-llm",
-      "raw_results": 7
+      "raw_results": 6
     },
     {
       "accepted": 0,
@@ -106,11 +104,11 @@
       "raw_results": 2
     }
   ],
-  "raw_result_count": 79,
-  "registry_candidate_count": 895,
-  "registry_sha256": "dd215bf5da87a902aa6bb5cc0f287747fa3d47823157374b075e1d4389c572fa",
+  "raw_result_count": 78,
+  "registry_candidate_count": 903,
+  "registry_sha256": "77425c531fb5e7d6f9f6a3aabb660fcc20335415919cc46756556ebb27a27c7e",
   "schema_version": 1,
   "status": "completed",
-  "window_end": "2026-11-28",
-  "window_start": "2026-11-24"
+  "window_end": "2026-11-29",
+  "window_start": "2026-11-25"
 }
