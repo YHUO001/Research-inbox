@@ -1,156 +1,34 @@
 {
-  "abstract_fallback_candidate_ids": [],
-  "abstract_fallback_count": 0,
-  "architecture_evidence": {
-    "58d8c9b41ad1aabc1edc9450": {
-      "changed": false,
-      "free_space_evidence": [],
-      "integrated_evidence": [],
-      "previous_type": "unclear",
-      "resolved_type": "unclear"
-    }
-  },
-  "architecture_repairs": 0,
-  "automatic_history_pending": false,
-  "automatic_queue_candidate_count": 1,
-  "completed_at": "2026-11-29T00:45:49.685325Z",
+  "actual_summary_count": 0,
+  "author_metadata_enriched_count": 0,
+  "author_metadata_fallback_count": 0,
+  "author_metadata_mode": "selected_openalex_work_metadata_with_safe_fallback",
+  "automatic_queue_candidate_count": 0,
+  "built_at": "2026-11-30T00:46:22.485810Z",
   "completed_candidate_filtered_count": 0,
-  "completed_candidate_ids": [
-    "58d8c9b41ad1aabc1edc9450"
-  ],
-  "completion_mode": "automatic_daily_batch_after_local_validation",
-  "daily_digest_pending": true,
-  "digest_date": "2026-11-29",
-  "digest_json_file": "runtime-state/data/digests/2026-11-29.generated.json",
-  "digest_markdown_file": "runtime-state/data/digests/2026-11-29.generated.md",
+  "daily_digest_pending": false,
+  "digest_date": "2026-11-30",
+  "digest_json_file": "runtime-state/data/digests/2026-11-30.preview.json",
+  "digest_markdown_file": "runtime-state/data/digests/2026-11-30.preview.md",
   "email_enabled": false,
-  "estimated_cost_cny": 0.024906,
   "execution_mode": "automatic_daily_batch",
-  "failure_count": 0,
-  "failures": [],
-  "full_text_method_contexts": {
-    "58d8c9b41ad1aabc1edc9450": {
-      "abstract_available": true,
-      "attempt_count": 1,
-      "candidate_id": "58d8c9b41ad1aabc1edc9450",
-      "character_count": 7344,
-      "content_sha256": "be1159c131f92c030d4fc35fbca9483363db1cd9d581133e569b5cf24324adfd",
-      "elapsed_seconds": 0.295,
-      "error": null,
-      "fallback_decision": "use_full_text",
-      "media_type": "text/html",
-      "section_headings": [
-        "II Model and Training Objectives",
-        "IV Fabrication response of shared controls"
-      ],
-      "source_url": "https://arxiv.org/html/2611.34313",
-      "status": "used",
-      "text_persisted": false
-    }
-  },
-  "full_text_persisted": false,
-  "full_text_used": true,
+  "full_text_used": false,
   "history_path": "runtime-state/state/summary_history.json",
-  "information_basis": "title_metadata_abstract_and_optional_open_full_text_methods",
-  "knowledge_base_pending": true,
-  "model": "deepseek-v4-pro",
-  "newly_completed_candidate_count": 1,
-  "numeric_grounding_scope": "title_abstract_and_open_full_text_loose",
-  "numeric_matching": {
-    "absolute_tolerance": 0.02,
-    "approximation_markers_ignored": true,
-    "evidence_sources": [
-      "title",
-      "abstract",
-      "temporary_open_full_text_methods"
-    ],
-    "full_text_unsupported_sentence_action": "deterministic_redaction",
-    "relative_tolerance": 0.02,
-    "unit_format_ignored": true,
-    "unsupported_claim_policy": "full_evidence_deterministic_redaction_then_reject"
-  },
+  "knowledge_base_pending": false,
+  "llm_enabled": true,
   "output_language": "zh-CN",
-  "prepared_request_count": 1,
-  "provider": "deepseek",
-  "queue_sha256": "621858bd95c0f69e08d8b2b64200c49d37b4e38a6821bc727900dfae35259912",
-  "request_count": 1,
-  "request_file": "runtime-state/data/summary_requests/2026-11-29.jsonl",
-  "request_sha256": "c19c0671ee5b7e0e5c465b2a40057f09292152237a06c27def8d2e2ce8cb6dde",
+  "provider": "not_configured",
+  "queue_candidate_count": 0,
+  "queue_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "request_count": 0,
+  "request_file": "runtime-state/data/summary_requests/2026-11-30.jsonl",
+  "request_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
   "review_required": false,
   "schema_version": 1,
-  "selection_manifest_sha256": "89c59269e04b86f3b4d5fe2c87cfb38262f2e16e5621a0f0c101a52ef8af2ea4",
-  "skipped_no_abstract_candidate_ids": [],
-  "skipped_no_abstract_count": 0,
-  "source_queue_candidate_count": 1,
-  "stage_timings": {
-    "full_text_preparation_seconds": 0.299,
-    "model_api_calls": [
-      {
-        "attempt": 1,
-        "candidate_id": "58d8c9b41ad1aabc1edc9450",
-        "elapsed_seconds": 22.08,
-        "status": "response_received",
-        "usage": {
-          "completion_tokens": 2480,
-          "prompt_cache_hit_tokens": 1920,
-          "prompt_cache_miss_tokens": 3326,
-          "prompt_tokens": 5246,
-          "total_tokens": 7726
-        }
-      }
-    ],
-    "model_generation_and_validation_seconds": 22.092
-  },
-  "status": "completed_automatic",
-  "summary_count": 1,
-  "summary_file": "runtime-state/data/summaries/2026-11-29.jsonl",
+  "selection_manifest_sha256": "40ebb655cf065bcae63a95fc49b0fb6919608827f1bef1f8cb4398a3e7a62a9d",
+  "source_queue_candidate_count": 0,
+  "status": "no_candidates",
   "summary_generation_version": 8,
-  "summary_history_updated": true,
-  "summary_slot_count": 1,
-  "thinking_enabled": false,
-  "transport_repairs": {
-    "architecture_evidence": {
-      "58d8c9b41ad1aabc1edc9450": {
-        "free_space_evidence": [],
-        "integrated_evidence": [],
-        "model_value": "hybrid",
-        "repaired": true,
-        "resolved_type": "unclear"
-      }
-    },
-    "architecture_repairs": 1,
-    "candidate_id_repair_responses": 0,
-    "full_text_method_contexts": {
-      "58d8c9b41ad1aabc1edc9450": {
-        "abstract_available": true,
-        "attempt_count": 1,
-        "candidate_id": "58d8c9b41ad1aabc1edc9450",
-        "character_count": 7344,
-        "content_sha256": "be1159c131f92c030d4fc35fbca9483363db1cd9d581133e569b5cf24324adfd",
-        "elapsed_seconds": 0.295,
-        "error": null,
-        "fallback_decision": "use_full_text",
-        "media_type": "text/html",
-        "section_headings": [
-          "II Model and Training Objectives",
-          "IV Fabrication response of shared controls"
-        ],
-        "source_url": "https://arxiv.org/html/2611.34313",
-        "status": "used",
-        "text_persisted": false
-      }
-    },
-    "generation_metadata_repair_responses": 1,
-    "numeric_grounding_repair_responses": 0,
-    "numeric_grounding_repairs": {},
-    "tops_alias_expansions": 31,
-    "unit_format_normalization_responses": 0
-  },
-  "usage": {
-    "completion_tokens": 2480,
-    "prompt_cache_hit_tokens": 1920,
-    "prompt_cache_miss_tokens": 3326,
-    "prompt_tokens": 5246,
-    "total_tokens": 7726
-  }
+  "summary_history_updated": false,
+  "summary_slot_count": 0
 }

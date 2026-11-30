@@ -1,16 +1,14 @@
 {
-  "accepted_candidate_ids": [
-    "f6a034aa986d09baa3886bb9"
-  ],
-  "accepted_count": 1,
-  "built_at": "2026-11-29T00:45:13.437730Z",
+  "accepted_candidate_ids": [],
+  "accepted_count": 0,
+  "built_at": "2026-11-30T00:46:16.451072Z",
   "discovery_version": 1,
-  "duplicate_count": 2,
+  "duplicate_count": 1,
   "duplicate_reasons": {
-    "openalex_work_id": 2
+    "openalex_work_id": 1
   },
-  "filtered_count": 75,
-  "invalid_count": 0,
+  "filtered_count": 66,
+  "invalid_count": 3,
   "query_error_count": 0,
   "query_summaries": [
     {
@@ -24,11 +22,11 @@
       "raw_results": 10
     },
     {
-      "accepted": 1,
+      "accepted": 0,
       "duplicates": 0,
       "error": null,
-      "filtered": 9,
-      "invalid": 0,
+      "filtered": 8,
+      "invalid": 2,
       "project_id": "optical-neural-networks",
       "query_id": "photonic-neural-network",
       "raw_results": 10
@@ -57,17 +55,17 @@
       "accepted": 0,
       "duplicates": 0,
       "error": null,
-      "filtered": 10,
-      "invalid": 0,
+      "filtered": 9,
+      "invalid": 1,
       "project_id": "optical-neural-networks",
       "query_id": "optical-nonlinear-activation",
       "raw_results": 10
     },
     {
       "accepted": 0,
-      "duplicates": 1,
+      "duplicates": 0,
       "error": null,
-      "filtered": 9,
+      "filtered": 10,
       "invalid": 0,
       "project_id": "optical-neural-networks",
       "query_id": "physical-neural-network-training",
@@ -77,21 +75,21 @@
       "accepted": 0,
       "duplicates": 0,
       "error": null,
-      "filtered": 10,
+      "filtered": 5,
       "invalid": 0,
       "project_id": "zeroth-order-optimization",
       "query_id": "zeroth-order-neural-network",
-      "raw_results": 10
+      "raw_results": 5
     },
     {
       "accepted": 0,
       "duplicates": 1,
       "error": null,
-      "filtered": 5,
+      "filtered": 2,
       "invalid": 0,
       "project_id": "zeroth-order-optimization",
       "query_id": "zeroth-order-llm",
-      "raw_results": 6
+      "raw_results": 3
     },
     {
       "accepted": 0,
@@ -104,11 +102,11 @@
       "raw_results": 2
     }
   ],
-  "raw_result_count": 78,
+  "raw_result_count": 70,
   "registry_candidate_count": 903,
   "registry_sha256": "77425c531fb5e7d6f9f6a3aabb660fcc20335415919cc46756556ebb27a27c7e",
   "schema_version": 1,
   "status": "completed",
-  "window_end": "2026-11-29",
-  "window_start": "2026-11-25"
+  "window_end": "2026-11-30",
+  "window_start": "2026-11-26"
 }
