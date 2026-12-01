@@ -1,10 +1,18 @@
 # Research Inbox 长期知识库索引
 
-- 论文数：`145`
-- 更新时间：`2026-11-29T00:45:49.685325Z`
+- 论文数：`146`
+- 更新时间：`2026-12-01T01:00:03.080449Z`
 - 正文原文：`不保存`
 
 ## optical-neural-networks
+
+### Cascaded Rotated Metasurface Neural Networks for Reconfigurable Diffractive Computing and Angle‐Keyed Holographic Encryption
+
+- DOI/链接：[10.1002/lpor.72290](https://doi.org/10.1002/lpor.72290)
+- 期刊/年份：Laser &amp; Photonics Reviews，2026
+- 摘要日期：`2026-12-01`
+- 候选 ID：`a8e0009f7e1a37a95d04c8dc`
+- 标签：application:两位逻辑运算, application:全息加密, application:图像重建, application:手写数字分类, application:时尚产品分类, application:算术运算, application:边缘提取, architecture:unclear, hardware_validation:physical_experiment, project:optical-neural-networks
 
 ### Cross-chip transfer in quantum photonic neural networks
 

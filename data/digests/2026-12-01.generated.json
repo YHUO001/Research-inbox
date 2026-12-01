@@ -1,0 +1,106 @@
+{
+  "completion": {
+    "architecture_repairs": 0,
+    "completed_at": "2026-12-01T01:00:03.080449Z",
+    "mode": "automatic_daily_batch_after_local_validation"
+  },
+  "delivery": {
+    "mode": "separate_daily_digest_workflow",
+    "status": "pending"
+  },
+  "digest_date": "2026-12-01",
+  "digest_version": 2,
+  "model": "deepseek-v4-pro",
+  "output_language": "zh-CN",
+  "provider": "deepseek",
+  "safety": {
+    "email_enabled": false,
+    "full_text_persisted": false,
+    "full_text_used": false,
+    "information_basis": "title_metadata_and_abstract_only",
+    "numeric_grounding_scope": "title_and_abstract_only",
+    "review_required": false,
+    "summary_history_updated": true
+  },
+  "schema_version": 2,
+  "status": "completed_automatic",
+  "summaries": [
+    {
+      "candidate_id": "a8e0009f7e1a37a95d04c8dc",
+      "core_problem": "现有超表面衍射深度神经网络的多路复用策略主要依赖光学性质的重复设计，功能关系在设计阶段被冻结，缺乏制造后的动态可重构能力。论文旨在通过引入层间旋转作为额外设计自由度，解决制造后任务切换的物理机制问题，同时扩展光学多路复用的功能容量。",
+      "distinction_from_prior_work": "与传统超表面衍射神经网络依赖固定光学性质实现多路复用不同，本文提出级联旋转超表面神经网络，利用层间旋转实现制造后的功能切换，将偏振复用与结构复用结合，突破了设计阶段功能冻结的限制。",
+      "limitations_and_open_questions": [
+        "摘要未提供推理速度、能耗、制造误差容差等定量性能指标，实际部署可行性需结合全文评估。",
+        "所报告的分类准确率约为90%，低于部分电子神经网络的精度，复杂任务下的性能边界未提供。",
+        "仅基于摘要信息，无法确认单层和双层配置在真实实验中的具体实现细节、训练数据集规模以及环境稳定性。"
+      ],
+      "main_contributions": [
+        "提出级联旋转超表面神经网络（CR-MNNs），将层间旋转作为设计自由度，实现制造后的任务切换。",
+        "实验演示单层CR-MNN通过自旋解耦圆偏振路径对手写数字和时尚产品进行双通道全光分类，准确率约90%。",
+        "级联第二层超表面后，系统支持两位逻辑运算与图像重建，反向旋转90度可切换为算术运算和边缘提取。",
+        "建立八通道角度键控全息加密方案，不同明文类别编码为密文，仅正确Meta-Key可解密。"
+      ],
+      "method_and_architecture": "该系统为级联旋转超表面神经网络，由一层或两层可旋转超表面构成，利用圆偏振自旋通道和层间旋转角度进行光学多路复用。输入光经超表面衍射传播，在输出平面形成强度分布用于分类、逻辑运算、图像重建或加密解密。",
+      "method_implementation": [
+        "系统由一层或两层可旋转的超表面组成，超表面基于介质或金属纳米结构设计。输入为携带手写数字、时尚产品图像或逻辑信息的光场，光以特定圆偏振态照射超表面。由于缺少公开全文，具体超表面材料、纳米柱几何参数和层间距未提供。",
+        "单层配置下，超表面被设计为对左旋和右旋圆偏振光具有不同响应，形成自旋解耦双通道。光经超表面衍射后，在输出平面形成不同偏振对应的强度分布，分别对应手写数字和时尚产品分类任务。训练或设计方法未在摘要中详述，但通常涉及反向传播联合优化超表面相位剖面；此处仅依据摘要推测，实际训练参数未提供。",
+        "双层配置下，两个超表面以特定相对旋转角级联。当两层保持初始角度时，系统实现两位逻辑运算和图像重建；当两层分别向相反方向旋转90度时，功能切换为算术运算和边缘提取。光信号依次通过第一层和第二层超表面，层间衍射传播实现信息混合。",
+        "加密方案利用自旋通道与旋转状态的组合，建立八个通道。不同明文类别被编码为角度键控的密文全息图，解密时需将超表面旋转至与编码一致的Meta-Key角度，并通过对应的圆偏振检测，才能恢复明文信息。该实验演示表明制造后的旋转调整能够切换光学计算任务。"
+      ],
+      "method_principle": "超表面神经网络利用亚波长结构对入射光的相位、偏振等属性进行空间调制，光在层间传播时发生衍射干涉，等效于神经网络中的线性加权与非线性激活。传统设计中，超表面结构固定后，其代表的权重矩阵不变，功能随之固化。本文引入层间旋转作为新的自由度：旋转超表面会改变其各向异性响应在空间中的取向，从而改变偏振相关的相位调制和层间耦合，等效于在推理阶段重新配置网络权重。这样，同一物理器件可通过机械旋转实现不同功能。结合圆偏振自旋通道与结构旋转状态，系统能够同时利用偏振复用和结构复用，将多个任务映射到不同的偏振-旋转组合上。在加密应用中，不同明文类别被编码到不同旋转角度和自旋通道的密文中，只有使用匹配的Meta-Key才能正确解密，实现了角度键控的物理层安全。",
+      "optical_neural_network_analysis": {
+        "application_tasks": [
+          "手写数字分类",
+          "时尚产品分类",
+          "两位逻辑运算",
+          "图像重建",
+          "算术运算",
+          "边缘提取",
+          "全息加密"
+        ],
+        "architecture_type": "unclear",
+        "calibration_requirements": "未提供。摘要未提及系统校准方法，但实验演示暗示需要控制层间旋转角度和偏振态；具体校准流程需查阅全文。",
+        "hardware_validation": "physical_experiment",
+        "optical_nonlinearity": "未提供。摘要未明确描述光学非线性来源；衍射神经网络中非线性可能由光强检测或材料响应提供，但本文未给出具体机制。",
+        "training_method": "未提供。摘要未说明超表面相位分布通过何种具体算法优化，通常衍射神经网络采用梯度下降联合设计，但本文的具体训练细节需查阅全文。"
+      },
+      "output_language": "zh-CN",
+      "reported_results": [
+        {
+          "basis": "abstract",
+          "claim": "单层CR-MNN通过自旋解耦圆偏振路径实现手写数字和时尚产品的双通道全光分类，准确率约90%。",
+          "reported_by_authors": true
+        },
+        {
+          "basis": "abstract",
+          "claim": "级联第二层超表面后，系统实现两位逻辑运算和图像重建；两层分别反向旋转90度后，功能切换为算术运算和边缘提取。",
+          "reported_by_authors": true
+        },
+        {
+          "basis": "abstract",
+          "claim": "结合自旋通道与旋转状态，建立八通道角度键控全息加密方案，不同明文类别编码为密文，仅正确Meta-Key可解密。",
+          "reported_by_authors": true
+        }
+      ],
+      "research_value": "该研究为光学多路复用提供了一种制造后可重构的物理机制，通过层间旋转实现任务切换，扩大了衍射神经网络的灵活性和功能容量。同时，角度键控全息加密展示了物理层信息安全的应用潜力，为紧凑、可扩展的可重构衍射计算和光学信息处理提供了新思路。",
+      "schema_version": 2,
+      "summary_version": 2,
+      "verification": {
+        "full_text_method_context_used": false,
+        "full_text_method_source_url": null,
+        "information_basis": "title_metadata_and_abstract_only",
+        "missing_information": [
+          "超表面具体材料、纳米结构几何参数、层间距、工作波长。",
+          "训练算法、损失函数、数据集规模和训练/测试划分。",
+          "光学非线性实现机制；若为无源衍射网络，非线性可能仅存在于检测端。",
+          "系统推理速度、能耗、制造误差容差和温度稳定性。",
+          "加密方案中密钥空间大小、安全分析及抗攻击能力。",
+          "公开全文已尝试获取 3 次但仍未取得；本条为摘要级短讯，仅依据题目、元数据和当前可用摘要或摘要片段生成。"
+        ],
+        "unsupported_numbers_detected": false
+      },
+      "zeroth_order_analysis": null
+    }
+  ],
+  "summary_count": 1
+}

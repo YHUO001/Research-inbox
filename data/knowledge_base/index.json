@@ -891,6 +891,15 @@
       "summary_record_sha256": "4cdf580dfcf6728bdf15f7db9deac28372a5eaa7f6f1a2139f265f74a70db9e4",
       "title": "Ultra-sensitive 2D Dion−Jacobson perovskite phototransistors for optoelectronic neuromorphic computing"
     },
+    "a8e0009f7e1a37a95d04c8dc": {
+      "digest_date": "2026-12-01",
+      "doi": "10.1002/lpor.72290",
+      "matched_projects": [
+        "optical-neural-networks"
+      ],
+      "summary_record_sha256": "592ff89416bea26c3a784f8189892c473e6b7fa6930611e49521b10cbb35dfff",
+      "title": "Cascaded Rotated Metasurface Neural Networks for Reconfigurable Diffractive Computing and Angle‐Keyed Holographic Encryption"
+    },
     "aaf22dbcd3252d085a360afb": {
       "digest_date": "2026-10-20",
       "doi": "10.1002/advs.78340",
@@ -1593,6 +1602,9 @@
     ],
     "2026-11-29": [
       "58d8c9b41ad1aabc1edc9450"
+    ],
+    "2026-12-01": [
+      "a8e0009f7e1a37a95d04c8dc"
     ]
   },
   "by_doi": {
@@ -1603,6 +1615,7 @@
     "10.1002/lpor.71857": "15e7193239d6058f661ff180",
     "10.1002/lpor.72106": "2c2645700d900a5b3f00a38c",
     "10.1002/lpor.72206": "b0e6482dfe5e39ae511f80e4",
+    "10.1002/lpor.72290": "a8e0009f7e1a37a95d04c8dc",
     "10.1002/nap2.70302": "93f3ffb1741a00e1480b8ab2",
     "10.1002/nap2.70315": "879145cdb2d594dd2d392a9e",
     "10.1002/nap2.70342": "6584a28300e4e24252061ccc",
@@ -1812,6 +1825,7 @@
       "a390258440d82a472251969b",
       "a6c0cee36e01933034e775f2",
       "a7f4407333af25ddc7630e14",
+      "a8e0009f7e1a37a95d04c8dc",
       "aaf22dbcd3252d085a360afb",
       "ae3adee8419a5db7be7ec3b2",
       "b0e6482dfe5e39ae511f80e4",
@@ -1954,6 +1968,9 @@
     "application:sipakmed 医学图像分类": [
       "aaf22dbcd3252d085a360afb"
     ],
+    "application:两位逻辑运算": [
+      "a8e0009f7e1a37a95d04c8dc"
+    ],
     "application:九类方向识别": [
       "6584a28300e4e24252061ccc"
     ],
@@ -2049,6 +2066,9 @@
     ],
     "application:全彩 cifar-10 图像分类": [
       "aaf22dbcd3252d085a360afb"
+    ],
+    "application:全息加密": [
+      "a8e0009f7e1a37a95d04c8dc"
     ],
     "application:全息复用": [
       "5779863299dcab370c05c0ca"
@@ -2173,7 +2193,8 @@
       "04bdf084776bcfe0d6f912cb"
     ],
     "application:图像重建": [
-      "0aaf9a70d0dd89f86bd1e549"
+      "0aaf9a70d0dd89f86bd1e549",
+      "a8e0009f7e1a37a95d04c8dc"
     ],
     "application:基于实测电导更新特性的手写数字识别仿真，分类准确率98.02%": [
       "d69a4f93ca6340969e1077a8"
@@ -2235,7 +2256,8 @@
     "application:手写数字分类": [
       "61dad77fe7c2ef7687ce5b21",
       "7edb19b24759fe609707ba01",
-      "a7f4407333af25ddc7630e14"
+      "a7f4407333af25ddc7630e14",
+      "a8e0009f7e1a37a95d04c8dc"
     ],
     "application:手写数字识别（mnist）": [
       "4cf08afde3b5592300752bae"
@@ -2260,6 +2282,9 @@
     ],
     "application:无人机实时障碍物感知": [
       "557b41cb542bf10e84da81f2"
+    ],
+    "application:时尚产品分类": [
+      "a8e0009f7e1a37a95d04c8dc"
     ],
     "application:时空结构光场测量": [
       "04bdf084776bcfe0d6f912cb"
@@ -2375,6 +2400,9 @@
     "application:端口定义光学隔离": [
       "be4f32539948d47eadbd18c0"
     ],
+    "application:算术运算": [
+      "a8e0009f7e1a37a95d04c8dc"
+    ],
     "application:纵向场工程": [
       "1229908a36775c08f23d92f8"
     ],
@@ -2440,6 +2468,9 @@
     ],
     "application:边缘ai/iot": [
       "c9dee369fd4e64c2389af927"
+    ],
+    "application:边缘提取": [
+      "a8e0009f7e1a37a95d04c8dc"
     ],
     "application:边缘检测": [
       "5779863299dcab370c05c0ca"
@@ -2582,6 +2613,7 @@
       "a390258440d82a472251969b",
       "a6c0cee36e01933034e775f2",
       "a7f4407333af25ddc7630e14",
+      "a8e0009f7e1a37a95d04c8dc",
       "aaf22dbcd3252d085a360afb",
       "b0e6482dfe5e39ae511f80e4",
       "be4f32539948d47eadbd18c0",
@@ -2639,6 +2671,7 @@
       "973790e22c46d30721660799",
       "a0c6cc02321fd65d282431c7",
       "a15033db64285e5d4c8a46c9",
+      "a8e0009f7e1a37a95d04c8dc",
       "aaf22dbcd3252d085a360afb",
       "b0e6482dfe5e39ae511f80e4",
       "b8423ccc73119513c6a02810",
@@ -2764,6 +2797,7 @@
       "a390258440d82a472251969b",
       "a6c0cee36e01933034e775f2",
       "a7f4407333af25ddc7630e14",
+      "a8e0009f7e1a37a95d04c8dc",
       "aaf22dbcd3252d085a360afb",
       "ae3adee8419a5db7be7ec3b2",
       "b0e6482dfe5e39ae511f80e4",
@@ -3147,6 +3181,7 @@
     "Laser &amp; Photonics Reviews": [
       "15e7193239d6058f661ff180",
       "2c2645700d900a5b3f00a38c",
+      "a8e0009f7e1a37a95d04c8dc",
       "b0e6482dfe5e39ae511f80e4"
     ],
     "Light: Science &amp; Applications": [
@@ -3419,6 +3454,7 @@
       "a390258440d82a472251969b",
       "a6c0cee36e01933034e775f2",
       "a7f4407333af25ddc7630e14",
+      "a8e0009f7e1a37a95d04c8dc",
       "aaf22dbcd3252d085a360afb",
       "ae3adee8419a5db7be7ec3b2",
       "b03b6320be57edd77b3ad7e5",
@@ -3471,7 +3507,7 @@
       "c01ea24e589c31ebd4af01d6"
     ]
   },
-  "paper_count": 145,
+  "paper_count": 146,
   "schema_version": 1,
-  "updated_at": "2026-11-29T00:45:49.685325Z"
+  "updated_at": "2026-12-01T01:00:03.080449Z"
 }
