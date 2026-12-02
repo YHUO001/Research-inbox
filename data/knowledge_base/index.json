@@ -136,6 +136,15 @@
       "summary_record_sha256": "50579880625f85781a715fc1d0ec8fce74f3f565f05bdbed4896bba05ba32545",
       "title": "Full-Vector Diffractive Deep Neural Networks"
     },
+    "134c24a53433b0f0c1cd9241": {
+      "digest_date": "2026-12-02",
+      "doi": "10.1109/jstqe.2026.3758220",
+      "matched_projects": [
+        "optical-neural-networks"
+      ],
+      "summary_record_sha256": "3d26145996e6a2f79bdf0aa8b533baa2038e1854fbbfd19ef36ef6f9bdde4a25",
+      "title": "Nonvolatile reconfigurable diffractive optical neural network based on low-loss phase-change metasurfaces"
+    },
     "142dc76f41fc25448b82c91e": {
       "digest_date": "2026-08-07",
       "doi": "10.48550/arxiv.2608.03277",
@@ -1605,6 +1614,9 @@
     ],
     "2026-12-01": [
       "a8e0009f7e1a37a95d04c8dc"
+    ],
+    "2026-12-02": [
+      "134c24a53433b0f0c1cd9241"
     ]
   },
   "by_doi": {
@@ -1654,6 +1666,7 @@
     "10.1109/dcna72004.2026.11733422": "ce453bfbb1da74c9ff0d3143",
     "10.1109/ichci71425.2026.11739849": "6da55cf29e6e5024311c8a8a",
     "10.1109/icocn70692.2026.11656217": "c3474ba19a69c715eb87d391",
+    "10.1109/jstqe.2026.3758220": "134c24a53433b0f0c1cd9241",
     "10.1109/pgc72042.2026.11780498": "3520b216d2d106e9b55c56bc",
     "10.1109/tac.2026.3750789": "d022b854580fba55dade4302",
     "10.1109/tcad.2026.3738037": "70212be2c4a63d741872ace0",
@@ -1767,6 +1780,7 @@
       "0ea189a90da076d72e313576",
       "0f1a5e84ef96f969a3a8a8c8",
       "1229908a36775c08f23d92f8",
+      "134c24a53433b0f0c1cd9241",
       "15e7193239d6058f661ff180",
       "1bbef7ba5398ff216f60580f",
       "1cf1fcd769c5ace951188b8c",
@@ -1924,6 +1938,9 @@
     "application:cnot合成": [
       "58d8c9b41ad1aabc1edc9450"
     ],
+    "application:fashion-mnist 服装图像分类": [
+      "134c24a53433b0f0c1cd9241"
+    ],
     "application:fashion-mnist图像分类": [
       "7e9d9924bce580000ddda36d"
     ],
@@ -1940,6 +1957,7 @@
       "4b1739e45289d2156d3b1ed3"
     ],
     "application:mnist 手写数字分类": [
+      "134c24a53433b0f0c1cd9241",
       "b832199d8494cc67a559fec5",
       "ff3bd3c093ca85c51723cea8"
     ],
@@ -2532,6 +2550,7 @@
     ],
     "architecture:free_space": [
       "0f1a5e84ef96f969a3a8a8c8",
+      "134c24a53433b0f0c1cd9241",
       "35ca2b5d96e48aa3071b5073",
       "5017adbd33e6ddd5c320a4c4",
       "61dad77fe7c2ef7687ce5b21",
@@ -2690,6 +2709,7 @@
       "0cbf41592278a3ad1b89e219",
       "0e5c75b6132afcfb1f7afb17",
       "1229908a36775c08f23d92f8",
+      "134c24a53433b0f0c1cd9241",
       "3520b216d2d106e9b55c56bc",
       "380b726618cccff0a9e5514f",
       "541094f286db8902f2fe6077",
@@ -2739,6 +2759,7 @@
       "0ea189a90da076d72e313576",
       "0f1a5e84ef96f969a3a8a8c8",
       "1229908a36775c08f23d92f8",
+      "134c24a53433b0f0c1cd9241",
       "15e7193239d6058f661ff180",
       "1bbef7ba5398ff216f60580f",
       "1cf1fcd769c5ace951188b8c",
@@ -3157,6 +3178,9 @@
       "9e5e9e295864aadeda0674fe",
       "d162b179119ee09c86ad3708"
     ],
+    "IEEE Journal of Selected Topics in Quantum Electronics": [
+      "134c24a53433b0f0c1cd9241"
+    ],
     "IEEE Transactions on Automatic Control": [
       "d022b854580fba55dade4302"
     ],
@@ -3372,6 +3396,7 @@
       "0f1a5e84ef96f969a3a8a8c8",
       "1075bd8698bce3acb3ce9376",
       "1229908a36775c08f23d92f8",
+      "134c24a53433b0f0c1cd9241",
       "142dc76f41fc25448b82c91e",
       "15e7193239d6058f661ff180",
       "172a6e3e7b78c39c328487a6",
@@ -3507,7 +3532,7 @@
       "c01ea24e589c31ebd4af01d6"
     ]
   },
-  "paper_count": 146,
+  "paper_count": 147,
   "schema_version": 1,
-  "updated_at": "2026-12-01T01:00:03.080449Z"
+  "updated_at": "2026-12-02T00:55:42.056240Z"
 }

@@ -1,48 +1,50 @@
 {
   "abstract_fallback_candidate_ids": [
-    "a8e0009f7e1a37a95d04c8dc"
+    "134c24a53433b0f0c1cd9241"
   ],
   "abstract_fallback_count": 1,
   "architecture_evidence": {
-    "a8e0009f7e1a37a95d04c8dc": {
+    "134c24a53433b0f0c1cd9241": {
       "changed": false,
-      "free_space_evidence": [],
+      "free_space_evidence": [
+        "Here, we propose a five-layer nonvolatile reconfigurable diffractive optical neural network (DONN) based on a low-loss Sb2S3phase-change metasurface platform; its nonvolatile phase modulation eliminates static power dissipation, whereas the low optical loss mitigates cumulative attenuation in multilayer operation."
+      ],
       "integrated_evidence": [],
-      "previous_type": "unclear",
-      "resolved_type": "unclear"
+      "previous_type": "free_space",
+      "resolved_type": "free_space"
     }
   },
   "architecture_repairs": 0,
   "automatic_history_pending": false,
   "automatic_queue_candidate_count": 1,
-  "completed_at": "2026-12-01T01:00:03.080449Z",
+  "completed_at": "2026-12-02T00:55:42.056240Z",
   "completed_candidate_filtered_count": 0,
   "completed_candidate_ids": [
-    "a8e0009f7e1a37a95d04c8dc"
+    "134c24a53433b0f0c1cd9241"
   ],
   "completion_mode": "automatic_daily_batch_after_local_validation",
   "daily_digest_pending": true,
-  "digest_date": "2026-12-01",
-  "digest_json_file": "runtime-state/data/digests/2026-12-01.generated.json",
-  "digest_markdown_file": "runtime-state/data/digests/2026-12-01.generated.md",
+  "digest_date": "2026-12-02",
+  "digest_json_file": "runtime-state/data/digests/2026-12-02.generated.json",
+  "digest_markdown_file": "runtime-state/data/digests/2026-12-02.generated.md",
   "email_enabled": false,
-  "estimated_cost_cny": 0.0153692,
+  "estimated_cost_cny": 0.0133892,
   "execution_mode": "automatic_daily_batch",
   "failure_count": 0,
   "failures": [],
   "full_text_method_contexts": {
-    "a8e0009f7e1a37a95d04c8dc": {
+    "134c24a53433b0f0c1cd9241": {
       "abstract_available": true,
       "attempt_count": 3,
-      "candidate_id": "a8e0009f7e1a37a95d04c8dc",
+      "candidate_id": "134c24a53433b0f0c1cd9241",
       "character_count": 0,
       "content_sha256": null,
-      "elapsed_seconds": 0.687,
-      "error": "https://doi.org/10.1002/lpor.72290: HTTPError: HTTP Error 403: Forbidden; full-text retrieval failed after 3 attempts; fell back to abstract",
+      "elapsed_seconds": 0.763,
+      "error": "https://ieeexplore.ieee.org/document/11816227/: no method-oriented HTML section found; full-text retrieval failed after 3 attempts; fell back to abstract",
       "fallback_decision": "generate_from_abstract",
       "media_type": null,
       "section_headings": [],
-      "source_url": "https://doi.org/10.1002/lpor.72290",
+      "source_url": "https://doi.org/10.1109/jstqe.2026.3758220",
       "status": "not_available",
       "text_persisted": false
     }
@@ -71,67 +73,69 @@
   "output_language": "zh-CN",
   "prepared_request_count": 1,
   "provider": "deepseek",
-  "queue_sha256": "154e603d04d9e866f94030d42a5da988888c141633cfb4f653e0abb8890bc29f",
+  "queue_sha256": "cfdd8629361b246cb54b09934931f4ab2f996be2d4d11954603e20312699077d",
   "request_count": 1,
-  "request_file": "runtime-state/data/summary_requests/2026-12-01.jsonl",
-  "request_sha256": "172e66dac651c074f232e86754b2d2bd66f857292a34b9e140302bf1066ce5b0",
+  "request_file": "runtime-state/data/summary_requests/2026-12-02.jsonl",
+  "request_sha256": "e5de7747669468554959d3097e524d4ac29a845cc8efbeb08efad2e7eb1494f6",
   "review_required": false,
   "schema_version": 1,
-  "selection_manifest_sha256": "439c9513027c3b81185537057397e29549a65dcb0cfcda84c0743b9825083717",
+  "selection_manifest_sha256": "4b61011e56e0f537d1f4a42f057acea234fa0d58ab22165e512caefb4aa44942",
   "skipped_no_abstract_candidate_ids": [],
   "skipped_no_abstract_count": 0,
   "source_queue_candidate_count": 1,
   "stage_timings": {
-    "full_text_preparation_seconds": 0.69,
+    "full_text_preparation_seconds": 0.767,
     "model_api_calls": [
       {
         "attempt": 1,
-        "candidate_id": "a8e0009f7e1a37a95d04c8dc",
-        "elapsed_seconds": 21.489,
+        "candidate_id": "134c24a53433b0f0c1cd9241",
+        "elapsed_seconds": 16.568,
         "status": "response_received",
         "usage": {
-          "completion_tokens": 1788,
+          "completion_tokens": 1487,
           "prompt_cache_hit_tokens": 2048,
-          "prompt_cache_miss_tokens": 1530,
-          "prompt_tokens": 3578,
-          "total_tokens": 5366
+          "prompt_cache_miss_tokens": 1472,
+          "prompt_tokens": 3520,
+          "total_tokens": 5007
         }
       }
     ],
-    "model_generation_and_validation_seconds": 21.504
+    "model_generation_and_validation_seconds": 16.584
   },
   "status": "completed_automatic",
   "summary_count": 1,
-  "summary_file": "runtime-state/data/summaries/2026-12-01.jsonl",
+  "summary_file": "runtime-state/data/summaries/2026-12-02.jsonl",
   "summary_generation_version": 8,
   "summary_history_updated": true,
   "summary_slot_count": 1,
   "thinking_enabled": false,
   "transport_repairs": {
     "architecture_evidence": {
-      "a8e0009f7e1a37a95d04c8dc": {
-        "free_space_evidence": [],
+      "134c24a53433b0f0c1cd9241": {
+        "free_space_evidence": [
+          "Here, we propose a five-layer nonvolatile reconfigurable diffractive optical neural network (DONN) based on a low-loss Sb2S3phase-change metasurface platform; its nonvolatile phase modulation eliminates static power dissipation, whereas the low optical loss mitigates cumulative attenuation in multilayer operation."
+        ],
         "integrated_evidence": [],
         "model_value": "free_space",
-        "repaired": true,
-        "resolved_type": "unclear"
+        "repaired": false,
+        "resolved_type": "free_space"
       }
     },
-    "architecture_repairs": 1,
+    "architecture_repairs": 0,
     "candidate_id_repair_responses": 0,
     "full_text_method_contexts": {
-      "a8e0009f7e1a37a95d04c8dc": {
+      "134c24a53433b0f0c1cd9241": {
         "abstract_available": true,
         "attempt_count": 3,
-        "candidate_id": "a8e0009f7e1a37a95d04c8dc",
+        "candidate_id": "134c24a53433b0f0c1cd9241",
         "character_count": 0,
         "content_sha256": null,
-        "elapsed_seconds": 0.687,
-        "error": "https://doi.org/10.1002/lpor.72290: HTTPError: HTTP Error 403: Forbidden; full-text retrieval failed after 3 attempts; fell back to abstract",
+        "elapsed_seconds": 0.763,
+        "error": "https://ieeexplore.ieee.org/document/11816227/: no method-oriented HTML section found; full-text retrieval failed after 3 attempts; fell back to abstract",
         "fallback_decision": "generate_from_abstract",
         "media_type": null,
         "section_headings": [],
-        "source_url": "https://doi.org/10.1002/lpor.72290",
+        "source_url": "https://doi.org/10.1109/jstqe.2026.3758220",
         "status": "not_available",
         "text_persisted": false
       }
@@ -143,10 +147,10 @@
     "unit_format_normalization_responses": 0
   },
   "usage": {
-    "completion_tokens": 1788,
+    "completion_tokens": 1487,
     "prompt_cache_hit_tokens": 2048,
-    "prompt_cache_miss_tokens": 1530,
-    "prompt_tokens": 3578,
-    "total_tokens": 5366
+    "prompt_cache_miss_tokens": 1472,
+    "prompt_tokens": 3520,
+    "total_tokens": 5007
   }
 }

@@ -1,10 +1,18 @@
 # Research Inbox 长期知识库索引
 
-- 论文数：`146`
-- 更新时间：`2026-12-01T01:00:03.080449Z`
+- 论文数：`147`
+- 更新时间：`2026-12-02T00:55:42.056240Z`
 - 正文原文：`不保存`
 
 ## optical-neural-networks
+
+### Nonvolatile reconfigurable diffractive optical neural network based on low-loss phase-change metasurfaces
+
+- DOI/链接：[10.1109/jstqe.2026.3758220](https://doi.org/10.1109/jstqe.2026.3758220)
+- 期刊/年份：IEEE Journal of Selected Topics in Quantum Electronics，2026
+- 摘要日期：`2026-12-02`
+- 候选 ID：`134c24a53433b0f0c1cd9241`
+- 标签：application:fashion-mnist 服装图像分类, application:mnist 手写数字分类, architecture:free_space, hardware_validation:simulation_only, project:optical-neural-networks
 
 ### Cascaded Rotated Metasurface Neural Networks for Reconfigurable Diffractive Computing and Angle‐Keyed Holographic Encryption
 

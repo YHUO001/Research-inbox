@@ -13146,6 +13146,80 @@
       "retrieved_at": "2026-11-01T00:47:11.888661Z",
       "status": "not_found"
     },
+    "crossref:title:2c410dc66cfb7b3965b6f381f848f7ed4c3819fb0dbc45143221c5700e258f68": {
+      "expires_at": "2026-12-09T00:55:19.666635Z",
+      "record": {
+        "abstract": "ABSTRACT The rapid development of artificial intelligence (AI) is propelling a transformation in computer architectures. As “Moore's Law” falters due to power and crosstalk limits in electronic integrated circuits, photonic integrated circuits (PICs) are emerging as a promising solution for more efficient data transmission and processing. The expansion of PIC operating wavelengths into visible/ultraviolet (UV) spectra necessitates on‐chip, wide‐bandgap semiconductor optoelectronics. Among these, micro‐LEDs (µLEDs) are ideal transceivers, exhibiting superior characteristics in power efficiency, integration density, and crucial dual functionality as light sources and photodetectors (PDs), enabling chip‐scale optical interconnects within PICs. In this review, we systematically summarize the recent progress on µLED‐based chip‐scale optical interconnects comprising chip‐to‐chip and on‐chip types, wherein the µLED‐enabled transceivers are typically linked via optical fibers and waveguides, respectively. Firstly, we examine individual µLEDs and µLED arrays for transmission, which have been integrated onto complementary metal‐oxide‐semiconductor platforms, facilitating visible/UV light signal generation. Secondly, we discuss µLED PDs for reception, utilizing structures analogous to µLEDs used for transmission. Thirdly, we explore advancements in waveguides for micron‐scale on‐chip optical interconnects, covering both physical mechanisms and spatial structure engineering. Finally, we highlight the evolution of practical µLED‐based PICs, spanning from real‐time audio/video transmission circuits to neuromorphic computing architectures poised to empower the next‐generation AI.",
+        "arxiv_id": null,
+        "authors": [
+          {
+            "name": "Ruifeng Liu",
+            "orcid": null
+          },
+          {
+            "name": "Tingwei Lu",
+            "orcid": null
+          },
+          {
+            "name": "Longteng Wang",
+            "orcid": null
+          },
+          {
+            "name": "Rongxing Wu",
+            "orcid": null
+          },
+          {
+            "name": "Shibiao Liu",
+            "orcid": null
+          },
+          {
+            "name": "Haifang Cai",
+            "orcid": null
+          },
+          {
+            "name": "Fan Zhang",
+            "orcid": null
+          },
+          {
+            "name": "Yuhan Su",
+            "orcid": null
+          },
+          {
+            "name": "Shuli Wang",
+            "orcid": null
+          },
+          {
+            "name": "Hao‐Chung Kuo",
+            "orcid": null
+          },
+          {
+            "name": "Zhong Chen",
+            "orcid": null
+          },
+          {
+            "name": "Tingzhu Wu",
+            "orcid": null
+          },
+          {
+            "name": "Rong Zhang",
+            "orcid": null
+          }
+        ],
+        "cited_by_count": 0,
+        "doi": "10.1002/exp2.70257",
+        "landing_page": "https://doi.org/10.1002/exp2.70257",
+        "open_access_url": null,
+        "openalex_id": null,
+        "provider": "crossref",
+        "provider_id": "10.1002/exp2.70257",
+        "publication_date": "2026-11-24",
+        "title": "Chip‐Scale Optical Interconnects Based on Micro‐LED: From Efficient Communication Links to Scalable Intelligent Networks",
+        "venue": "Exploration",
+        "year": 2026
+      },
+      "retrieved_at": "2026-12-02T00:55:19.666635Z",
+      "status": "found"
+    },
     "crossref:title:2d3733d73ffec26fa1472c4bd32aed85259ddc1f1ce276d6e37f3cb99d3b4510": {
       "expires_at": "2026-11-14T00:39:22.670226Z",
       "record": null,
@@ -17822,6 +17896,12 @@
       "retrieved_at": "2026-08-24T00:32:18.540205Z",
       "status": "not_found"
     },
+    "crossref:title:b5854f4205477da454feb625a56c10845657693feaa6a48fab6adb258532c60a": {
+      "expires_at": "2026-12-09T00:55:18.912037Z",
+      "record": null,
+      "retrieved_at": "2026-12-02T00:55:18.912037Z",
+      "status": "not_found"
+    },
     "crossref:title:b6bc135d4b05678fe79ea75798a3299c14588cf0abc03f086b53d0a38f0ad0d6": {
       "expires_at": "2026-10-28T01:00:30.848678Z",
       "record": null,
@@ -19666,6 +19746,52 @@
         "year": 2026
       },
       "retrieved_at": "2026-10-05T01:13:37.323482Z",
+      "status": "found"
+    },
+    "crossref:title:dfc4e1660ea567a441de28d66d868fa61315053933b7e668e2414192c29cd714": {
+      "expires_at": "2026-12-09T00:55:17.112900Z",
+      "record": {
+        "abstract": null,
+        "arxiv_id": null,
+        "authors": [
+          {
+            "name": "Wenjie Wu",
+            "orcid": null
+          },
+          {
+            "name": "Hengjie Zhan",
+            "orcid": null
+          },
+          {
+            "name": "Yanran Wang",
+            "orcid": null
+          },
+          {
+            "name": "Huaixu Chen",
+            "orcid": null
+          },
+          {
+            "name": "Jun Zheng",
+            "orcid": null
+          },
+          {
+            "name": "Ciyuan Qiu",
+            "orcid": null
+          }
+        ],
+        "cited_by_count": 0,
+        "doi": "10.1109/jstqe.2026.3758220",
+        "landing_page": "https://doi.org/10.1109/jstqe.2026.3758220",
+        "open_access_url": null,
+        "openalex_id": null,
+        "provider": "crossref",
+        "provider_id": "10.1109/jstqe.2026.3758220",
+        "publication_date": "2026",
+        "title": "Nonvolatile reconfigurable diffractive optical neural network based on low-loss phase-change metasurfaces",
+        "venue": "IEEE Journal of Selected Topics in Quantum Electronics",
+        "year": 2026
+      },
+      "retrieved_at": "2026-12-02T00:55:17.112900Z",
       "status": "found"
     },
     "crossref:title:e00396db83c2be4dfa3b2619e0516ab79abbb024e2859904bc0448d3028aa0ce": {
@@ -21844,6 +21970,80 @@
         "year": 2026
       },
       "retrieved_at": "2026-10-24T00:58:36.334845Z",
+      "status": "found"
+    },
+    "openalex:doi:10.1002/exp2.70257": {
+      "expires_at": "2027-01-01T00:55:19.885713Z",
+      "record": {
+        "abstract": "The rapid development of artificial intelligence (AI) is propelling a transformation in computer architectures. As \"Moore's Law\" falters due to power and crosstalk limits in electronic integrated circuits, photonic integrated circuits (PICs) are emerging as a promising solution for more efficient data transmission and processing. The expansion of PIC operating wavelengths into visible/ultraviolet (UV) spectra necessitates on-chip, wide-bandgap semiconductor optoelectronics. Among these, micro-LEDs (µLEDs) are ideal transceivers, exhibiting superior characteristics in power efficiency, integration density, and crucial dual functionality as light sources and photodetectors (PDs), enabling chip-scale optical interconnects within PICs. In this review, we systematically summarize the recent progress on µLED-based chip-scale optical interconnects comprising chip-to-chip and on-chip types, wherein the µLED-enabled transceivers are typically linked via optical fibers and waveguides, respectively. Firstly, we examine individual µLEDs and µLED arrays for transmission, which have been integrated onto complementary metal-oxide-semiconductor platforms, facilitating visible/UV light signal generation. Secondly, we discuss µLED PDs for reception, utilizing structures analogous to µLEDs used for transmission. Thirdly, we explore advancements in waveguides for micron-scale on-chip optical interconnects, covering both physical mechanisms and spatial structure engineering. Finally, we highlight the evolution of practical µLED-based PICs, spanning from real-time audio/video transmission circuits to neuromorphic computing architectures poised to empower the next-generation AI.",
+        "arxiv_id": null,
+        "authors": [
+          {
+            "name": "Ruifeng Liu",
+            "orcid": null
+          },
+          {
+            "name": "Tingwei Lu",
+            "orcid": "https://orcid.org/0000-0003-4445-4648"
+          },
+          {
+            "name": "Longteng Wang",
+            "orcid": null
+          },
+          {
+            "name": "Rongxing Wu",
+            "orcid": null
+          },
+          {
+            "name": "ShiBiao Liu",
+            "orcid": "https://orcid.org/0000-0001-8087-2869"
+          },
+          {
+            "name": "Haifang Cai",
+            "orcid": null
+          },
+          {
+            "name": "Fan Zhang",
+            "orcid": null
+          },
+          {
+            "name": "Yuhan Su",
+            "orcid": null
+          },
+          {
+            "name": "Shuli Wang",
+            "orcid": null
+          },
+          {
+            "name": "Hao Chung Kuo",
+            "orcid": "https://orcid.org/0000-0002-9373-4649"
+          },
+          {
+            "name": "Zhong Chen",
+            "orcid": null
+          },
+          {
+            "name": "Tingzhu Wu",
+            "orcid": null
+          },
+          {
+            "name": "Rong Zhang",
+            "orcid": "https://orcid.org/0000-0002-3181-2306"
+          }
+        ],
+        "cited_by_count": 0,
+        "doi": "10.1002/exp2.70257",
+        "landing_page": "https://doi.org/10.1002/exp2.70257",
+        "open_access_url": "https://doi.org/10.1002/exp2.70257",
+        "openalex_id": "https://openalex.org/W7239742477",
+        "provider": "openalex",
+        "provider_id": "https://openalex.org/W7239742477",
+        "publication_date": "2026-11-24",
+        "title": "Chip‐Scale Optical Interconnects Based on Micro‐LED: From Efficient Communication Links to Scalable Intelligent Networks",
+        "venue": "Exploration",
+        "year": 2026
+      },
+      "retrieved_at": "2026-12-02T00:55:19.885713Z",
       "status": "found"
     },
     "openalex:doi:10.1002/lpor.71596": {
@@ -31246,6 +31446,52 @@
         "year": 2026
       },
       "retrieved_at": "2026-10-18T01:04:58.838928Z",
+      "status": "found"
+    },
+    "openalex:doi:10.1109/jstqe.2026.3758220": {
+      "expires_at": "2027-01-01T00:55:17.314837Z",
+      "record": {
+        "abstract": "Optical neural networks (ONNs) have attracted increasing attention due to their potential for high-speed, parallel, and low-power computation. However, realizing diffractive optical neural networks that simultaneously offer high energy efficiency, compactness, and reconfigurability remains a major challenge. Here, we propose a five-layer nonvolatile reconfigurable diffractive optical neural network (DONN) based on a low-loss Sb2S3phase-change metasurface platform; its nonvolatile phase modulation eliminates static power dissipation, whereas the low optical loss mitigates cumulative attenuation in multilayer operation. In the DONN, an eight-level phase quantization strategy is employed to map trainable phase weights onto physically realizable metasurface states, with the straight-through estimator (STE) deployed to facilitate training. Numerical results demonstrate that the network achieves testing accuracies of 92.13% and 83.08% on the MNIST and Fashion-MNIST datasets, respectively. This work provides a feasible route toward compact, high-energy-efficiency, and reconfigurable photonic intelligent computing systems based on nonvolatile low-loss phase-change metasurfaces.",
+        "arxiv_id": null,
+        "authors": [
+          {
+            "name": "Wenjie Wu",
+            "orcid": null
+          },
+          {
+            "name": "Hengjie Zhan",
+            "orcid": null
+          },
+          {
+            "name": "Yanran Wang",
+            "orcid": null
+          },
+          {
+            "name": "Huaixu Chen",
+            "orcid": null
+          },
+          {
+            "name": "Jun Zheng",
+            "orcid": null
+          },
+          {
+            "name": "Ciyuan Qiu",
+            "orcid": "https://orcid.org/0000-0001-7093-8924"
+          }
+        ],
+        "cited_by_count": 0,
+        "doi": "10.1109/jstqe.2026.3758220",
+        "landing_page": "https://doi.org/10.1109/jstqe.2026.3758220",
+        "open_access_url": null,
+        "openalex_id": "https://openalex.org/W7240224328",
+        "provider": "openalex",
+        "provider_id": "https://openalex.org/W7240224328",
+        "publication_date": "2026-01-01",
+        "title": "Nonvolatile reconfigurable diffractive optical neural network based on low-loss phase-change metasurfaces",
+        "venue": "IEEE Journal of Selected Topics in Quantum Electronics",
+        "year": 2026
+      },
+      "retrieved_at": "2026-12-02T00:55:17.314837Z",
       "status": "found"
     },
     "openalex:doi:10.1109/lpt.2026.3732335": {
@@ -47025,6 +47271,12 @@
       "expires_at": "2026-08-31T00:32:19.217108Z",
       "record": null,
       "retrieved_at": "2026-08-24T00:32:19.217108Z",
+      "status": "not_found"
+    },
+    "openalex:title:b5854f4205477da454feb625a56c10845657693feaa6a48fab6adb258532c60a": {
+      "expires_at": "2026-12-09T00:55:19.216025Z",
+      "record": null,
+      "retrieved_at": "2026-12-02T00:55:19.216025Z",
       "status": "not_found"
     },
     "openalex:title:b6bc135d4b05678fe79ea75798a3299c14588cf0abc03f086b53d0a38f0ad0d6": {

@@ -1,0 +1,96 @@
+{
+  "completion": {
+    "architecture_repairs": 0,
+    "completed_at": "2026-12-02T00:55:42.056240Z",
+    "mode": "automatic_daily_batch_after_local_validation"
+  },
+  "delivery": {
+    "mode": "separate_daily_digest_workflow",
+    "status": "pending"
+  },
+  "digest_date": "2026-12-02",
+  "digest_version": 2,
+  "model": "deepseek-v4-pro",
+  "output_language": "zh-CN",
+  "provider": "deepseek",
+  "safety": {
+    "email_enabled": false,
+    "full_text_persisted": false,
+    "full_text_used": false,
+    "information_basis": "title_metadata_and_abstract_only",
+    "numeric_grounding_scope": "title_and_abstract_only",
+    "review_required": false,
+    "summary_history_updated": true
+  },
+  "schema_version": 2,
+  "status": "completed_automatic",
+  "summaries": [
+    {
+      "candidate_id": "134c24a53433b0f0c1cd9241",
+      "core_problem": "如何实现同时具备高能效、紧凑性和可重构性的衍射光学神经网络，突破传统方案在静态功耗、多层光损耗与相位调控方面的限制。",
+      "distinction_from_prior_work": "采用低损耗 Sb2S3 相变超表面平台，利用非易失相位调制消除静态功耗，并结合八级相位量化与直通估计器训练，克服了多层衍射网络中的累积光衰减与相位权重难以物理映射的问题。",
+      "limitations_and_open_questions": [
+        "目前仅提供数值仿真结果，缺乏实际硬件实验验证。",
+        "八级相位量化对网络表达能力的量化损失在摘要中未给出分析。",
+        "该五层非易失可重构衍射光学神经网络在不同任务或数据集上的泛化能力未提供。"
+      ],
+      "main_contributions": [
+        "提出基于低损耗 Sb2S3 相变超表面的五层非易失可重构衍射光学神经网络。",
+        "利用非易失相位调制消除静态功耗，同时低光损耗缓解多层累积衰减。",
+        "采用八级相位量化策略将可训练相位权重映射到物理可实现超表面状态，并用直通估计器支持训练。",
+        "在 MNIST 和 Fashion-MNIST 上分别报告 92.13% 和 83.08% 的测试准确率。"
+      ],
+      "method_and_architecture": "五层衍射光学神经网络，基于 Sb2S3 相变超表面平台。网络由五层超表面组成，光逐层传播并受到相位调制，最终在输出层形成分类结果。相位权重通过八级量化映射到超表面物理状态，训练中使用直通估计器进行梯度反传。",
+      "method_implementation": [
+        "该光学神经网络由五层 Sb2S3 相变超表面组成，每一层超表面包含多个可独立调控的相位单元，用于对入射光场施加空间变化的相位调制。输入图像被编码为光场的振幅或相位分布，并逐层通过超表面阵列。",
+        "在网络训练阶段，相位权重被限制为八个离散级，以匹配超表面可实现的非易失状态。前向传播中，光场在层间按衍射理论计算；反向传播时使用直通估计器，将量化函数在反向过程中的梯度视为恒等映射，从而能够用标准梯度下降等优化算法更新相位权重。",
+        "训练完成后，学到的离散相位分布被映射到超表面上每个单元的相变材料状态。推理时，输入光依次通过五层超表面，最终在输出平面形成光强分布，根据光强分布确定分类结果。"
+      ],
+      "method_principle": "网络采用多层衍射结构，光信号依次穿过各层超表面，每层对入射光施加空间可调的相位延迟，通过衍射传播实现光学计算。Sb2S3 相变材料在不同晶态下具有不同折射率，可提供非易失的相位调制，即断电后相位状态保持不变，从而避免静态功耗。低损耗材料特性减小了光在多层结构中的衰减，使得五层网络的信号能够有效累积并产生足够的对比度。由于连续相位难以直接由有限状态数的超表面实现，引入八级相位量化将理想相位值离散化到八个物理可实现的相位级，再通过直通估计器将量化操作的梯度近似为恒等映射，使反向传播得以绕过不可微的量化步骤，从而让网络端到端可训练。训练完成后，学习得到的相位分布被转换为对应的超表面结构状态，在推理时直接用光学前向传播完成分类任务。",
+      "optical_neural_network_analysis": {
+        "application_tasks": [
+          "MNIST 手写数字分类",
+          "Fashion-MNIST 服装图像分类"
+        ],
+        "architecture_type": "free_space",
+        "calibration_requirements": "未提供",
+        "hardware_validation": "simulation_only",
+        "optical_nonlinearity": "未提供",
+        "training_method": "采用直通估计器进行端到端训练，将连续相位权重量化到八个物理可实现状态，并在反向传播中绕过量化不可微问题。"
+      },
+      "output_language": "zh-CN",
+      "reported_results": [
+        {
+          "basis": "abstract",
+          "claim": "测试准确率在 MNIST 数据集上为 92.13%。",
+          "reported_by_authors": true
+        },
+        {
+          "basis": "abstract",
+          "claim": "测试准确率在 Fashion-MNIST 数据集上为 83.08%。",
+          "reported_by_authors": true
+        }
+      ],
+      "research_value": "该研究展示了基于非易失低损耗相变超表面的紧凑型、高能效且可重构的衍射光学神经网络实现路径，为光子智能计算系统提供了新思路。",
+      "schema_version": 2,
+      "summary_version": 2,
+      "verification": {
+        "full_text_method_context_used": false,
+        "full_text_method_source_url": null,
+        "information_basis": "title_metadata_and_abstract_only",
+        "missing_information": [
+          "训练过程的具体超参数、优化器类型和损失函数未提供。",
+          "超表面单元结构、尺寸、相变材料厚度等物理参数未提供。",
+          "八级相位量化对应的具体相位值及量化误差处理细节未提供。",
+          "仿真所用光波长、层间距离、输入输出平面尺寸等衍射传播参数未提供。",
+          "光场传播模型是基于标量衍射还是矢量衍射未提供。",
+          "网络层数固定为五层的原因及层数对性能的影响未提供。",
+          "公开全文已尝试获取 3 次但仍未取得；本条为摘要级短讯，仅依据题目、元数据和当前可用摘要或摘要片段生成。"
+        ],
+        "unsupported_numbers_detected": false
+      },
+      "zeroth_order_analysis": null
+    }
+  ],
+  "summary_count": 1
+}
