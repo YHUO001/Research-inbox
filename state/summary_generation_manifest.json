@@ -1,58 +1,85 @@
 {
-  "abstract_fallback_candidate_ids": [
-    "134c24a53433b0f0c1cd9241"
-  ],
-  "abstract_fallback_count": 1,
+  "abstract_fallback_candidate_ids": [],
+  "abstract_fallback_count": 0,
   "architecture_evidence": {
-    "134c24a53433b0f0c1cd9241": {
+    "b91ab4fbb6d16173353fae91": {
       "changed": false,
-      "free_space_evidence": [
-        "Here, we propose a five-layer nonvolatile reconfigurable diffractive optical neural network (DONN) based on a low-loss Sb2S3phase-change metasurface platform; its nonvolatile phase modulation eliminates static power dissipation, whereas the low optical loss mitigates cumulative attenuation in multilayer operation."
-      ],
+      "free_space_evidence": [],
       "integrated_evidence": [],
-      "previous_type": "free_space",
-      "resolved_type": "free_space"
+      "previous_type": null,
+      "resolved_type": "unclear"
     }
   },
   "architecture_repairs": 0,
   "automatic_history_pending": false,
   "automatic_queue_candidate_count": 1,
-  "completed_at": "2026-12-02T00:55:42.056240Z",
+  "completed_at": "2026-12-03T00:59:07.946556Z",
   "completed_candidate_filtered_count": 0,
   "completed_candidate_ids": [
-    "134c24a53433b0f0c1cd9241"
+    "b91ab4fbb6d16173353fae91"
   ],
   "completion_mode": "automatic_daily_batch_after_local_validation",
   "daily_digest_pending": true,
-  "digest_date": "2026-12-02",
-  "digest_json_file": "runtime-state/data/digests/2026-12-02.generated.json",
-  "digest_markdown_file": "runtime-state/data/digests/2026-12-02.generated.md",
+  "digest_date": "2026-12-03",
+  "digest_json_file": "runtime-state/data/digests/2026-12-03.generated.json",
+  "digest_markdown_file": "runtime-state/data/digests/2026-12-03.generated.md",
   "email_enabled": false,
-  "estimated_cost_cny": 0.0133892,
+  "estimated_cost_cny": 0.0428006,
   "execution_mode": "automatic_daily_batch",
   "failure_count": 0,
   "failures": [],
   "full_text_method_contexts": {
-    "134c24a53433b0f0c1cd9241": {
+    "b91ab4fbb6d16173353fae91": {
       "abstract_available": true,
-      "attempt_count": 3,
-      "candidate_id": "134c24a53433b0f0c1cd9241",
-      "character_count": 0,
-      "content_sha256": null,
-      "elapsed_seconds": 0.763,
-      "error": "https://ieeexplore.ieee.org/document/11816227/: no method-oriented HTML section found; full-text retrieval failed after 3 attempts; fell back to abstract",
-      "fallback_decision": "generate_from_abstract",
-      "media_type": null,
-      "section_headings": [],
-      "source_url": "https://doi.org/10.1109/jstqe.2026.3758220",
-      "status": "not_available",
+      "attempt_count": 1,
+      "candidate_id": "b91ab4fbb6d16173353fae91",
+      "character_count": 12000,
+      "content_sha256": "d4bb548330e6fa0db7823efec7f5f097af0147707ef178637534f4a158bc74f4",
+      "elapsed_seconds": 6.713,
+      "error": null,
+      "fallback_decision": "use_full_text",
+      "media_type": "application/pdf",
+      "section_headings": [
+        "namely, to achieve function accuracyε our methods with Lipschitz oracle",
+        "data. Our methods do not lose to SOTA approaches and dramatically",
+        "various problems, such as the training of large language models (Brown et al., 2020; Zhang",
+        "(Sadiev et al., 2023; Nguyen et al., 2023) show that first-order methods with clipping and",
+        "methods in case of strongly convex functions, namely, they obtain optimal˜O(ε− κ",
+        "the first-order methods do not suffer from smallκ→ 1and can even work under noises",
+        "machine learning (Lugosi and Mendelson, 2019). In the case of first-order methods, the",
+        "heavy-tailed noise with boundedκ-th momentκ >0, our methods achieve not degenerating",
+        "The main scheme that allows us to develop gradient-free methods for non-smooth convex",
+        "methods. Following (3), the solution forˆfτ is also approximate minimizer off when τ is",
+        "the first-order accelerated clipped Stochastic Similar Triangles Method (clipped-SSTM) with",
+        "For all methods, we evaluate the distribution of expected regret and probability of picking",
+        "ETH and the Efficient Frontier method (Markovitz\", 1952) with maximal sharp ratio portfolio",
+        "To make a fair comparison of the methods’ performance, we conduct the experiment with",
+        "extremely noised dataκ≤ 1, our median clipping-based methods significantly outperform",
+        "non-median versions. While, for standard heavy-tailed noiseκ >1, our methods do not lose",
+        "Tuning of the median sizem. In experiments with both bandits and ZO methods, we",
+        "(§5.3.2), our methods do not lose to the baselines. Hence, running our methods ends up with",
+        "noises κ≤ 1. For anyκ >0, iterative complexity of our methods remains as if noise had",
+        "not as serious limitation as it seems. We show that, for asymmetric noises, our methods in",
+        "Adaptive methods through the lens of sdes: Theoretical insights on the role of noise.arXiv",
+        "A. (2022a). Randomized gradient-free methods in convex optimization.arXiv preprint",
+        "Gorbunov, E., Dvurechensky, P., and Gasnikov, A. (2022b). An accelerated method for",
+        "Grimmer, B. (2019). Convergence rates for deterministic and stochastic subgradient methods",
+        "methods for non-smooth convex stochastic optimization with heavy-tailed noise on convex",
+        "E., and Horváth, S. (2023b). Accelerated zeroth-order method for non-smooth stochastic",
+        "Nemirovskij, A. S. and Yudin, D. B. (1983).Problem complexity and method efficiency in",
+        "Why are adaptive methods good for attention models?Advances in Neural Information",
+        "Considering the upper bounds onf(xK) −f (x∗)for our methods from Theorems 1, 2, one",
+        "where α = κ. We compare standardINFCmethod from (Dorn et al., 2024) which allows"
+      ],
+      "source_url": "https://arxiv.org/pdf/2402.02461",
+      "status": "used",
       "text_persisted": false
     }
   },
   "full_text_persisted": false,
-  "full_text_used": false,
+  "full_text_used": true,
   "history_path": "runtime-state/state/summary_history.json",
-  "information_basis": "title_metadata_and_abstract_only",
+  "information_basis": "title_metadata_abstract_and_optional_open_full_text_methods",
   "knowledge_base_pending": true,
   "model": "deepseek-v4-pro",
   "newly_completed_candidate_count": 1,
@@ -73,84 +100,126 @@
   "output_language": "zh-CN",
   "prepared_request_count": 1,
   "provider": "deepseek",
-  "queue_sha256": "cfdd8629361b246cb54b09934931f4ab2f996be2d4d11954603e20312699077d",
+  "queue_sha256": "f72a6c1ea6d411e39f811bdbdd306a3eccae1c2c7ae35684b561e01f1252a0ca",
   "request_count": 1,
-  "request_file": "runtime-state/data/summary_requests/2026-12-02.jsonl",
-  "request_sha256": "e5de7747669468554959d3097e524d4ac29a845cc8efbeb08efad2e7eb1494f6",
+  "request_file": "runtime-state/data/summary_requests/2026-12-03.jsonl",
+  "request_sha256": "ad535add30abe394f413d7fa746700713388be6fb66cc60afdee24b3ab918730",
   "review_required": false,
   "schema_version": 1,
-  "selection_manifest_sha256": "4b61011e56e0f537d1f4a42f057acea234fa0d58ab22165e512caefb4aa44942",
+  "selection_manifest_sha256": "e253f11c764f37ef91921cb875854562130019ae1d02201a1eae34756d055b2a",
   "skipped_no_abstract_candidate_ids": [],
   "skipped_no_abstract_count": 0,
   "source_queue_candidate_count": 1,
   "stage_timings": {
-    "full_text_preparation_seconds": 0.767,
+    "full_text_preparation_seconds": 6.718,
     "model_api_calls": [
       {
         "attempt": 1,
-        "candidate_id": "134c24a53433b0f0c1cd9241",
-        "elapsed_seconds": 16.568,
+        "candidate_id": "b91ab4fbb6d16173353fae91",
+        "elapsed_seconds": 24.464,
         "status": "response_received",
         "usage": {
-          "completion_tokens": 1487,
-          "prompt_cache_hit_tokens": 2048,
-          "prompt_cache_miss_tokens": 1472,
-          "prompt_tokens": 3520,
-          "total_tokens": 5007
+          "completion_tokens": 2015,
+          "prompt_cache_hit_tokens": 1920,
+          "prompt_cache_miss_tokens": 5581,
+          "prompt_tokens": 7501,
+          "total_tokens": 9516
+        }
+      },
+      {
+        "attempt": 2,
+        "candidate_id": "b91ab4fbb6d16173353fae91",
+        "elapsed_seconds": 27.418,
+        "status": "response_received",
+        "usage": {
+          "completion_tokens": 2219,
+          "prompt_cache_hit_tokens": 7424,
+          "prompt_cache_miss_tokens": 140,
+          "prompt_tokens": 7564,
+          "total_tokens": 9783
         }
       }
     ],
-    "model_generation_and_validation_seconds": 16.584
+    "model_generation_and_validation_seconds": 51.899
   },
   "status": "completed_automatic",
   "summary_count": 1,
-  "summary_file": "runtime-state/data/summaries/2026-12-02.jsonl",
+  "summary_file": "runtime-state/data/summaries/2026-12-03.jsonl",
   "summary_generation_version": 8,
   "summary_history_updated": true,
   "summary_slot_count": 1,
   "thinking_enabled": false,
   "transport_repairs": {
     "architecture_evidence": {
-      "134c24a53433b0f0c1cd9241": {
-        "free_space_evidence": [
-          "Here, we propose a five-layer nonvolatile reconfigurable diffractive optical neural network (DONN) based on a low-loss Sb2S3phase-change metasurface platform; its nonvolatile phase modulation eliminates static power dissipation, whereas the low optical loss mitigates cumulative attenuation in multilayer operation."
-        ],
+      "b91ab4fbb6d16173353fae91": {
+        "free_space_evidence": [],
         "integrated_evidence": [],
-        "model_value": "free_space",
+        "model_value": null,
         "repaired": false,
-        "resolved_type": "free_space"
+        "resolved_type": "unclear"
       }
     },
     "architecture_repairs": 0,
     "candidate_id_repair_responses": 0,
     "full_text_method_contexts": {
-      "134c24a53433b0f0c1cd9241": {
+      "b91ab4fbb6d16173353fae91": {
         "abstract_available": true,
-        "attempt_count": 3,
-        "candidate_id": "134c24a53433b0f0c1cd9241",
-        "character_count": 0,
-        "content_sha256": null,
-        "elapsed_seconds": 0.763,
-        "error": "https://ieeexplore.ieee.org/document/11816227/: no method-oriented HTML section found; full-text retrieval failed after 3 attempts; fell back to abstract",
-        "fallback_decision": "generate_from_abstract",
-        "media_type": null,
-        "section_headings": [],
-        "source_url": "https://doi.org/10.1109/jstqe.2026.3758220",
-        "status": "not_available",
+        "attempt_count": 1,
+        "candidate_id": "b91ab4fbb6d16173353fae91",
+        "character_count": 12000,
+        "content_sha256": "d4bb548330e6fa0db7823efec7f5f097af0147707ef178637534f4a158bc74f4",
+        "elapsed_seconds": 6.713,
+        "error": null,
+        "fallback_decision": "use_full_text",
+        "media_type": "application/pdf",
+        "section_headings": [
+          "namely, to achieve function accuracyε our methods with Lipschitz oracle",
+          "data. Our methods do not lose to SOTA approaches and dramatically",
+          "various problems, such as the training of large language models (Brown et al., 2020; Zhang",
+          "(Sadiev et al., 2023; Nguyen et al., 2023) show that first-order methods with clipping and",
+          "methods in case of strongly convex functions, namely, they obtain optimal˜O(ε− κ",
+          "the first-order methods do not suffer from smallκ→ 1and can even work under noises",
+          "machine learning (Lugosi and Mendelson, 2019). In the case of first-order methods, the",
+          "heavy-tailed noise with boundedκ-th momentκ >0, our methods achieve not degenerating",
+          "The main scheme that allows us to develop gradient-free methods for non-smooth convex",
+          "methods. Following (3), the solution forˆfτ is also approximate minimizer off when τ is",
+          "the first-order accelerated clipped Stochastic Similar Triangles Method (clipped-SSTM) with",
+          "For all methods, we evaluate the distribution of expected regret and probability of picking",
+          "ETH and the Efficient Frontier method (Markovitz\", 1952) with maximal sharp ratio portfolio",
+          "To make a fair comparison of the methods’ performance, we conduct the experiment with",
+          "extremely noised dataκ≤ 1, our median clipping-based methods significantly outperform",
+          "non-median versions. While, for standard heavy-tailed noiseκ >1, our methods do not lose",
+          "Tuning of the median sizem. In experiments with both bandits and ZO methods, we",
+          "(§5.3.2), our methods do not lose to the baselines. Hence, running our methods ends up with",
+          "noises κ≤ 1. For anyκ >0, iterative complexity of our methods remains as if noise had",
+          "not as serious limitation as it seems. We show that, for asymmetric noises, our methods in",
+          "Adaptive methods through the lens of sdes: Theoretical insights on the role of noise.arXiv",
+          "A. (2022a). Randomized gradient-free methods in convex optimization.arXiv preprint",
+          "Gorbunov, E., Dvurechensky, P., and Gasnikov, A. (2022b). An accelerated method for",
+          "Grimmer, B. (2019). Convergence rates for deterministic and stochastic subgradient methods",
+          "methods for non-smooth convex stochastic optimization with heavy-tailed noise on convex",
+          "E., and Horváth, S. (2023b). Accelerated zeroth-order method for non-smooth stochastic",
+          "Nemirovskij, A. S. and Yudin, D. B. (1983).Problem complexity and method efficiency in",
+          "Why are adaptive methods good for attention models?Advances in Neural Information",
+          "Considering the upper bounds onf(xK) −f (x∗)for our methods from Theorems 1, 2, one",
+          "where α = κ. We compare standardINFCmethod from (Dorn et al., 2024) which allows"
+        ],
+        "source_url": "https://arxiv.org/pdf/2402.02461",
+        "status": "used",
         "text_persisted": false
       }
     },
-    "generation_metadata_repair_responses": 1,
+    "generation_metadata_repair_responses": 0,
     "numeric_grounding_repair_responses": 0,
     "numeric_grounding_repairs": {},
-    "tops_alias_expansions": 0,
-    "unit_format_normalization_responses": 0
+    "tops_alias_expansions": 34,
+    "unit_format_normalization_responses": 1
   },
   "usage": {
-    "completion_tokens": 1487,
-    "prompt_cache_hit_tokens": 2048,
-    "prompt_cache_miss_tokens": 1472,
-    "prompt_tokens": 3520,
-    "total_tokens": 5007
+    "completion_tokens": 4234,
+    "prompt_cache_hit_tokens": 9344,
+    "prompt_cache_miss_tokens": 5721,
+    "prompt_tokens": 15065,
+    "total_tokens": 19299
   }
 }

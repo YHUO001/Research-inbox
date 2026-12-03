@@ -1,7 +1,7 @@
 # Research Inbox 长期知识库索引
 
-- 论文数：`147`
-- 更新时间：`2026-12-02T00:55:42.056240Z`
+- 论文数：`148`
+- 更新时间：`2026-12-03T00:59:07.946556Z`
 - 正文原文：`不保存`
 
 ## optical-neural-networks
@@ -807,6 +807,14 @@ Perception
 - 标签：未提供
 
 ## zeroth-order-optimization
+
+### Median clipping for zeroth-order non-smooth optimization and multi-armed bandit
+
+- DOI/链接：[10.4213/rm10343](https://doi.org/10.4213/rm10343)
+- 期刊/年份：Успехи математических наук，2026
+- 摘要日期：`2026-12-03`
+- 候选 ID：`b91ab4fbb6d16173353fae91`
+- 标签：project:zeroth-order-optimization, zo:forward_only, zo:low_rank_or_subspace, zo:query_reuse, zo:structured_perturbation
 
 ### PAMS: Preconditioned Activation-Metric Subspace for Zeroth-Order LLM Fine-tuning
 

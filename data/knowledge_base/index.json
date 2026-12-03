@@ -972,6 +972,15 @@
       "summary_record_sha256": "f6d4ff931e65af916398b6adeafbb5dc80307f888c1b80c514dec546545fc69d",
       "title": "All-optical speech recognition based on nonlinear diffractive neural network with picosecond latency"
     },
+    "b91ab4fbb6d16173353fae91": {
+      "digest_date": "2026-12-03",
+      "doi": "10.4213/rm10343",
+      "matched_projects": [
+        "zeroth-order-optimization"
+      ],
+      "summary_record_sha256": "7c7a12b6e04b7f6c104d809bdb1b276e0099c666a0d52d29028ffab792425c7a",
+      "title": "Median clipping for zeroth-order non-smooth optimization and multi-armed bandit"
+    },
     "be4f32539948d47eadbd18c0": {
       "digest_date": "2026-11-28",
       "doi": "10.1117/1.apn.6.1.016013",
@@ -1617,6 +1626,9 @@
     ],
     "2026-12-02": [
       "134c24a53433b0f0c1cd9241"
+    ],
+    "2026-12-03": [
+      "b91ab4fbb6d16173353fae91"
     ]
   },
   "by_doi": {
@@ -1711,6 +1723,7 @@
     "10.25781/kaust-ip46p": "1075bd8698bce3acb3ce9376",
     "10.3390/asi9110222": "c66af551e0b88c81e0533e7c",
     "10.3390/math14214006": "3632fc0a1f9d56351c9ae7c8",
+    "10.4213/rm10343": "b91ab4fbb6d16173353fae91",
     "10.48550/arxiv.2608.03277": "142dc76f41fc25448b82c91e",
     "10.48550/arxiv.2608.08060": "2f9953028e4e0e3b934222c8",
     "10.48550/arxiv.2608.12300": "0cbf41592278a3ad1b89e219",
@@ -1898,6 +1911,7 @@
       "a390258440d82a472251969b",
       "b03b6320be57edd77b3ad7e5",
       "b55d3108932c3bfbf5a93ca7",
+      "b91ab4fbb6d16173353fae91",
       "c55f09d580d098a54f7078e7",
       "c8eab601a12e0edc6ea689c7",
       "ca00b2160d3deb8b79b61e6e",
@@ -2877,6 +2891,7 @@
       "a390258440d82a472251969b",
       "b03b6320be57edd77b3ad7e5",
       "b55d3108932c3bfbf5a93ca7",
+      "b91ab4fbb6d16173353fae91",
       "c55f09d580d098a54f7078e7",
       "c8eab601a12e0edc6ea689c7",
       "ca00b2160d3deb8b79b61e6e",
@@ -2927,6 +2942,7 @@
       "a390258440d82a472251969b",
       "b03b6320be57edd77b3ad7e5",
       "b55d3108932c3bfbf5a93ca7",
+      "b91ab4fbb6d16173353fae91",
       "c55f09d580d098a54f7078e7",
       "c8eab601a12e0edc6ea689c7",
       "ca00b2160d3deb8b79b61e6e",
@@ -2974,6 +2990,7 @@
       "9e604f17f644449b1f294680",
       "b03b6320be57edd77b3ad7e5",
       "b55d3108932c3bfbf5a93ca7",
+      "b91ab4fbb6d16173353fae91",
       "c8eab601a12e0edc6ea689c7",
       "ca00b2160d3deb8b79b61e6e",
       "cadf2190f4abdc8ebf66da38",
@@ -3019,6 +3036,7 @@
       "9e604f17f644449b1f294680",
       "b03b6320be57edd77b3ad7e5",
       "b55d3108932c3bfbf5a93ca7",
+      "b91ab4fbb6d16173353fae91",
       "c8eab601a12e0edc6ea689c7",
       "ca00b2160d3deb8b79b61e6e",
       "cadf2190f4abdc8ebf66da38",
@@ -3066,6 +3084,7 @@
       "a390258440d82a472251969b",
       "b03b6320be57edd77b3ad7e5",
       "b55d3108932c3bfbf5a93ca7",
+      "b91ab4fbb6d16173353fae91",
       "c55f09d580d098a54f7078e7",
       "c8eab601a12e0edc6ea689c7",
       "ca00b2160d3deb8b79b61e6e",
@@ -3377,6 +3396,9 @@
       "038bab63c7432a64fc594009",
       "328b1572ba0e31f8f8a6dac1",
       "35ff63ef9d3333099ee28868"
+    ],
+    "Успехи математических наук": [
+      "b91ab4fbb6d16173353fae91"
     ]
   },
   "by_year": {
@@ -3487,6 +3509,7 @@
       "b55d3108932c3bfbf5a93ca7",
       "b832199d8494cc67a559fec5",
       "b8423ccc73119513c6a02810",
+      "b91ab4fbb6d16173353fae91",
       "be4f32539948d47eadbd18c0",
       "c1e890d592087a69465d1299",
       "c3474ba19a69c715eb87d391",
@@ -3532,7 +3555,7 @@
       "c01ea24e589c31ebd4af01d6"
     ]
   },
-  "paper_count": 147,
+  "paper_count": 148,
   "schema_version": 1,
-  "updated_at": "2026-12-02T00:55:42.056240Z"
+  "updated_at": "2026-12-03T00:59:07.946556Z"
 }

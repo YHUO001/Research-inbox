@@ -1,11 +1,16 @@
 {
-  "accepted_candidate_ids": [],
-  "accepted_count": 0,
-  "built_at": "2026-12-02T00:55:10.813811Z",
+  "accepted_candidate_ids": [
+    "33910c9db26b586907ee8a68",
+    "b91ab4fbb6d16173353fae91"
+  ],
+  "accepted_count": 2,
+  "built_at": "2026-12-03T00:57:57.958404Z",
   "discovery_version": 1,
-  "duplicate_count": 0,
-  "duplicate_reasons": {},
-  "filtered_count": 81,
+  "duplicate_count": 1,
+  "duplicate_reasons": {
+    "openalex_work_id": 1
+  },
+  "filtered_count": 87,
   "invalid_count": 0,
   "query_error_count": 0,
   "query_summaries": [
@@ -70,10 +75,10 @@
       "raw_results": 10
     },
     {
-      "accepted": 0,
+      "accepted": 1,
       "duplicates": 0,
       "error": null,
-      "filtered": 10,
+      "filtered": 9,
       "invalid": 0,
       "project_id": "zeroth-order-optimization",
       "query_id": "zeroth-order-neural-network",
@@ -81,30 +86,30 @@
     },
     {
       "accepted": 0,
-      "duplicates": 0,
+      "duplicates": 1,
       "error": null,
-      "filtered": 6,
+      "filtered": 9,
       "invalid": 0,
       "project_id": "zeroth-order-optimization",
       "query_id": "zeroth-order-llm",
-      "raw_results": 6
+      "raw_results": 10
     },
     {
-      "accepted": 0,
+      "accepted": 1,
       "duplicates": 0,
       "error": null,
-      "filtered": 5,
+      "filtered": 9,
       "invalid": 0,
       "project_id": "zeroth-order-optimization",
       "query_id": "zeroth-order-optical",
-      "raw_results": 5
+      "raw_results": 10
     }
   ],
-  "raw_result_count": 81,
-  "registry_candidate_count": 912,
-  "registry_sha256": "46180a626cccb82112896cfcc28f7bc36935bace7fd726223e003e9f59273e06",
+  "raw_result_count": 90,
+  "registry_candidate_count": 914,
+  "registry_sha256": "cf2eb392c88e7b44b125280c234cea06c2c23545e40f3ae3fbca89984b5cb0d3",
   "schema_version": 1,
   "status": "completed",
-  "window_end": "2026-12-02",
-  "window_start": "2026-11-28"
+  "window_end": "2026-12-03",
+  "window_start": "2026-11-29"
 }

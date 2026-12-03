@@ -10604,6 +10604,60 @@
       "retrieved_at": "2026-11-24T00:38:59.321250Z",
       "status": "not_found"
     },
+    "crossref:doi:10.4213/rm10343": {
+      "expires_at": "2027-01-02T00:58:05.261565Z",
+      "record": {
+        "abstract": "We consider non-smooth convex optimization with a zeroth-order oracle corrupted by symmetric stochastic noise. Unlike the existing high-probability results requiring the noise to have bounded $\\kappa$th moment for $\\kappa \\in (1,2]$, our results allow even heavier noise with any $\\kappa > 0$, for example, the noise distribution can have unbounded expectation. Our convergence rates match the best-known ones for the case of bounded variance, namely, to achieve function accuracy $\\varepsilon$ our methods with Lipschitz oracle require $\\widetilde{\\mathcal{O}}(d^2\\varepsilon^{-2})$ iterations for any $\\kappa>0$. We build the median gradient estimate with bounded second moment as the mini-batched median of the sampled gradient differences. We apply this technique to the stochastic multi-armed bandit problem with heavy-tailed distribution of rewards and achieve regret $\\widetilde{\\mathcal{O}}(\\sqrt{dT} )$. We demonstrate the performance of our zeroth-order and multi-armed bandit algorithms for various $\\kappa \\in (0,2]$ on synthetic and real-world data. Our methods do not lose to state-of-the-art approaches and outperform them dramatically for $\\kappa \\leqslant 1$. Bibliography: 48 titles.",
+        "arxiv_id": null,
+        "authors": [
+          {
+            "name": "N. M. Kornilov",
+            "orcid": null
+          },
+          {
+            "name": "Yu. V. Dorn",
+            "orcid": "https://orcid.org/0000-0003-0533-3018"
+          },
+          {
+            "name": "A. V. Lobanov",
+            "orcid": null
+          },
+          {
+            "name": "N. V. Kutuzov",
+            "orcid": null
+          },
+          {
+            "name": "I. A. Shibaev",
+            "orcid": null
+          },
+          {
+            "name": "E. A. Gorbunov",
+            "orcid": "https://orcid.org/0000-0002-3370-4130"
+          },
+          {
+            "name": "A. V. Nazin",
+            "orcid": null
+          },
+          {
+            "name": "A. V. Gasnikov",
+            "orcid": "https://orcid.org/0000-0002-7386-039X"
+          }
+        ],
+        "cited_by_count": 0,
+        "doi": "10.4213/rm10343",
+        "landing_page": "https://doi.org/10.4213/rm10343",
+        "open_access_url": null,
+        "openalex_id": null,
+        "provider": "crossref",
+        "provider_id": "10.4213/rm10343",
+        "publication_date": "2026",
+        "title": "Median clipping for zeroth-order non-smooth optimization and multi-armed bandit",
+        "venue": "Успехи математических наук",
+        "year": 2026
+      },
+      "retrieved_at": "2026-12-03T00:58:05.261565Z",
+      "status": "found"
+    },
     "crossref:doi:10.48550/arxiv.2608.03277": {
       "expires_at": "2026-09-06T01:30:20.389987Z",
       "record": null,
@@ -10704,6 +10758,12 @@
       "expires_at": "2026-12-15T00:44:07.036528Z",
       "record": null,
       "retrieved_at": "2026-11-15T00:44:07.036528Z",
+      "status": "not_found"
+    },
+    "crossref:doi:10.48550/arxiv.2611.39873": {
+      "expires_at": "2027-01-02T00:58:04.723177Z",
+      "record": null,
+      "retrieved_at": "2026-12-03T00:58:04.723177Z",
       "status": "not_found"
     },
     "crossref:doi:10.5281/zenodo.21885998": {
@@ -38902,6 +38962,60 @@
       "retrieved_at": "2026-08-18T04:25:13.493410Z",
       "status": "found"
     },
+    "openalex:doi:10.4213/rm10343": {
+      "expires_at": "2027-01-02T00:58:05.555071Z",
+      "record": {
+        "abstract": "We consider non-smooth convex optimization with a zeroth-order oracle corrupted by symmetric stochastic noise. Unlike the existing high-probability results requiring the noise to have bounded $\\kappa$th moment for $\\kappa \\in (1,2]$, our results allow even heavier noise with any $\\kappa > 0$, for example, the noise distribution can have unbounded expectation. Our convergence rates match the best-known ones for the case of bounded variance, namely, to achieve function accuracy $\\varepsilon$ our methods with Lipschitz oracle require $\\widetilde{\\mathcal{O}}(d^2\\varepsilon^{-2})$ iterations for any $\\kappa>0$. We build the median gradient estimate with bounded second moment as the mini-batched median of the sampled gradient differences. We apply this technique to the stochastic multi-armed bandit problem with heavy-tailed distribution of rewards and achieve regret $\\widetilde{\\mathcal{O}}(\\sqrt{dT} )$. We demonstrate the performance of our zeroth-order and multi-armed bandit algorithms for various $\\kappa \\in (0,2]$ on synthetic and real-world data. Our methods do not lose to state-of-the-art approaches and outperform them dramatically for $\\kappa \\leqslant 1$. Bibliography: 48 titles.",
+        "arxiv_id": "https://arxiv.org/abs/2402.02461",
+        "authors": [
+          {
+            "name": "Nikita М Kornilov",
+            "orcid": null
+          },
+          {
+            "name": "Yuriy  V. Dorn",
+            "orcid": "https://orcid.org/0000-0003-0533-3018"
+          },
+          {
+            "name": "Aleksandr V. Lobanov",
+            "orcid": "https://orcid.org/0000-0003-1620-9581"
+          },
+          {
+            "name": "N. V. Kutuzov",
+            "orcid": null
+          },
+          {
+            "name": "Innokentiy Shibaev",
+            "orcid": "https://orcid.org/0000-0001-6609-3738"
+          },
+          {
+            "name": "Eduard Gorbunov",
+            "orcid": "https://orcid.org/0000-0002-3370-4130"
+          },
+          {
+            "name": "Alexander V. Nazin",
+            "orcid": "https://orcid.org/0000-0001-6155-7425"
+          },
+          {
+            "name": "Alexander  Vladimirovich Gasnikov",
+            "orcid": "https://orcid.org/0000-0002-7386-039X"
+          }
+        ],
+        "cited_by_count": 7,
+        "doi": "10.4213/rm10343",
+        "landing_page": "https://doi.org/10.4213/rm10343",
+        "open_access_url": "http://arxiv.org/abs/2402.02461",
+        "openalex_id": "https://openalex.org/W4391591085",
+        "provider": "openalex",
+        "provider_id": "https://openalex.org/W4391591085",
+        "publication_date": "2026-12-01",
+        "title": "Median clipping for zeroth-order non-smooth optimization and multi-armed bandit",
+        "venue": "Успехи математических наук",
+        "year": 2026
+      },
+      "retrieved_at": "2026-12-03T00:58:05.555071Z",
+      "status": "found"
+    },
     "openalex:doi:10.4236/wjnse.2026.163006": {
       "expires_at": "2026-11-05T01:07:10.051442Z",
       "record": {
@@ -39584,6 +39698,36 @@
         "year": 2026
       },
       "retrieved_at": "2026-11-15T00:44:07.324155Z",
+      "status": "found"
+    },
+    "openalex:doi:10.48550/arxiv.2611.39873": {
+      "expires_at": "2027-01-02T00:58:04.953926Z",
+      "record": {
+        "abstract": "Accurate motion perception and interpretation are central components of modern computer vision systems, with applications throughout science and engineering. Optical flow estimation is the mathematical computation of motion fields from sequential pairs of images in a video. Classical algorithms give deterministic point estimates, while deep learning models capable of uncertainty-aware estimation are data-intensive black boxes. The domain of structurally transparent probabilistic optical flow methods remains underdeveloped. We discuss two popular pyramidal optical flow algorithms---Lucas-Kanade and Farnebäck---and recognize that their recursion across image resolution levels parallels the recursion of the iterated extended Kalman filter (IEKF) traditionally across timesteps. We embed these algorithms within a modified IEKF to produce two novel probabilistic optical flow algorithms---Probabilistic Lucas-Kanade (PLK) and Probabilistic Farnebäck (PFB). For each of these, we develop three variants tailored to different assumptions; their respective measurement models are constructed using zeroth-order intensity constancy, first-order gradient constancy, and a combined formulation. We discuss an adaptive noise covariance estimation heuristic using measurement residuals for outlier and occlusion rejection. We evaluate our algorithms on the MPI-Sintel and KITTI-2015 benchmark datasets, and achieve substantial endpoint and F1 error reductions over classical baselines. Our methods also natively produce full flow covariance matrices, providing a geometrically interpretable quantification of estimation confidence and spatial conditioning.",
+        "arxiv_id": "https://arxiv.org/abs/2611.39873",
+        "authors": [
+          {
+            "name": "Andy Wang",
+            "orcid": "https://orcid.org/0009-0007-2323-1505"
+          },
+          {
+            "name": "Mario Micheli",
+            "orcid": null
+          }
+        ],
+        "cited_by_count": 0,
+        "doi": "10.48550/arxiv.2611.39873",
+        "landing_page": "https://arxiv.org/abs/2611.39873",
+        "open_access_url": "https://arxiv.org/abs/2611.39873",
+        "openalex_id": "https://openalex.org/W7241939248",
+        "provider": "openalex",
+        "provider_id": "https://openalex.org/W7241939248",
+        "publication_date": "2026-11-29",
+        "title": "Probabilistic Pyramidal Optical Flow via Iterated Extended Kalman Filtering over Image Resolutions",
+        "venue": "arXiv",
+        "year": 2026
+      },
+      "retrieved_at": "2026-12-03T00:58:04.953926Z",
       "status": "found"
     },
     "openalex:doi:10.5194/egusphere-2026-6549": {
