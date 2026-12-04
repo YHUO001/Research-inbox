@@ -1,10 +1,34 @@
 # Research Inbox 长期知识库索引
 
-- 论文数：`148`
-- 更新时间：`2026-12-03T00:59:07.946556Z`
+- 论文数：`151`
+- 更新时间：`2026-12-04T01:13:45.233656Z`
 - 正文原文：`不保存`
 
 ## optical-neural-networks
+
+### Residual Diffractive Optical Neural Network for QueryCondition-Driven Joint Classification
+
+- DOI/链接：[10.7498/aps.76.20261352](https://doi.org/10.7498/aps.76.20261352)
+- 期刊/年份：Acta Physica Sinica，2027
+- 摘要日期：`2026-12-04`
+- 候选 ID：`20f009663f332c42eac6aa26`
+- 标签：application:fashion-mnist 六类语义属性查询联合分类, application:mnist 六类数字属性查询联合分类, architecture:unclear, hardware_validation:unclear, project:optical-neural-networks
+
+### Machine Learning Assisted Neuron Scattering Control for Full Space Multi‐Channel Diffractive Neural Networks
+
+- DOI/链接：[10.1002/lpor.72286](https://doi.org/10.1002/lpor.72286)
+- 期刊/年份：Laser &amp; Photonics Reviews，2026
+- 摘要日期：`2026-12-04`
+- 候选 ID：`f2cd711300f77a6dfcbc3f64`
+- 标签：application:全空间复用全息成像, application:近场聚焦, architecture:unclear, hardware_validation:mixed, project:optical-neural-networks
+
+### All-Optical Neural Network by First-Photon Detection
+
+- DOI/链接：[10.48550/arxiv.2611.35193](https://doi.org/10.48550/arxiv.2611.35193)
+- 期刊/年份：arXiv，2026
+- 摘要日期：`2026-12-04`
+- 候选 ID：`de6176193f686bf8757f9d69`
+- 标签：application:相关定量细节未在标题、摘要或公开正文方法上下文中提供。, architecture:unclear, hardware_validation:physical_experiment, project:optical-neural-networks
 
 ### Nonvolatile reconfigurable diffractive optical neural network based on low-loss phase-change metasurfaces
 

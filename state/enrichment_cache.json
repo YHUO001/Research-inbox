@@ -1776,6 +1776,68 @@
       "retrieved_at": "2026-11-11T00:40:53.792171Z",
       "status": "found"
     },
+    "crossref:doi:10.1002/lpor.72286": {
+      "expires_at": "2027-01-03T01:12:27.379701Z",
+      "record": {
+        "abstract": "ABSTRACT Diffractive neural networks (DNNs) have emerged as a transformative platform for all‐optical information processing, leveraging inherent parallelism, low latency, and extreme energy efficiency. However, conventional diffractive units typically provide only restricted phase or amplitude modulation, leaving the full scattering space underutilized and fundamentally bounding their computational capacity. Here, we propose a neuron‐level scattering engineering framework that achieves control over all independent parameters of the neuronal scattering matrix. This complete set of physical degrees of freedom is realized via multilayer metallic meta‐neurons, together with a machine‐learning‐assisted inverse design that explicitly captures intricate interlayer near‐field coupling. By unlocking the full scattering potential of each artificial neuron, the proposed DNN architecture supports wave manipulation across the entire scattering space. We numerically and experimentally demonstrate full‐space multiplexed holographic imaging and near‐field focusing across all scattering channels, including transmission as well as forward and backward reflections. Our results establish neuronal scattering dimensionality as a new degree of freedom for multi‐channel DNNs with compact footprint, providing a scalable route toward high‐capacity wave‐based computing, multi‐channel information processing, and advanced optical imaging.",
+        "arxiv_id": null,
+        "authors": [
+          {
+            "name": "Min Li",
+            "orcid": "https://orcid.org/0000-0002-8219-9214"
+          },
+          {
+            "name": "Long Zhao",
+            "orcid": null
+          },
+          {
+            "name": "Lixiang Meng",
+            "orcid": null
+          },
+          {
+            "name": "Xiaobo Zhou",
+            "orcid": "https://orcid.org/0000-0002-4346-9349"
+          },
+          {
+            "name": "Lu Song",
+            "orcid": "https://orcid.org/0009-0002-6702-8545"
+          },
+          {
+            "name": "Zanyang Wang",
+            "orcid": "https://orcid.org/0000-0002-5016-0956"
+          },
+          {
+            "name": "Dashuang Liao",
+            "orcid": "https://orcid.org/0000-0003-2501-5332"
+          },
+          {
+            "name": "Xue Ren",
+            "orcid": null
+          },
+          {
+            "name": "Liqiao Jing",
+            "orcid": "https://orcid.org/0000-0003-2555-7721"
+          },
+          {
+            "name": "Wenye Ji",
+            "orcid": "https://orcid.org/0000-0003-3986-3260"
+          }
+        ],
+        "cited_by_count": 0,
+        "doi": "10.1002/lpor.72286",
+        "landing_page": "https://doi.org/10.1002/lpor.72286",
+        "open_access_url": null,
+        "openalex_id": null,
+        "provider": "crossref",
+        "provider_id": "10.1002/lpor.72286",
+        "publication_date": "2026-11-26",
+        "title": "Machine Learning Assisted Neuron Scattering Control for Full Space Multi‐Channel Diffractive Neural Networks",
+        "venue": "Laser &amp; Photonics Reviews",
+        "year": 2026
+      },
+      "retrieved_at": "2026-12-04T01:12:27.379701Z",
+      "status": "found"
+    },
     "crossref:doi:10.1002/lpor.72290": {
       "expires_at": "2026-12-31T00:59:35.410421Z",
       "record": {
@@ -6810,6 +6872,40 @@
       "retrieved_at": "2026-10-17T00:59:08.849667Z",
       "status": "found"
     },
+    "crossref:doi:10.1103/qp9t-k4k5": {
+      "expires_at": "2027-01-03T01:12:13.696193Z",
+      "record": {
+        "abstract": "Physical neural networks exploit physical dynamics for information processing, offering potential advantages such as high speed and energy efficiency. Reservoir computing (RC) provides a powerful framework for physical implementation, but it requires reproducible responses to identical input sequences, excluding many nonstationary, fluctuating, and chaotic systems as computational substrates. Here, we introduce generalized reservoir computing (GRC), which removes this constraint by incorporating a general postprocessing transformation that extracts computationally relevant information from nonreproducible dynamics. Conventional RC emerges as a special case of GRC. We establish the underlying mechanism analytically and demonstrate reliable input-information extraction from intrinsically time-varying dynamics, including a real spin-torque oscillator. We further show that GRC enables spatiotemporal chaos, traditionally considered difficult to exploit for computation, to serve as a computational resource for emulating complex nonlinear dynamics, including large-scale spatiotemporal chaos. GRC thus shifts the design principle of physical neural networks from controlling physical dynamics to exploiting their intrinsic properties. By relaxing a fundamental constraint of conventional RC, GRC substantially expands the class of physical systems available for computation and establishes a general framework for physical intelligence and unconventional computing.",
+        "arxiv_id": null,
+        "authors": [
+          {
+            "name": "Tomoyuki Kubota",
+            "orcid": "https://orcid.org/0000-0003-4158-7146"
+          },
+          {
+            "name": "Sumito Tsunegi",
+            "orcid": null
+          },
+          {
+            "name": "Kohei Nakajima",
+            "orcid": "https://orcid.org/0000-0001-5589-4054"
+          }
+        ],
+        "cited_by_count": 0,
+        "doi": "10.1103/qp9t-k4k5",
+        "landing_page": "https://doi.org/10.1103/qp9t-k4k5",
+        "open_access_url": null,
+        "openalex_id": null,
+        "provider": "crossref",
+        "provider_id": "10.1103/qp9t-k4k5",
+        "publication_date": "2026-12-02",
+        "title": "Reservoir computing generalized: Exploiting complex dynamics via time-invariant transformation",
+        "venue": "Physical Review Research",
+        "year": 2026
+      },
+      "retrieved_at": "2026-12-04T01:12:13.696193Z",
+      "status": "found"
+    },
     "crossref:doi:10.1108/ria-04-2025-0121/1401918": {
       "expires_at": "2026-11-15T00:57:54.542719Z",
       "record": null,
@@ -9632,6 +9728,56 @@
       "retrieved_at": "2026-10-23T01:02:39.009639Z",
       "status": "found"
     },
+    "crossref:doi:10.1364/ome.605720": {
+      "expires_at": "2027-01-03T01:12:25.628692Z",
+      "record": {
+        "abstract": "The rapid growth of high-dimensional optical information calls for compact processors that can reduce latency and energy consumption in imaging and sensing systems. Recently, metasurfaces have been increasingly used not only as ultrathin devices for light manipulation, but also as compact platforms for optical information processing. In this review, we define a meta-processing unit (MPU) as a metasurface-based optical front end that physically encodes and decodes a prescribed input–output transformation of incident light, thereby integrating optical information acquisition and task-specific computation before photoelectric conversion. We organize recent progress in MPUs into three levels of optical information processing: algebraic MPUs that directly perform mathematical operations on optical fields, projection MPUs that encode high-dimensional optical information into measurable intensity distributions, and diffractive-neural-networks-based MPUs that implement trainable optical transformations for reconstruction, classification, and inference. This review summarizes their physical mechanisms, representative implementations, and system-level trade-offs, providing an operator-centered framework for understanding MPUs as task-specific optical processors for imaging, sensing, and machine vision.",
+        "arxiv_id": null,
+        "authors": [
+          {
+            "name": "Dayu Cai",
+            "orcid": null
+          },
+          {
+            "name": "Xiaoyu Che",
+            "orcid": "https://orcid.org/0000-0002-9431-9199"
+          },
+          {
+            "name": "Rong Lin",
+            "orcid": "https://orcid.org/0000-0001-7239-1387"
+          },
+          {
+            "name": "Jin Yao",
+            "orcid": null
+          },
+          {
+            "name": "Chen Chen",
+            "orcid": null
+          },
+          {
+            "name": "Qiang Xiao",
+            "orcid": null
+          },
+          {
+            "name": "Din Ping Tsai",
+            "orcid": "https://orcid.org/0000-0002-0883-9906"
+          }
+        ],
+        "cited_by_count": 0,
+        "doi": "10.1364/ome.605720",
+        "landing_page": "https://doi.org/10.1364/ome.605720",
+        "open_access_url": null,
+        "openalex_id": null,
+        "provider": "crossref",
+        "provider_id": "10.1364/ome.605720",
+        "publication_date": "2027-01-01",
+        "title": "Meta-processing units: metasurface-based operators for optical information processing [Invited]",
+        "venue": "Optical Materials Express",
+        "year": 2027
+      },
+      "retrieved_at": "2026-12-04T01:12:25.628692Z",
+      "status": "found"
+    },
     "crossref:doi:10.1364/optica.615458": {
       "expires_at": "2026-11-29T00:48:51.277505Z",
       "record": {
@@ -10439,6 +10585,12 @@
       },
       "retrieved_at": "2026-09-01T01:13:13.074384Z",
       "status": "found"
+    },
+    "crossref:doi:10.3389/fnins.2026.2014470/full": {
+      "expires_at": "2027-01-03T01:12:19.307368Z",
+      "record": null,
+      "retrieved_at": "2026-12-04T01:12:19.307368Z",
+      "status": "not_found"
     },
     "crossref:doi:10.3389/fphy.2026.1916847": {
       "expires_at": "2026-11-06T01:10:33.107490Z",
@@ -11304,6 +11456,52 @@
       "retrieved_at": "2026-09-25T01:02:48.492971Z",
       "status": "found"
     },
+    "crossref:doi:10.7498/aps.76.20261352": {
+      "expires_at": "2027-01-03T01:12:14.159266Z",
+      "record": {
+        "abstract": null,
+        "arxiv_id": null,
+        "authors": [
+          {
+            "name": "LIU Han",
+            "orcid": null
+          },
+          {
+            "name": "ZHANG Kuo",
+            "orcid": null
+          },
+          {
+            "name": "ZHANG Yuanyuan",
+            "orcid": null
+          },
+          {
+            "name": "ZOU Bin",
+            "orcid": null
+          },
+          {
+            "name": "ZHANG Guling",
+            "orcid": null
+          },
+          {
+            "name": "FENG Shuai",
+            "orcid": null
+          }
+        ],
+        "cited_by_count": 0,
+        "doi": "10.7498/aps.76.20261352",
+        "landing_page": "https://doi.org/10.7498/aps.76.20261352",
+        "open_access_url": null,
+        "openalex_id": null,
+        "provider": "crossref",
+        "provider_id": "10.7498/aps.76.20261352",
+        "publication_date": "2027",
+        "title": "Residual Diffractive Optical Neural Network for QueryCondition-Driven Joint Classification",
+        "venue": "Acta Physica Sinica",
+        "year": 2027
+      },
+      "retrieved_at": "2026-12-04T01:12:14.159266Z",
+      "status": "found"
+    },
     "crossref:title:001154b5d40d146cd6b382279e44469fd41d983f34974b2755d1b5340e7df72a": {
       "expires_at": "2026-11-24T00:42:18.757485Z",
       "record": null,
@@ -11542,6 +11740,12 @@
       "expires_at": "2026-10-07T01:10:09.691832Z",
       "record": null,
       "retrieved_at": "2026-09-30T01:10:09.691832Z",
+      "status": "not_found"
+    },
+    "crossref:title:0846c795af86dddd1105ef7eba4c50c3dc0dc777e9f91cdc5af6ace727f01c9b": {
+      "expires_at": "2026-12-11T01:12:15.786629Z",
+      "record": null,
+      "retrieved_at": "2026-12-04T01:12:15.786629Z",
       "status": "not_found"
     },
     "crossref:title:0863bdf41b7653844ffb40fe45bc522c7423e871cf57794d46d910add9afe9a2": {
@@ -12174,6 +12378,12 @@
       "expires_at": "2026-11-29T00:44:52.030620Z",
       "record": null,
       "retrieved_at": "2026-11-22T00:44:52.030620Z",
+      "status": "not_found"
+    },
+    "crossref:title:173445d37cb1236c4a5e374dbbffde23a0c56780a920c377c8b551a4d78eba81": {
+      "expires_at": "2026-12-11T01:12:18.696609Z",
+      "record": null,
+      "retrieved_at": "2026-12-04T01:12:18.696609Z",
       "status": "not_found"
     },
     "crossref:title:180f994ff18b445bea19e70b966dba2f5d554de80c0d98fe3a286a583d65bd79": {
@@ -13544,6 +13754,12 @@
       "retrieved_at": "2026-11-24T00:38:57.986929Z",
       "status": "not_found"
     },
+    "crossref:title:378457324949bf7979f92967612f4d81b5ef5b8dfddd118655dbc2653b73659f": {
+      "expires_at": "2026-12-11T01:12:11.011900Z",
+      "record": null,
+      "retrieved_at": "2026-12-04T01:12:11.011900Z",
+      "status": "not_found"
+    },
     "crossref:title:396433acbcc3f91784f5268f64740577bf2596dcfa06755340cef71a7f90d310": {
       "expires_at": "2026-08-16T00:35:59.056202Z",
       "record": null,
@@ -14293,6 +14509,12 @@
       },
       "retrieved_at": "2026-11-15T00:44:13.539785Z",
       "status": "found"
+    },
+    "crossref:title:458ae4da9682344e76eff597c440193f441b3540713041a24397f5f8d2f7a069": {
+      "expires_at": "2026-12-11T01:12:23.083283Z",
+      "record": null,
+      "retrieved_at": "2026-12-04T01:12:23.083283Z",
+      "status": "not_found"
     },
     "crossref:title:45f4e38b8e280daf429c4aa3c454583795ada8d472b254a223953e0793bc368b": {
       "expires_at": "2026-10-23T00:57:52.880849Z",
@@ -15250,6 +15472,12 @@
       "retrieved_at": "2026-10-12T01:18:19.499028Z",
       "status": "not_found"
     },
+    "crossref:title:66dc6fc48f5251baef37a00f94b4948481c413eda0321c597b82125676b6a4ec": {
+      "expires_at": "2026-12-11T01:12:26.473415Z",
+      "record": null,
+      "retrieved_at": "2026-12-04T01:12:26.473415Z",
+      "status": "not_found"
+    },
     "crossref:title:689f875278286857c4a854769db5dc9bdd74d6426ad615808a6e1ed2356694fa": {
       "expires_at": "2026-11-04T00:48:20.930984Z",
       "record": {
@@ -15326,6 +15554,12 @@
       "expires_at": "2026-11-22T00:44:12.591803Z",
       "record": null,
       "retrieved_at": "2026-11-15T00:44:12.591803Z",
+      "status": "not_found"
+    },
+    "crossref:title:68eeedbde95ee444c54741521e80883c0819044ea5d1312c0e1b41856d777ed2": {
+      "expires_at": "2026-12-11T01:12:21.753427Z",
+      "record": null,
+      "retrieved_at": "2026-12-04T01:12:21.753427Z",
       "status": "not_found"
     },
     "crossref:title:692a520f82c9d20cd9c87a5e7bb96e0c70b47da8d71cf9f973c484caf4b25c9c": {
@@ -16188,6 +16422,12 @@
       "retrieved_at": "2026-08-26T00:32:39.356861Z",
       "status": "not_found"
     },
+    "crossref:title:83b24497ab51ee11a22b924579d51a3a416507a2bc5825d8fc8cb85b32949814": {
+      "expires_at": "2026-12-11T01:12:17.270383Z",
+      "record": null,
+      "retrieved_at": "2026-12-04T01:12:17.270383Z",
+      "status": "not_found"
+    },
     "crossref:title:83bd039da35539c1d03ba566574b694cdb193872a2a860d4db5f837093315683": {
       "expires_at": "2026-09-22T01:03:20.845181Z",
       "record": null,
@@ -16688,6 +16928,12 @@
       "retrieved_at": "2026-10-09T01:12:29.156740Z",
       "status": "not_found"
     },
+    "crossref:title:90065467fe84c564de19390659fac2bceb1e43431b9f10cfcee8d8a3fd729abe": {
+      "expires_at": "2026-12-11T01:12:20.092202Z",
+      "record": null,
+      "retrieved_at": "2026-12-04T01:12:20.092202Z",
+      "status": "not_found"
+    },
     "crossref:title:912b93f6975d0fba16bc98d2c09ad1939e170a053eeb1de26a72b74ab2ac8be7": {
       "expires_at": "2026-10-02T01:02:48.104006Z",
       "record": {
@@ -16758,6 +17004,12 @@
       "expires_at": "2026-12-04T00:42:48.363469Z",
       "record": null,
       "retrieved_at": "2026-11-27T00:42:48.363469Z",
+      "status": "not_found"
+    },
+    "crossref:title:93beff76a21efa2d0ba472b7cf6bbede894fe5bc6d36fb4ee92621bc4eaa4361": {
+      "expires_at": "2026-12-11T01:12:24.469226Z",
+      "record": null,
+      "retrieved_at": "2026-12-04T01:12:24.469226Z",
       "status": "not_found"
     },
     "crossref:title:93e777466af732e22c4504882d1d9928a0bcb6f6a01f48a093e469c054ff2b40": {
@@ -18505,6 +18757,12 @@
       },
       "retrieved_at": "2026-11-03T00:40:43.991341Z",
       "status": "found"
+    },
+    "crossref:title:c35cd4bb8d47a3b1ee48f5303fbf13b81366dd77af29b63da9873b0308a99292": {
+      "expires_at": "2026-12-11T01:12:12.955071Z",
+      "record": null,
+      "retrieved_at": "2026-12-04T01:12:12.955071Z",
+      "status": "not_found"
     },
     "crossref:title:c393b42e9c6d7ddb694d0b7136943f4e8b630c7f1a0dbe3e91def8f10ac1ef15": {
       "expires_at": "2026-11-04T00:48:13.919782Z",
@@ -23054,6 +23312,68 @@
         "year": 2026
       },
       "retrieved_at": "2026-11-11T00:40:53.981625Z",
+      "status": "found"
+    },
+    "openalex:doi:10.1002/lpor.72286": {
+      "expires_at": "2027-01-03T01:12:27.575894Z",
+      "record": {
+        "abstract": "Diffractive neural networks (DNNs) have emerged as a transformative platform for all‐optical information processing, leveraging inherent parallelism, low latency, and extreme energy efficiency. However, conventional diffractive units typically provide only restricted phase or amplitude modulation, leaving the full scattering space underutilized and fundamentally bounding their computational capacity. Here, we propose a neuron‐level scattering engineering framework that achieves control over all independent parameters of the neuronal scattering matrix. This complete set of physical degrees of freedom is realized via multilayer metallic meta‐neurons, together with a machine‐learning‐assisted inverse design that explicitly captures intricate interlayer near‐field coupling. By unlocking the full scattering potential of each artificial neuron, the proposed DNN architecture supports wave manipulation across the entire scattering space. We numerically and experimentally demonstrate full‐space multiplexed holographic imaging and near‐field focusing across all scattering channels, including transmission as well as forward and backward reflections. Our results establish neuronal scattering dimensionality as a new degree of freedom for multi‐channel DNNs with compact footprint, providing a scalable route toward high‐capacity wave‐based computing, multi‐channel information processing, and advanced optical imaging.",
+        "arxiv_id": null,
+        "authors": [
+          {
+            "name": "Min Li",
+            "orcid": "https://orcid.org/0000-0002-8219-9214"
+          },
+          {
+            "name": "Long Zhao",
+            "orcid": null
+          },
+          {
+            "name": "Lixiang Meng",
+            "orcid": null
+          },
+          {
+            "name": "Xiaobo Zhou",
+            "orcid": "https://orcid.org/0000-0002-4346-9349"
+          },
+          {
+            "name": "Lu Song",
+            "orcid": "https://orcid.org/0009-0002-6702-8545"
+          },
+          {
+            "name": "Zan‐Yang Wang",
+            "orcid": "https://orcid.org/0000-0002-5016-0956"
+          },
+          {
+            "name": "Dashuang Liao",
+            "orcid": "https://orcid.org/0000-0003-2501-5332"
+          },
+          {
+            "name": "Xue Ren",
+            "orcid": null
+          },
+          {
+            "name": "Liqiao Jing",
+            "orcid": "https://orcid.org/0000-0003-2555-7721"
+          },
+          {
+            "name": "Wenye Ji",
+            "orcid": "https://orcid.org/0000-0003-3986-3260"
+          }
+        ],
+        "cited_by_count": 0,
+        "doi": "10.1002/lpor.72286",
+        "landing_page": "https://doi.org/10.1002/lpor.72286",
+        "open_access_url": null,
+        "openalex_id": "https://openalex.org/W7240247359",
+        "provider": "openalex",
+        "provider_id": "https://openalex.org/W7240247359",
+        "publication_date": "2026-11-26",
+        "title": "Machine Learning Assisted Neuron Scattering Control for Full Space Multi‐Channel Diffractive Neural Networks",
+        "venue": "Laser & Photonics Review",
+        "year": 2026
+      },
+      "retrieved_at": "2026-12-04T01:12:27.575894Z",
       "status": "found"
     },
     "openalex:doi:10.1002/lpor.72290": {
@@ -30086,6 +30406,40 @@
       "retrieved_at": "2026-10-17T00:59:09.209298Z",
       "status": "found"
     },
+    "openalex:doi:10.1103/qp9t-k4k5": {
+      "expires_at": "2027-01-03T01:12:13.906366Z",
+      "record": {
+        "abstract": "Physical neural networks exploit physical dynamics for information processing, offering potential advantages such as high speed and energy efficiency. Reservoir computing (RC) provides a powerful framework for physical implementation, but it requires reproducible responses to identical input sequences, excluding many nonstationary, fluctuating, and chaotic systems as computational substrates. Here, we introduce generalized reservoir computing (GRC), which removes this constraint by incorporating a general postprocessing transformation that extracts computationally relevant information from nonreproducible dynamics. Conventional RC emerges as a special case of GRC. We establish the underlying mechanism analytically and demonstrate reliable input-information extraction from intrinsically time-varying dynamics, including a real spin-torque oscillator. We further show that GRC enables spatiotemporal chaos, traditionally considered difficult to exploit for computation, to serve as a computational resource for emulating complex nonlinear dynamics, including large-scale spatiotemporal chaos. GRC thus shifts the design principle of physical neural networks from controlling physical dynamics to exploiting their intrinsic properties. By relaxing a fundamental constraint of conventional RC, GRC substantially expands the class of physical systems available for computation and establishes a general framework for physical intelligence and unconventional computing.",
+        "arxiv_id": "https://arxiv.org/abs/2412.12104",
+        "authors": [
+          {
+            "name": "Tomoyuki Kubota",
+            "orcid": "https://orcid.org/0000-0003-4158-7146"
+          },
+          {
+            "name": "Sumito Tsunegi",
+            "orcid": "https://orcid.org/0000-0003-3357-1507"
+          },
+          {
+            "name": "Kohei Nakajima",
+            "orcid": "https://orcid.org/0000-0001-5589-4054"
+          }
+        ],
+        "cited_by_count": 2,
+        "doi": "10.1103/qp9t-k4k5",
+        "landing_page": "https://doi.org/10.1103/qp9t-k4k5",
+        "open_access_url": "https://doi.org/10.1103/qp9t-k4k5",
+        "openalex_id": "https://openalex.org/W4405561634",
+        "provider": "openalex",
+        "provider_id": "https://openalex.org/W4405561634",
+        "publication_date": "2026-12-02",
+        "title": "Reservoir computing generalized: Exploiting complex dynamics via time-invariant transformation",
+        "venue": "Physical Review Research",
+        "year": 2026
+      },
+      "retrieved_at": "2026-12-04T01:12:13.906366Z",
+      "status": "found"
+    },
     "openalex:doi:10.1108/ria-04-2025-0121/1401918": {
       "expires_at": "2026-11-15T00:57:54.879345Z",
       "record": null,
@@ -36408,6 +36762,56 @@
       "retrieved_at": "2026-11-15T00:44:17.837601Z",
       "status": "found"
     },
+    "openalex:doi:10.1364/ome.605720": {
+      "expires_at": "2027-01-03T01:12:25.871022Z",
+      "record": {
+        "abstract": "The rapid growth of high-dimensional optical information calls for compact processors that can reduce latency and energy consumption in imaging and sensing systems. Recently, metasurfaces have been increasingly used not only as ultrathin devices for light manipulation, but also as compact platforms for optical information processing. In this review, we define a meta-processing unit (MPU) as a metasurface-based optical front end that physically encodes and decodes a prescribed input–output transformation of incident light, thereby integrating optical information acquisition and task-specific computation before photoelectric conversion. We organize recent progress in MPUs into three levels of optical information processing: algebraic MPUs that directly perform mathematical operations on optical fields, projection MPUs that encode high-dimensional optical information into measurable intensity distributions, and diffractive-neural-networks-based MPUs that implement trainable optical transformations for reconstruction, classification, and inference. This review summarizes their physical mechanisms, representative implementations, and system-level trade-offs, providing an operator-centered framework for understanding MPUs as task-specific optical processors for imaging, sensing, and machine vision.",
+        "arxiv_id": null,
+        "authors": [
+          {
+            "name": "Dayu Cai",
+            "orcid": null
+          },
+          {
+            "name": "Xiaoyu Che",
+            "orcid": null
+          },
+          {
+            "name": "Rong Lin",
+            "orcid": null
+          },
+          {
+            "name": "Jin Yao",
+            "orcid": null
+          },
+          {
+            "name": "Chen Chen",
+            "orcid": null
+          },
+          {
+            "name": "Qiang Xiao",
+            "orcid": "https://orcid.org/0000-0001-6968-105X"
+          },
+          {
+            "name": "Din Ping Tsai",
+            "orcid": null
+          }
+        ],
+        "cited_by_count": 0,
+        "doi": "10.1364/ome.605720",
+        "landing_page": "https://doi.org/10.1364/ome.605720",
+        "open_access_url": "https://doi.org/10.1364/ome.605720",
+        "openalex_id": "https://openalex.org/W7223183578",
+        "provider": "openalex",
+        "provider_id": "https://openalex.org/W7223183578",
+        "publication_date": "2026-12-02",
+        "title": "Meta-processing units: metasurface-based operators for optical information processing [Invited]",
+        "venue": "Optical Materials Express",
+        "year": 2026
+      },
+      "retrieved_at": "2026-12-04T01:12:25.871022Z",
+      "status": "found"
+    },
     "openalex:doi:10.1364/optica.591264": {
       "expires_at": "2026-09-03T09:38:30.948780Z",
       "record": {
@@ -37997,6 +38401,12 @@
       },
       "retrieved_at": "2026-11-20T00:40:30.971894Z",
       "status": "found"
+    },
+    "openalex:doi:10.3389/fnins.2026.2014470/full": {
+      "expires_at": "2027-01-03T01:12:19.511992Z",
+      "record": null,
+      "retrieved_at": "2026-12-04T01:12:19.511992Z",
+      "status": "not_found"
     },
     "openalex:doi:10.3389/fphy.2026.1916847": {
       "expires_at": "2026-11-06T01:10:33.443965Z",
@@ -41417,6 +41827,52 @@
       "retrieved_at": "2026-09-25T01:02:48.814527Z",
       "status": "found"
     },
+    "openalex:doi:10.7498/aps.76.20261352": {
+      "expires_at": "2027-01-03T01:12:14.366116Z",
+      "record": {
+        "abstract": "衍射光学神经网络（ Diffractive Optical Neural Networks,DONNs）可利用多层衍射结构中的光场传播与调制实现并行光学推理，但现有研究多面向预定义分类任务，对由外部查询条件共同决定输出的条件驱动分类研究仍较少。本文构建查询条件驱动联合分类框架，将视觉图像与查询条件共同加载至输入复光场，使同一网络能够依据不同查询条件产生“是/否”判定，并同步输出原始类别识别结果。在普通DONN基础上，引入跨层相干残差参考路径，并比较振幅编码与相位编码两种条件加载方式。MNIST六类数字属性查询中，普通DONN在振幅和相位编码下的判定准确率分别为87.81%～92.18%和95.12%～97.16%，引入残差路径后提高至88.94%～96.47%和97.15%～98.69%。Fashion-MNIST六类语义属性查询中，四种模式的整体判定准确率均超过98%，残差传播仍表现出一致的性能提升。层间光场分析、十分类混淆矩阵及联合准确率结果表明，残差路径能够改变多层复光场演化，改善基础类别识别分支的预测表现，并提升条件判定与联合分类性能。结果验证了DONN实现条件驱动联合分类的可行性，为条件驱动光学推理提供了一种可行思路。",
+        "arxiv_id": null,
+        "authors": [
+          {
+            "name": "LIU Han",
+            "orcid": null
+          },
+          {
+            "name": "ZHANG Kuo",
+            "orcid": null
+          },
+          {
+            "name": "Yumei Zhang",
+            "orcid": "https://orcid.org/0000-0003-0733-7610"
+          },
+          {
+            "name": "ZOU Bin",
+            "orcid": null
+          },
+          {
+            "name": "ZHANG Guling",
+            "orcid": null
+          },
+          {
+            "name": "FENG Shuai",
+            "orcid": null
+          }
+        ],
+        "cited_by_count": 0,
+        "doi": "10.7498/aps.76.20261352",
+        "landing_page": "https://doi.org/10.7498/aps.76.20261352",
+        "open_access_url": "https://doi.org/10.7498/aps.76.20261352",
+        "openalex_id": "https://openalex.org/W7242282734",
+        "provider": "openalex",
+        "provider_id": "https://openalex.org/W7242282734",
+        "publication_date": "2026-12-02",
+        "title": "Residual Diffractive Optical Neural Network for QueryCondition-Driven Joint Classification",
+        "venue": "Acta Physica Sinica",
+        "year": 2026
+      },
+      "retrieved_at": "2026-12-04T01:12:14.366116Z",
+      "status": "found"
+    },
     "openalex:title:001154b5d40d146cd6b382279e44469fd41d983f34974b2755d1b5340e7df72a": {
       "expires_at": "2026-11-24T00:42:19.260359Z",
       "record": null,
@@ -41737,6 +42193,48 @@
       "retrieved_at": "2026-09-30T01:10:10.635223Z",
       "status": "found"
     },
+    "openalex:title:0846c795af86dddd1105ef7eba4c50c3dc0dc777e9f91cdc5af6ace727f01c9b": {
+      "expires_at": "2026-12-11T01:12:16.158409Z",
+      "record": {
+        "abstract": "Vision foundation models have demonstrated strong zero-shot generalization in 3D object retrieval. However, the 2D–3D distri-bution gap hinders the extraction of sufficiently discriminative 3D features. Recent test-time adaptation methods further improve zero-shot 3D object retrieval performance, but often rely on heavy Multimodal Large Language Models (MLLMs). To address this issue, we introduce PONG, a training-free, lightweight, iterative framework which greatly improves the 3D representations at test time. PONG constructs a neighborhood graph over 3D embeddings and performs alternating bidirectional propagation between query and target sets. Queries are refined toward target neighbors, and targets are updated using refined queries, enabling a mutual ping-pong refinement process that produces a compact and discriminative feature space. To further improve refinement stability, we develop an Adaptive Neighborhood Aggregation strategy that adjusts propagation strength according to neighborhood reliability. Without relying on external MLLMs or costly optimization-based adaptation, PONG demonstrates strong effectiveness and transferability across four benchmarks and three backbones. Under leave-one-dataset-out parameter selection, PONG achieves higher mAP than the state-of-the-art method TeDA in 11 of 12 held-out settings.",
+        "arxiv_id": null,
+        "authors": [
+          {
+            "name": "Hui Wang",
+            "orcid": "https://orcid.org/0009-0001-7230-7082"
+          },
+          {
+            "name": "Meiyan Li",
+            "orcid": "https://orcid.org/0009-0008-7734-8722"
+          },
+          {
+            "name": "Qianru Han",
+            "orcid": null
+          },
+          {
+            "name": "Yansong Zheng",
+            "orcid": null
+          },
+          {
+            "name": "Xinwei He",
+            "orcid": "https://orcid.org/0000-0001-7267-0394"
+          }
+        ],
+        "cited_by_count": 0,
+        "doi": "10.2312/pg.20261065",
+        "landing_page": "https://doi.org/10.2312/pg.20261065",
+        "open_access_url": "https://doi.org/10.2312/pg.20261065",
+        "openalex_id": "https://openalex.org/W7222106029",
+        "provider": "openalex",
+        "provider_id": "https://openalex.org/W7222106029",
+        "publication_date": "2026-01-01",
+        "title": "PONG: Test-Time Ping-Pong Propagation for 3D Object Retrieval",
+        "venue": "Eurographics",
+        "year": 2026
+      },
+      "retrieved_at": "2026-12-04T01:12:16.158409Z",
+      "status": "found"
+    },
     "openalex:title:0863bdf41b7653844ffb40fe45bc522c7423e871cf57794d46d910add9afe9a2": {
       "expires_at": "2026-09-20T01:07:26.646522Z",
       "record": null,
@@ -41969,6 +42467,12 @@
       "expires_at": "2026-11-29T00:44:52.249806Z",
       "record": null,
       "retrieved_at": "2026-11-22T00:44:52.249806Z",
+      "status": "not_found"
+    },
+    "openalex:title:173445d37cb1236c4a5e374dbbffde23a0c56780a920c377c8b551a4d78eba81": {
+      "expires_at": "2026-12-11T01:12:19.065022Z",
+      "record": null,
+      "retrieved_at": "2026-12-04T01:12:19.065022Z",
       "status": "not_found"
     },
     "openalex:title:191215f2e5b226bc45eb8e92b38dad56f76360ff1352fdbc96b7ab8c5dac130b": {
@@ -43089,6 +43593,80 @@
       "retrieved_at": "2026-11-24T00:38:58.564629Z",
       "status": "not_found"
     },
+    "openalex:title:378457324949bf7979f92967612f4d81b5ef5b8dfddd118655dbc2653b73659f": {
+      "expires_at": "2026-12-11T01:12:11.596811Z",
+      "record": {
+        "abstract": "Integrated photonic computing promises high-throughput, energy-efficient hardware to meet the surging computational demands of artificial intelligence (AI). However, most existing photonic processors encode information in spatial channels, where scaling requires adding physical components - escalating fabrication and calibration complexity - while fixed optical paths lock the network topology at fabrication. Here, we demonstrate an integrated photonic processor whose network topology is dynamically programmable in a time-synthetic dimension. Implemented on a thin-film lithium niobate (TFLN) chip, two coupled waveguide loops with a 97 ps round-trip time difference enable pulses in adjacent time slots to meet and interfere. These time slots serve as distinct lattice sites sharing the same physical coupler and phase modulators, reducing the hardware overhead of spatial scaling. By programming input pulse timing and loop phase shifts, we control both network connectivity and effective weights across successive round trips. On this photonic processor, we implement four convolution kernels for image edge detection, a recurrent neural network (RNN) for stock-price prediction with a 13.3 ns optical inference latency, and a double deep Q-network (DDQN) for blackjack decision-making. Our results establish temporal-dimension programming as a compact, post-fabrication reconfigurable paradigm for general-purpose photonic AI acceleration.",
+        "arxiv_id": "https://arxiv.org/abs/2611.36805",
+        "authors": [
+          {
+            "name": "Bei Wu",
+            "orcid": null
+          },
+          {
+            "name": "Juzheng Li",
+            "orcid": null
+          },
+          {
+            "name": "Yucong Gao",
+            "orcid": null
+          },
+          {
+            "name": "Sen Wang",
+            "orcid": null
+          },
+          {
+            "name": "Yuhao Fang",
+            "orcid": null
+          },
+          {
+            "name": "Yaqi Li",
+            "orcid": null
+          },
+          {
+            "name": "Haiyao Luo",
+            "orcid": null
+          },
+          {
+            "name": "Li Zhang",
+            "orcid": null
+          },
+          {
+            "name": "William Shieh",
+            "orcid": null
+          },
+          {
+            "name": "Tao Chu",
+            "orcid": null
+          },
+          {
+            "name": "H Chen",
+            "orcid": "https://orcid.org/0000-0003-0024-2539"
+          },
+          {
+            "name": "Bo Xiong",
+            "orcid": null
+          },
+          {
+            "name": "杨懿豪 Yang Yihao",
+            "orcid": null
+          }
+        ],
+        "cited_by_count": 0,
+        "doi": "10.48550/arxiv.2611.36805",
+        "landing_page": "https://arxiv.org/abs/2611.36805",
+        "open_access_url": "https://arxiv.org/abs/2611.36805",
+        "openalex_id": "https://openalex.org/W7241650980",
+        "provider": "openalex",
+        "provider_id": "https://openalex.org/W7241650980",
+        "publication_date": "2026-11-27",
+        "title": "Integrated time-synthetic photonic processor with programmable network topology",
+        "venue": "arXiv",
+        "year": 2026
+      },
+      "retrieved_at": "2026-12-04T01:12:11.596811Z",
+      "status": "found"
+    },
     "openalex:title:396433acbcc3f91784f5268f64740577bf2596dcfa06755340cef71a7f90d310": {
       "expires_at": "2026-08-16T00:35:59.656653Z",
       "record": null,
@@ -43693,6 +44271,56 @@
         "year": 2026
       },
       "retrieved_at": "2026-09-07T01:06:48.777396Z",
+      "status": "found"
+    },
+    "openalex:title:458ae4da9682344e76eff597c440193f441b3540713041a24397f5f8d2f7a069": {
+      "expires_at": "2026-12-11T01:12:23.646312Z",
+      "record": {
+        "abstract": "Growing computational demands from artificial intelligence have motivated research on optical neural networks (ONNs) to overcome the speed and energy-efficiency bottlenecks of electronic processors. However, most on-chip ONN architectures rely heavily on planar waveguide routing and cascaded interference units, facing scalability and footprint constraints. Here, we introduce an ultra-compact, dispersion-mapped, parallel optical computing architecture operating directly at the optical I/O interface. A metamaterial grating antenna array maps wavelength-encoded soliton-microcomb signals onto far-field angular coordinates, performing passive optical convolution without planar waveguide cross-connections. We experimentally validate multimodal classification across visual (MNIST and CIFAR-10) and audio (vowel recognition) benchmarks, achieving accuracies of 94.8%, 86.1%, and 94.5%, respectively. The antenna-based convolution core occupies a footprint of 0.2 mm2 and yields a device-level projected computational density of 45 TOPS/mm2. This work establishes dispersion-mapped chip-to-free-space interconnects as a compact, scalable route toward parallel photonic convolution processors.",
+        "arxiv_id": "https://arxiv.org/abs/2612.03192",
+        "authors": [
+          {
+            "name": "Weijie Xu",
+            "orcid": null
+          },
+          {
+            "name": "Zhekai Zheng",
+            "orcid": null
+          },
+          {
+            "name": "Tang Baoyuan",
+            "orcid": null
+          },
+          {
+            "name": "Simin Li",
+            "orcid": null
+          },
+          {
+            "name": "Jijun He",
+            "orcid": "https://orcid.org/0000-0001-7011-4386"
+          },
+          {
+            "name": "Shilong Pan",
+            "orcid": "https://orcid.org/0009-0004-6744-0120"
+          },
+          {
+            "name": "Junjia Wang",
+            "orcid": "https://orcid.org/0000-0003-0872-4794"
+          }
+        ],
+        "cited_by_count": 0,
+        "doi": null,
+        "landing_page": "https://arxiv.org/abs/2612.03192",
+        "open_access_url": "https://arxiv.org/abs/2612.03192",
+        "openalex_id": "https://openalex.org/W7242346394",
+        "provider": "openalex",
+        "provider_id": "https://openalex.org/W7242346394",
+        "publication_date": "2026-12-02",
+        "title": "Parallel dispersion-mapped optical computing at the optical I/O interface",
+        "venue": "arXiv",
+        "year": 2026
+      },
+      "retrieved_at": "2026-12-04T01:12:23.646312Z",
       "status": "found"
     },
     "openalex:title:466c33902c8d2a2f03b571fb67079c908f2e9738e487ac835ac93b2d84ad9ced": {
@@ -44585,6 +45213,12 @@
       "retrieved_at": "2026-10-12T01:18:19.858441Z",
       "status": "found"
     },
+    "openalex:title:66dc6fc48f5251baef37a00f94b4948481c413eda0321c597b82125676b6a4ec": {
+      "expires_at": "2026-12-11T01:12:27.057767Z",
+      "record": null,
+      "retrieved_at": "2026-12-04T01:12:27.057767Z",
+      "status": "not_found"
+    },
     "openalex:title:68c7f373df5dda2ec156480414652821d724642dc444651f33df7b44061a9455": {
       "expires_at": "2026-08-27T00:32:30.372870Z",
       "record": {
@@ -44656,6 +45290,12 @@
       },
       "retrieved_at": "2026-11-15T00:44:12.990674Z",
       "status": "found"
+    },
+    "openalex:title:68eeedbde95ee444c54741521e80883c0819044ea5d1312c0e1b41856d777ed2": {
+      "expires_at": "2026-12-11T01:12:22.326377Z",
+      "record": null,
+      "retrieved_at": "2026-12-04T01:12:22.326377Z",
+      "status": "not_found"
     },
     "openalex:title:6b0115533826a064ee0bb7aa6182c508efe8a7595937efe4b349e391caa7cfe7": {
       "expires_at": "2026-08-25T04:25:14.917858Z",
@@ -45231,6 +45871,12 @@
       "expires_at": "2026-09-02T00:32:40.232960Z",
       "record": null,
       "retrieved_at": "2026-08-26T00:32:40.232960Z",
+      "status": "not_found"
+    },
+    "openalex:title:83b24497ab51ee11a22b924579d51a3a416507a2bc5825d8fc8cb85b32949814": {
+      "expires_at": "2026-12-11T01:12:17.707049Z",
+      "record": null,
+      "retrieved_at": "2026-12-04T01:12:17.707049Z",
       "status": "not_found"
     },
     "openalex:title:83bd039da35539c1d03ba566574b694cdb193872a2a860d4db5f837093315683": {
@@ -45845,6 +46491,12 @@
       "retrieved_at": "2026-10-09T01:12:29.599407Z",
       "status": "found"
     },
+    "openalex:title:90065467fe84c564de19390659fac2bceb1e43431b9f10cfcee8d8a3fd729abe": {
+      "expires_at": "2026-12-11T01:12:20.926930Z",
+      "record": null,
+      "retrieved_at": "2026-12-04T01:12:20.926930Z",
+      "status": "not_found"
+    },
     "openalex:title:929f7f41a524e231d5b9648a6d50bf54725da5a7741153f019e519531d57830a": {
       "expires_at": "2026-09-08T01:13:10.578763Z",
       "record": null,
@@ -45856,6 +46508,40 @@
       "record": null,
       "retrieved_at": "2026-11-27T00:42:48.751629Z",
       "status": "not_found"
+    },
+    "openalex:title:93beff76a21efa2d0ba472b7cf6bbede894fe5bc6d36fb4ee92621bc4eaa4361": {
+      "expires_at": "2026-12-11T01:12:25.287886Z",
+      "record": {
+        "abstract": "Optical implementations of computing, which can potentially exploit quantum degrees of freedom in addition to the massive parallelism of light, are being developed as an energy-efficient approach to machine learning. To this end, it is essential to understand and thereby utilize their fundamental advantages, particularly those stemming from the particle nature of light. We introduce a simple, single-layer nonlinear optical neural network (NLONN) based on sum-frequency generation (SFG), in which a programmable classical pump enables neural processing at the single-photon level. At the input layer, we have a coherent signal that carries the image written on it as a phase. In the trainable layer, a pump beam shaped into a superposition of Hermite-Gaussian (HG) modes drives SFG in a nonlinear crystal at the Fourier plane. The output layer collects the upconverted photons through a single-mode fiber and detects them using a single-pixel, visible single-photon detector. The pump-mode kernels are trained in situ from responses measured on training digits. Using the arrival time of the first detected photon, the NLONN classifies three MNIST digits with an accuracy of 56.2 +/- 2.3% on 450 test images. This outperforms a camera at the object plane (33.3%, random guessing) and at the Fourier plane (41.3%). It also outperforms a phase layer trained before the lens (51.5%), while using only 54 trained parameters compared with 6,724. Its performance is comparable to that of a phase layer trained at the Fourier plane (57.7%). We show that the NLONN's performance can be further improved through enhanced pump encoding and higher-order kernel-mode superpositions.",
+        "arxiv_id": "https://arxiv.org/abs/2611.35193",
+        "authors": [
+          {
+            "name": "Ishan Darji",
+            "orcid": "https://orcid.org/0009-0003-3970-2122"
+          },
+          {
+            "name": "Santosh Kumar",
+            "orcid": null
+          },
+          {
+            "name": "Yu-Ping Huang",
+            "orcid": null
+          }
+        ],
+        "cited_by_count": 0,
+        "doi": "10.48550/arxiv.2611.35193",
+        "landing_page": "https://arxiv.org/abs/2611.35193",
+        "open_access_url": "https://arxiv.org/abs/2611.35193",
+        "openalex_id": "https://openalex.org/W7241657545",
+        "provider": "openalex",
+        "provider_id": "https://openalex.org/W7241657545",
+        "publication_date": "2026-11-25",
+        "title": "All-Optical Neural Network by First-Photon Detection",
+        "venue": "arXiv",
+        "year": 2026
+      },
+      "retrieved_at": "2026-12-04T01:12:25.287886Z",
+      "status": "found"
     },
     "openalex:title:93e777466af732e22c4504882d1d9928a0bcb6f6a01f48a093e469c054ff2b40": {
       "expires_at": "2026-09-14T01:06:41.588948Z",
@@ -48001,6 +48687,12 @@
       "expires_at": "2026-08-11T09:38:29.008711Z",
       "record": null,
       "retrieved_at": "2026-08-04T09:38:29.008711Z",
+      "status": "not_found"
+    },
+    "openalex:title:c35cd4bb8d47a3b1ee48f5303fbf13b81366dd77af29b63da9873b0308a99292": {
+      "expires_at": "2026-12-11T01:12:13.380409Z",
+      "record": null,
+      "retrieved_at": "2026-12-04T01:12:13.380409Z",
       "status": "not_found"
     },
     "openalex:title:c4d79688cf1020e546d937044a70d43156bcdb7ed5074122b89796a4ef43d462": {

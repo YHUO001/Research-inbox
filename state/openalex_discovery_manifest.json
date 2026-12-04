@@ -1,24 +1,26 @@
 {
   "accepted_candidate_ids": [
-    "33910c9db26b586907ee8a68",
-    "b91ab4fbb6d16173353fae91"
+    "1d5cc4d78e206e48e953e700",
+    "20f009663f332c42eac6aa26",
+    "bc586ddaaaa437070560357a",
+    "e9a59aacb8cda9207910d7ad"
   ],
-  "accepted_count": 2,
-  "built_at": "2026-12-03T00:57:57.958404Z",
+  "accepted_count": 4,
+  "built_at": "2026-12-04T01:12:03.814852Z",
   "discovery_version": 1,
-  "duplicate_count": 1,
+  "duplicate_count": 8,
   "duplicate_reasons": {
-    "openalex_work_id": 1
+    "openalex_work_id": 8
   },
-  "filtered_count": 87,
+  "filtered_count": 78,
   "invalid_count": 0,
   "query_error_count": 0,
   "query_summaries": [
     {
-      "accepted": 0,
+      "accepted": 1,
       "duplicates": 0,
       "error": null,
-      "filtered": 10,
+      "filtered": 9,
       "invalid": 0,
       "project_id": "optical-neural-networks",
       "query_id": "optical-neural-network",
@@ -26,19 +28,19 @@
     },
     {
       "accepted": 0,
-      "duplicates": 0,
+      "duplicates": 1,
       "error": null,
-      "filtered": 10,
+      "filtered": 9,
       "invalid": 0,
       "project_id": "optical-neural-networks",
       "query_id": "photonic-neural-network",
       "raw_results": 10
     },
     {
-      "accepted": 0,
+      "accepted": 3,
       "duplicates": 0,
       "error": null,
-      "filtered": 10,
+      "filtered": 7,
       "invalid": 0,
       "project_id": "optical-neural-networks",
       "query_id": "diffractive-optical-neural-network",
@@ -46,9 +48,9 @@
     },
     {
       "accepted": 0,
-      "duplicates": 0,
+      "duplicates": 1,
       "error": null,
-      "filtered": 10,
+      "filtered": 9,
       "invalid": 0,
       "project_id": "optical-neural-networks",
       "query_id": "free-space-optical-computing",
@@ -56,9 +58,9 @@
     },
     {
       "accepted": 0,
-      "duplicates": 0,
+      "duplicates": 1,
       "error": null,
-      "filtered": 10,
+      "filtered": 9,
       "invalid": 0,
       "project_id": "optical-neural-networks",
       "query_id": "optical-nonlinear-activation",
@@ -66,19 +68,19 @@
     },
     {
       "accepted": 0,
-      "duplicates": 0,
+      "duplicates": 1,
       "error": null,
-      "filtered": 10,
+      "filtered": 9,
       "invalid": 0,
       "project_id": "optical-neural-networks",
       "query_id": "physical-neural-network-training",
       "raw_results": 10
     },
     {
-      "accepted": 1,
-      "duplicates": 0,
+      "accepted": 0,
+      "duplicates": 2,
       "error": null,
-      "filtered": 9,
+      "filtered": 8,
       "invalid": 0,
       "project_id": "zeroth-order-optimization",
       "query_id": "zeroth-order-neural-network",
@@ -95,8 +97,8 @@
       "raw_results": 10
     },
     {
-      "accepted": 1,
-      "duplicates": 0,
+      "accepted": 0,
+      "duplicates": 1,
       "error": null,
       "filtered": 9,
       "invalid": 0,
@@ -106,10 +108,10 @@
     }
   ],
   "raw_result_count": 90,
-  "registry_candidate_count": 914,
-  "registry_sha256": "cf2eb392c88e7b44b125280c234cea06c2c23545e40f3ae3fbca89984b5cb0d3",
+  "registry_candidate_count": 928,
+  "registry_sha256": "36428fea742b206a82b04e4308df03e3d2909c57cff1961c331f287ecf18246b",
   "schema_version": 1,
   "status": "completed",
-  "window_end": "2026-12-03",
-  "window_start": "2026-11-29"
+  "window_end": "2026-12-04",
+  "window_start": "2026-11-30"
 }

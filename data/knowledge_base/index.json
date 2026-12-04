@@ -233,6 +233,15 @@
       "summary_record_sha256": "92dc41e70091f9a883e668fe8553c405ef05d4436fca6a824ef5d9361830ac9c",
       "title": "On-chip non-volatile all-optical residual neural network accelerator"
     },
+    "20f009663f332c42eac6aa26": {
+      "digest_date": "2026-12-04",
+      "doi": "10.7498/aps.76.20261352",
+      "matched_projects": [
+        "optical-neural-networks"
+      ],
+      "summary_record_sha256": "82ff525c947227addde8377b96b2e5a09e8a3f633e9c23403b77ecb27b296874",
+      "title": "Residual Diffractive Optical Neural Network for QueryCondition-Driven Joint Classification"
+    },
     "243c7d0258c4f3c336b23ef5": {
       "digest_date": "2026-11-16",
       "doi": "10.48550/arxiv.2611.16317",
@@ -1215,6 +1224,15 @@
       "summary_record_sha256": "8d60a373011ea4985f6abcd81ab5e053f1b3ed310aca0235c8402c17d885d6b9",
       "title": "SubZero+: Efficient Zeroth-Order LLM Fine-Tuning via Large Learning Rates"
     },
+    "de6176193f686bf8757f9d69": {
+      "digest_date": "2026-12-04",
+      "doi": "10.48550/arxiv.2611.35193",
+      "matched_projects": [
+        "optical-neural-networks"
+      ],
+      "summary_record_sha256": "ae286b6a76f679b4feed8f026ff8ec5322fb8fe66f7d66da9e83c1dfc6756e25",
+      "title": "All-Optical Neural Network by First-Photon Detection"
+    },
     "e76ce8e7abb50e84a9c3324f": {
       "digest_date": "2026-10-05",
       "doi": null,
@@ -1277,6 +1295,15 @@
       ],
       "summary_record_sha256": "8dbfce6f272d36727c805a232eb794fa2e5e486aa88be8e6a17d6c0a44ee24ae",
       "title": "Toward scalable nonlinearities in convolutional optical neural networks driven by ultrashort laser pulses"
+    },
+    "f2cd711300f77a6dfcbc3f64": {
+      "digest_date": "2026-12-04",
+      "doi": "10.1002/lpor.72286",
+      "matched_projects": [
+        "optical-neural-networks"
+      ],
+      "summary_record_sha256": "c3ab2593d424cdd8f8e377ef6d7c89c0b4cb6f4bed27682e5a92a369f4cb35d6",
+      "title": "Machine Learning Assisted Neuron Scattering Control for Full Space Multi‐Channel Diffractive Neural Networks"
     },
     "f4c6106a0a433a224abb3d56": {
       "digest_date": "2026-10-03",
@@ -1629,6 +1656,11 @@
     ],
     "2026-12-03": [
       "b91ab4fbb6d16173353fae91"
+    ],
+    "2026-12-04": [
+      "20f009663f332c42eac6aa26",
+      "de6176193f686bf8757f9d69",
+      "f2cd711300f77a6dfcbc3f64"
     ]
   },
   "by_doi": {
@@ -1639,6 +1671,7 @@
     "10.1002/lpor.71857": "15e7193239d6058f661ff180",
     "10.1002/lpor.72106": "2c2645700d900a5b3f00a38c",
     "10.1002/lpor.72206": "b0e6482dfe5e39ae511f80e4",
+    "10.1002/lpor.72286": "f2cd711300f77a6dfcbc3f64",
     "10.1002/lpor.72290": "a8e0009f7e1a37a95d04c8dc",
     "10.1002/nap2.70302": "93f3ffb1741a00e1480b8ab2",
     "10.1002/nap2.70315": "879145cdb2d594dd2d392a9e",
@@ -1762,6 +1795,7 @@
     "10.48550/arxiv.2611.28476": "2b7ef6139e7a54382d357653",
     "10.48550/arxiv.2611.30352": "cc966b67931977a5d14f4380",
     "10.48550/arxiv.2611.34313": "58d8c9b41ad1aabc1edc9450",
+    "10.48550/arxiv.2611.35193": "de6176193f686bf8757f9d69",
     "10.5281/zenodo.22849810": "4b1739e45289d2156d3b1ed3",
     "10.5281/zenodo.23337932": "c9dee369fd4e64c2389af927",
     "10.5281/zenodo.23422324": "1bbef7ba5398ff216f60580f",
@@ -1776,7 +1810,8 @@
     "10.6084/m9.figshare.c.8809089": "5779863299dcab370c05c0ca",
     "10.60893/figshare.app.c.8604716.v1": "973790e22c46d30721660799",
     "10.62311/nesx/rp2ag-30082026": "7bc9d4230ed283852c3248a7",
-    "10.7498/aps.76.20261148": "c01ea24e589c31ebd4af01d6"
+    "10.7498/aps.76.20261148": "c01ea24e589c31ebd4af01d6",
+    "10.7498/aps.76.20261352": "20f009663f332c42eac6aa26"
   },
   "by_project": {
     "optical-neural-networks": [
@@ -1799,6 +1834,7 @@
       "1cf1fcd769c5ace951188b8c",
       "1e35265ce8678ca96adb8b93",
       "1e619f1b739f1893eae64f28",
+      "20f009663f332c42eac6aa26",
       "2b5f9302fe96c2793d48540e",
       "2c2645700d900a5b3f00a38c",
       "2eb28d7201afb356d747693a",
@@ -1873,7 +1909,9 @@
       "d2fce890434b1e8464e61eb0",
       "d33b2e7c6586f37945facb32",
       "d69a4f93ca6340969e1077a8",
+      "de6176193f686bf8757f9d69",
       "f21edc0449744abc1fb2536f",
+      "f2cd711300f77a6dfcbc3f64",
       "f4eaa19659c54d93478a40d5",
       "fb9e976eb7e8f5a651e59b29",
       "fd6f281418ac4d412744b2ac",
@@ -1952,6 +1990,9 @@
     "application:cnot合成": [
       "58d8c9b41ad1aabc1edc9450"
     ],
+    "application:fashion-mnist 六类语义属性查询联合分类": [
+      "20f009663f332c42eac6aa26"
+    ],
     "application:fashion-mnist 服装图像分类": [
       "134c24a53433b0f0c1cd9241"
     ],
@@ -1969,6 +2010,9 @@
     ],
     "application:local ai inference": [
       "4b1739e45289d2156d3b1ed3"
+    ],
+    "application:mnist 六类数字属性查询联合分类": [
+      "20f009663f332c42eac6aa26"
     ],
     "application:mnist 手写数字分类": [
       "134c24a53433b0f0c1cd9241",
@@ -2110,6 +2154,9 @@
     ],
     "application:全息数据存储系统的误码率降低": [
       "35ca2b5d96e48aa3071b5073"
+    ],
+    "application:全空间复用全息成像": [
+      "f2cd711300f77a6dfcbc3f64"
     ],
     "application:关键词唤醒": [
       "b8423ccc73119513c6a02810"
@@ -2393,6 +2440,9 @@
     "application:目标分类": [
       "0aaf9a70d0dd89f86bd1e549"
     ],
+    "application:相关定量细节未在标题、摘要或公开正文方法上下文中提供。": [
+      "de6176193f686bf8757f9d69"
+    ],
     "application:矢量光束生成": [
       "1229908a36775c08f23d92f8"
     ],
@@ -2507,6 +2557,9 @@
     "application:边缘检测": [
       "5779863299dcab370c05c0ca"
     ],
+    "application:近场聚焦": [
+      "f2cd711300f77a6dfcbc3f64"
+    ],
     "application:连续动作控制": [
       "328b1572ba0e31f8f8a6dac1"
     ],
@@ -2606,6 +2659,7 @@
       "1bbef7ba5398ff216f60580f",
       "1e35265ce8678ca96adb8b93",
       "1e619f1b739f1893eae64f28",
+      "20f009663f332c42eac6aa26",
       "2b5f9302fe96c2793d48540e",
       "2c2645700d900a5b3f00a38c",
       "2eb28d7201afb356d747693a",
@@ -2662,6 +2716,8 @@
       "d2a55bdec24bc3bc4b04467b",
       "d2fce890434b1e8464e61eb0",
       "d33b2e7c6586f37945facb32",
+      "de6176193f686bf8757f9d69",
+      "f2cd711300f77a6dfcbc3f64",
       "f4eaa19659c54d93478a40d5",
       "fb9e976eb7e8f5a651e59b29",
       "ff3bd3c093ca85c51723cea8"
@@ -2678,7 +2734,8 @@
       "9322fad036b3d7fc8e3dd47b",
       "95fe7b58392c34e07c8b2616",
       "be4f32539948d47eadbd18c0",
-      "c82f6c2f7b8ae52a84e4eb29"
+      "c82f6c2f7b8ae52a84e4eb29",
+      "f2cd711300f77a6dfcbc3f64"
     ],
     "hardware_validation:physical_experiment": [
       "04bdf084776bcfe0d6f912cb",
@@ -2712,6 +2769,7 @@
       "ce092fd32303d2ddfac44b92",
       "d2a55bdec24bc3bc4b04467b",
       "d69a4f93ca6340969e1077a8",
+      "de6176193f686bf8757f9d69",
       "f21edc0449744abc1fb2536f",
       "fd6f281418ac4d412744b2ac",
       "ff3bd3c093ca85c51723cea8"
@@ -2746,6 +2804,7 @@
     ],
     "hardware_validation:unclear": [
       "028de8014a2b67fd147a28e7",
+      "20f009663f332c42eac6aa26",
       "44fa3bd6f72c84820ce42dab",
       "4ac97d5e03fb7df3ed448fc2",
       "4bb38e8bcc3a3d164bd28700",
@@ -2779,6 +2838,7 @@
       "1cf1fcd769c5ace951188b8c",
       "1e35265ce8678ca96adb8b93",
       "1e619f1b739f1893eae64f28",
+      "20f009663f332c42eac6aa26",
       "2b5f9302fe96c2793d48540e",
       "2c2645700d900a5b3f00a38c",
       "2eb28d7201afb356d747693a",
@@ -2853,7 +2913,9 @@
       "d2fce890434b1e8464e61eb0",
       "d33b2e7c6586f37945facb32",
       "d69a4f93ca6340969e1077a8",
+      "de6176193f686bf8757f9d69",
       "f21edc0449744abc1fb2536f",
+      "f2cd711300f77a6dfcbc3f64",
       "f4eaa19659c54d93478a40d5",
       "fb9e976eb7e8f5a651e59b29",
       "fd6f281418ac4d412744b2ac",
@@ -3147,6 +3209,7 @@
       "973790e22c46d30721660799"
     ],
     "Acta Physica Sinica": [
+      "20f009663f332c42eac6aa26",
       "c01ea24e589c31ebd4af01d6"
     ],
     "Advanced Optical Materials": [
@@ -3225,7 +3288,8 @@
       "15e7193239d6058f661ff180",
       "2c2645700d900a5b3f00a38c",
       "a8e0009f7e1a37a95d04c8dc",
-      "b0e6482dfe5e39ae511f80e4"
+      "b0e6482dfe5e39ae511f80e4",
+      "f2cd711300f77a6dfcbc3f64"
     ],
     "Light: Science &amp; Applications": [
       "04bdf084776bcfe0d6f912cb",
@@ -3351,7 +3415,8 @@
     "arXiv": [
       "2b7ef6139e7a54382d357653",
       "58d8c9b41ad1aabc1edc9450",
-      "cc966b67931977a5d14f4380"
+      "cc966b67931977a5d14f4380",
+      "de6176193f686bf8757f9d69"
     ],
     "arXiv (Cornell University)": [
       "05e945a039d8b6cce82abff1",
@@ -3535,6 +3600,7 @@
       "dad476a2b20ea06a98b64b6a",
       "dbd89d73b4422f4357c86181",
       "dd2f544b89860edf2c2a51ae",
+      "de6176193f686bf8757f9d69",
       "e76ce8e7abb50e84a9c3324f",
       "e8de222ab87bdb274102d640",
       "ead3d4ba8c5090acac05878a",
@@ -3542,6 +3608,7 @@
       "f0cf0b80e6f1f53ea347c136",
       "f180e20173fd0995c081891b",
       "f21edc0449744abc1fb2536f",
+      "f2cd711300f77a6dfcbc3f64",
       "f4c6106a0a433a224abb3d56",
       "f4eaa19659c54d93478a40d5",
       "fb9e976eb7e8f5a651e59b29",
@@ -3550,12 +3617,13 @@
       "ff3bd3c093ca85c51723cea8"
     ],
     "2027": [
+      "20f009663f332c42eac6aa26",
       "35ca2b5d96e48aa3071b5073",
       "790fd87bc9a673947dfbaac6",
       "c01ea24e589c31ebd4af01d6"
     ]
   },
-  "paper_count": 148,
+  "paper_count": 151,
   "schema_version": 1,
-  "updated_at": "2026-12-03T00:59:07.946556Z"
+  "updated_at": "2026-12-04T01:13:45.233656Z"
 }

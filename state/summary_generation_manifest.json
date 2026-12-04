@@ -1,78 +1,99 @@
 {
-  "abstract_fallback_candidate_ids": [],
-  "abstract_fallback_count": 0,
+  "abstract_fallback_candidate_ids": [
+    "f2cd711300f77a6dfcbc3f64",
+    "20f009663f332c42eac6aa26"
+  ],
+  "abstract_fallback_count": 2,
   "architecture_evidence": {
-    "b91ab4fbb6d16173353fae91": {
+    "20f009663f332c42eac6aa26": {
       "changed": false,
       "free_space_evidence": [],
       "integrated_evidence": [],
-      "previous_type": null,
+      "previous_type": "unclear",
+      "resolved_type": "unclear"
+    },
+    "de6176193f686bf8757f9d69": {
+      "changed": false,
+      "free_space_evidence": [],
+      "integrated_evidence": [],
+      "previous_type": "unclear",
+      "resolved_type": "unclear"
+    },
+    "f2cd711300f77a6dfcbc3f64": {
+      "changed": false,
+      "free_space_evidence": [],
+      "integrated_evidence": [],
+      "previous_type": "unclear",
       "resolved_type": "unclear"
     }
   },
   "architecture_repairs": 0,
   "automatic_history_pending": false,
-  "automatic_queue_candidate_count": 1,
-  "completed_at": "2026-12-03T00:59:07.946556Z",
+  "automatic_queue_candidate_count": 4,
+  "completed_at": "2026-12-04T01:13:45.233656Z",
   "completed_candidate_filtered_count": 0,
   "completed_candidate_ids": [
-    "b91ab4fbb6d16173353fae91"
+    "20f009663f332c42eac6aa26",
+    "de6176193f686bf8757f9d69",
+    "f2cd711300f77a6dfcbc3f64"
   ],
   "completion_mode": "automatic_daily_batch_after_local_validation",
   "daily_digest_pending": true,
-  "digest_date": "2026-12-03",
-  "digest_json_file": "runtime-state/data/digests/2026-12-03.generated.json",
-  "digest_markdown_file": "runtime-state/data/digests/2026-12-03.generated.md",
+  "digest_date": "2026-12-04",
+  "digest_json_file": "runtime-state/data/digests/2026-12-04.generated.json",
+  "digest_markdown_file": "runtime-state/data/digests/2026-12-04.generated.md",
   "email_enabled": false,
-  "estimated_cost_cny": 0.0428006,
+  "estimated_cost_cny": 0.0592354,
   "execution_mode": "automatic_daily_batch",
   "failure_count": 0,
   "failures": [],
   "full_text_method_contexts": {
-    "b91ab4fbb6d16173353fae91": {
+    "20f009663f332c42eac6aa26": {
+      "abstract_available": true,
+      "attempt_count": 3,
+      "candidate_id": "20f009663f332c42eac6aa26",
+      "character_count": 0,
+      "content_sha256": null,
+      "elapsed_seconds": 3.211,
+      "error": "https://doi.org/10.7498/aps.76.20261352: HTTPError: HTTP Error 403: Forbidden; full-text retrieval failed after 3 attempts; fell back to abstract",
+      "fallback_decision": "generate_from_abstract",
+      "media_type": null,
+      "section_headings": [],
+      "source_url": "https://doi.org/10.7498/aps.76.20261352",
+      "status": "not_available",
+      "text_persisted": false
+    },
+    "de6176193f686bf8757f9d69": {
       "abstract_available": true,
       "attempt_count": 1,
-      "candidate_id": "b91ab4fbb6d16173353fae91",
+      "candidate_id": "de6176193f686bf8757f9d69",
       "character_count": 12000,
-      "content_sha256": "d4bb548330e6fa0db7823efec7f5f097af0147707ef178637534f4a158bc74f4",
-      "elapsed_seconds": 6.713,
+      "content_sha256": "7ceac4ba4822ea634fbd0a936afc6465146706a735b216489a2c665cc0b4d256",
+      "elapsed_seconds": 0.244,
       "error": null,
       "fallback_decision": "use_full_text",
-      "media_type": "application/pdf",
+      "media_type": "text/html",
       "section_headings": [
-        "namely, to achieve function accuracyε our methods with Lipschitz oracle",
-        "data. Our methods do not lose to SOTA approaches and dramatically",
-        "various problems, such as the training of large language models (Brown et al., 2020; Zhang",
-        "(Sadiev et al., 2023; Nguyen et al., 2023) show that first-order methods with clipping and",
-        "methods in case of strongly convex functions, namely, they obtain optimal˜O(ε− κ",
-        "the first-order methods do not suffer from smallκ→ 1and can even work under noises",
-        "machine learning (Lugosi and Mendelson, 2019). In the case of first-order methods, the",
-        "heavy-tailed noise with boundedκ-th momentκ >0, our methods achieve not degenerating",
-        "The main scheme that allows us to develop gradient-free methods for non-smooth convex",
-        "methods. Following (3), the solution forˆfτ is also approximate minimizer off when τ is",
-        "the first-order accelerated clipped Stochastic Similar Triangles Method (clipped-SSTM) with",
-        "For all methods, we evaluate the distribution of expected regret and probability of picking",
-        "ETH and the Efficient Frontier method (Markovitz\", 1952) with maximal sharp ratio portfolio",
-        "To make a fair comparison of the methods’ performance, we conduct the experiment with",
-        "extremely noised dataκ≤ 1, our median clipping-based methods significantly outperform",
-        "non-median versions. While, for standard heavy-tailed noiseκ >1, our methods do not lose",
-        "Tuning of the median sizem. In experiments with both bandits and ZO methods, we",
-        "(§5.3.2), our methods do not lose to the baselines. Hence, running our methods ends up with",
-        "noises κ≤ 1. For anyκ >0, iterative complexity of our methods remains as if noise had",
-        "not as serious limitation as it seems. We show that, for asymmetric noises, our methods in",
-        "Adaptive methods through the lens of sdes: Theoretical insights on the role of noise.arXiv",
-        "A. (2022a). Randomized gradient-free methods in convex optimization.arXiv preprint",
-        "Gorbunov, E., Dvurechensky, P., and Gasnikov, A. (2022b). An accelerated method for",
-        "Grimmer, B. (2019). Convergence rates for deterministic and stochastic subgradient methods",
-        "methods for non-smooth convex stochastic optimization with heavy-tailed noise on convex",
-        "E., and Horváth, S. (2023b). Accelerated zeroth-order method for non-smooth stochastic",
-        "Nemirovskij, A. S. and Yudin, D. B. (1983).Problem complexity and method efficiency in",
-        "Why are adaptive methods good for attention models?Advances in Neural Information",
-        "Considering the upper bounds onf(xK) −f (x∗)for our methods from Theorems 1, 2, one",
-        "where α = κ. We compare standardINFCmethod from (Dorn et al., 2024) which allows"
+        "III.2 Encoding, training and testing",
+        "Appendix B Training the NLONN"
       ],
-      "source_url": "https://arxiv.org/pdf/2402.02461",
+      "source_url": "https://arxiv.org/html/2611.35193",
       "status": "used",
+      "text_persisted": false
+    },
+    "f2cd711300f77a6dfcbc3f64": {
+      "abstract_available": true,
+      "attempt_count": 3,
+      "candidate_id": "f2cd711300f77a6dfcbc3f64",
+      "character_count": 0,
+      "content_sha256": null,
+      "elapsed_seconds": 0.356,
+      "error": "https://doi.org/10.1002/lpor.72286: HTTPError: HTTP Error 403: Forbidden; full-text retrieval failed after 3 attempts; fell back to abstract",
+      "fallback_decision": "generate_from_abstract",
+      "media_type": null,
+      "section_headings": [],
+      "source_url": "https://doi.org/10.1002/lpor.72286",
+      "status": "not_available",
       "text_persisted": false
     }
   },
@@ -82,7 +103,7 @@
   "information_basis": "title_metadata_abstract_and_optional_open_full_text_methods",
   "knowledge_base_pending": true,
   "model": "deepseek-v4-pro",
-  "newly_completed_candidate_count": 1,
+  "newly_completed_candidate_count": 3,
   "numeric_grounding_scope": "title_abstract_and_open_full_text_loose",
   "numeric_matching": {
     "absolute_tolerance": 0.02,
@@ -98,128 +119,214 @@
     "unsupported_claim_policy": "full_evidence_deterministic_redaction_then_reject"
   },
   "output_language": "zh-CN",
-  "prepared_request_count": 1,
+  "prepared_request_count": 3,
   "provider": "deepseek",
-  "queue_sha256": "f72a6c1ea6d411e39f811bdbdd306a3eccae1c2c7ae35684b561e01f1252a0ca",
-  "request_count": 1,
-  "request_file": "runtime-state/data/summary_requests/2026-12-03.jsonl",
-  "request_sha256": "ad535add30abe394f413d7fa746700713388be6fb66cc60afdee24b3ab918730",
+  "queue_sha256": "4a8cb67a0c3580d5a7d9810fbdd788afb8d8e5090d88a9eabc3ad4e4ff4b4269",
+  "request_count": 3,
+  "request_file": "runtime-state/data/summary_requests/2026-12-04.jsonl",
+  "request_sha256": "95408204de750918612bdc1c262ccb83eed70fd6d907c90a567f47b51c1f95c2",
   "review_required": false,
   "schema_version": 1,
-  "selection_manifest_sha256": "e253f11c764f37ef91921cb875854562130019ae1d02201a1eae34756d055b2a",
+  "selection_manifest_sha256": "0106311a6e99b6d865ca9267d561fb0caab5667f3097b6871de92c3cb0039ee6",
   "skipped_no_abstract_candidate_ids": [],
   "skipped_no_abstract_count": 0,
-  "source_queue_candidate_count": 1,
+  "source_queue_candidate_count": 4,
   "stage_timings": {
-    "full_text_preparation_seconds": 6.718,
+    "full_text_preparation_seconds": 3.817,
     "model_api_calls": [
       {
         "attempt": 1,
-        "candidate_id": "b91ab4fbb6d16173353fae91",
-        "elapsed_seconds": 24.464,
+        "candidate_id": "f2cd711300f77a6dfcbc3f64",
+        "elapsed_seconds": 14.875,
         "status": "response_received",
         "usage": {
-          "completion_tokens": 2015,
-          "prompt_cache_hit_tokens": 1920,
-          "prompt_cache_miss_tokens": 5581,
-          "prompt_tokens": 7501,
-          "total_tokens": 9516
+          "completion_tokens": 1227,
+          "prompt_cache_hit_tokens": 2048,
+          "prompt_cache_miss_tokens": 1456,
+          "prompt_tokens": 3504,
+          "total_tokens": 4731
         }
       },
       {
-        "attempt": 2,
-        "candidate_id": "b91ab4fbb6d16173353fae91",
-        "elapsed_seconds": 27.418,
+        "attempt": 1,
+        "candidate_id": "20f009663f332c42eac6aa26",
+        "elapsed_seconds": 21.015,
         "status": "response_received",
         "usage": {
-          "completion_tokens": 2219,
-          "prompt_cache_hit_tokens": 7424,
-          "prompt_cache_miss_tokens": 140,
-          "prompt_tokens": 7564,
-          "total_tokens": 9783
+          "completion_tokens": 1778,
+          "prompt_cache_hit_tokens": 2048,
+          "prompt_cache_miss_tokens": 1496,
+          "prompt_tokens": 3544,
+          "total_tokens": 5322
+        }
+      },
+      {
+        "attempt": 1,
+        "candidate_id": "de6176193f686bf8757f9d69",
+        "elapsed_seconds": 33.844,
+        "status": "response_received",
+        "usage": {
+          "completion_tokens": 2875,
+          "prompt_cache_hit_tokens": 1920,
+          "prompt_cache_miss_tokens": 4983,
+          "prompt_tokens": 6903,
+          "total_tokens": 9778
         }
       }
     ],
-    "model_generation_and_validation_seconds": 51.899
+    "model_generation_and_validation_seconds": 69.758
   },
   "status": "completed_automatic",
-  "summary_count": 1,
-  "summary_file": "runtime-state/data/summaries/2026-12-03.jsonl",
+  "summary_count": 3,
+  "summary_file": "runtime-state/data/summaries/2026-12-04.jsonl",
   "summary_generation_version": 8,
   "summary_history_updated": true,
-  "summary_slot_count": 1,
+  "summary_slot_count": 3,
   "thinking_enabled": false,
   "transport_repairs": {
     "architecture_evidence": {
-      "b91ab4fbb6d16173353fae91": {
+      "20f009663f332c42eac6aa26": {
         "free_space_evidence": [],
         "integrated_evidence": [],
-        "model_value": null,
-        "repaired": false,
+        "model_value": "free_space",
+        "repaired": true,
+        "resolved_type": "unclear"
+      },
+      "de6176193f686bf8757f9d69": {
+        "free_space_evidence": [],
+        "integrated_evidence": [],
+        "model_value": "free_space",
+        "repaired": true,
+        "resolved_type": "unclear"
+      },
+      "f2cd711300f77a6dfcbc3f64": {
+        "free_space_evidence": [],
+        "integrated_evidence": [],
+        "model_value": "free_space",
+        "repaired": true,
         "resolved_type": "unclear"
       }
     },
-    "architecture_repairs": 0,
+    "architecture_repairs": 3,
     "candidate_id_repair_responses": 0,
     "full_text_method_contexts": {
-      "b91ab4fbb6d16173353fae91": {
+      "20f009663f332c42eac6aa26": {
+        "abstract_available": true,
+        "attempt_count": 3,
+        "candidate_id": "20f009663f332c42eac6aa26",
+        "character_count": 0,
+        "content_sha256": null,
+        "elapsed_seconds": 3.211,
+        "error": "https://doi.org/10.7498/aps.76.20261352: HTTPError: HTTP Error 403: Forbidden; full-text retrieval failed after 3 attempts; fell back to abstract",
+        "fallback_decision": "generate_from_abstract",
+        "media_type": null,
+        "section_headings": [],
+        "source_url": "https://doi.org/10.7498/aps.76.20261352",
+        "status": "not_available",
+        "text_persisted": false
+      },
+      "de6176193f686bf8757f9d69": {
         "abstract_available": true,
         "attempt_count": 1,
-        "candidate_id": "b91ab4fbb6d16173353fae91",
+        "candidate_id": "de6176193f686bf8757f9d69",
         "character_count": 12000,
-        "content_sha256": "d4bb548330e6fa0db7823efec7f5f097af0147707ef178637534f4a158bc74f4",
-        "elapsed_seconds": 6.713,
+        "content_sha256": "7ceac4ba4822ea634fbd0a936afc6465146706a735b216489a2c665cc0b4d256",
+        "elapsed_seconds": 0.244,
         "error": null,
         "fallback_decision": "use_full_text",
-        "media_type": "application/pdf",
+        "media_type": "text/html",
         "section_headings": [
-          "namely, to achieve function accuracyε our methods with Lipschitz oracle",
-          "data. Our methods do not lose to SOTA approaches and dramatically",
-          "various problems, such as the training of large language models (Brown et al., 2020; Zhang",
-          "(Sadiev et al., 2023; Nguyen et al., 2023) show that first-order methods with clipping and",
-          "methods in case of strongly convex functions, namely, they obtain optimal˜O(ε− κ",
-          "the first-order methods do not suffer from smallκ→ 1and can even work under noises",
-          "machine learning (Lugosi and Mendelson, 2019). In the case of first-order methods, the",
-          "heavy-tailed noise with boundedκ-th momentκ >0, our methods achieve not degenerating",
-          "The main scheme that allows us to develop gradient-free methods for non-smooth convex",
-          "methods. Following (3), the solution forˆfτ is also approximate minimizer off when τ is",
-          "the first-order accelerated clipped Stochastic Similar Triangles Method (clipped-SSTM) with",
-          "For all methods, we evaluate the distribution of expected regret and probability of picking",
-          "ETH and the Efficient Frontier method (Markovitz\", 1952) with maximal sharp ratio portfolio",
-          "To make a fair comparison of the methods’ performance, we conduct the experiment with",
-          "extremely noised dataκ≤ 1, our median clipping-based methods significantly outperform",
-          "non-median versions. While, for standard heavy-tailed noiseκ >1, our methods do not lose",
-          "Tuning of the median sizem. In experiments with both bandits and ZO methods, we",
-          "(§5.3.2), our methods do not lose to the baselines. Hence, running our methods ends up with",
-          "noises κ≤ 1. For anyκ >0, iterative complexity of our methods remains as if noise had",
-          "not as serious limitation as it seems. We show that, for asymmetric noises, our methods in",
-          "Adaptive methods through the lens of sdes: Theoretical insights on the role of noise.arXiv",
-          "A. (2022a). Randomized gradient-free methods in convex optimization.arXiv preprint",
-          "Gorbunov, E., Dvurechensky, P., and Gasnikov, A. (2022b). An accelerated method for",
-          "Grimmer, B. (2019). Convergence rates for deterministic and stochastic subgradient methods",
-          "methods for non-smooth convex stochastic optimization with heavy-tailed noise on convex",
-          "E., and Horváth, S. (2023b). Accelerated zeroth-order method for non-smooth stochastic",
-          "Nemirovskij, A. S. and Yudin, D. B. (1983).Problem complexity and method efficiency in",
-          "Why are adaptive methods good for attention models?Advances in Neural Information",
-          "Considering the upper bounds onf(xK) −f (x∗)for our methods from Theorems 1, 2, one",
-          "where α = κ. We compare standardINFCmethod from (Dorn et al., 2024) which allows"
+          "III.2 Encoding, training and testing",
+          "Appendix B Training the NLONN"
         ],
-        "source_url": "https://arxiv.org/pdf/2402.02461",
+        "source_url": "https://arxiv.org/html/2611.35193",
         "status": "used",
+        "text_persisted": false
+      },
+      "f2cd711300f77a6dfcbc3f64": {
+        "abstract_available": true,
+        "attempt_count": 3,
+        "candidate_id": "f2cd711300f77a6dfcbc3f64",
+        "character_count": 0,
+        "content_sha256": null,
+        "elapsed_seconds": 0.356,
+        "error": "https://doi.org/10.1002/lpor.72286: HTTPError: HTTP Error 403: Forbidden; full-text retrieval failed after 3 attempts; fell back to abstract",
+        "fallback_decision": "generate_from_abstract",
+        "media_type": null,
+        "section_headings": [],
+        "source_url": "https://doi.org/10.1002/lpor.72286",
+        "status": "not_available",
         "text_persisted": false
       }
     },
-    "generation_metadata_repair_responses": 0,
-    "numeric_grounding_repair_responses": 0,
-    "numeric_grounding_repairs": {},
-    "tops_alias_expansions": 34,
+    "generation_metadata_repair_responses": 3,
+    "numeric_grounding_repair_responses": 1,
+    "numeric_grounding_repairs": {
+      "de6176193f686bf8757f9d69": [
+        {
+          "action": "redacted_unsupported_sentence",
+          "original_excerpt": "报告的分类准确率为 56.2±2.3%，对照组物平面相机为 33.3%、傅里叶平面相机为 41.3%、透镜前训练的相位层为 51.5%（使用 6724 个参数）、傅里叶平面训练的相位层为 57.7%。",
+          "path": "method_implementation[2]",
+          "replacement": "相关定量细节未在标题、摘要或公开正文方法上下文中提供。",
+          "tokens": [
+            "6724"
+          ]
+        },
+        {
+          "action": "redacted_unsupported_sentence",
+          "original_excerpt": "理论理想模型在十模式集合上对全部 3042 张测试数字可达 78.0%，对应光子转换效率 0.128%。",
+          "path": "method_implementation[2]",
+          "replacement": "相关定量细节未在标题、摘要或公开正文方法上下文中提供。",
+          "tokens": [
+            "3042"
+          ]
+        },
+        {
+          "action": "redacted_unsupported_sentence",
+          "original_excerpt": "NLONN 仅使用 54 个训练参数即达到 56.2±2.3%，优于透镜前训练的相位层（51.5%，6724 个参数），且与傅里叶平面训练的相位层（57.7%）相当。",
+          "path": "reported_results[2].claim",
+          "replacement": "相关定量结果未在标题、摘要或公开正文方法上下文中提供。",
+          "tokens": [
+            "6724"
+          ]
+        },
+        {
+          "action": "redacted_unsupported_sentence",
+          "original_excerpt": "理论理想模型在十模式集合上对全部 3042 张测试数字可达 78.0%，对应光子转换效率 0.128%。",
+          "path": "reported_results[4].claim",
+          "replacement": "相关定量结果未在标题、摘要或公开正文方法上下文中提供。",
+          "tokens": [
+            "3042"
+          ]
+        },
+        {
+          "action": "redacted_unsupported_sentence",
+          "original_excerpt": "理论模型在全部 3042 张测试数字上可达 78.0%，但实验 NLONN 仅达 56.2%，说明系统噪声、校准误差和非相干转换等因素限制了实际性能。",
+          "path": "limitations_and_open_questions[2]",
+          "replacement": "相关定量细节未在标题、摘要或公开正文方法上下文中提供。",
+          "tokens": [
+            "3042"
+          ]
+        },
+        {
+          "action": "redacted_unsupported_sentence",
+          "original_excerpt": "MNIST 手写数字三类分类（论文中分类三个 MNIST 数字，共 450 张测试图像），以及对应的理论模型在全部 3042 张测试数字上的性能预测。",
+          "path": "optical_neural_network_analysis.application_tasks[0]",
+          "replacement": "相关定量细节未在标题、摘要或公开正文方法上下文中提供。",
+          "tokens": [
+            "3042"
+          ]
+        }
+      ]
+    },
+    "tops_alias_expansions": 62,
     "unit_format_normalization_responses": 1
   },
   "usage": {
-    "completion_tokens": 4234,
-    "prompt_cache_hit_tokens": 9344,
-    "prompt_cache_miss_tokens": 5721,
-    "prompt_tokens": 15065,
-    "total_tokens": 19299
+    "completion_tokens": 5880,
+    "prompt_cache_hit_tokens": 6016,
+    "prompt_cache_miss_tokens": 7935,
+    "prompt_tokens": 13951,
+    "total_tokens": 19831
   }
 }
