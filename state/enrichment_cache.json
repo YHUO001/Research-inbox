@@ -7660,6 +7660,44 @@
       "retrieved_at": "2026-11-03T00:40:50.007286Z",
       "status": "found"
     },
+    "crossref:doi:10.1117/12.3122102": {
+      "expires_at": "2027-01-04T00:41:36.366672Z",
+      "record": {
+        "abstract": "This paper presents a device-aware numerical study of a terahertz diffractive optical autoencoder for handwritten-digit reconstruction and recognition. A phase-only diffractive stack operating at 0.69 THz is trained with angular-spectrum propagation to compress MNIST amplitude patterns into a diffractive latent space and reconstruct them by reverse propagation. The trained encoder is further reused with a shallow optical classifier and compared with a direct diffractive neural-network classifier. Robustness is evaluated under phase quantization, height error, layer misalignment, frequency detuning, and spacing error. The results show that the autoencoder provides a reusable optical latent representation with competitive classification accuracy, while the tolerance sweep identifies layer misalignment and wide frequency detuning as the dominant limitations.",
+        "arxiv_id": null,
+        "authors": [
+          {
+            "name": "Jiang-peng Song",
+            "orcid": null
+          },
+          {
+            "name": "Lin Liu",
+            "orcid": null
+          },
+          {
+            "name": "Miao Yu",
+            "orcid": null
+          },
+          {
+            "name": "Hua Liu",
+            "orcid": null
+          }
+        ],
+        "cited_by_count": 0,
+        "doi": "10.1117/12.3122102",
+        "landing_page": "https://doi.org/10.1117/12.3122102",
+        "open_access_url": null,
+        "openalex_id": null,
+        "provider": "crossref",
+        "provider_id": "10.1117/12.3122102",
+        "publication_date": "2026-12-03",
+        "title": "Device-aware simulation of a terahertz diffractive optical autoencoder for robust handwritten-digit recognition",
+        "venue": "Infrared, Millimeter-Wave, and Terahertz Technologies XIII",
+        "year": 2026
+      },
+      "retrieved_at": "2026-12-05T00:41:36.366672Z",
+      "status": "found"
+    },
     "crossref:doi:10.1117/12.3122162": {
       "expires_at": "2026-11-25T01:04:37.453464Z",
       "record": {
@@ -11078,6 +11116,18 @@
       "expires_at": "2026-12-29T00:45:23.576573Z",
       "record": null,
       "retrieved_at": "2026-11-29T00:45:23.576573Z",
+      "status": "not_found"
+    },
+    "crossref:doi:10.5281/zenodo.24782246": {
+      "expires_at": "2027-01-04T00:41:36.803935Z",
+      "record": null,
+      "retrieved_at": "2026-12-05T00:41:36.803935Z",
+      "status": "not_found"
+    },
+    "crossref:doi:10.5281/zenodo.24789756": {
+      "expires_at": "2027-01-04T00:41:35.926446Z",
+      "record": null,
+      "retrieved_at": "2026-12-05T00:41:35.926446Z",
       "status": "not_found"
     },
     "crossref:doi:10.58168/pbht2026_225-229": {
@@ -15476,6 +15526,12 @@
       "expires_at": "2026-12-11T01:12:26.473415Z",
       "record": null,
       "retrieved_at": "2026-12-04T01:12:26.473415Z",
+      "status": "not_found"
+    },
+    "crossref:title:6789c71e5c21bbcd48b9e2b0866f3b27ddf7dfdb2697ed9fbe36174fd6c5bec2": {
+      "expires_at": "2026-12-12T00:41:35.267440Z",
+      "record": null,
+      "retrieved_at": "2026-12-05T00:41:35.267440Z",
       "status": "not_found"
     },
     "crossref:title:689f875278286857c4a854769db5dc9bdd74d6426ad615808a6e1ed2356694fa": {
@@ -33826,6 +33882,44 @@
       "retrieved_at": "2026-11-03T00:40:50.175236Z",
       "status": "found"
     },
+    "openalex:doi:10.1117/12.3122102": {
+      "expires_at": "2027-01-04T00:41:36.595237Z",
+      "record": {
+        "abstract": "This paper presents a device-aware numerical study of a terahertz diffractive optical autoencoder for handwritten-digit reconstruction and recognition. A phase-only diffractive stack operating at 0.69 THz is trained with angular-spectrum propagation to compress MNIST amplitude patterns into a diffractive latent space and reconstruct them by reverse propagation. The trained encoder is further reused with a shallow optical classifier and compared with a direct diffractive neural-network classifier. Robustness is evaluated under phase quantization, height error, layer misalignment, frequency detuning, and spacing error. The results show that the autoencoder provides a reusable optical latent representation with competitive classification accuracy, while the tolerance sweep identifies layer misalignment and wide frequency detuning as the dominant limitations.",
+        "arxiv_id": null,
+        "authors": [
+          {
+            "name": "Jiang-peng Song",
+            "orcid": null
+          },
+          {
+            "name": "Lin Liu",
+            "orcid": null
+          },
+          {
+            "name": "Miao Yu",
+            "orcid": null
+          },
+          {
+            "name": "Hua Liu",
+            "orcid": null
+          }
+        ],
+        "cited_by_count": 0,
+        "doi": "10.1117/12.3122102",
+        "landing_page": "https://doi.org/10.1117/12.3122102",
+        "open_access_url": null,
+        "openalex_id": "https://openalex.org/W7242397380",
+        "provider": "openalex",
+        "provider_id": "https://openalex.org/W7242397380",
+        "publication_date": "2026-12-03",
+        "title": "Device-aware simulation of a terahertz diffractive optical autoencoder for robust handwritten-digit recognition",
+        "venue": null,
+        "year": 2026
+      },
+      "retrieved_at": "2026-12-05T00:41:36.595237Z",
+      "status": "found"
+    },
     "openalex:doi:10.1117/12.3122162": {
       "expires_at": "2026-11-25T01:04:37.887768Z",
       "record": {
@@ -41032,6 +41126,58 @@
       "retrieved_at": "2026-11-29T00:45:23.692875Z",
       "status": "found"
     },
+    "openalex:doi:10.5281/zenodo.24782246": {
+      "expires_at": "2027-01-04T00:41:37.024711Z",
+      "record": {
+        "abstract": "This dataset accompanies Luca Ninivaggi's thesis On Zeroth-Order Methods for Large Language Model Post-Training. It contains the experimental records for Chapter 6 (Sections 6.1–6.5), the held-out evaluations, and the numerical precision appendix. The experiments examine objective choice, population size and update scaling, parameter subspaces, and adaptive perturbations, and compare zeroth-order and first-order post-training methods. The archive indexes 1,376 artifacts: 1,139 training attempts, 91 scoring attempts, 134 model metadata records, nine extraction records, and three curvature probe records. Where available, the bundles include run configurations, execution metadata, per-iteration metrics, perturbation telemetry, and per-example numerical scores. The measured Hutchinson Hessian diagonal and its second moments are provided separately. The coverage index distinguishes completed, partial, and failed attempts and records artifacts for which only provenance is available. Model weights and optimizer state are excluded. Start with archive-README.md and results.zip. Use the case identifiers in the results tables to find the corresponding artifact_id, then look up its bundle and checksum in archive-artifact-index.csv. Companion materials. Thesis manuscript and LaTeX source. llm-opt-lab source code (see also the pinned implementation). Thesis experiment configurations (see also the pinned configuration snapshot). We acknowledge that the research activity herein was carried out using the IIT Franklin HPC infrastructure; we gratefully acknowledge IIT and its HPC Team for their support and assistance on the IIT High Performance Computing Infrastructure.",
+        "arxiv_id": null,
+        "authors": [
+          {
+            "name": "Luca Ninivaggi",
+            "orcid": null
+          }
+        ],
+        "cited_by_count": 0,
+        "doi": "10.5281/zenodo.24782246",
+        "landing_page": "https://doi.org/10.5281/zenodo.24782246",
+        "open_access_url": "https://doi.org/10.5281/zenodo.24782246",
+        "openalex_id": "https://openalex.org/W7242500236",
+        "provider": "openalex",
+        "provider_id": "https://openalex.org/W7242500236",
+        "publication_date": "2026-12-03",
+        "title": "Experimental Runs for On Zeroth-Order Methods for Large Language Model Post-Training",
+        "venue": "Zenodo (CERN European Organization for Nuclear Research)",
+        "year": 2026
+      },
+      "retrieved_at": "2026-12-05T00:41:37.024711Z",
+      "status": "found"
+    },
+    "openalex:doi:10.5281/zenodo.24789756": {
+      "expires_at": "2027-01-04T00:41:36.165533Z",
+      "record": {
+        "abstract": "Can a 3 KB (757-parameter) neural controller steer frozen LLMs across architectures at test time—without a single .backward() call? Test-time adaptation of large language models (LLMs) via backpropagation is memory-intensive and locked to a single model's dimensions, whereas standard zeroth-order optimizers—such as Elitist (1+1)-ES, Two-Point SPSA, and history-guided ES—hit a severe dimensionality wall above ~200 degrees of freedom. We introduce Decentralized Weight Control (DWC-v2.1), a backpropagation-free, layer-local Jacobian-informed framework that formulates test-time weight adaptation as decentralized continuous control over analytic low-rank subspaces. From one clean forward pass on the prompt prefix, DWC broadcasts the final prompt-tail logit contrast vector to every layer and computes exact closed-form intra-layer transpose-Jacobian products through RMSNorm, SwiGLU, attention, gated linear recurrence, and gated short convolutions—paired with a 3×3 Helmert orthogonal rotation that equalizes decision-token leverage across all three input axes. A single shared 757-parameter (~3 KB) multiplicative-gated policy runs identically at every linear module, combining 16 static geometric/predictive sensors, 4 dynamic feedback states, an initial dense reflex step (t = 0), top-25% sparse module gating (t ≥ 1), and a directional credit trace. Key Verified Findings: Zero-Shot Cross-Architecture Transfer: Trained solely on MiniCPM5-1B (504 DoF) via antithetic OpenAI-ES over 10 decontaminated, equal-weight contrastive banks, the exact same 757-parameter controller transfers zero-shot without retraining to Pure GQA (Granite-4.1-3B, 840 DoF), Gated DeltaNet linear-attention hybrids (Qwen3.5-2B, 666 DoF), and Conv+SWA+Attention tri-hybrids (LFM3-1.7B, 537 DoF). Climbs Where Zeroth-Order Search Collapses: In a controlled within-model dimensionality sweep on Granite-4.1-3B across 5–40 evenly spaced layers (105–840 DoF, zero model confounding), DoF-tuned ES peaks at 210 DoF (72.33%) and degrades to 60.75% at 840 DoF, whereas zero-shot DWC-v2.1 climbs monotonically from 66.67% to 72.92%—outperforming all 11 tested non-learned, sparse, credit-trace, and target-tuned baselines, including Target-Tuned Sparse ES + Credit Trace (+8.83 pp, 95% CI [+5.25, +12.50]) and Target-Tuned Elitist (1+1)-ES (+12.17 pp). Execution-Based Code Generation Without Reference Solutions: On MBPP Sanitized (N = 257, B = 10) using an isolated out-of-process single-public-test verifier evaluated on unseen hidden tests, DWC-v2.1 improves unseen Full Pass@1 by +8.95 pp on Granite-4.1-3B (66.54% → 75.49%) and +11.28 pp on MiniCPM5-1B (43.97% → 55.25%), alongside candid analysis of coarse discrete-reward regimes where frozen-weight Best-of-10 token sampling remains stronger. 2×2 Factorial Synergy & Off-Prompt Safety: Removing sparse gating and credit trace drops 840-DoF performance by −14.92 pp with significant positive margin synergy (I = +0.238, 95% CI [+0.095, +0.393]), verified alongside 20-sentence unseen 5-domain off-prompt KL measurements. Code, 3-Seed Checkpoints, Decontaminated Dataset & Reproducible Artifacts: https://github.com/AwakeningOS/decentralized-weight-control",
+        "arxiv_id": null,
+        "authors": [
+          {
+            "name": "Yusuke Maeda",
+            "orcid": null
+          }
+        ],
+        "cited_by_count": 0,
+        "doi": "10.5281/zenodo.24789756",
+        "landing_page": "https://doi.org/10.5281/zenodo.24789756",
+        "open_access_url": "https://doi.org/10.5281/zenodo.24789756",
+        "openalex_id": "https://openalex.org/W7242422112",
+        "provider": "openalex",
+        "provider_id": "https://openalex.org/W7242422112",
+        "publication_date": "2026-12-04",
+        "title": "Decentralized Weight Control: Backpropagation-Free, Layer-Local Jacobian Control of Frozen LLMs with Zero-Shot Cross-Architecture Transfer",
+        "venue": "Zenodo (CERN European Organization for Nuclear Research)",
+        "year": 2026
+      },
+      "retrieved_at": "2026-12-05T00:41:36.165533Z",
+      "status": "found"
+    },
     "openalex:doi:10.58168/pbht2026_225-229": {
       "expires_at": "2026-11-29T00:48:54.002926Z",
       "record": {
@@ -45218,6 +45364,44 @@
       "record": null,
       "retrieved_at": "2026-12-04T01:12:27.057767Z",
       "status": "not_found"
+    },
+    "openalex:title:6789c71e5c21bbcd48b9e2b0866f3b27ddf7dfdb2697ed9fbe36174fd6c5bec2": {
+      "expires_at": "2026-12-12T00:41:35.688595Z",
+      "record": {
+        "abstract": "Optical computing harnesses the parallelism of light for machine learning, but nonlinear functions that are necessary for neural networks remain difficult to realize optically. Random lasers draw their feedback from multiple scattering, so many lasing modes with random spatial profiles compete for one shared gain medium. Here, we show that this mode competition acts as a nonlinear medium for optical computing. Our processor is an optofluidic random laser, a dye solution flowing through a structured microchannel and pumped by a sub-nanosecond microchip laser. Input images are written as phase-only holograms that shape the pump at constant pump energy, so the data reshape the gain landscape rather than the emitted light. We first show analytically that pump-mode overlaps act as fixed random weights and that mode competition in a random laser acts as a nonlinear computing medium. We then show experimentally that the random laser yields high accuracies, on par with digital neural networks, in tasks ranging from remote sensing to biomedical image classification. With only a trained linear readout, the laser outperforms the same readout of the raw input on remote-sensing and material-texture classification and matches a deep residual network on breast ultrasound images. Our approach also enables all-optical classification by recognizing the spectral fingerprint of each class. Since the flowing dye renews the gain and the chip and the fluid set the modes, these results open a route to self-renewing and reconfigurable photonic neural networks.",
+        "arxiv_id": "https://arxiv.org/abs/2612.05229",
+        "authors": [
+          {
+            "name": "Bahadır Utku Kesgin",
+            "orcid": "https://orcid.org/0009-0002-7262-3656"
+          },
+          {
+            "name": "Eren Akyol",
+            "orcid": "https://orcid.org/0009-0003-9574-9830"
+          },
+          {
+            "name": "Murat Kuşcu",
+            "orcid": "https://orcid.org/0000-0002-8463-6027"
+          },
+          {
+            "name": "Uğur Teğin",
+            "orcid": "https://orcid.org/0000-0002-4690-588X"
+          }
+        ],
+        "cited_by_count": 0,
+        "doi": null,
+        "landing_page": "https://arxiv.org/abs/2612.05229",
+        "open_access_url": "https://arxiv.org/abs/2612.05229",
+        "openalex_id": "https://openalex.org/W7242542611",
+        "provider": "openalex",
+        "provider_id": "https://openalex.org/W7242542611",
+        "publication_date": "2026-12-03",
+        "title": "Nonlinear Optical Processing With Reconfigurable Optofluidic Random Lasers",
+        "venue": "arXiv",
+        "year": 2026
+      },
+      "retrieved_at": "2026-12-05T00:41:35.688595Z",
+      "status": "found"
     },
     "openalex:title:68c7f373df5dda2ec156480414652821d724642dc444651f33df7b44061a9455": {
       "expires_at": "2026-08-27T00:32:30.372870Z",

@@ -1,10 +1,18 @@
 # Research Inbox 长期知识库索引
 
-- 论文数：`151`
-- 更新时间：`2026-12-04T01:13:45.233656Z`
+- 论文数：`154`
+- 更新时间：`2026-12-05T00:42:48.947668Z`
 - 正文原文：`不保存`
 
 ## optical-neural-networks
+
+### Integrated time-synthetic photonic processor with programmable network topology
+
+- DOI/链接：[10.48550/arxiv.2611.36805](https://doi.org/10.48550/arxiv.2611.36805)
+- 期刊/年份：arXiv，2026
+- 摘要日期：`2026-12-05`
+- 候选 ID：`0154538e33538267b74f67cc`
+- 标签：application:图像边缘检测（2×2卷积核）, application:股票价格预测（rnn）, application:黑杰克决策（ddqn）, architecture:integrated, hardware_validation:physical_experiment, project:optical-neural-networks
 
 ### Residual Diffractive Optical Neural Network for QueryCondition-Driven Joint Classification
 
@@ -831,6 +839,22 @@ Perception
 - 标签：未提供
 
 ## zeroth-order-optimization
+
+### Experimental Runs for On Zeroth-Order Methods for Large Language Model Post-Training
+
+- DOI/链接：[10.5281/zenodo.24782246](https://doi.org/10.5281/zenodo.24782246)
+- 期刊/年份：Zenodo (CERN European Organization for Nuclear Research)，2026
+- 摘要日期：`2026-12-05`
+- 候选 ID：`faa0cfb19b09c5d4fda3bf26`
+- 标签：project:zeroth-order-optimization, zo:forward_only, zo:low_rank_or_subspace, zo:query_reuse, zo:structured_perturbation
+
+### Decentralized Weight Control: Backpropagation-Free, Layer-Local Jacobian Control of Frozen LLMs with Zero-Shot Cross-Architecture Transfer
+
+- DOI/链接：[10.5281/zenodo.24789756](https://doi.org/10.5281/zenodo.24789756)
+- 期刊/年份：Zenodo (CERN European Organization for Nuclear Research)，2026
+- 摘要日期：`2026-12-05`
+- 候选 ID：`8e5a63f52125b696c9803d32`
+- 标签：project:zeroth-order-optimization, zo:forward_only, zo:low_rank_or_subspace, zo:query_reuse, zo:structured_perturbation, zo:total_query_reduction
 
 ### Median clipping for zeroth-order non-smooth optimization and multi-armed bandit
 

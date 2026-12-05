@@ -1,5 +1,14 @@
 {
   "by_candidate_id": {
+    "0154538e33538267b74f67cc": {
+      "digest_date": "2026-12-05",
+      "doi": "10.48550/arxiv.2611.36805",
+      "matched_projects": [
+        "optical-neural-networks"
+      ],
+      "summary_record_sha256": "2c9821f0fd64f19cdbde8badebb872505d1c0227b1a25f4fea39473ebd9848c2",
+      "title": "Integrated time-synthetic photonic processor with programmable network topology"
+    },
     "028de8014a2b67fd147a28e7": {
       "digest_date": "2026-08-23",
       "doi": null,
@@ -764,6 +773,15 @@
       "summary_record_sha256": "02732accaf611879c61a3ff23e579c130cca18b0ec9df52e89b91484b48eca4e",
       "title": "MOCLIP: a foundation model for large-scale nanophotonic inverse design"
     },
+    "8e5a63f52125b696c9803d32": {
+      "digest_date": "2026-12-05",
+      "doi": "10.5281/zenodo.24789756",
+      "matched_projects": [
+        "zeroth-order-optimization"
+      ],
+      "summary_record_sha256": "35e5661ac00cfafd91da2accd51c420c97977925b5b8373fb38d6988f727f4eb",
+      "title": "Decentralized Weight Control: Backpropagation-Free, Layer-Local Jacobian Control of Frozen LLMs with Zero-Shot Cross-Architecture Transfer"
+    },
     "8ed2e70c4b7d42f84e3676a7": {
       "digest_date": "2026-09-10",
       "doi": "10.1038/s41467-026-77397-0",
@@ -1323,6 +1341,15 @@
       "summary_record_sha256": "93d132ef6f192ed5f0f02b7d685091dd1f864e69c0c4e7df7a8d49a103c5a72c",
       "title": "Graphene-enhanced dual-gate electro-optic micro-ring modulator: An optical neural network design"
     },
+    "faa0cfb19b09c5d4fda3bf26": {
+      "digest_date": "2026-12-05",
+      "doi": "10.5281/zenodo.24782246",
+      "matched_projects": [
+        "zeroth-order-optimization"
+      ],
+      "summary_record_sha256": "acb93d2a03efc2bacd66de34c834b53dbfd6b8ba67e25fd826a37cf624be9ac4",
+      "title": "Experimental Runs for On Zeroth-Order Methods for Large Language Model Post-Training"
+    },
     "fb9e976eb7e8f5a651e59b29": {
       "digest_date": "2026-10-26",
       "doi": "10.1117/12.3122162",
@@ -1661,6 +1688,11 @@
       "20f009663f332c42eac6aa26",
       "de6176193f686bf8757f9d69",
       "f2cd711300f77a6dfcbc3f64"
+    ],
+    "2026-12-05": [
+      "0154538e33538267b74f67cc",
+      "8e5a63f52125b696c9803d32",
+      "faa0cfb19b09c5d4fda3bf26"
     ]
   },
   "by_doi": {
@@ -1796,6 +1828,7 @@
     "10.48550/arxiv.2611.30352": "cc966b67931977a5d14f4380",
     "10.48550/arxiv.2611.34313": "58d8c9b41ad1aabc1edc9450",
     "10.48550/arxiv.2611.35193": "de6176193f686bf8757f9d69",
+    "10.48550/arxiv.2611.36805": "0154538e33538267b74f67cc",
     "10.5281/zenodo.22849810": "4b1739e45289d2156d3b1ed3",
     "10.5281/zenodo.23337932": "c9dee369fd4e64c2389af927",
     "10.5281/zenodo.23422324": "1bbef7ba5398ff216f60580f",
@@ -1803,6 +1836,8 @@
     "10.5281/zenodo.23632157": "7e9d9924bce580000ddda36d",
     "10.5281/zenodo.23830339": "a390258440d82a472251969b",
     "10.5281/zenodo.24102619": "6fb09da00d0f94c49f1e76ff",
+    "10.5281/zenodo.24782246": "faa0cfb19b09c5d4fda3bf26",
+    "10.5281/zenodo.24789756": "8e5a63f52125b696c9803d32",
     "10.6084/m9.figshare.33342183.v2": "09e1a0ed403ef22abbd9b189",
     "10.6084/m9.figshare.33735265": "56dc775d182273c3cd77748e",
     "10.6084/m9.figshare.34485666": "9e5e9e295864aadeda0674fe",
@@ -1815,6 +1850,7 @@
   },
   "by_project": {
     "optical-neural-networks": [
+      "0154538e33538267b74f67cc",
       "028de8014a2b67fd147a28e7",
       "038bab63c7432a64fc594009",
       "03aabdb282e176e5097616a7",
@@ -1945,6 +1981,7 @@
       "7a45515c829cdcf2bd96f41f",
       "7a7954d98c27d7ab9f7f730a",
       "8c41a3326d64abdd0bb9d1a7",
+      "8e5a63f52125b696c9803d32",
       "9e604f17f644449b1f294680",
       "a390258440d82a472251969b",
       "b03b6320be57edd77b3ad7e5",
@@ -1968,6 +2005,7 @@
       "f0cf0b80e6f1f53ea347c136",
       "f180e20173fd0995c081891b",
       "f4c6106a0a433a224abb3d56",
+      "faa0cfb19b09c5d4fda3bf26",
       "fca2cfc597728ee01e2a6032"
     ]
   },
@@ -2271,6 +2309,9 @@
     "application:图像识别与模式分类": [
       "04bdf084776bcfe0d6f912cb"
     ],
+    "application:图像边缘检测（2×2卷积核）": [
+      "0154538e33538267b74f67cc"
+    ],
     "application:图像重建": [
       "0aaf9a70d0dd89f86bd1e549",
       "a8e0009f7e1a37a95d04c8dc"
@@ -2488,6 +2529,9 @@
     "application:纵向场工程": [
       "1229908a36775c08f23d92f8"
     ],
+    "application:股票价格预测（rnn）": [
+      "0154538e33538267b74f67cc"
+    ],
     "application:肺炎病灶分割": [
       "7edb19b24759fe609707ba01"
     ],
@@ -2615,6 +2659,9 @@
     "application:鸢尾花数据集分类（零错误）": [
       "2c2645700d900a5b3f00a38c"
     ],
+    "application:黑杰克决策（ddqn）": [
+      "0154538e33538267b74f67cc"
+    ],
     "architecture:free_space": [
       "0f1a5e84ef96f969a3a8a8c8",
       "134c24a53433b0f0c1cd9241",
@@ -2632,6 +2679,7 @@
       "d69a4f93ca6340969e1077a8"
     ],
     "architecture:integrated": [
+      "0154538e33538267b74f67cc",
       "0e5c75b6132afcfb1f7afb17",
       "1cf1fcd769c5ace951188b8c",
       "380b726618cccff0a9e5514f",
@@ -2738,6 +2786,7 @@
       "f2cd711300f77a6dfcbc3f64"
     ],
     "hardware_validation:physical_experiment": [
+      "0154538e33538267b74f67cc",
       "04bdf084776bcfe0d6f912cb",
       "0a7a6a25b0c077322aee6b4e",
       "0aaf9a70d0dd89f86bd1e549",
@@ -2819,6 +2868,7 @@
       "c3474ba19a69c715eb87d391"
     ],
     "project:optical-neural-networks": [
+      "0154538e33538267b74f67cc",
       "028de8014a2b67fd147a28e7",
       "038bab63c7432a64fc594009",
       "03aabdb282e176e5097616a7",
@@ -2949,6 +2999,7 @@
       "7a45515c829cdcf2bd96f41f",
       "7a7954d98c27d7ab9f7f730a",
       "8c41a3326d64abdd0bb9d1a7",
+      "8e5a63f52125b696c9803d32",
       "9e604f17f644449b1f294680",
       "a390258440d82a472251969b",
       "b03b6320be57edd77b3ad7e5",
@@ -2972,6 +3023,7 @@
       "f0cf0b80e6f1f53ea347c136",
       "f180e20173fd0995c081891b",
       "f4c6106a0a433a224abb3d56",
+      "faa0cfb19b09c5d4fda3bf26",
       "fca2cfc597728ee01e2a6032"
     ],
     "zo:forward_only": [
@@ -3000,6 +3052,7 @@
       "7a45515c829cdcf2bd96f41f",
       "7a7954d98c27d7ab9f7f730a",
       "8c41a3326d64abdd0bb9d1a7",
+      "8e5a63f52125b696c9803d32",
       "9e604f17f644449b1f294680",
       "a390258440d82a472251969b",
       "b03b6320be57edd77b3ad7e5",
@@ -3021,6 +3074,7 @@
       "f0cf0b80e6f1f53ea347c136",
       "f180e20173fd0995c081891b",
       "f4c6106a0a433a224abb3d56",
+      "faa0cfb19b09c5d4fda3bf26",
       "fca2cfc597728ee01e2a6032"
     ],
     "zo:low_rank_or_subspace": [
@@ -3049,6 +3103,7 @@
       "7a45515c829cdcf2bd96f41f",
       "7a7954d98c27d7ab9f7f730a",
       "8c41a3326d64abdd0bb9d1a7",
+      "8e5a63f52125b696c9803d32",
       "9e604f17f644449b1f294680",
       "b03b6320be57edd77b3ad7e5",
       "b55d3108932c3bfbf5a93ca7",
@@ -3068,6 +3123,7 @@
       "f0cf0b80e6f1f53ea347c136",
       "f180e20173fd0995c081891b",
       "f4c6106a0a433a224abb3d56",
+      "faa0cfb19b09c5d4fda3bf26",
       "fca2cfc597728ee01e2a6032"
     ],
     "zo:query_reuse": [
@@ -3095,6 +3151,7 @@
       "7a45515c829cdcf2bd96f41f",
       "7a7954d98c27d7ab9f7f730a",
       "8c41a3326d64abdd0bb9d1a7",
+      "8e5a63f52125b696c9803d32",
       "9e604f17f644449b1f294680",
       "b03b6320be57edd77b3ad7e5",
       "b55d3108932c3bfbf5a93ca7",
@@ -3114,6 +3171,7 @@
       "f0cf0b80e6f1f53ea347c136",
       "f180e20173fd0995c081891b",
       "f4c6106a0a433a224abb3d56",
+      "faa0cfb19b09c5d4fda3bf26",
       "fca2cfc597728ee01e2a6032"
     ],
     "zo:structured_perturbation": [
@@ -3142,6 +3200,7 @@
       "7a45515c829cdcf2bd96f41f",
       "7a7954d98c27d7ab9f7f730a",
       "8c41a3326d64abdd0bb9d1a7",
+      "8e5a63f52125b696c9803d32",
       "9e604f17f644449b1f294680",
       "a390258440d82a472251969b",
       "b03b6320be57edd77b3ad7e5",
@@ -3163,6 +3222,7 @@
       "f0cf0b80e6f1f53ea347c136",
       "f180e20173fd0995c081891b",
       "f4c6106a0a433a224abb3d56",
+      "faa0cfb19b09c5d4fda3bf26",
       "fca2cfc597728ee01e2a6032"
     ],
     "zo:total_query_reduction": [
@@ -3179,6 +3239,7 @@
       "7a45515c829cdcf2bd96f41f",
       "7a7954d98c27d7ab9f7f730a",
       "8c41a3326d64abdd0bb9d1a7",
+      "8e5a63f52125b696c9803d32",
       "b03b6320be57edd77b3ad7e5",
       "b55d3108932c3bfbf5a93ca7",
       "cadf2190f4abdc8ebf66da38",
@@ -3409,10 +3470,13 @@
       "4b1739e45289d2156d3b1ed3",
       "6fb09da00d0f94c49f1e76ff",
       "7e9d9924bce580000ddda36d",
+      "8e5a63f52125b696c9803d32",
       "a390258440d82a472251969b",
-      "c9dee369fd4e64c2389af927"
+      "c9dee369fd4e64c2389af927",
+      "faa0cfb19b09c5d4fda3bf26"
     ],
     "arXiv": [
+      "0154538e33538267b74f67cc",
       "2b7ef6139e7a54382d357653",
       "58d8c9b41ad1aabc1edc9450",
       "cc966b67931977a5d14f4380",
@@ -3468,6 +3532,7 @@
   },
   "by_year": {
     "2026": [
+      "0154538e33538267b74f67cc",
       "028de8014a2b67fd147a28e7",
       "038bab63c7432a64fc594009",
       "03aabdb282e176e5097616a7",
@@ -3550,6 +3615,7 @@
       "8a0187dc3ef13553d43f5bef",
       "8c41a3326d64abdd0bb9d1a7",
       "8ce6ad350a786420a01c4dd8",
+      "8e5a63f52125b696c9803d32",
       "8ed2e70c4b7d42f84e3676a7",
       "9039d2d888f22d7a64bcfc06",
       "916e8199aaabe1372544d280",
@@ -3611,6 +3677,7 @@
       "f2cd711300f77a6dfcbc3f64",
       "f4c6106a0a433a224abb3d56",
       "f4eaa19659c54d93478a40d5",
+      "faa0cfb19b09c5d4fda3bf26",
       "fb9e976eb7e8f5a651e59b29",
       "fca2cfc597728ee01e2a6032",
       "fd6f281418ac4d412744b2ac",
@@ -3623,7 +3690,7 @@
       "c01ea24e589c31ebd4af01d6"
     ]
   },
-  "paper_count": 151,
+  "paper_count": 154,
   "schema_version": 1,
-  "updated_at": "2026-12-04T01:13:45.233656Z"
+  "updated_at": "2026-12-05T00:42:48.947668Z"
 }

@@ -1,5 +1,16 @@
 {
   "completed_candidate_ids": {
+    "0154538e33538267b74f67cc": {
+      "completed_at": "2026-12-05T00:42:48.947668Z",
+      "completion_mode": "automatic_daily_batch_after_local_validation",
+      "digest_date": "2026-12-05",
+      "model": "deepseek-v4-pro",
+      "output_language": "zh-CN",
+      "provider": "deepseek",
+      "request_id": "822a6720ae12f616022278c9144b2f6ef5123e7c706de5f3b270fd584601cad1",
+      "review_required": false,
+      "summary_record_sha256": "2c9821f0fd64f19cdbde8badebb872505d1c0227b1a25f4fea39473ebd9848c2"
+    },
     "028de8014a2b67fd147a28e7": {
       "completed_at": "2026-08-23T00:34:04.729517Z",
       "completion_mode": "automatic_daily_batch_after_local_validation",
@@ -946,6 +957,17 @@
       "review_required": false,
       "summary_record_sha256": "02732accaf611879c61a3ff23e579c130cca18b0ec9df52e89b91484b48eca4e"
     },
+    "8e5a63f52125b696c9803d32": {
+      "completed_at": "2026-12-05T00:42:48.947668Z",
+      "completion_mode": "automatic_daily_batch_after_local_validation",
+      "digest_date": "2026-12-05",
+      "model": "deepseek-v4-pro",
+      "output_language": "zh-CN",
+      "provider": "deepseek",
+      "request_id": "8c22a720bc55acf13d15b5fa778e8ef734ff95834a8e169d6cc8002807da7820",
+      "review_required": false,
+      "summary_record_sha256": "35e5661ac00cfafd91da2accd51c420c97977925b5b8373fb38d6988f727f4eb"
+    },
     "8ed2e70c4b7d42f84e3676a7": {
       "completed_at": "2026-09-10T01:01:42.616872Z",
       "completion_mode": "automatic_daily_batch_after_local_validation",
@@ -1649,6 +1671,17 @@
       "request_id": "200b22e9d95a565cbf1c586d35560df9d3e63e5510e81d40c5f603ad2bfeb95c",
       "review_required": false,
       "summary_record_sha256": "93d132ef6f192ed5f0f02b7d685091dd1f864e69c0c4e7df7a8d49a103c5a72c"
+    },
+    "faa0cfb19b09c5d4fda3bf26": {
+      "completed_at": "2026-12-05T00:42:48.947668Z",
+      "completion_mode": "automatic_daily_batch_after_local_validation",
+      "digest_date": "2026-12-05",
+      "model": "deepseek-v4-pro",
+      "output_language": "zh-CN",
+      "provider": "deepseek",
+      "request_id": "314ac693c2e14d4a73968fcf524d13681600b57a310500bed3f7cd931573cb86",
+      "review_required": false,
+      "summary_record_sha256": "acb93d2a03efc2bacd66de34c834b53dbfd6b8ba67e25fd826a37cf624be9ac4"
     },
     "fb9e976eb7e8f5a651e59b29": {
       "completed_at": "2026-10-26T01:05:40.979406Z",
