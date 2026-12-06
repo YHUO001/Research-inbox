@@ -1,129 +1,103 @@
 {
-  "abstract_fallback_candidate_ids": [],
-  "abstract_fallback_count": 0,
+  "abstract_fallback_candidate_ids": [
+    "d8f90ebccf2a02a1e6dbf6d7"
+  ],
+  "abstract_fallback_count": 1,
   "architecture_evidence": {
-    "0154538e33538267b74f67cc": {
-      "changed": false,
-      "free_space_evidence": [],
-      "integrated_evidence": [
-        "Here, we demonstrate an integrated photonic processor whose network topology is dynamically programmable in a time-synthetic dimension."
-      ],
-      "previous_type": "integrated",
-      "resolved_type": "integrated"
-    },
-    "8e5a63f52125b696c9803d32": {
+    "5a394fde83e132aa35b9f155": {
       "changed": false,
       "free_space_evidence": [],
       "integrated_evidence": [],
-      "previous_type": null,
+      "previous_type": "unclear",
       "resolved_type": "unclear"
     },
-    "faa0cfb19b09c5d4fda3bf26": {
+    "afee785f2cd126a0f7b3c12d": {
+      "changed": false,
+      "free_space_evidence": [
+        "To bypass this, we propose a hybrid opto-electronic framework that offloads high-dimensional feature extraction directly into the system's physical optics via a diffractive optical neural network (ONN)."
+      ],
+      "integrated_evidence": [],
+      "previous_type": "free_space",
+      "resolved_type": "free_space"
+    },
+    "d8f90ebccf2a02a1e6dbf6d7": {
       "changed": false,
       "free_space_evidence": [],
       "integrated_evidence": [],
-      "previous_type": null,
+      "previous_type": "unclear",
       "resolved_type": "unclear"
     }
   },
   "architecture_repairs": 0,
   "automatic_history_pending": false,
-  "automatic_queue_candidate_count": 3,
-  "completed_at": "2026-12-05T00:42:48.947668Z",
+  "automatic_queue_candidate_count": 4,
+  "completed_at": "2026-12-06T00:45:17.709775Z",
   "completed_candidate_filtered_count": 0,
   "completed_candidate_ids": [
-    "0154538e33538267b74f67cc",
-    "8e5a63f52125b696c9803d32",
-    "faa0cfb19b09c5d4fda3bf26"
+    "5a394fde83e132aa35b9f155",
+    "afee785f2cd126a0f7b3c12d",
+    "d8f90ebccf2a02a1e6dbf6d7"
   ],
   "completion_mode": "automatic_daily_batch_after_local_validation",
   "daily_digest_pending": true,
-  "digest_date": "2026-12-05",
-  "digest_json_file": "runtime-state/data/digests/2026-12-05.generated.json",
-  "digest_markdown_file": "runtime-state/data/digests/2026-12-05.generated.md",
+  "digest_date": "2026-12-06",
+  "digest_json_file": "runtime-state/data/digests/2026-12-06.generated.json",
+  "digest_markdown_file": "runtime-state/data/digests/2026-12-06.generated.md",
   "email_enabled": false,
-  "estimated_cost_cny": 0.074157,
+  "estimated_cost_cny": 0.0523742,
   "execution_mode": "automatic_daily_batch",
   "failure_count": 0,
   "failures": [],
   "full_text_method_contexts": {
-    "0154538e33538267b74f67cc": {
+    "5a394fde83e132aa35b9f155": {
       "abstract_available": true,
       "attempt_count": 1,
-      "candidate_id": "0154538e33538267b74f67cc",
-      "character_count": 12000,
-      "content_sha256": "5cc7c45083163b80acecfd3c5c89f7da01cfe41a38937b32b5de2807574fc0f3",
-      "elapsed_seconds": 0.759,
+      "candidate_id": "5a394fde83e132aa35b9f155",
+      "character_count": 2197,
+      "content_sha256": "12c0c865b9a7d0c6e17e8f877680179279782f15ca027749f0c31280b9a2d2c0",
+      "elapsed_seconds": 0.861,
       "error": null,
       "fallback_decision": "use_full_text",
-      "media_type": "application/pdf",
+      "media_type": "application/xml+jats",
       "section_headings": [
-        "6 Zhejiang Key Laboratory of 3D Micro/Nano Fabrication and Characterization, Hangzhou 310030, China",
-        "components—escalating fabrication and calibration complexity —while fixed optical paths lock the",
-        "network topology at fabrication. Her e, we demonstrate an integrated photonic processor whose",
-        "programming as a compact, post-fabrication reconfigurable paradigm for general-purpose photonic",
-        "the network architecture to the chip layout: although programmable weights enable diverse linear",
-        "transformations, the available optical connectivity is fixed at fabrication, restricting the range of",
-        "hardware. Scaling the network in time therefore mitigates the fabrication variations, inter channel",
-        "depth, we propose an erbium -doped TFLN implementation in which optically pumped spiral",
-        "throughout the computation; therefore, the photonic processor is less susceptible to fabrication and",
-        "training and prices from 20:00 to 23:59 UTC used for testing. Figures 4b and 4c show the predicted",
-        "overall price trajectories in both the training and test sets, with modest local deviations and a slight",
-        "and detection noise. Future improvements in network architecture and training strategies could",
-        "in Methods. The game state is described as s = (p, c, u), where p ∈ {4, 5, …, 21} is the player’s total",
-        "values for stick and hit. During training, the agent interacts with the blackjack environment and stores",
-        "Figure 5d shows that the mean reward increases from approximately -0.424 to -0.05 over 105 training",
-        "implementation of optical convolution, recurrent inference and deep reinforcement learning",
-        "after fabrication. These results establish integrated time -synthetic photonics as a compact,",
-        "Methods",
-        "Device fabrication",
-        "and Table 1 lists the corresponding key design parameters. The fabrication process involves the",
-        "a 20 nm -thick layer of Ti are deposited to form the microwave electrodes. The fabrication process",
-        "19. Peng, B., et al. Optical neural network architecture for deep learning with temporal synthetic",
-        "Fig. 2|Integrated TFLN photonic chip implementation. a, Left panel, packaged photonic chip with an",
-        "pipeline. Right panel, simplified experimental setup. b, Evolution of phase sequences during",
-        "OPU. b,c, Actual and predicted stock prices for Tesla (b) and Apple (c) on 1 October 2026, with training",
-        "Fig. 5| Optical DDQN for decision -making. a, Optical DDQN network architecture and training",
-        "showing the game states and available actions. d, Evolution of the mean reward during training. e, f,"
+        "implementation",
+        "fabrication"
       ],
-      "source_url": "https://arxiv.org/pdf/2611.36805",
+      "source_url": "https://api.springernature.com/openaccess/jats?q=doi%3A10.1038%2Fs41467-026-80377-z&p=1",
       "status": "used",
       "text_persisted": false
     },
-    "8e5a63f52125b696c9803d32": {
+    "afee785f2cd126a0f7b3c12d": {
       "abstract_available": true,
       "attempt_count": 1,
-      "candidate_id": "8e5a63f52125b696c9803d32",
-      "character_count": 1968,
-      "content_sha256": "6f485285aa15ec66b07b5f18995fdd6e7c3ed5df8e2bbac29a28cf421572d33a",
-      "elapsed_seconds": 1.898,
+      "candidate_id": "afee785f2cd126a0f7b3c12d",
+      "character_count": 6372,
+      "content_sha256": "406118a1d415ae2298d9477be934468a3b69574f013f0e2311f9a5b4fc9aaad8",
+      "elapsed_seconds": 0.314,
       "error": null,
       "fallback_decision": "use_full_text",
       "media_type": "text/html",
       "section_headings": [
-        "zero-shot without retraining"
+        "is modeled using the Angular Spectrum Method (ASM)",
+        "Adam: a method for stochastic optimization"
       ],
-      "source_url": "https://zenodo.org/records/24789757",
+      "source_url": "https://arxiv.org/html/2612.01070",
       "status": "used",
       "text_persisted": false
     },
-    "faa0cfb19b09c5d4fda3bf26": {
+    "d8f90ebccf2a02a1e6dbf6d7": {
       "abstract_available": true,
-      "attempt_count": 1,
-      "candidate_id": "faa0cfb19b09c5d4fda3bf26",
-      "character_count": 5151,
-      "content_sha256": "8da6cbed0fdb16f76c7f30425762b585dc04bba97b3927680f52b1675b610d2f",
-      "elapsed_seconds": 2.184,
-      "error": null,
-      "fallback_decision": "use_full_text",
-      "media_type": "text/html",
-      "section_headings": [
-        "Experimental Runs for On Zeroth-Order Methods for Large Language Model Post-Training",
-        "On Zeroth-Order Methods for Large Language Model Post-Training",
-        "pinned implementation"
-      ],
-      "source_url": "https://zenodo.org/records/24782247",
-      "status": "used",
+      "attempt_count": 3,
+      "candidate_id": "d8f90ebccf2a02a1e6dbf6d7",
+      "character_count": 0,
+      "content_sha256": null,
+      "elapsed_seconds": 0.316,
+      "error": "https://doi.org/10.3390/photonics13121138: HTTPError: HTTP Error 403: Forbidden; full-text retrieval failed after 3 attempts; fell back to abstract",
+      "fallback_decision": "generate_from_abstract",
+      "media_type": null,
+      "section_headings": [],
+      "source_url": "https://doi.org/10.3390/photonics13121138",
+      "status": "not_available",
       "text_persisted": false
     }
   },
@@ -151,274 +125,160 @@
   "output_language": "zh-CN",
   "prepared_request_count": 3,
   "provider": "deepseek",
-  "queue_sha256": "8c56cdeb4cd5435fc84a3c458330da11a8675ed03747629fbae7012de20c8b93",
+  "queue_sha256": "64c585a681e7ee13f2e5f4480a1756a5ac4f60f3529ad88d7576920d28e90447",
   "request_count": 3,
-  "request_file": "runtime-state/data/summary_requests/2026-12-05.jsonl",
-  "request_sha256": "5759158040a01a628520976e6d4e9c3dfa50b81bee7c4e80c6180b0c1bd93f4f",
+  "request_file": "runtime-state/data/summary_requests/2026-12-06.jsonl",
+  "request_sha256": "14412c58902f62b371c03400b20685169a32fd971e9d0ec6977e177f92e10bd6",
   "review_required": false,
   "schema_version": 1,
-  "selection_manifest_sha256": "80e3431c4235a768c4a64bbcee11413b41c7c4100cd035189311351fcbf21adb",
+  "selection_manifest_sha256": "042fcb0459d42e6f1377a57835f590006f10659a81ca46898a335e5709e8f398",
   "skipped_no_abstract_candidate_ids": [],
   "skipped_no_abstract_count": 0,
-  "source_queue_candidate_count": 3,
+  "source_queue_candidate_count": 4,
   "stage_timings": {
-    "full_text_preparation_seconds": 4.848,
+    "full_text_preparation_seconds": 1.498,
     "model_api_calls": [
       {
         "attempt": 1,
-        "candidate_id": "8e5a63f52125b696c9803d32",
-        "elapsed_seconds": 22.326,
+        "candidate_id": "5a394fde83e132aa35b9f155",
+        "elapsed_seconds": 15.267,
         "status": "response_received",
         "usage": {
-          "completion_tokens": 2788,
+          "completion_tokens": 1829,
           "prompt_cache_hit_tokens": 1920,
-          "prompt_cache_miss_tokens": 2737,
-          "prompt_tokens": 4657,
-          "total_tokens": 7445
+          "prompt_cache_miss_tokens": 1898,
+          "prompt_tokens": 3818,
+          "total_tokens": 5647
         }
       },
       {
         "attempt": 1,
-        "candidate_id": "faa0cfb19b09c5d4fda3bf26",
-        "elapsed_seconds": 17.616,
+        "candidate_id": "afee785f2cd126a0f7b3c12d",
+        "elapsed_seconds": 14.186,
         "status": "response_received",
         "usage": {
-          "completion_tokens": 1899,
+          "completion_tokens": 1505,
           "prompt_cache_hit_tokens": 1920,
-          "prompt_cache_miss_tokens": 3271,
-          "prompt_tokens": 5191,
-          "total_tokens": 7090
+          "prompt_cache_miss_tokens": 3484,
+          "prompt_tokens": 5404,
+          "total_tokens": 6909
         }
       },
       {
         "attempt": 1,
-        "candidate_id": "0154538e33538267b74f67cc",
-        "elapsed_seconds": 21.356,
+        "candidate_id": "d8f90ebccf2a02a1e6dbf6d7",
+        "elapsed_seconds": 15.597,
         "status": "response_received",
         "usage": {
-          "completion_tokens": 2375,
-          "prompt_cache_hit_tokens": 1920,
-          "prompt_cache_miss_tokens": 4539,
-          "prompt_tokens": 6459,
-          "total_tokens": 8834
+          "completion_tokens": 1922,
+          "prompt_cache_hit_tokens": 2048,
+          "prompt_cache_miss_tokens": 1515,
+          "prompt_tokens": 3563,
+          "total_tokens": 5485
         }
       }
     ],
-    "model_generation_and_validation_seconds": 61.331
+    "model_generation_and_validation_seconds": 45.073
   },
   "status": "completed_automatic",
   "summary_count": 3,
-  "summary_file": "runtime-state/data/summaries/2026-12-05.jsonl",
+  "summary_file": "runtime-state/data/summaries/2026-12-06.jsonl",
   "summary_generation_version": 8,
   "summary_history_updated": true,
   "summary_slot_count": 3,
   "thinking_enabled": false,
   "transport_repairs": {
     "architecture_evidence": {
-      "0154538e33538267b74f67cc": {
-        "free_space_evidence": [],
-        "integrated_evidence": [
-          "Here, we demonstrate an integrated photonic processor whose network topology is dynamically programmable in a time-synthetic dimension."
-        ],
-        "model_value": "integrated",
-        "repaired": false,
-        "resolved_type": "integrated"
-      },
-      "8e5a63f52125b696c9803d32": {
+      "5a394fde83e132aa35b9f155": {
         "free_space_evidence": [],
         "integrated_evidence": [],
-        "model_value": null,
-        "repaired": false,
+        "model_value": "free_space",
+        "repaired": true,
         "resolved_type": "unclear"
       },
-      "faa0cfb19b09c5d4fda3bf26": {
+      "afee785f2cd126a0f7b3c12d": {
+        "free_space_evidence": [
+          "To bypass this, we propose a hybrid opto-electronic framework that offloads high-dimensional feature extraction directly into the system's physical optics via a diffractive optical neural network (ONN)."
+        ],
+        "integrated_evidence": [],
+        "model_value": "hybrid",
+        "repaired": true,
+        "resolved_type": "free_space"
+      },
+      "d8f90ebccf2a02a1e6dbf6d7": {
         "free_space_evidence": [],
         "integrated_evidence": [],
-        "model_value": null,
-        "repaired": false,
+        "model_value": "integrated",
+        "repaired": true,
         "resolved_type": "unclear"
       }
     },
-    "architecture_repairs": 0,
+    "architecture_repairs": 3,
     "candidate_id_repair_responses": 0,
     "full_text_method_contexts": {
-      "0154538e33538267b74f67cc": {
+      "5a394fde83e132aa35b9f155": {
         "abstract_available": true,
         "attempt_count": 1,
-        "candidate_id": "0154538e33538267b74f67cc",
-        "character_count": 12000,
-        "content_sha256": "5cc7c45083163b80acecfd3c5c89f7da01cfe41a38937b32b5de2807574fc0f3",
-        "elapsed_seconds": 0.759,
+        "candidate_id": "5a394fde83e132aa35b9f155",
+        "character_count": 2197,
+        "content_sha256": "12c0c865b9a7d0c6e17e8f877680179279782f15ca027749f0c31280b9a2d2c0",
+        "elapsed_seconds": 0.861,
         "error": null,
         "fallback_decision": "use_full_text",
-        "media_type": "application/pdf",
+        "media_type": "application/xml+jats",
         "section_headings": [
-          "6 Zhejiang Key Laboratory of 3D Micro/Nano Fabrication and Characterization, Hangzhou 310030, China",
-          "components—escalating fabrication and calibration complexity —while fixed optical paths lock the",
-          "network topology at fabrication. Her e, we demonstrate an integrated photonic processor whose",
-          "programming as a compact, post-fabrication reconfigurable paradigm for general-purpose photonic",
-          "the network architecture to the chip layout: although programmable weights enable diverse linear",
-          "transformations, the available optical connectivity is fixed at fabrication, restricting the range of",
-          "hardware. Scaling the network in time therefore mitigates the fabrication variations, inter channel",
-          "depth, we propose an erbium -doped TFLN implementation in which optically pumped spiral",
-          "throughout the computation; therefore, the photonic processor is less susceptible to fabrication and",
-          "training and prices from 20:00 to 23:59 UTC used for testing. Figures 4b and 4c show the predicted",
-          "overall price trajectories in both the training and test sets, with modest local deviations and a slight",
-          "and detection noise. Future improvements in network architecture and training strategies could",
-          "in Methods. The game state is described as s = (p, c, u), where p ∈ {4, 5, …, 21} is the player’s total",
-          "values for stick and hit. During training, the agent interacts with the blackjack environment and stores",
-          "Figure 5d shows that the mean reward increases from approximately -0.424 to -0.05 over 105 training",
-          "implementation of optical convolution, recurrent inference and deep reinforcement learning",
-          "after fabrication. These results establish integrated time -synthetic photonics as a compact,",
-          "Methods",
-          "Device fabrication",
-          "and Table 1 lists the corresponding key design parameters. The fabrication process involves the",
-          "a 20 nm -thick layer of Ti are deposited to form the microwave electrodes. The fabrication process",
-          "19. Peng, B., et al. Optical neural network architecture for deep learning with temporal synthetic",
-          "Fig. 2|Integrated TFLN photonic chip implementation. a, Left panel, packaged photonic chip with an",
-          "pipeline. Right panel, simplified experimental setup. b, Evolution of phase sequences during",
-          "OPU. b,c, Actual and predicted stock prices for Tesla (b) and Apple (c) on 1 October 2026, with training",
-          "Fig. 5| Optical DDQN for decision -making. a, Optical DDQN network architecture and training",
-          "showing the game states and available actions. d, Evolution of the mean reward during training. e, f,"
+          "implementation",
+          "fabrication"
         ],
-        "source_url": "https://arxiv.org/pdf/2611.36805",
+        "source_url": "https://api.springernature.com/openaccess/jats?q=doi%3A10.1038%2Fs41467-026-80377-z&p=1",
         "status": "used",
         "text_persisted": false
       },
-      "8e5a63f52125b696c9803d32": {
+      "afee785f2cd126a0f7b3c12d": {
         "abstract_available": true,
         "attempt_count": 1,
-        "candidate_id": "8e5a63f52125b696c9803d32",
-        "character_count": 1968,
-        "content_sha256": "6f485285aa15ec66b07b5f18995fdd6e7c3ed5df8e2bbac29a28cf421572d33a",
-        "elapsed_seconds": 1.898,
+        "candidate_id": "afee785f2cd126a0f7b3c12d",
+        "character_count": 6372,
+        "content_sha256": "406118a1d415ae2298d9477be934468a3b69574f013f0e2311f9a5b4fc9aaad8",
+        "elapsed_seconds": 0.314,
         "error": null,
         "fallback_decision": "use_full_text",
         "media_type": "text/html",
         "section_headings": [
-          "zero-shot without retraining"
+          "is modeled using the Angular Spectrum Method (ASM)",
+          "Adam: a method for stochastic optimization"
         ],
-        "source_url": "https://zenodo.org/records/24789757",
+        "source_url": "https://arxiv.org/html/2612.01070",
         "status": "used",
         "text_persisted": false
       },
-      "faa0cfb19b09c5d4fda3bf26": {
+      "d8f90ebccf2a02a1e6dbf6d7": {
         "abstract_available": true,
-        "attempt_count": 1,
-        "candidate_id": "faa0cfb19b09c5d4fda3bf26",
-        "character_count": 5151,
-        "content_sha256": "8da6cbed0fdb16f76c7f30425762b585dc04bba97b3927680f52b1675b610d2f",
-        "elapsed_seconds": 2.184,
-        "error": null,
-        "fallback_decision": "use_full_text",
-        "media_type": "text/html",
-        "section_headings": [
-          "Experimental Runs for On Zeroth-Order Methods for Large Language Model Post-Training",
-          "On Zeroth-Order Methods for Large Language Model Post-Training",
-          "pinned implementation"
-        ],
-        "source_url": "https://zenodo.org/records/24782247",
-        "status": "used",
+        "attempt_count": 3,
+        "candidate_id": "d8f90ebccf2a02a1e6dbf6d7",
+        "character_count": 0,
+        "content_sha256": null,
+        "elapsed_seconds": 0.316,
+        "error": "https://doi.org/10.3390/photonics13121138: HTTPError: HTTP Error 403: Forbidden; full-text retrieval failed after 3 attempts; fell back to abstract",
+        "fallback_decision": "generate_from_abstract",
+        "media_type": null,
+        "section_headings": [],
+        "source_url": "https://doi.org/10.3390/photonics13121138",
+        "status": "not_available",
         "text_persisted": false
       }
     },
-    "generation_metadata_repair_responses": 5,
-    "numeric_grounding_repair_responses": 3,
-    "numeric_grounding_repairs": {
-      "0154538e33538267b74f67cc": [
-        {
-          "action": "redacted_unsupported_sentence",
-          "original_excerpt": "报告显示，在105次训练过程中平均奖励从约-0.424增加到约-0.05。",
-          "path": "method_implementation[4]",
-          "replacement": "相关定量细节未在标题、摘要或公开正文方法上下文中提供。",
-          "tokens": [
-            "-0.05",
-            "-0.424",
-            "105"
-          ]
-        },
-        {
-          "action": "redacted_unsupported_sentence",
-          "original_excerpt": "黑杰克DDQN训练中平均奖励从约-0.424提升到约-0.05。",
-          "path": "reported_results[3].claim",
-          "replacement": "相关定量结果未在标题、摘要或公开正文方法上下文中提供。",
-          "tokens": [
-            "-0.05",
-            "-0.424"
-          ]
-        }
-      ],
-      "8e5a63f52125b696c9803d32": [
-        {
-          "action": "redacted_unsupported_sentence",
-          "original_excerpt": "通过2×2析因实验验证稀疏门控和信用迹的正向协同效应，移除二者导致性能下降14.92 pp，并提供了代码、检查点和数据集等可复现工件。",
-          "path": "main_contributions[4]",
-          "replacement": "相关定量细节未在标题、摘要或公开正文方法上下文中提供。",
-          "tokens": [
-            "14.92"
-          ]
-        },
-        {
-          "action": "redacted_unsupported_sentence",
-          "original_excerpt": "移除稀疏门控和信用迹导致840-DoF性能下降14.92 pp，具有显著的正向交互作用：I = +0.238（95% CI [+0.095, +0.393]）。",
-          "path": "reported_results[2].claim",
-          "replacement": "相关定量结果未在标题、摘要或公开正文方法上下文中提供。",
-          "tokens": [
-            "14.92"
-          ]
-        }
-      ],
-      "faa0cfb19b09c5d4fda3bf26": [
-        {
-          "action": "redacted_unsupported_sentence",
-          "original_excerpt": "数据集索引了1376个工件：1139个训练尝试、91个评分尝试、134个模型元数据记录、9个提取记录和3个曲率探测记录；",
-          "path": "method_and_architecture",
-          "replacement": "相关定量细节未在标题、摘要或公开正文方法上下文中提供。",
-          "tokens": [
-            "1139",
-            "1376",
-            "9"
-          ]
-        },
-        {
-          "action": "redacted_unsupported_sentence",
-          "original_excerpt": "实验共索引1376个工件，覆盖1139个训练尝试、91个评分尝试、134个模型元数据记录、9个提取记录和3个曲率探测记录。",
-          "path": "method_implementation[1]",
-          "replacement": "相关定量细节未在标题、摘要或公开正文方法上下文中提供。",
-          "tokens": [
-            "1139",
-            "1376",
-            "9"
-          ]
-        },
-        {
-          "action": "redacted_unsupported_sentence",
-          "original_excerpt": "发布了一个包含1376个实验工件的大型数据集，系统记录零阶方法用于LLM后训练的运行配置、执行元数据和逐迭代指标。",
-          "path": "main_contributions[0]",
-          "replacement": "相关定量细节未在标题、摘要或公开正文方法上下文中提供。",
-          "tokens": [
-            "1376"
-          ]
-        },
-        {
-          "action": "redacted_unsupported_sentence",
-          "original_excerpt": "数据集索引了1,376个工件：1,139个训练尝试、91个评分尝试、134个模型元数据记录、9个提取记录和3个曲率探测记录。",
-          "path": "reported_results[0].claim",
-          "replacement": "相关定量结果未在标题、摘要或公开正文方法上下文中提供。",
-          "tokens": [
-            "9"
-          ]
-        }
-      ]
-    },
-    "tops_alias_expansions": 139,
+    "generation_metadata_repair_responses": 2,
+    "numeric_grounding_repair_responses": 0,
+    "numeric_grounding_repairs": {},
+    "tops_alias_expansions": 63,
     "unit_format_normalization_responses": 0
   },
   "usage": {
-    "completion_tokens": 7062,
-    "prompt_cache_hit_tokens": 5760,
-    "prompt_cache_miss_tokens": 10547,
-    "prompt_tokens": 16307,
-    "total_tokens": 23369
+    "completion_tokens": 5256,
+    "prompt_cache_hit_tokens": 5888,
+    "prompt_cache_miss_tokens": 6897,
+    "prompt_tokens": 12785,
+    "total_tokens": 18041
   }
 }

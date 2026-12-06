@@ -1,0 +1,65 @@
+{
+  "built_at": "2026-12-06T00:44:28.532283Z",
+  "digest_date": "2026-12-06",
+  "digest_version": 1,
+  "pending_summary_count": 3,
+  "safety": {
+    "email_enabled": false,
+    "full_text_used": false,
+    "llm_enabled": false,
+    "summary_history_updated": false
+  },
+  "schema_version": 1,
+  "sections": {
+    "must_read": [
+      {
+        "candidate_id": "5a394fde83e132aa35b9f155",
+        "landing_page": "https://doi.org/10.1038/s41467-026-80377-z",
+        "mandatory": true,
+        "score": 0.85,
+        "source_type": "google_scholar_email",
+        "status": "pending_model_summary",
+        "title": "Metasurface accelerated neural networks for gaze estimation in AR and VR",
+        "venue": "Nature Communications",
+        "year": 2026
+      },
+      {
+        "candidate_id": "afee785f2cd126a0f7b3c12d",
+        "landing_page": "https://arxiv.org/abs/2612.01070",
+        "mandatory": false,
+        "score": 0.83,
+        "source_type": "google_scholar_email",
+        "status": "pending_model_summary",
+        "title": "DRONE: Diffractive Optical Neural Networks for Ultra-Light-Weight Medical Image Segmentation",
+        "venue": "arXiv",
+        "year": 2026
+      },
+      {
+        "candidate_id": "d8f90ebccf2a02a1e6dbf6d7",
+        "landing_page": "https://doi.org/10.3390/photonics13121138",
+        "mandatory": false,
+        "score": 0.81,
+        "source_type": "google_scholar_email",
+        "status": "pending_model_summary",
+        "title": "Reconfigurable and Trainable Electro-Optic Nonlinear Activation Functions with a Power-Driven Coupling-Modulated Microring Resonator",
+        "venue": "Photonics",
+        "year": 2026
+      }
+    ],
+    "next_candidates": [
+      {
+        "candidate_id": "f789be48c60693b68513d282",
+        "landing_page": "https://arxiv.org/abs/2611.41358",
+        "mandatory": false,
+        "score": 0.74,
+        "source_type": "google_scholar_email",
+        "status": "budgeted_not_in_summary_slot",
+        "title": "Learning Probability Distributions for Black-Box Optimization with Projected Entangled Pair States",
+        "venue": "arXiv",
+        "year": 2026
+      }
+    ]
+  },
+  "status": "preview_pending_model",
+  "summary_count": 0
+}

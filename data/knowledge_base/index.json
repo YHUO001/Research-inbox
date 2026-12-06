@@ -512,6 +512,15 @@
       "summary_record_sha256": "54f6db577aa63d7510cc72324ef23a390abc1b9ff42ffb5c20a938d178c9c4a7",
       "title": "Cross-chip transfer in quantum photonic neural networks"
     },
+    "5a394fde83e132aa35b9f155": {
+      "digest_date": "2026-12-06",
+      "doi": "10.1038/s41467-026-80377-z",
+      "matched_projects": [
+        "optical-neural-networks"
+      ],
+      "summary_record_sha256": "9e4899c30f9d8e01e77a820e5a8a53374dd8fe5c8e2031a35674a072b50624a8",
+      "title": "Metasurface accelerated neural networks for gaze estimation in AR and VR"
+    },
     "5a8286fab9ab8fe52bf114fa": {
       "digest_date": "2026-11-07",
       "doi": "10.48550/arxiv.2610.41615",
@@ -954,6 +963,15 @@
       "summary_record_sha256": "3b05dae40072efe77b4c02e121f88740ac719b2dfa20ce4c82c80df992ff9470",
       "title": "Recent advances in neuromorphic photonics: Devices, architectures, and physical learning systems (2022–2026)"
     },
+    "afee785f2cd126a0f7b3c12d": {
+      "digest_date": "2026-12-06",
+      "doi": "10.48550/arxiv.2612.01070",
+      "matched_projects": [
+        "optical-neural-networks"
+      ],
+      "summary_record_sha256": "6f8c3269fa8369b6a2d6bb09841a1689269fc177dc3140a7dd81201a48b230b0",
+      "title": "DRONE: Diffractive Optical Neural Networks for Ultra-Light-Weight Medical Image Segmentation"
+    },
     "b03b6320be57edd77b3ad7e5": {
       "digest_date": "2026-08-31",
       "doi": "10.48550/arxiv.2608.23178",
@@ -1214,6 +1232,15 @@
       ],
       "summary_record_sha256": "52959cb5fd5b523322a1c40829cf8ebe21d1b518a016c26ddc57329815fa8aea",
       "title": "Monolithically Integrated IGZO Synaptic Transistors\non a Silicon Nitride Waveguide for Optoelectronic Neuromorphic Computing"
+    },
+    "d8f90ebccf2a02a1e6dbf6d7": {
+      "digest_date": "2026-12-06",
+      "doi": "10.3390/photonics13121138",
+      "matched_projects": [
+        "optical-neural-networks"
+      ],
+      "summary_record_sha256": "f6e6ed128e6aaad2c8606ec30d34580e38ea42eaed259470303cbdcd072150ab",
+      "title": "Reconfigurable and Trainable Electro-Optic Nonlinear Activation Functions with a Power-Driven Coupling-Modulated Microring Resonator"
     },
     "dad476a2b20ea06a98b64b6a": {
       "digest_date": "2026-10-15",
@@ -1693,6 +1720,11 @@
       "0154538e33538267b74f67cc",
       "8e5a63f52125b696c9803d32",
       "faa0cfb19b09c5d4fda3bf26"
+    ],
+    "2026-12-06": [
+      "5a394fde83e132aa35b9f155",
+      "afee785f2cd126a0f7b3c12d",
+      "d8f90ebccf2a02a1e6dbf6d7"
     ]
   },
   "by_doi": {
@@ -1729,6 +1761,7 @@
     "10.1038/s41467-026-77376-5": "d2a55bdec24bc3bc4b04467b",
     "10.1038/s41467-026-77397-0": "8ed2e70c4b7d42f84e3676a7",
     "10.1038/s41467-026-77768-7": "1bef6ee27ae84b878da0c512",
+    "10.1038/s41467-026-80377-z": "5a394fde83e132aa35b9f155",
     "10.1038/s41598-026-69259-y": "37a9533a60e5cdd68ef3c483",
     "10.1038/s41598-026-77326-7": "03aabdb282e176e5097616a7",
     "10.1038/s43588-026-01057-y": "4ac97d5e03fb7df3ed448fc2",
@@ -1788,6 +1821,7 @@
     "10.25781/kaust-ip46p": "1075bd8698bce3acb3ce9376",
     "10.3390/asi9110222": "c66af551e0b88c81e0533e7c",
     "10.3390/math14214006": "3632fc0a1f9d56351c9ae7c8",
+    "10.3390/photonics13121138": "d8f90ebccf2a02a1e6dbf6d7",
     "10.4213/rm10343": "b91ab4fbb6d16173353fae91",
     "10.48550/arxiv.2608.03277": "142dc76f41fc25448b82c91e",
     "10.48550/arxiv.2608.08060": "2f9953028e4e0e3b934222c8",
@@ -1829,6 +1863,7 @@
     "10.48550/arxiv.2611.34313": "58d8c9b41ad1aabc1edc9450",
     "10.48550/arxiv.2611.35193": "de6176193f686bf8757f9d69",
     "10.48550/arxiv.2611.36805": "0154538e33538267b74f67cc",
+    "10.48550/arxiv.2612.01070": "afee785f2cd126a0f7b3c12d",
     "10.5281/zenodo.22849810": "4b1739e45289d2156d3b1ed3",
     "10.5281/zenodo.23337932": "c9dee369fd4e64c2389af927",
     "10.5281/zenodo.23422324": "1bbef7ba5398ff216f60580f",
@@ -1893,6 +1928,7 @@
       "56dc775d182273c3cd77748e",
       "5779863299dcab370c05c0ca",
       "58d8c9b41ad1aabc1edc9450",
+      "5a394fde83e132aa35b9f155",
       "5e8f619911f39f5434b3167d",
       "5ec8e35ad02131d8ed156970",
       "61dad77fe7c2ef7687ce5b21",
@@ -1927,6 +1963,7 @@
       "a8e0009f7e1a37a95d04c8dc",
       "aaf22dbcd3252d085a360afb",
       "ae3adee8419a5db7be7ec3b2",
+      "afee785f2cd126a0f7b3c12d",
       "b0e6482dfe5e39ae511f80e4",
       "b832199d8494cc67a559fec5",
       "b8423ccc73119513c6a02810",
@@ -1945,6 +1982,7 @@
       "d2fce890434b1e8464e61eb0",
       "d33b2e7c6586f37945facb32",
       "d69a4f93ca6340969e1077a8",
+      "d8f90ebccf2a02a1e6dbf6d7",
       "de6176193f686bf8757f9d69",
       "f21edc0449744abc1fb2536f",
       "f2cd711300f77a6dfcbc3f64",
@@ -2031,6 +2069,9 @@
     "application:fashion-mnist 六类语义属性查询联合分类": [
       "20f009663f332c42eac6aa26"
     ],
+    "application:fashion-mnist 图像分类": [
+      "d8f90ebccf2a02a1e6dbf6d7"
+    ],
     "application:fashion-mnist 服装图像分类": [
       "134c24a53433b0f0c1cd9241"
     ],
@@ -2055,6 +2096,7 @@
     "application:mnist 手写数字分类": [
       "134c24a53433b0f0c1cd9241",
       "b832199d8494cc67a559fec5",
+      "d8f90ebccf2a02a1e6dbf6d7",
       "ff3bd3c093ca85c51723cea8"
     ],
     "application:mnist 手写数字图像分类": [
@@ -2448,6 +2490,9 @@
     "application:水下成像": [
       "35ff63ef9d3333099ee28868"
     ],
+    "application:注视估计": [
+      "5a394fde83e132aa35b9f155"
+    ],
     "application:液体混合物分类": [
       "c7b91f881a121b7e1651e2f2"
     ],
@@ -2478,11 +2523,17 @@
     "application:生物细胞成像": [
       "56dc775d182273c3cd77748e"
     ],
+    "application:皮肤病灶分割": [
+      "afee785f2cd126a0f7b3c12d"
+    ],
     "application:目标分类": [
       "0aaf9a70d0dd89f86bd1e549"
     ],
     "application:相关定量细节未在标题、摘要或公开正文方法上下文中提供。": [
       "de6176193f686bf8757f9d69"
+    ],
+    "application:眼部分割": [
+      "5a394fde83e132aa35b9f155"
     ],
     "application:矢量光束生成": [
       "1229908a36775c08f23d92f8"
@@ -2671,6 +2722,7 @@
       "7e9d9924bce580000ddda36d",
       "9351be654a20f4a2f7121847",
       "a15033db64285e5d4c8a46c9",
+      "afee785f2cd126a0f7b3c12d",
       "b832199d8494cc67a559fec5",
       "f21edc0449744abc1fb2536f"
     ],
@@ -2725,6 +2777,7 @@
       "56dc775d182273c3cd77748e",
       "5779863299dcab370c05c0ca",
       "58d8c9b41ad1aabc1edc9450",
+      "5a394fde83e132aa35b9f155",
       "5ec8e35ad02131d8ed156970",
       "6584a28300e4e24252061ccc",
       "6fb09da00d0f94c49f1e76ff",
@@ -2764,6 +2817,7 @@
       "d2a55bdec24bc3bc4b04467b",
       "d2fce890434b1e8464e61eb0",
       "d33b2e7c6586f37945facb32",
+      "d8f90ebccf2a02a1e6dbf6d7",
       "de6176193f686bf8757f9d69",
       "f2cd711300f77a6dfcbc3f64",
       "f4eaa19659c54d93478a40d5",
@@ -2804,6 +2858,7 @@
       "5228362e834f7a6b9567811b",
       "557b41cb542bf10e84da81f2",
       "56dc775d182273c3cd77748e",
+      "5a394fde83e132aa35b9f155",
       "5ec8e35ad02131d8ed156970",
       "6fb09da00d0f94c49f1e76ff",
       "7edb19b24759fe609707ba01",
@@ -2842,12 +2897,14 @@
       "8ce6ad350a786420a01c4dd8",
       "9039d2d888f22d7a64bcfc06",
       "a390258440d82a472251969b",
+      "afee785f2cd126a0f7b3c12d",
       "b832199d8494cc67a559fec5",
       "c01ea24e589c31ebd4af01d6",
       "c1e890d592087a69465d1299",
       "c66af551e0b88c81e0533e7c",
       "d162b179119ee09c86ad3708",
       "d33b2e7c6586f37945facb32",
+      "d8f90ebccf2a02a1e6dbf6d7",
       "f4eaa19659c54d93478a40d5",
       "fb9e976eb7e8f5a651e59b29"
     ],
@@ -2911,6 +2968,7 @@
       "56dc775d182273c3cd77748e",
       "5779863299dcab370c05c0ca",
       "58d8c9b41ad1aabc1edc9450",
+      "5a394fde83e132aa35b9f155",
       "5e8f619911f39f5434b3167d",
       "5ec8e35ad02131d8ed156970",
       "61dad77fe7c2ef7687ce5b21",
@@ -2945,6 +3003,7 @@
       "a8e0009f7e1a37a95d04c8dc",
       "aaf22dbcd3252d085a360afb",
       "ae3adee8419a5db7be7ec3b2",
+      "afee785f2cd126a0f7b3c12d",
       "b0e6482dfe5e39ae511f80e4",
       "b832199d8494cc67a559fec5",
       "b8423ccc73119513c6a02810",
@@ -2963,6 +3022,7 @@
       "d2fce890434b1e8464e61eb0",
       "d33b2e7c6586f37945facb32",
       "d69a4f93ca6340969e1077a8",
+      "d8f90ebccf2a02a1e6dbf6d7",
       "de6176193f686bf8757f9d69",
       "f21edc0449744abc1fb2536f",
       "f2cd711300f77a6dfcbc3f64",
@@ -3374,6 +3434,7 @@
     ],
     "Nature Communications": [
       "1bef6ee27ae84b878da0c512",
+      "5a394fde83e132aa35b9f155",
       "7edb19b24759fe609707ba01",
       "8ce6ad350a786420a01c4dd8",
       "8ed2e70c4b7d42f84e3676a7",
@@ -3411,6 +3472,9 @@
     "Optics and Lasers in Engineering": [
       "35ca2b5d96e48aa3071b5073",
       "790fd87bc9a673947dfbaac6"
+    ],
+    "Photonics": [
+      "d8f90ebccf2a02a1e6dbf6d7"
     ],
     "Photonics Global Conference": [
       "3520b216d2d106e9b55c56bc"
@@ -3479,6 +3543,7 @@
       "0154538e33538267b74f67cc",
       "2b7ef6139e7a54382d357653",
       "58d8c9b41ad1aabc1edc9450",
+      "afee785f2cd126a0f7b3c12d",
       "cc966b67931977a5d14f4380",
       "de6176193f686bf8757f9d69"
     ],
@@ -3587,6 +3652,7 @@
       "56dc775d182273c3cd77748e",
       "5779863299dcab370c05c0ca",
       "58d8c9b41ad1aabc1edc9450",
+      "5a394fde83e132aa35b9f155",
       "5a8286fab9ab8fe52bf114fa",
       "5ce553b88d26d1296b379174",
       "5e49047e7ce2004f7954debb",
@@ -3635,6 +3701,7 @@
       "a8e0009f7e1a37a95d04c8dc",
       "aaf22dbcd3252d085a360afb",
       "ae3adee8419a5db7be7ec3b2",
+      "afee785f2cd126a0f7b3c12d",
       "b03b6320be57edd77b3ad7e5",
       "b0e6482dfe5e39ae511f80e4",
       "b55d3108932c3bfbf5a93ca7",
@@ -3663,6 +3730,7 @@
       "d2fce890434b1e8464e61eb0",
       "d33b2e7c6586f37945facb32",
       "d69a4f93ca6340969e1077a8",
+      "d8f90ebccf2a02a1e6dbf6d7",
       "dad476a2b20ea06a98b64b6a",
       "dbd89d73b4422f4357c86181",
       "dd2f544b89860edf2c2a51ae",
@@ -3690,7 +3758,7 @@
       "c01ea24e589c31ebd4af01d6"
     ]
   },
-  "paper_count": 154,
+  "paper_count": 157,
   "schema_version": 1,
-  "updated_at": "2026-12-05T00:42:48.947668Z"
+  "updated_at": "2026-12-06T00:45:17.709775Z"
 }

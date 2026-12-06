@@ -4706,6 +4706,44 @@
       "retrieved_at": "2026-08-18T04:25:09.324748Z",
       "status": "found"
     },
+    "crossref:doi:10.1021/acsami.6c20677": {
+      "expires_at": "2027-01-05T00:44:11.781004Z",
+      "record": {
+        "abstract": "Abstract Optoelectronic neuromorphic devices are promising for integrating sensing, signal transduction, and memory storage within a single component, thereby mimicking key functions of a biological visual system. Coordination polymers (CPs) are particularly attractive for such applications because they combine molecular level tunability of their electronic and optical properties with charge transport through extended structures. Here, we demonstrate an optoelectronic neuromorphic sensor using a single-crystal one-dimensional (1D) [Cu(SCN)(3-ClPy)2]n, where 3-ClPy is 3-chloropyridine. The device exhibits persistent photoconductivity and tunable synaptic plasticity governed by the intensity and duration of the optical stimulation. Paired-pulse facilitation (PPF) and spike-rate-dependent plasticity (SRDP) demonstrate light-induced enhancement and frequency-dependent modulation of synaptic weight. Repeated optical stimulation enables a transition from sensory detection with short-term memory (STM) to long-term memory (LTM), demonstrating the learning behavior within a single-crystal CP optoelectronic sensor. These results establish single-crystal coordination polymers as a promising materials platform for integrated optoelectronic sensing and neuromorphic information processing.",
+        "arxiv_id": null,
+        "authors": [
+          {
+            "name": "Jetnipat Songkerdthong",
+            "orcid": "https://orcid.org/0000-0001-8033-8818"
+          },
+          {
+            "name": "KB Harilal",
+            "orcid": "https://orcid.org/0009-0004-2787-5357"
+          },
+          {
+            "name": "Pichaya Pattanasattayavong",
+            "orcid": "https://orcid.org/0000-0001-6374-1840"
+          },
+          {
+            "name": "Christian A. Nijhuis",
+            "orcid": "https://orcid.org/0000-0003-3435-4600"
+          }
+        ],
+        "cited_by_count": 0,
+        "doi": "10.1021/acsami.6c20677",
+        "landing_page": "https://doi.org/10.1021/acsami.6c20677",
+        "open_access_url": null,
+        "openalex_id": null,
+        "provider": "crossref",
+        "provider_id": "10.1021/acsami.6c20677",
+        "publication_date": "2026-12-04",
+        "title": "Optoelectronic Synaptic Plasticity and Learning Behavior in a Single-Crystal One-Dimensional Coordination Polymer",
+        "venue": "ACS Applied Materials &amp; Interfaces",
+        "year": 2026
+      },
+      "retrieved_at": "2026-12-06T00:44:11.781004Z",
+      "status": "found"
+    },
     "crossref:doi:10.1021/acsnano.6c08364/5242285": {
       "expires_at": "2026-09-17T04:25:07.045792Z",
       "record": null,
@@ -7614,6 +7652,44 @@
       "retrieved_at": "2026-09-01T01:13:16.331129Z",
       "status": "found"
     },
+    "crossref:doi:10.1117/12.3121793": {
+      "expires_at": "2027-01-05T00:44:09.465271Z",
+      "record": {
+        "abstract": "Holographic optical storage offers high storage density, high data-transfer rates, and long-term data retention. Spatial Quadrature Amplitude Modulation (SQAM) further increases recording capacity by encoding information in both the amplitude and phase of optical signals. However, conventional SQAM phase retrieval generally requires an additional interferometer, increasing system complexity. To overcome this limitation, we previously proposed a Batch Reading and Decoding (BRD) method that uses the readout optical system of the holographic memory itself as an interferometer, enabling simultaneous reconstruction and decoding of multiple SQAM signals without additional interferometric optics. In this study, we experimentally evaluated the decoding performance and feasibility of the proposed deep learning-based BRD method for the first time. Three simultaneously reconstructed SQAM signals were emulated using a spatial light modulator, with one known virtual reference signal and two data-carrying signals. A convolutional neural network trained on numerically generated data was applied to 500 experimentally acquired interferograms to decode the complexamplitude distributions of SQAM2 and SQAM3. Significant amplitude attenuation and phase distortion were observed in the experimentally decoded signals. The observed distortions are considered to arise from camera displacement, temperature-induced phase drift, lens aberrations, and spatial-filtering-induced attenuation of the carrier-shifted SQAM2 and SQAM3 components. To compensate for these distortions, a fixed spatial phase-distortion correction method and a four-corner pilot-assisted phase and amplitude compensation method were introduced. After compensation, the symbol error rates (SERs) of SQAM2 and SQAM3 were reduced from 0.6851 and 0.7205 to 0.0145 and 0.0234, respectively. These results demonstrate the feasibility of the BRD method and its potential for realizing compact holographic optical storage systems without additional interferometric optics.",
+        "arxiv_id": null,
+        "authors": [
+          {
+            "name": "Fang Gao",
+            "orcid": null
+          },
+          {
+            "name": "Changqiu Yu",
+            "orcid": null
+          },
+          {
+            "name": "Hironori Ito",
+            "orcid": null
+          },
+          {
+            "name": "Satoshi Honma",
+            "orcid": null
+          }
+        ],
+        "cited_by_count": 0,
+        "doi": "10.1117/12.3121793",
+        "landing_page": "https://doi.org/10.1117/12.3121793",
+        "open_access_url": null,
+        "openalex_id": null,
+        "provider": "crossref",
+        "provider_id": "10.1117/12.3121793",
+        "publication_date": "2026-12-05",
+        "title": "Experimental evaluation of deep learning-based batch reading and decoding for holographic memory",
+        "venue": "Holography, Diffractive Optics, and Applications XVI",
+        "year": 2026
+      },
+      "retrieved_at": "2026-12-06T00:44:09.465271Z",
+      "status": "found"
+    },
     "crossref:doi:10.1117/12.3121864": {
       "expires_at": "2026-12-03T00:40:50.007286Z",
       "record": {
@@ -7734,6 +7810,40 @@
         "year": 2026
       },
       "retrieved_at": "2026-10-26T01:04:37.453464Z",
+      "status": "found"
+    },
+    "crossref:doi:10.1117/12.3122344": {
+      "expires_at": "2027-01-05T00:44:21.563768Z",
+      "record": {
+        "abstract": "Metasurface waveplates provide a compact platform for polarization manipulation, but achieving multiband operation remains challenging due to the wavelength-dependent response of dielectric meta-atoms. In this work, we propose a neural-network- assisted composite TiO 2 metasurface waveplate for multiband visible polarization control. A Jones matrix model is established to describe the polarization response of anisotropic TiO 2 nanopillars, and a TiO 2 meta-atom database is constructed through full-wave electromagnetic simulations. A fully connected neural network is introduced as a surrogate model to establish the nonlinear relationship between structural parameters and optical responses, enabling efficient optimization of composite meta-atoms.The optimized metasurface consists of four TiO 2 nanopillars integrated into a single composite supercell, targeting wavelengths of 550 nm, 590 nm, 630 nm, and 670 nm. Numerical simulations demonstrate near-quarter-wave retardation over the wavelength range of 520–680 nm, with transmission efficiencies ranging from 47% to 72%. The proposed approach provides an efficient strategy for designing compact multiband dielectric metasurface waveplates.",
+        "arxiv_id": null,
+        "authors": [
+          {
+            "name": "Ziqi Pan",
+            "orcid": null
+          },
+          {
+            "name": "Yufeng Xu",
+            "orcid": null
+          },
+          {
+            "name": "Zhenrong Zheng",
+            "orcid": "https://orcid.org/0000-0002-4586-6268"
+          }
+        ],
+        "cited_by_count": 0,
+        "doi": "10.1117/12.3122344",
+        "landing_page": "https://doi.org/10.1117/12.3122344",
+        "open_access_url": null,
+        "openalex_id": null,
+        "provider": "crossref",
+        "provider_id": "10.1117/12.3122344",
+        "publication_date": "2026-12-05",
+        "title": "Design of a multiband visible metasurface waveplate using neural-network-assisted TiO₂ meta-atom optimization",
+        "venue": "Optoelectronic Imaging and Multimedia Technology XIII",
+        "year": 2026
+      },
+      "retrieved_at": "2026-12-06T00:44:21.563768Z",
       "status": "found"
     },
     "crossref:doi:10.1117/12.3122678": {
@@ -8628,6 +8738,40 @@
         "year": 2026
       },
       "retrieved_at": "2026-08-18T04:25:31.838719Z",
+      "status": "found"
+    },
+    "crossref:doi:10.1145/3829333.3847979": {
+      "expires_at": "2027-01-05T00:44:10.830592Z",
+      "record": {
+        "abstract": null,
+        "arxiv_id": null,
+        "authors": [
+          {
+            "name": "Yujin Lee",
+            "orcid": "https://orcid.org/0009-0007-6521-9686"
+          },
+          {
+            "name": "Yunho Jeon",
+            "orcid": "https://orcid.org/0000-0001-8043-480X"
+          },
+          {
+            "name": "Jongsung Kim",
+            "orcid": "https://orcid.org/0009-0001-5024-2847"
+          }
+        ],
+        "cited_by_count": 0,
+        "doi": "10.1145/3829333.3847979",
+        "landing_page": "https://doi.org/10.1145/3829333.3847979",
+        "open_access_url": null,
+        "openalex_id": null,
+        "provider": "crossref",
+        "provider_id": "10.1145/3829333.3847979",
+        "publication_date": "2026-12",
+        "title": "On-the-Fly Gesture Vocabulary Expansion for XR with Replay-Free Calibrated Pairwise OAS-LDA",
+        "venue": "SIGGRAPH Asia 2026 Posters",
+        "year": 2026
+      },
+      "retrieved_at": "2026-12-06T00:44:10.830592Z",
       "status": "found"
     },
     "crossref:doi:10.1145/3830454.3846524": {
@@ -10624,6 +10768,40 @@
       "retrieved_at": "2026-09-01T01:13:13.074384Z",
       "status": "found"
     },
+    "crossref:doi:10.29026/oet.2026.260021": {
+      "expires_at": "2027-01-05T00:44:13.987021Z",
+      "record": {
+        "abstract": null,
+        "arxiv_id": null,
+        "authors": [
+          {
+            "name": "Yibin Yu",
+            "orcid": null
+          },
+          {
+            "name": "Chee Leong Tan",
+            "orcid": null
+          },
+          {
+            "name": "Xufeng Jing",
+            "orcid": null
+          }
+        ],
+        "cited_by_count": 0,
+        "doi": "10.29026/oet.2026.260021",
+        "landing_page": "https://doi.org/10.29026/oet.2026.260021",
+        "open_access_url": null,
+        "openalex_id": null,
+        "provider": "crossref",
+        "provider_id": "10.29026/oet.2026.260021",
+        "publication_date": "2026",
+        "title": "Review for artificial intelligence metasurface photonics",
+        "venue": "Opto-Electronic Technology",
+        "year": 2026
+      },
+      "retrieved_at": "2026-12-06T00:44:13.987021Z",
+      "status": "found"
+    },
     "crossref:doi:10.3389/fnins.2026.2014470/full": {
       "expires_at": "2027-01-03T01:12:19.307368Z",
       "record": null,
@@ -11582,6 +11760,12 @@
       "retrieved_at": "2026-10-04T01:35:59.344582Z",
       "status": "not_found"
     },
+    "crossref:title:029b88455db035b0d15376f6ff642e59ae2a6b1ee5f302ab57ed448f3e68ea68": {
+      "expires_at": "2026-12-13T00:44:09.711264Z",
+      "record": null,
+      "retrieved_at": "2026-12-06T00:44:09.711264Z",
+      "status": "not_found"
+    },
     "crossref:title:030ae187a56c1773800fd09215cb3eda5798f748203667c0a786fb148ff2c72e": {
       "expires_at": "2026-12-04T00:42:51.075792Z",
       "record": null,
@@ -11768,6 +11952,12 @@
       "retrieved_at": "2026-09-21T01:07:32.848362Z",
       "status": "found"
     },
+    "crossref:title:066f89a8b1748174636f87854812a0ff4d7e6066da7f751ae73e4cb7e63a89dc": {
+      "expires_at": "2026-12-13T00:44:25.154344Z",
+      "record": null,
+      "retrieved_at": "2026-12-06T00:44:25.154344Z",
+      "status": "not_found"
+    },
     "crossref:title:0675adf80fd21d2932cffe9e583a41704ebea694ca6bb6d572c7bf0aa7579a7b": {
       "expires_at": "2026-11-29T00:44:47.344311Z",
       "record": null,
@@ -11871,6 +12061,12 @@
       },
       "retrieved_at": "2026-11-03T00:40:34.800081Z",
       "status": "found"
+    },
+    "crossref:title:093e928486a8f564394dcd3af8b6d09643d27343924e2c4095885621ca5e8b6c": {
+      "expires_at": "2026-12-13T00:44:11.090918Z",
+      "record": null,
+      "retrieved_at": "2026-12-06T00:44:11.090918Z",
+      "status": "not_found"
     },
     "crossref:title:0b2b8d2722d135c87daa2805d6e11891e840cedca4e53ecde299b6913fdc6e36": {
       "expires_at": "2026-11-22T00:44:08.859975Z",
@@ -12654,6 +12850,12 @@
       "expires_at": "2026-11-16T00:44:17.079920Z",
       "record": null,
       "retrieved_at": "2026-11-09T00:44:17.079920Z",
+      "status": "not_found"
+    },
+    "crossref:title:1aaeabf181cee02b0d35cdbf3776a5de3875870d7900607bf2f2fa783273f281": {
+      "expires_at": "2026-12-13T00:44:13.229238Z",
+      "record": null,
+      "retrieved_at": "2026-12-06T00:44:13.229238Z",
       "status": "not_found"
     },
     "crossref:title:1adc88c76d469186b074be45146ed1c6905b0e273dd119266784192a9811d410": {
@@ -13556,6 +13758,12 @@
       "expires_at": "2026-12-05T00:41:05.116064Z",
       "record": null,
       "retrieved_at": "2026-11-28T00:41:05.116064Z",
+      "status": "not_found"
+    },
+    "crossref:title:2dd547547c4b308eacfdd79f65a936227c89f343502b30769807176d361a1e95": {
+      "expires_at": "2026-12-13T00:44:21.938568Z",
+      "record": null,
+      "retrieved_at": "2026-12-06T00:44:21.938568Z",
       "status": "not_found"
     },
     "crossref:title:2de09ba9fe45efda4e5eb9882bf3b648703879248f4b14bc847cc7ee73ec9eb6": {
@@ -15278,6 +15486,44 @@
       "retrieved_at": "2026-11-25T00:43:29.278195Z",
       "status": "not_found"
     },
+    "crossref:title:5cfca18862d708bd68ef1889d8a3a03451ef25d9bae95fa03b9d98d62ee36657": {
+      "expires_at": "2026-12-13T00:44:25.918815Z",
+      "record": {
+        "abstract": null,
+        "arxiv_id": null,
+        "authors": [
+          {
+            "name": "Jungkyu Park",
+            "orcid": null
+          },
+          {
+            "name": "Hyojun Ahn",
+            "orcid": "https://orcid.org/0009-0002-7319-2843"
+          },
+          {
+            "name": "Hoyeong Lee",
+            "orcid": "https://orcid.org/0009-0008-7950-9796"
+          },
+          {
+            "name": "Joongheon Kim",
+            "orcid": "https://orcid.org/0000-0003-2126-768X"
+          }
+        ],
+        "cited_by_count": 0,
+        "doi": "10.1109/access.2026.3759036",
+        "landing_page": "https://doi.org/10.1109/access.2026.3759036",
+        "open_access_url": null,
+        "openalex_id": null,
+        "provider": "crossref",
+        "provider_id": "10.1109/access.2026.3759036",
+        "publication_date": "2026",
+        "title": "Concepts and Trends in Quantum Processing Units: Technology Discussions and Strategies",
+        "venue": "IEEE Access",
+        "year": 2026
+      },
+      "retrieved_at": "2026-12-06T00:44:25.918815Z",
+      "status": "found"
+    },
     "crossref:title:5d31563a0cb0f13d3176b86b3777a592451f9621db32e8f594764170ac2cec4a": {
       "expires_at": "2026-10-10T01:04:33.724414Z",
       "record": null,
@@ -15329,6 +15575,12 @@
       },
       "retrieved_at": "2026-10-28T00:48:21.482126Z",
       "status": "found"
+    },
+    "crossref:title:5f98774c5b8c3549bbdd0fd1018849dd98b22082d472fdfa2a2db8fe58e3f484": {
+      "expires_at": "2026-12-13T00:44:10.314753Z",
+      "record": null,
+      "retrieved_at": "2026-12-06T00:44:10.314753Z",
+      "status": "not_found"
     },
     "crossref:title:5fc44aa91eebfc5b48e0c5db8f2d1572302ad27e1be5cad19a32db3811253f1a": {
       "expires_at": "2026-09-09T01:02:17.114101Z",
@@ -15508,6 +15760,12 @@
       "expires_at": "2026-11-14T00:39:20.344605Z",
       "record": null,
       "retrieved_at": "2026-11-07T00:39:20.344605Z",
+      "status": "not_found"
+    },
+    "crossref:title:648358518a9974eac6f8b62b388523955e55d7944a43980d6a2f30da1e699b08": {
+      "expires_at": "2026-12-13T00:44:20.966929Z",
+      "record": null,
+      "retrieved_at": "2026-12-06T00:44:20.966929Z",
       "status": "not_found"
     },
     "crossref:title:65e40c751746554da0d9b25435ce98430be064c05f84c0f03047d11fa6ac86c2": {
@@ -16182,6 +16440,36 @@
         "year": 2026
       },
       "retrieved_at": "2026-09-25T01:02:47.019667Z",
+      "status": "found"
+    },
+    "crossref:title:79b6832bc1fca187bb6008f8fdd40fff00816c12eb30b9e58db5f136cea33e6a": {
+      "expires_at": "2026-12-13T00:44:16.996430Z",
+      "record": {
+        "abstract": "Nonlinear activation functions are essential in photonic neural networks. We propose and numerically investigate a reconfigurable electro-optic activation function based on a microring resonator with input-power-dependent coupling. An input optical-power tap and detection-and-drive chain control the differential phase of a balanced Mach–Zehnder interferometer coupler. An analytical mapping relates input power to raw transmitted power through three programmable parameters and a common input–output power reference. Fitting to Softplus, sigmoid, and inverse-quadratic radial-basis targets separates shape error from unscaled output error; the Softplus target with sharpness 5 gives a raw RMSE of 0.0046. The raw response is embedded in a 784–64–10 MNIST classifier and compared with mapping-only and ReLU references. With the main power encoder at s=0.2, joint optimization of the three shared device parameters and network weights improves mean MNIST accuracy by 0.818 and 0.388 percentage points relative to the corresponding fixed Softplus and radial-basis initializations across five matched seeds. The best device mean accuracy is 95.326%, below the 95.922% ReLU reference. On Fashion-MNIST, joint optimization improves mean accuracy over the corresponding fixed devices by 0.946 and 0.698 percentage points for the Softplus and radial-basis initializations, respectively. Joint training thus adapts the modeled activation response to the classification task.",
+        "arxiv_id": null,
+        "authors": [
+          {
+            "name": "Zhibang Guo",
+            "orcid": null
+          },
+          {
+            "name": "Lingfang Wang",
+            "orcid": null
+          }
+        ],
+        "cited_by_count": 0,
+        "doi": "10.3390/photonics13121138",
+        "landing_page": "https://doi.org/10.3390/photonics13121138",
+        "open_access_url": null,
+        "openalex_id": null,
+        "provider": "crossref",
+        "provider_id": "10.3390/photonics13121138",
+        "publication_date": "2026-11-30",
+        "title": "Reconfigurable and Trainable Electro-Optic Nonlinear Activation Functions with a Power-Driven Coupling-Modulated Microring Resonator",
+        "venue": "Photonics",
+        "year": 2026
+      },
+      "retrieved_at": "2026-12-06T00:44:16.996430Z",
       "status": "found"
     },
     "crossref:title:7a1d31740d92dd33874b2a6ff4fcbcce1ebfdf3724918e12655928b209f4384d": {
@@ -17086,10 +17374,22 @@
       "retrieved_at": "2026-11-10T00:40:01.455276Z",
       "status": "not_found"
     },
+    "crossref:title:94aa821ca9945e93d9c9b64fdad12549032fe5881d7d4c83b0d7e50b16f63a86": {
+      "expires_at": "2026-12-13T00:44:14.873828Z",
+      "record": null,
+      "retrieved_at": "2026-12-06T00:44:14.873828Z",
+      "status": "not_found"
+    },
     "crossref:title:9516831af358386c3b41e5eb5eb9d06c5f4af115830305bc7c47cc06d832318e": {
       "expires_at": "2026-09-07T01:07:11.608339Z",
       "record": null,
       "retrieved_at": "2026-08-31T01:07:11.608339Z",
+      "status": "not_found"
+    },
+    "crossref:title:964912541b64902991d31f966a772d5930660866124ea18589019e658011d4e4": {
+      "expires_at": "2026-12-13T00:44:17.287583Z",
+      "record": null,
+      "retrieved_at": "2026-12-06T00:44:17.287583Z",
       "status": "not_found"
     },
     "crossref:title:96a30e3b3d0fc926b817f3f826bb51f84b52e22e952552ed7b23de11f1a85e67": {
@@ -17982,6 +18282,60 @@
       "retrieved_at": "2026-11-07T00:39:21.206841Z",
       "status": "not_found"
     },
+    "crossref:title:ab3a3ada6a8b95a8415694a598a4758d053bff71504e5e23cd3f6c7b51758823": {
+      "expires_at": "2026-12-13T00:44:11.649664Z",
+      "record": {
+        "abstract": null,
+        "arxiv_id": null,
+        "authors": [
+          {
+            "name": "Yiying Dong",
+            "orcid": null
+          },
+          {
+            "name": "Zhuo Liu",
+            "orcid": null
+          },
+          {
+            "name": "Ruiqi Liang",
+            "orcid": null
+          },
+          {
+            "name": "Jinze He",
+            "orcid": null
+          },
+          {
+            "name": "Xinyuan Xue",
+            "orcid": null
+          },
+          {
+            "name": "Xiaokai Li",
+            "orcid": null
+          },
+          {
+            "name": "Sheng Liu",
+            "orcid": null
+          },
+          {
+            "name": "Yuanmu Yang",
+            "orcid": "https://orcid.org/0000-0002-5264-0822"
+          }
+        ],
+        "cited_by_count": 0,
+        "doi": "10.1038/s41467-026-80377-z",
+        "landing_page": "https://doi.org/10.1038/s41467-026-80377-z",
+        "open_access_url": null,
+        "openalex_id": null,
+        "provider": "crossref",
+        "provider_id": "10.1038/s41467-026-80377-z",
+        "publication_date": "2026-12-01",
+        "title": "Metasurface accelerated neural networks for gaze estimation in AR and VR",
+        "venue": "Nature Communications",
+        "year": 2026
+      },
+      "retrieved_at": "2026-12-06T00:44:11.649664Z",
+      "status": "found"
+    },
     "crossref:title:ab8d443eed7b10d958066e3f946afaba65aad21de7e6f03c7460addac1cece9b": {
       "expires_at": "2026-08-17T00:36:48.366187Z",
       "record": {
@@ -18250,6 +18604,12 @@
       "expires_at": "2026-12-01T00:38:54.408217Z",
       "record": null,
       "retrieved_at": "2026-11-24T00:38:54.408217Z",
+      "status": "not_found"
+    },
+    "crossref:title:b3b88f9c892ed15b2b70eaeb8821bfe2a30a71446e241fe1f018cb9f7c23975d": {
+      "expires_at": "2026-12-13T00:44:15.377334Z",
+      "record": null,
+      "retrieved_at": "2026-12-06T00:44:15.377334Z",
       "status": "not_found"
     },
     "crossref:title:b5509c9d2891b597e8f1fe98a6d574ceb88b225d99aa4fce30ccc86f4f68b86c": {
@@ -19700,6 +20060,12 @@
       "retrieved_at": "2026-11-15T00:44:07.817441Z",
       "status": "not_found"
     },
+    "crossref:title:daebf00991932ec6bbec873057bafb95fe3c415bb34b7fca1d1c25c58c7787ed": {
+      "expires_at": "2026-12-13T00:44:09.012334Z",
+      "record": null,
+      "retrieved_at": "2026-12-06T00:44:09.012334Z",
+      "status": "not_found"
+    },
     "crossref:title:db814567e03282a67f91c880bc4e3d9fd476697ac9d45e110be5babf19347a14": {
       "expires_at": "2026-12-02T00:43:30.770694Z",
       "record": {
@@ -20463,6 +20829,12 @@
       },
       "retrieved_at": "2026-10-12T01:18:08.281635Z",
       "status": "found"
+    },
+    "crossref:title:e4e4149e2808edcf276f0393b1dd57c53ede4af16e79d75ae9fb2a90a3765feb": {
+      "expires_at": "2026-12-13T00:44:13.658503Z",
+      "record": null,
+      "retrieved_at": "2026-12-06T00:44:13.658503Z",
+      "status": "not_found"
     },
     "crossref:title:e510bc2da1498b089c5570088fe9163b3b99198e44e6d17e0ac1d5d373b3a61a": {
       "expires_at": "2026-12-01T00:39:00.784923Z",
@@ -21424,6 +21796,12 @@
       "expires_at": "2026-09-12T00:59:45.758737Z",
       "record": null,
       "retrieved_at": "2026-09-05T00:59:45.758737Z",
+      "status": "not_found"
+    },
+    "crossref:title:fabcbf760619bb1b732d0e98bb6828674172f19e9330b40ef4b2935d45e30b49": {
+      "expires_at": "2026-12-13T00:44:21.347152Z",
+      "record": null,
+      "retrieved_at": "2026-12-06T00:44:21.347152Z",
       "status": "not_found"
     },
     "crossref:title:fb340d40c31aef19cd32e2a782bdc6d277b51df718403568682586ec0e9a55db": {
@@ -27520,6 +27898,44 @@
       "retrieved_at": "2026-08-18T04:25:09.622383Z",
       "status": "found"
     },
+    "openalex:doi:10.1021/acsami.6c20677": {
+      "expires_at": "2027-01-05T00:44:12.018808Z",
+      "record": {
+        "abstract": "Optoelectronic neuromorphic devices are promising for integrating sensing, signal transduction, and memory storage within a single component, thereby mimicking key functions of a biological visual system. Coordination polymers (CPs) are particularly attractive for such applications because they combine molecular level tunability of their electronic and optical properties with charge transport through extended structures. Here, we demonstrate an optoelectronic neuromorphic sensor using a single-crystal one-dimensional (1D) [Cu(SCN)(3-ClPy)2]n, where 3-ClPy is 3-chloropyridine. The device exhibits persistent photoconductivity and tunable synaptic plasticity governed by the intensity and duration of the optical stimulation. Paired-pulse facilitation (PPF) and spike-rate-dependent plasticity (SRDP) demonstrate light-induced enhancement and frequency-dependent modulation of synaptic weight. Repeated optical stimulation enables a transition from sensory detection with short-term memory (STM) to long-term memory (LTM), demonstrating the learning behavior within a single-crystal CP optoelectronic sensor. These results establish single-crystal coordination polymers as a promising materials platform for integrated optoelectronic sensing and neuromorphic information processing.",
+        "arxiv_id": null,
+        "authors": [
+          {
+            "name": "Jetnipat Songkerdthong",
+            "orcid": "https://orcid.org/0000-0001-8033-8818"
+          },
+          {
+            "name": "KB Harilal",
+            "orcid": "https://orcid.org/0009-0004-2787-5357"
+          },
+          {
+            "name": "Pichaya Pattanasattayavong",
+            "orcid": "https://orcid.org/0000-0001-6374-1840"
+          },
+          {
+            "name": "Christian Albertus Nijhuis",
+            "orcid": "https://orcid.org/0000-0003-3435-4600"
+          }
+        ],
+        "cited_by_count": 0,
+        "doi": "10.1021/acsami.6c20677",
+        "landing_page": "https://doi.org/10.1021/acsami.6c20677",
+        "open_access_url": "https://doi.org/10.1021/acsami.6c20677",
+        "openalex_id": "https://openalex.org/W7242527511",
+        "provider": "openalex",
+        "provider_id": "https://openalex.org/W7242527511",
+        "publication_date": "2026-12-04",
+        "title": "Optoelectronic Synaptic Plasticity and Learning Behavior in a Single-Crystal One-Dimensional Coordination Polymer",
+        "venue": "ACS Applied Materials & Interfaces",
+        "year": 2026
+      },
+      "retrieved_at": "2026-12-06T00:44:12.018808Z",
+      "status": "found"
+    },
     "openalex:doi:10.1021/acsnano.6c08364/5242285": {
       "expires_at": "2026-09-17T04:25:07.362028Z",
       "record": null,
@@ -28748,6 +29164,60 @@
         "year": 2026
       },
       "retrieved_at": "2026-11-18T00:42:41.701306Z",
+      "status": "found"
+    },
+    "openalex:doi:10.1038/s41467-026-80377-z": {
+      "expires_at": "2027-01-05T00:44:11.724042Z",
+      "record": {
+        "abstract": "Gaze estimation for augmented and virtual reality requires efficient image processing. Here, we present MetaGaze, a metasurface-based optoelectronic neural network for eye segmentation and gaze estimation. A bilayer metasurface generates four optical channels, which are combined into two signed feature maps and processed by a lightweight electronic network. On the metasurface-reconstructed pseudo-eye dataset, MetaGaze-S1 reduces floating-point operations by 47% and network forward-pass latency by 36% to 8.92 ms relative to UGaze-S2, with segmentation mIoU decreasing from 0.9538 to 0.9333. Controlled pseudo-eye evaluation yields a mean angular error of 0.47°. Preliminary experiments with three participants yield a mean angular error of 2.87° under a pooled frame-level split, using a 1-s exposure. These results demonstrate optical offloading of task-specific feature extraction, while identifying optical throughput and generalization as constraints for future wearable implementations.",
+        "arxiv_id": null,
+        "authors": [
+          {
+            "name": "Yiying Dong",
+            "orcid": "https://orcid.org/0009-0008-6474-1824"
+          },
+          {
+            "name": "Zhuo Liu",
+            "orcid": "https://orcid.org/0000-0002-4013-5378"
+          },
+          {
+            "name": "Ruiqi Liang",
+            "orcid": "https://orcid.org/0000-0002-1900-3696"
+          },
+          {
+            "name": "Jinze He",
+            "orcid": null
+          },
+          {
+            "name": "Xinyuan Xue",
+            "orcid": null
+          },
+          {
+            "name": "Xiaokai Li",
+            "orcid": "https://orcid.org/0009-0006-9158-1315"
+          },
+          {
+            "name": "Sheng Liu",
+            "orcid": null
+          },
+          {
+            "name": "Yuanmu Yang",
+            "orcid": "https://orcid.org/0000-0002-5264-0822"
+          }
+        ],
+        "cited_by_count": 0,
+        "doi": "10.1038/s41467-026-80377-z",
+        "landing_page": "https://doi.org/10.1038/s41467-026-80377-z",
+        "open_access_url": "https://doi.org/10.1038/s41467-026-80377-z",
+        "openalex_id": "https://openalex.org/W7241999271",
+        "provider": "openalex",
+        "provider_id": "https://openalex.org/W7241999271",
+        "publication_date": "2026-12-01",
+        "title": "Metasurface accelerated neural networks for gaze estimation in AR and VR",
+        "venue": "Nature Communications",
+        "year": 2026
+      },
+      "retrieved_at": "2026-12-06T00:44:11.724042Z",
       "status": "found"
     },
     "openalex:doi:10.1038/s41586-026-10891-z": {
@@ -30716,6 +31186,44 @@
         "year": 2026
       },
       "retrieved_at": "2026-11-22T00:44:46.651174Z",
+      "status": "found"
+    },
+    "openalex:doi:10.1109/access.2026.3759036": {
+      "expires_at": "2027-01-05T00:44:25.998217Z",
+      "record": {
+        "abstract": "The end of Dennard scaling has pushed computing toward heterogeneity, and the quantum processing unit (QPU) is the least conventional of the resulting accelerators. Its near-term value depends on its integration with classical hardware, the perspective this article takes. We place the central processing unit, graphics processing unit (GPU), neural processing unit, and QPU in one taxonomy, review the operating principles, hardware modalities, and figures of merit of the QPU, and organize its integration with classical accelerators into four layers: applications and workflows, interconnects and decoders, resource management, and software. Five reproducible experiments test this view. At matched precision, a GPU running cuStateVec simulates 22- and 24-qubit spin chains 16 to 23 times faster than the fastest CPU simulator tested but gives no meaningful gain up to 18 qubits. A variational quantum circuit reaches 95% validation accuracy in one quarter of the full-batch epochs of a classical network of comparable size on a two-moons benchmark. Under depolarizing noise on 8-vertex Max-Cut instances, the approximation ratio of the quantum approximate optimization algorithm peaks at four to seven layers, and noise bias sets a precision floor that more shots cannot lower. In three hybrid applications with modeled timing, the classical host takes under 0.3% of the time-to-solution, and the link binds once its latency exceeds the per-round-trip QPU time: a cloud link takes 95.5% of a gradient-free QAOA loop, whereas the QPU takes at least 94% of gradient-based chemistry and learning loops. We close with the technology, policy, and patent landscape.",
+        "arxiv_id": null,
+        "authors": [
+          {
+            "name": "Jungkyu Park",
+            "orcid": null
+          },
+          {
+            "name": "Hyojun Ahn",
+            "orcid": "https://orcid.org/0009-0002-7319-2843"
+          },
+          {
+            "name": "이호영",
+            "orcid": "https://orcid.org/0009-0008-7950-9796"
+          },
+          {
+            "name": "Joongheon Kim",
+            "orcid": "https://orcid.org/0000-0003-2126-768X"
+          }
+        ],
+        "cited_by_count": 0,
+        "doi": "10.1109/access.2026.3759036",
+        "landing_page": "https://doi.org/10.1109/access.2026.3759036",
+        "open_access_url": "https://doi.org/10.1109/access.2026.3759036",
+        "openalex_id": "https://openalex.org/W7242016020",
+        "provider": "openalex",
+        "provider_id": "https://openalex.org/W7242016020",
+        "publication_date": "2026-01-01",
+        "title": "Concepts and Trends in Quantum Processing Units: Technology Discussions and Strategies",
+        "venue": "IEEE Access",
+        "year": 2026
+      },
+      "retrieved_at": "2026-12-06T00:44:25.998217Z",
       "status": "found"
     },
     "openalex:doi:10.1109/codit70676.2026.11631225": {
@@ -33836,6 +34344,44 @@
       "retrieved_at": "2026-09-01T01:13:16.651992Z",
       "status": "found"
     },
+    "openalex:doi:10.1117/12.3121793": {
+      "expires_at": "2027-01-05T00:44:09.591743Z",
+      "record": {
+        "abstract": "Holographic optical storage offers high storage density, high data-transfer rates, and long-term data retention. Spatial Quadrature Amplitude Modulation (SQAM) further increases recording capacity by encoding information in both the amplitude and phase of optical signals. However, conventional SQAM phase retrieval generally requires an additional interferometer, increasing system complexity. To overcome this limitation, we previously proposed a Batch Reading and Decoding (BRD) method that uses the readout optical system of the holographic memory itself as an interferometer, enabling simultaneous reconstruction and decoding of multiple SQAM signals without additional interferometric optics. In this study, we experimentally evaluated the decoding performance and feasibility of the proposed deep learning-based BRD method for the first time. Three simultaneously reconstructed SQAM signals were emulated using a spatial light modulator, with one known virtual reference signal and two data-carrying signals. A convolutional neural network trained on numerically generated data was applied to 500 experimentally acquired interferograms to decode the complexamplitude distributions of SQAM2 and SQAM3. Significant amplitude attenuation and phase distortion were observed in the experimentally decoded signals. The observed distortions are considered to arise from camera displacement, temperature-induced phase drift, lens aberrations, and spatial-filtering-induced attenuation of the carrier-shifted SQAM2 and SQAM3 components. To compensate for these distortions, a fixed spatial phase-distortion correction method and a four-corner pilot-assisted phase and amplitude compensation method were introduced. After compensation, the symbol error rates (SERs) of SQAM2 and SQAM3 were reduced from 0.6851 and 0.7205 to 0.0145 and 0.0234, respectively. These results demonstrate the feasibility of the BRD method and its potential for realizing compact holographic optical storage systems without additional interferometric optics.",
+        "arxiv_id": null,
+        "authors": [
+          {
+            "name": "Fang Gao",
+            "orcid": null
+          },
+          {
+            "name": "Changqiu Yu",
+            "orcid": null
+          },
+          {
+            "name": "H. Ito",
+            "orcid": "https://orcid.org/0000-0002-8446-3349"
+          },
+          {
+            "name": "Satoshi Honma",
+            "orcid": "https://orcid.org/0000-0001-8628-331X"
+          }
+        ],
+        "cited_by_count": 0,
+        "doi": "10.1117/12.3121793",
+        "landing_page": "https://doi.org/10.1117/12.3121793",
+        "open_access_url": null,
+        "openalex_id": "https://openalex.org/W7242594202",
+        "provider": "openalex",
+        "provider_id": "https://openalex.org/W7242594202",
+        "publication_date": "2026-12-05",
+        "title": "Experimental evaluation of deep learning-based batch reading and decoding for holographic memory",
+        "venue": null,
+        "year": 2026
+      },
+      "retrieved_at": "2026-12-06T00:44:09.591743Z",
+      "status": "found"
+    },
     "openalex:doi:10.1117/12.3121864": {
       "expires_at": "2026-12-03T00:40:50.175236Z",
       "record": {
@@ -33956,6 +34502,40 @@
         "year": 2026
       },
       "retrieved_at": "2026-10-26T01:04:37.887768Z",
+      "status": "found"
+    },
+    "openalex:doi:10.1117/12.3122344": {
+      "expires_at": "2027-01-05T00:44:21.679915Z",
+      "record": {
+        "abstract": "Metasurface waveplates provide a compact platform for polarization manipulation, but achieving multiband operation remains challenging due to the wavelength-dependent response of dielectric meta-atoms. In this work, we propose a neural-network- assisted composite TiO2 metasurface waveplate for multiband visible polarization control. A Jones matrix model is established to describe the polarization response of anisotropic TiO2 nanopillars, and a TiO2 meta-atom database is constructed through full-wave electromagnetic simulations. A fully connected neural network is introduced as a surrogate model to establish the nonlinear relationship between structural parameters and optical responses, enabling efficient optimization of composite meta-atoms. The optimized metasurface consists of four TiO2 nanopillars integrated into a single composite supercell, targeting wavelengths of 550 nm, 590 nm, 630 nm, and 670 nm. Numerical simulations demonstrate near-quarter-wave retardation over the wavelength range of 520–680 nm, with transmission efficiencies ranging from 47% to 72%. The proposed approach provides an efficient strategy for designing compact multiband dielectric metasurface waveplates.",
+        "arxiv_id": null,
+        "authors": [
+          {
+            "name": "Ziqi Pan",
+            "orcid": null
+          },
+          {
+            "name": "Yufeng Xu",
+            "orcid": "https://orcid.org/0009-0008-2580-5004"
+          },
+          {
+            "name": "Zhenrong Zheng",
+            "orcid": "https://orcid.org/0000-0002-4586-6268"
+          }
+        ],
+        "cited_by_count": 0,
+        "doi": "10.1117/12.3122344",
+        "landing_page": "https://doi.org/10.1117/12.3122344",
+        "open_access_url": null,
+        "openalex_id": "https://openalex.org/W7242561735",
+        "provider": "openalex",
+        "provider_id": "https://openalex.org/W7242561735",
+        "publication_date": "2026-12-05",
+        "title": "Design of a multiband visible metasurface waveplate using neural-network-assisted TiO₂ meta-atom optimization",
+        "venue": null,
+        "year": 2026
+      },
+      "retrieved_at": "2026-12-06T00:44:21.679915Z",
       "status": "found"
     },
     "openalex:doi:10.1117/12.3122678": {
@@ -34850,6 +35430,40 @@
         "year": 2026
       },
       "retrieved_at": "2026-08-18T04:25:32.142012Z",
+      "status": "found"
+    },
+    "openalex:doi:10.1145/3829333.3847979": {
+      "expires_at": "2027-01-05T00:44:10.908921Z",
+      "record": {
+        "abstract": null,
+        "arxiv_id": null,
+        "authors": [
+          {
+            "name": "Yujin Lee",
+            "orcid": "https://orcid.org/0009-0007-6521-9686"
+          },
+          {
+            "name": "Yunho Jeon",
+            "orcid": "https://orcid.org/0000-0001-8043-480X"
+          },
+          {
+            "name": "Jongsung Kim",
+            "orcid": "https://orcid.org/0009-0001-5024-2847"
+          }
+        ],
+        "cited_by_count": 0,
+        "doi": "10.1145/3829333.3847979",
+        "landing_page": "https://doi.org/10.1145/3829333.3847979",
+        "open_access_url": "https://doi.org/10.1145/3829333.3847979",
+        "openalex_id": "https://openalex.org/W7240053477",
+        "provider": "openalex",
+        "provider_id": "https://openalex.org/W7240053477",
+        "publication_date": "2026-12-01",
+        "title": "On-the-Fly Gesture Vocabulary Expansion for XR with Replay-Free Calibrated Pairwise OAS-LDA",
+        "venue": "SIGGRAPH Asia Posters",
+        "year": 2026
+      },
+      "retrieved_at": "2026-12-06T00:44:10.908921Z",
       "status": "found"
     },
     "openalex:doi:10.1145/3830454.3846524": {
@@ -38454,6 +39068,40 @@
       "retrieved_at": "2026-09-01T01:13:13.394348Z",
       "status": "found"
     },
+    "openalex:doi:10.29026/oet.2026.260021": {
+      "expires_at": "2027-01-05T00:44:14.092788Z",
+      "record": {
+        "abstract": "With the rapid evolution of the information era, the deep integration of artificial intelligence technologies represented by deep learning with the field of optics has driven revolutionary breakthroughs in metasurface research. As a class of micro/nano materials capable of precise manipulation of light fields, the conventional design process of optical metasurfaces is highly intricate, typically entailing substantial computational and temporal costs. Deep learning, through a data-driven paradigm, enables rapid inverse generation and optimization of metasurface structures, thereby significantly boosting the efficiency and performance of metasurface design. Moreover, the integration with optical diffraction neural networks (D2NN) allows for the execution of target tasks at the speed of light in power-free environments. This paper systematically reviews the mechanisms by which deep learning empowers metasurface design and highlights several cutting-edge applications, with a particular focus on the principles and developmental trajectory of D2NN. Finally, the prospects and future directions of this interdisciplinary field are discussed.",
+        "arxiv_id": null,
+        "authors": [
+          {
+            "name": "Yibin Yu",
+            "orcid": null
+          },
+          {
+            "name": "Chee Leong Tan",
+            "orcid": "https://orcid.org/0000-0002-1350-3577"
+          },
+          {
+            "name": "Jing Xu",
+            "orcid": "https://orcid.org/0000-0001-9886-5827"
+          }
+        ],
+        "cited_by_count": 0,
+        "doi": "10.29026/oet.2026.260021",
+        "landing_page": "https://doi.org/10.29026/oet.2026.260021",
+        "open_access_url": "https://doi.org/10.29026/oet.2026.260021",
+        "openalex_id": "https://openalex.org/W7240939468",
+        "provider": "openalex",
+        "provider_id": "https://openalex.org/W7240939468",
+        "publication_date": "2026-01-01",
+        "title": "Review for artificial intelligence metasurface photonics",
+        "venue": "Opto-Electronic Technology",
+        "year": 2026
+      },
+      "retrieved_at": "2026-12-06T00:44:14.092788Z",
+      "status": "found"
+    },
     "openalex:doi:10.32604/sdhm.2026.087400": {
       "expires_at": "2026-12-20T00:40:30.971894Z",
       "record": {
@@ -39170,6 +39818,36 @@
         "year": 2026
       },
       "retrieved_at": "2026-10-30T00:48:52.497641Z",
+      "status": "found"
+    },
+    "openalex:doi:10.3390/photonics13121138": {
+      "expires_at": "2027-01-05T00:44:17.068695Z",
+      "record": {
+        "abstract": "Nonlinear activation functions are essential in photonic neural networks. We propose and numerically investigate a reconfigurable electro-optic activation function based on a microring resonator with input-power-dependent coupling. An input optical-power tap and detection-and-drive chain control the differential phase of a balanced Mach–Zehnder interferometer coupler. An analytical mapping relates input power to raw transmitted power through three programmable parameters and a common input–output power reference. Fitting to Softplus, sigmoid, and inverse-quadratic radial-basis targets separates shape error from unscaled output error; the Softplus target with sharpness 5 gives a raw RMSE of 0.0046. The raw response is embedded in a 784–64–10 MNIST classifier and compared with mapping-only and ReLU references. With the main power encoder at s=0.2, joint optimization of the three shared device parameters and network weights improves mean MNIST accuracy by 0.818 and 0.388 percentage points relative to the corresponding fixed Softplus and radial-basis initializations across five matched seeds. The best device mean accuracy is 95.326%, below the 95.922% ReLU reference. On Fashion-MNIST, joint optimization improves mean accuracy over the corresponding fixed devices by 0.946 and 0.698 percentage points for the Softplus and radial-basis initializations, respectively. Joint training thus adapts the modeled activation response to the classification task.",
+        "arxiv_id": null,
+        "authors": [
+          {
+            "name": "Zhibang Guo",
+            "orcid": null
+          },
+          {
+            "name": "Lingfang Wang",
+            "orcid": null
+          }
+        ],
+        "cited_by_count": 0,
+        "doi": "10.3390/photonics13121138",
+        "landing_page": "https://doi.org/10.3390/photonics13121138",
+        "open_access_url": "https://doi.org/10.3390/photonics13121138",
+        "openalex_id": "https://openalex.org/W7241625487",
+        "provider": "openalex",
+        "provider_id": "https://openalex.org/W7241625487",
+        "publication_date": "2026-11-30",
+        "title": "Reconfigurable and Trainable Electro-Optic Nonlinear Activation Functions with a Power-Driven Coupling-Modulated Microring Resonator",
+        "venue": "Photonics",
+        "year": 2026
+      },
+      "retrieved_at": "2026-12-06T00:44:17.068695Z",
       "status": "found"
     },
     "openalex:doi:10.3390/pr14203345": {
@@ -42113,6 +42791,40 @@
       "retrieved_at": "2026-10-04T01:35:59.900378Z",
       "status": "found"
     },
+    "openalex:title:029b88455db035b0d15376f6ff642e59ae2a6b1ee5f302ab57ed448f3e68ea68": {
+      "expires_at": "2026-12-13T00:44:09.912429Z",
+      "record": {
+        "abstract": "Few-shot test-time domain adaptation seeks to adapt a pretrained model to a new domain using only a small unlabeled support set. Existing approaches often require test-time optimization or construct target updates by combining a pre-fitted collection of source-domain adapters. We introduce Proposal2Adapter, an amortized, gradient-free framework that generates a target-domain adapter through a hypernetwork. We study two permutation-invariant synthesis rules. Decode-aggregate decodes one low-rank update proposal per support example and averages the completed updates, whereas aggregate-decode first averages support codes and then decodes a single update. With linear factor decoders, decode-aggregate depends on the empirical second moment of the support codes and can represent updates of rank up to $|\\mathcal S|r$, while aggregate-decode depends on the mean code and remains rank at most $r$. We train episodically across labeled source domains and evaluate on iWildCam, FMoW, and PovertyMap from WILDS, as well as held-out manipulation tasks from LIBERO. On iWildCam, aggregate-decode achieves 39.22 macro-F1 with ViT-B/16, the strongest result among the compared same-backbone methods. Controlled studies show that OOD performance and support-dependent specialization improve as source supervision becomes richer and better aligned with support-identifiable variation. These results establish direct support-to-adapter generation as a scalable approach to few-shot test-time adaptation and reveal how aggregation order and source-domain richness shape adapter capacity and support-dependent specialization.",
+        "arxiv_id": "https://arxiv.org/abs/2611.38292",
+        "authors": [
+          {
+            "name": "Adhitya Kamakshidasan",
+            "orcid": "https://orcid.org/0000-0002-0221-0568"
+          },
+          {
+            "name": "Xiaoya Tang",
+            "orcid": null
+          },
+          {
+            "name": "Tolga Taşdizen",
+            "orcid": "https://orcid.org/0000-0001-6574-0366"
+          }
+        ],
+        "cited_by_count": 0,
+        "doi": "10.48550/arxiv.2611.38292",
+        "landing_page": "https://arxiv.org/abs/2611.38292",
+        "open_access_url": "https://arxiv.org/abs/2611.38292",
+        "openalex_id": "https://openalex.org/W7241974763",
+        "provider": "openalex",
+        "provider_id": "https://openalex.org/W7241974763",
+        "publication_date": "2026-11-27",
+        "title": "Proposal2Adapter: Aggregating Instance-Conditioned Low-Rank Updates for Few-Shot Test-Time Domain Adaptation",
+        "venue": "arXiv",
+        "year": 2026
+      },
+      "retrieved_at": "2026-12-06T00:44:09.912429Z",
+      "status": "found"
+    },
     "openalex:title:030ae187a56c1773800fd09215cb3eda5798f748203667c0a786fb148ff2c72e": {
       "expires_at": "2026-12-04T00:42:51.557420Z",
       "record": {
@@ -42229,6 +42941,36 @@
         "year": 2026
       },
       "retrieved_at": "2026-11-20T00:40:31.939481Z",
+      "status": "found"
+    },
+    "openalex:title:066f89a8b1748174636f87854812a0ff4d7e6066da7f751ae73e4cb7e63a89dc": {
+      "expires_at": "2026-12-13T00:44:25.451415Z",
+      "record": {
+        "abstract": "Optimization algorithms are used virtually everywhere in science and engineering. They can be roughly categorized into gradient-based and gradient-free algorithms. Gradient-based algorithms are efficient when reliable derivative information is available. However, derivatives may be costly, noisy, or unavailable, for example when objective evaluations rely on measurements or the landscape is rugged. Gradient-free algorithms are useful in that setting, but representing and updating an effective search strategy becomes challenging in high-dimensional search spaces. Here, we consider a gradient-free probabilistic optimization framework employing projected entangled pair states (PEPS), which we call PEPS-Opt. In this approach, a probability distribution parameterized by a PEPS is iteratively refined to favor configurations with better objective values. We employ a DMRG-like local sweep algorithm that exploits the multilinear structure of the PEPS to update its tensors. We extend direct sampling to 1-norm parameterized PEPS and introduce quantics PEPS with Gray-code encoding for continuous optimization variables. The method is benchmarked on continuous functions, Ising spin glasses, and parameter optimization of the quantum approximate optimization algorithm (QAOA), using both exact and shot-noise-limited objective evaluations. Across these problems, PEPS-Opt achieves competitive performance with established gradient-free optimizers, proving particularly effective on rugged landscapes and for deeper QAOA circuits, while remaining robust under finite-shot measurement noise.",
+        "arxiv_id": "https://arxiv.org/abs/2611.41358",
+        "authors": [
+          {
+            "name": "Aditya Dubey",
+            "orcid": "https://orcid.org/0000-0003-4240-0478"
+          },
+          {
+            "name": "Zeki Zeybek",
+            "orcid": "https://orcid.org/0000-0002-7450-2017"
+          }
+        ],
+        "cited_by_count": 0,
+        "doi": "10.48550/arxiv.2611.41358",
+        "landing_page": "https://arxiv.org/abs/2611.41358",
+        "open_access_url": "https://arxiv.org/abs/2611.41358",
+        "openalex_id": "https://openalex.org/W7241950628",
+        "provider": "openalex",
+        "provider_id": "https://openalex.org/W7241950628",
+        "publication_date": "2026-11-30",
+        "title": "Learning Probability Distributions for Black-Box Optimization with Projected Entangled Pair States",
+        "venue": "arXiv",
+        "year": 2026
+      },
+      "retrieved_at": "2026-12-06T00:44:25.451415Z",
       "status": "found"
     },
     "openalex:title:0675adf80fd21d2932cffe9e583a41704ebea694ca6bb6d572c7bf0aa7579a7b": {
@@ -42385,6 +43127,12 @@
       "expires_at": "2026-09-20T01:07:26.646522Z",
       "record": null,
       "retrieved_at": "2026-09-13T01:07:26.646522Z",
+      "status": "not_found"
+    },
+    "openalex:title:093e928486a8f564394dcd3af8b6d09643d27343924e2c4095885621ca5e8b6c": {
+      "expires_at": "2026-12-13T00:44:11.300240Z",
+      "record": null,
+      "retrieved_at": "2026-12-06T00:44:11.300240Z",
       "status": "not_found"
     },
     "openalex:title:0c33755d6a2894feebc406bce7bbf52bfaca24f41cae949389b38d192ec8f017": {
@@ -42823,6 +43571,32 @@
         "year": 2026
       },
       "retrieved_at": "2026-11-09T00:44:17.458337Z",
+      "status": "found"
+    },
+    "openalex:title:1aaeabf181cee02b0d35cdbf3776a5de3875870d7900607bf2f2fa783273f281": {
+      "expires_at": "2026-12-13T00:44:13.442426Z",
+      "record": {
+        "abstract": "Partial minimization of a quadratic form (PMQ), which minimizes a quadratic form over a subset of variables while the other variables are fixed, underlies second-order pruning methods such as Optimal Brain Surgeon, where the loss increase caused by removing weights is compensated by adjusting the remaining weights. We extend this use of PMQ to the task of compensating for the performance degradation of neural networks deployed on noisy hardware. We treat \\textit{Noise as Pruning} (NaP): noise parameters play the role of pruned weights as constrained variables. In the proposed framework, we express the full solution set as a pseudo-inverse solution plus a null vector of the coefficient block for the adjustable variables, which requires no damping even when the block is singular. We distinguish three noise-compensation problems: weight NaP, where the PMQ is formulated in the weight space with the quadratic form coefficients carrying information of the training; decomposed-weight NaP, where the quadratic form is transformed from the weight space to the space of device parameters and noise parameters; and noise-extended NaP, where the domain of the quadratic form is extended from the space of learning variables to the space augmented by noise parameters. Experiments on an optical neural network and quantum neural networks demonstrate that all three types of NaP improve noise tolerance, as measured by test accuracy. NaP offers a way of repurposing network pruning techniques for noise compensation.",
+        "arxiv_id": "https://arxiv.org/abs/2611.40982",
+        "authors": [
+          {
+            "name": "Yoshihiro Mitsuka",
+            "orcid": "https://orcid.org/0009-0004-2879-3185"
+          }
+        ],
+        "cited_by_count": 0,
+        "doi": "10.48550/arxiv.2611.40982",
+        "landing_page": "https://arxiv.org/abs/2611.40982",
+        "open_access_url": "https://arxiv.org/abs/2611.40982",
+        "openalex_id": "https://openalex.org/W7241973068",
+        "provider": "openalex",
+        "provider_id": "https://openalex.org/W7241973068",
+        "publication_date": "2026-11-30",
+        "title": "Noise as Pruning: Quadratic-Form Minimization for Neural Networks on Noisy Hardware",
+        "venue": "arXiv",
+        "year": 2026
+      },
+      "retrieved_at": "2026-12-06T00:44:13.442426Z",
       "status": "found"
     },
     "openalex:title:1adc88c76d469186b074be45146ed1c6905b0e273dd119266784192a9811d410": {
@@ -43395,6 +44169,52 @@
         "year": 2026
       },
       "retrieved_at": "2026-11-28T00:41:05.746129Z",
+      "status": "found"
+    },
+    "openalex:title:2dd547547c4b308eacfdd79f65a936227c89f343502b30769807176d361a1e95": {
+      "expires_at": "2026-12-13T00:44:22.122642Z",
+      "record": {
+        "abstract": "Modern large-scale optimization problems increasingly involve matrix- or tensor-valued parameters whose sheer dimension makes full-space optimization computationally impractical. This primer develops a matrix-oriented subspace optimization framework that updates a high-dimensional parameter matrix through low-dimensional updates: at each iteration, the framework selects a low-dimensional subspace, solves a small subproblem within it (exactly or approximately), and lifts the resulting low-dimensional update back to the full parameter matrix. By treating subspace selection as a modular component and decoupling it from the downstream optimizer that solves the reduced subproblem, the framework accommodates random, greedy, power-iteration, and coordinate-aligned subspaces while preserving enough of the original problem structure to reuse established solvers. We instantiate this perspective across stochastic, zeroth-order, second-order, constrained, federated, decentralized, bilevel, and large-language-model training settings. Through derivations and numerical examples, we show that low-dimensional matrix subspace updates can reduce computation, lower the memory footprint of large-scale model training, and cut communication overhead in distributed optimization, all while attaining convergence behavior comparable to full-rank baselines and substantially outperforming coordinate-descent-type variants. The primer is intended as an accessible guide for practitioners seeking computation-efficient and flexible tools for large-scale matrix optimization.",
+        "arxiv_id": "https://arxiv.org/abs/2611.39535",
+        "authors": [
+          {
+            "name": "Yihan Jin",
+            "orcid": null
+          },
+          {
+            "name": "Hengrui Zhang",
+            "orcid": null
+          },
+          {
+            "name": "Wenxuan Wu",
+            "orcid": "https://orcid.org/0000-0002-9212-9092"
+          },
+          {
+            "name": "Jiaqi Zeng",
+            "orcid": null
+          },
+          {
+            "name": "Zixin Zhang",
+            "orcid": "https://orcid.org/0009-0001-5522-7152"
+          },
+          {
+            "name": "Kun Yuan",
+            "orcid": null
+          }
+        ],
+        "cited_by_count": 0,
+        "doi": "10.48550/arxiv.2611.39535",
+        "landing_page": "https://arxiv.org/abs/2611.39535",
+        "open_access_url": "https://arxiv.org/abs/2611.39535",
+        "openalex_id": "https://openalex.org/W7241958334",
+        "provider": "openalex",
+        "provider_id": "https://openalex.org/W7241958334",
+        "publication_date": "2026-11-29",
+        "title": "A Primer on Matrix Subspace Optimization",
+        "venue": "arXiv",
+        "year": 2026
+      },
+      "retrieved_at": "2026-12-06T00:44:22.122642Z",
       "status": "found"
     },
     "openalex:title:2de09ba9fe45efda4e5eb9882bf3b648703879248f4b14bc847cc7ee73ec9eb6": {
@@ -45087,6 +45907,36 @@
       "retrieved_at": "2026-08-09T00:36:11.627946Z",
       "status": "not_found"
     },
+    "openalex:title:5f98774c5b8c3549bbdd0fd1018849dd98b22082d472fdfa2a2db8fe58e3f484": {
+      "expires_at": "2026-12-13T00:44:10.528890Z",
+      "record": {
+        "abstract": "In this paper, we address coverage improvement via multi-hop repeaters organized in groups or layers. Assuming narrowband communication and TDD, we consider a family of first order methods for local optimization of repeater power allocation/selection under power constraints, which resemble gradient descent or backpropagation in deep learning. For these iterative methods, we evaluate and compare SNR gains, per-iteration complexity, monotonic improvement and convergence speed. We evaluate efficient recursive implementations of gradient ascent on unit spheres with exact line search as well as step-size-free methods for optimization over discrete sets for example when only a subset of the repeaters shall be active with maximum power. Numerical simulations show the gains and monotonic increase of SNR. For a limited system model, this work aims to provide an algorithmic foundation for further studies on more challenging multi-user scenarios with interference.",
+        "arxiv_id": "https://arxiv.org/abs/2612.02144",
+        "authors": [
+          {
+            "name": "Johan Siwerson",
+            "orcid": null
+          },
+          {
+            "name": "Johan Thunberg",
+            "orcid": "https://orcid.org/0000-0002-9738-4148"
+          }
+        ],
+        "cited_by_count": 0,
+        "doi": "10.48550/arxiv.2612.02144",
+        "landing_page": "https://arxiv.org/abs/2612.02144",
+        "open_access_url": "https://arxiv.org/abs/2612.02144",
+        "openalex_id": "https://openalex.org/W7242166169",
+        "provider": "openalex",
+        "provider_id": "https://openalex.org/W7242166169",
+        "publication_date": "2026-12-01",
+        "title": "First Order Propagation Methods for Power Allocation in Multi-Layer Repeater Networks",
+        "venue": "arXiv",
+        "year": 2026
+      },
+      "retrieved_at": "2026-12-06T00:44:10.528890Z",
+      "status": "found"
+    },
     "openalex:title:5fc44aa91eebfc5b48e0c5db8f2d1572302ad27e1be5cad19a32db3811253f1a": {
       "expires_at": "2026-09-09T01:02:17.716449Z",
       "record": null,
@@ -45282,6 +46132,36 @@
       "record": null,
       "retrieved_at": "2026-11-07T00:39:20.723429Z",
       "status": "not_found"
+    },
+    "openalex:title:648358518a9974eac6f8b62b388523955e55d7944a43980d6a2f30da1e699b08": {
+      "expires_at": "2026-12-13T00:44:21.201624Z",
+      "record": {
+        "abstract": "Predicting RNA secondary structure is a fundamental challenge in computational biology, as classical minimum free energy approaches face NP-hard complexity. Existing quantum methods mostly rely on fixed variational quantum eigensolver (VQE) architectures that adapt poorly to sequence-specific structural complexity. This paper presents an adaptive gate-based quantum framework that adjusts circuit depth through a layered Conditional Value-at-Risk VQE architecture. The method builds problem-specific ansatz circuits that encode RNA base-pair interactions into qubit states and refines energy estimates through a hybrid quantum-classical optimization loop. We benchmark seven classical and nature-inspired optimizers (Genetic Algorithm, Particle Swarm Optimization, Pattern Search, Simulated Annealing, Surrogate Optimization, Simultaneous Perturbation Stochastic Approximation, and COBYLA) on a benchmark set of RNA sequences, against ViennaRNA, MATLAB MFE, and ProbKnot. Population-based and direct-search methods outperform gradient-dependent and surrogate-based approaches. Genetic Algorithm, Particle Swarm Optimization, and Pattern Search achieve mean sensitivities of 70%, 70%, and 67%, and mean specificities of 66%, 70%, and 61%, respectively, against ViennaRNA. Intermediate circuit depths yield higher accuracy than the first layer, suggesting that adaptive layering captures structural complexity without the noise susceptibility of overly deep circuits. To our knowledge, this is the first comparative study of optimization algorithms for quantum RNA secondary structure prediction and the first application of an adaptive layered quantum approach to this problem, offering insights into algorithm-circuit co-design for hybrid quantum-classical bioinformatics pipelines.",
+        "arxiv_id": "https://arxiv.org/abs/2611.40637",
+        "authors": [
+          {
+            "name": "Seyede Sahebeh Nabavi",
+            "orcid": null
+          },
+          {
+            "name": "Somayyeh Koohi",
+            "orcid": "https://orcid.org/0000-0002-3105-2511"
+          }
+        ],
+        "cited_by_count": 0,
+        "doi": "10.48550/arxiv.2611.40637",
+        "landing_page": "https://arxiv.org/abs/2611.40637",
+        "open_access_url": "https://arxiv.org/abs/2611.40637",
+        "openalex_id": "https://openalex.org/W7241982219",
+        "provider": "openalex",
+        "provider_id": "https://openalex.org/W7241982219",
+        "publication_date": "2026-11-30",
+        "title": "Quantum Computing for RNA Secondary Structure Prediction: An Adaptive Layered CVaR-VQE Framework with Comprehensive Evaluation of Optimization Algorithms",
+        "venue": "arXiv",
+        "year": 2026
+      },
+      "retrieved_at": "2026-12-06T00:44:21.201624Z",
+      "status": "found"
     },
     "openalex:title:65e40c751746554da0d9b25435ce98430be064c05f84c0f03047d11fa6ac86c2": {
       "expires_at": "2026-10-18T01:15:41.808922Z",
@@ -46825,11 +47705,63 @@
       "retrieved_at": "2026-11-10T00:40:01.756412Z",
       "status": "found"
     },
+    "openalex:title:94aa821ca9945e93d9c9b64fdad12549032fe5881d7d4c83b0d7e50b16f63a86": {
+      "expires_at": "2026-12-13T00:44:15.115650Z",
+      "record": null,
+      "retrieved_at": "2026-12-06T00:44:15.115650Z",
+      "status": "not_found"
+    },
     "openalex:title:9516831af358386c3b41e5eb5eb9d06c5f4af115830305bc7c47cc06d832318e": {
       "expires_at": "2026-09-07T01:07:12.337805Z",
       "record": null,
       "retrieved_at": "2026-08-31T01:07:12.337805Z",
       "status": "not_found"
+    },
+    "openalex:title:964912541b64902991d31f966a772d5930660866124ea18589019e658011d4e4": {
+      "expires_at": "2026-12-13T00:44:17.536763Z",
+      "record": {
+        "abstract": "To make use of Earth observation (EO) foundation models, users must train a task-specific decoder, and often also fine-tune the foundational encoder for their task. This adds computational cost and can lead to overfitting when labeled examples are scarce. We propose an alternative way to employ pretrained foundation models: we show that one can, without any gradient-based optimization, reorganize the geometry of the pretrained feature space such that it becomes decodable with elementary predictors. Using ideas from self-supervised feature learning, we warp the feature space to give it an isotropic Gaussian distribution, and show that in this transformed space accurate predictions can be made with simple kernel-based prediction. The principle generalizes across different EO foundation models and makes it easy to integrate additional features such as DINOv3 as well as classical handcrafted spectral descriptors. Our approach is computationally very cheap and takes only a few minutes to set up. Across multiple EO benchmarks, its performance is comparable to the state of the art (sometimes even better). Moreover, it remains effective in data-scarce and few-shot settings.",
+        "arxiv_id": "https://arxiv.org/abs/2611.38700",
+        "authors": [
+          {
+            "name": "Dominik J. Mühlematter",
+            "orcid": null
+          },
+          {
+            "name": "Philip Janz",
+            "orcid": null
+          },
+          {
+            "name": "Xue Xia",
+            "orcid": null
+          },
+          {
+            "name": "Konrad Schindler",
+            "orcid": "https://orcid.org/0000-0002-3172-9246"
+          },
+          {
+            "name": "Helge Aasen",
+            "orcid": "https://orcid.org/0000-0003-4343-0476"
+          },
+          {
+            "name": "Mehmet Özgür Türkoglu",
+            "orcid": "https://orcid.org/0000-0003-1446-2778"
+          }
+        ],
+        "cited_by_count": 0,
+        "doi": "10.48550/arxiv.2611.38700",
+        "landing_page": "https://arxiv.org/abs/2611.38700",
+        "open_access_url": "https://arxiv.org/abs/2611.38700",
+        "openalex_id": "https://openalex.org/W7241953471",
+        "provider": "openalex",
+        "provider_id": "https://openalex.org/W7241953471",
+        "publication_date": "2026-11-28",
+        "title": "From Frozen Features to Gaussian Token Spaces: Gradient-Free Kernel Prediction for Earth Observation",
+        "venue": "arXiv",
+        "year": 2026
+      },
+      "retrieved_at": "2026-12-06T00:44:17.536763Z",
+      "status": "found"
     },
     "openalex:title:96a30e3b3d0fc926b817f3f826bb51f84b52e22e952552ed7b23de11f1a85e67": {
       "expires_at": "2026-10-18T01:15:40.467434Z",
@@ -48255,6 +49187,52 @@
       "retrieved_at": "2026-11-24T00:38:54.947743Z",
       "status": "found"
     },
+    "openalex:title:b3b88f9c892ed15b2b70eaeb8821bfe2a30a71446e241fe1f018cb9f7c23975d": {
+      "expires_at": "2026-12-13T00:44:15.629066Z",
+      "record": {
+        "abstract": "While deep convolutional neural networks have revolutionized medical image segmentation, their reliance on power-intensive processors creates a bottleneck for real-time point-of-care diagnostics. To bypass this, we propose a hybrid opto-electronic framework that offloads high-dimensional feature extraction directly into the system's physical optics via a diffractive optical neural network (ONN). By leveraging the physical properties of light such as diffraction and interference, this model executes complex spatial convolutions at the speed of light with near-zero energy consumption. We introduce several optical architectural variants, and demonstrate through physically grounded simulations that hybrid opto-electronic neural networks achieve competitive performance against state-of-the-art lightweight electronic networks alone on skin lesion segmentation tasks. This work establishes a scalable \"digital twin\" for future medical devices that compute natively within the imaging optics, enabling high-resolution, sub-nanosecond latency inference at the edge device. Source codes will be made public at: https://github.com/ucsdbiag/DRONE",
+        "arxiv_id": "https://arxiv.org/abs/2612.01070",
+        "authors": [
+          {
+            "name": "Soumitri Chattopadhyay",
+            "orcid": "https://orcid.org/0000-0002-2647-6053"
+          },
+          {
+            "name": "Yujie Wang",
+            "orcid": null
+          },
+          {
+            "name": "Debabrata Mandal",
+            "orcid": null
+          },
+          {
+            "name": "Basar Demir",
+            "orcid": "https://orcid.org/0000-0002-8344-965X"
+          },
+          {
+            "name": "Marc Niethammer",
+            "orcid": "https://orcid.org/0009-0003-7340-9050"
+          },
+          {
+            "name": "Praneeth Chakravarthula",
+            "orcid": "https://orcid.org/0000-0002-3092-7435"
+          }
+        ],
+        "cited_by_count": 0,
+        "doi": "10.48550/arxiv.2612.01070",
+        "landing_page": "https://arxiv.org/abs/2612.01070",
+        "open_access_url": "https://arxiv.org/abs/2612.01070",
+        "openalex_id": "https://openalex.org/W7242202518",
+        "provider": "openalex",
+        "provider_id": "https://openalex.org/W7242202518",
+        "publication_date": "2026-12-01",
+        "title": "DRONE: Diffractive Optical Neural Networks for Ultra-Light-Weight Medical Image Segmentation",
+        "venue": "arXiv",
+        "year": 2026
+      },
+      "retrieved_at": "2026-12-06T00:44:15.629066Z",
+      "status": "found"
+    },
     "openalex:title:b5509c9d2891b597e8f1fe98a6d574ceb88b225d99aa4fce30ccc86f4f68b86c": {
       "expires_at": "2026-09-09T01:02:20.542879Z",
       "record": {
@@ -49601,6 +50579,44 @@
       "retrieved_at": "2026-11-15T00:44:08.500707Z",
       "status": "not_found"
     },
+    "openalex:title:daebf00991932ec6bbec873057bafb95fe3c415bb34b7fca1d1c25c58c7787ed": {
+      "expires_at": "2026-12-13T00:44:09.244642Z",
+      "record": {
+        "abstract": "We introduce Quadratic Upper-Lower Envelope Search (QULES), a derivative-free method for unconstrained nonconvex optimization. A nonconvex subproblem seeks to reduce the curvature gap between quadratic envelopes that bound sampled objective values and share a center in a trust region around the incumbent. QULES evaluates the objective at this center, where the upper envelope attains its minimum, and compares the actual decrease with the envelope's prediction. To represent curvature away from the coordinate axes, we introduce QULES-R, a variant that adapts the envelopes' orthogonal frame using previously evaluated points without needing additional objective evaluations. We prove that the gradient norm tends to zero along the full sequence for continuously differentiable objectives with a compact initial lower level set and uniformly bounded upper-envelope curvature on radius reductions. With the same curvature bound, Lipschitz gradients on sample segments and objective values bounded below along the iterates, we bound the objective evaluations needed to reach a gradient norm of at most $\\varepsilon$. Including initialization and geometry repair, the bounds are $\\mathcal{O}(n^2\\varepsilon^{-2})$ for QULES with $\\mathcal{O}(n)$ retained samples and $\\mathcal{O}(n^3\\varepsilon^{-2})$ for QULES-R with $\\mathcal{O}(n^2)$ retained samples, when the remaining constants are independent of $n$. Within $50(n+1)$ evaluations per problem at a relative objective-gap tolerance of $10^{-7}$, QULES-R reached 25/25 targets on rotated ill-conditioned problems and 30/35 on the Moré-Garbow-Hillstrom suite, compared with 13/25 and 26/35, respectively, for Powell's quadratic-interpolation method NEWUOA.",
+        "arxiv_id": "https://arxiv.org/abs/2611.38216",
+        "authors": [
+          {
+            "name": "Fatih Demirci",
+            "orcid": "https://orcid.org/0000-0003-1497-3017"
+          },
+          {
+            "name": "Sabug, Lorenzo, Jr.",
+            "orcid": null
+          },
+          {
+            "name": "Urban Fasel",
+            "orcid": "https://orcid.org/0000-0002-3716-686X"
+          },
+          {
+            "name": "Eric C. Kerrigan",
+            "orcid": "https://orcid.org/0000-0002-3967-1544"
+          }
+        ],
+        "cited_by_count": 0,
+        "doi": "10.48550/arxiv.2611.38216",
+        "landing_page": "https://arxiv.org/abs/2611.38216",
+        "open_access_url": "https://arxiv.org/abs/2611.38216",
+        "openalex_id": "https://openalex.org/W7241989890",
+        "provider": "openalex",
+        "provider_id": "https://openalex.org/W7241989890",
+        "publication_date": "2026-11-27",
+        "title": "Quadratic Envelope Search for Evaluation-Efficient Derivative-Free Optimization",
+        "venue": "arXiv",
+        "year": 2026
+      },
+      "retrieved_at": "2026-12-06T00:44:09.244642Z",
+      "status": "found"
+    },
     "openalex:title:dbb7b2f0b602dda6bb264b5f39eeec51cebde5c6996ecc615c306031c46867a6": {
       "expires_at": "2026-08-25T04:25:33.119801Z",
       "record": null,
@@ -49905,6 +50921,56 @@
         "year": 2026
       },
       "retrieved_at": "2026-10-12T01:18:09.545863Z",
+      "status": "found"
+    },
+    "openalex:title:e4e4149e2808edcf276f0393b1dd57c53ede4af16e79d75ae9fb2a90a3765feb": {
+      "expires_at": "2026-12-13T00:44:13.922615Z",
+      "record": {
+        "abstract": "Coherent Ising machines (CIMs) are non-von Neumann optical neural networks (ONNs) for NP-hard combinatorial optimization. Conventional CIMs based on degenerate optical parametric oscillators (DOPOs) or standard bistable cavities often become trapped in high-energy local minima when solving dense, geometrically frustrated spin problems. This limitation arises from amplitude inhomogeneity and the lack of non-adiabatic barrier-crossing mechanisms in passive pitchfork bifurcations. We propose and demonstrate an ONN that connects driven-dissipative photonic Bose-Hubbard dimers. The network uses their established non-equilibrium spiking dynamics to escape local traps deterministically and accelerate ground-state discovery. Each node is a photonic dimer of two evanescently coupled nonlinear Kerr microcavities. By operating near a global homoclinic (or saddle-node on invariant circle) bifurcation, frustrated nodes autonomously generate giant optical intensity spikes accompanied by quantized topological $2π$ phase slips, inverting trapped spins across high energy barriers. A nonlinear feedback error correction (FEC) loop operates alongside the faster spiking dynamics. It equalizes modal amplitudes and stabilizes newly inverted spins in global minimum basins. Numerical benchmarks across frustrated Möbius ladders and spin-glass instances ($N=20, 50, 100$) show an increase in ground-state success probability (from $10.35\\%$ in baseline dimers to $100\\%$ in our hybrid spiking-FEC framework) alongside an order-of-magnitude reduction in Time-to-Solution (TTS). In a 16-agent cooperative multi-agent reinforcement learning (MARL) task on a frustrated Möbius interaction topology, Spike + FEC achieves a mean team reward of 20.93 after 60 training episodes, close to the theoretical maximum of 21.60 and outperforming classical simulated annealing (16.80) and the baseline photonic dimer CIM (11.38).",
+        "arxiv_id": "https://arxiv.org/abs/2611.39193",
+        "authors": [
+          {
+            "name": "Mahmood Hasani",
+            "orcid": "https://orcid.org/0009-0003-9546-7614"
+          },
+          {
+            "name": "Masiha Rabeie",
+            "orcid": null
+          },
+          {
+            "name": "Atena Shircharandabi",
+            "orcid": null
+          },
+          {
+            "name": "Mehrdad Ghasemi",
+            "orcid": null
+          },
+          {
+            "name": "Mobin Motaharifar",
+            "orcid": "https://orcid.org/0009-0008-7194-9893"
+          },
+          {
+            "name": "Mike Banad",
+            "orcid": null
+          },
+          {
+            "name": "Sarah Sharif",
+            "orcid": null
+          }
+        ],
+        "cited_by_count": 0,
+        "doi": "10.48550/arxiv.2611.39193",
+        "landing_page": "https://arxiv.org/abs/2611.39193",
+        "open_access_url": "https://arxiv.org/abs/2611.39193",
+        "openalex_id": "https://openalex.org/W7241952454",
+        "provider": "openalex",
+        "provider_id": "https://openalex.org/W7241952454",
+        "publication_date": "2026-11-29",
+        "title": "Integrated Coherent Ising Machine Based on Spiking Dynamics of Photonic Bose-Hubbard Dimers With Applications in Multi-Agent Reinforcement Learning",
+        "venue": "arXiv",
+        "year": 2026
+      },
+      "retrieved_at": "2026-12-06T00:44:13.922615Z",
       "status": "found"
     },
     "openalex:title:e510bc2da1498b089c5570088fe9163b3b99198e44e6d17e0ac1d5d373b3a61a": {
@@ -50620,6 +51686,48 @@
       "record": null,
       "retrieved_at": "2026-09-05T00:59:46.431467Z",
       "status": "not_found"
+    },
+    "openalex:title:fabcbf760619bb1b732d0e98bb6828674172f19e9330b40ef4b2935d45e30b49": {
+      "expires_at": "2026-12-13T00:44:21.522535Z",
+      "record": {
+        "abstract": "Representation learning for high-dimensional continuous signals (e.g., physiological sensors, temporal sequences, and scientific data) is a central challenge in modern machine learning. While deep supervised and contrastive models achieve remarkable performance, they typically rely on iterative gradient optimization, complex negative sampling heuristics, and massive datasets, which can lead to overfitting or computational bottlenecks in sample-constrained regimes. Conversely, traditional statistical dimensionality reduction methods are hampered by discretization biases (slicing) or hyperparameter fragility. To bridge this gap, we propose the Martingale Difference Divergence Operator (MDDO), a rigorous spectral operator that captures exact conditional mean dependencies in Hilbert spaces. Strikingly, MDDO naturally translates into a closed-form supervised contrastive mechanism, achieving discriminative separation without explicit negative sampling. Building upon this theoretical foundation, we further introduce Functional Slicing-Free Inverse Regression (FSFIR), an analytical representation learning framework. By solving a single generalized eigenvalue problem, FSFIR extracts the optimal task-relevant subspace, completely bypassing iterative training epochs and manual slice selection. Comprehensive experiments demonstrate that FSFIR provides a highly sample-efficient, robust, and interpretable frontend for continuous signals, achieving competitive performance to deep baselines in a fraction of the computational time.",
+        "arxiv_id": "https://arxiv.org/abs/2611.38543",
+        "authors": [
+          {
+            "name": "Songtao Tian",
+            "orcid": null
+          },
+          {
+            "name": "Zixiong Yu",
+            "orcid": "https://orcid.org/0009-0008-9728-2484"
+          },
+          {
+            "name": "Bohan Li",
+            "orcid": null
+          },
+          {
+            "name": "Guhan Chen",
+            "orcid": null
+          },
+          {
+            "name": "Rui Chen",
+            "orcid": null
+          }
+        ],
+        "cited_by_count": 0,
+        "doi": "10.48550/arxiv.2611.38543",
+        "landing_page": "https://arxiv.org/abs/2611.38543",
+        "open_access_url": "https://arxiv.org/abs/2611.38543",
+        "openalex_id": "https://openalex.org/W7241974840",
+        "provider": "openalex",
+        "provider_id": "https://openalex.org/W7241974840",
+        "publication_date": "2026-11-28",
+        "title": "MDDO: An Analytical Spectral Operator for Supervised Contrastive Representation Learning on Continuous Signals",
+        "venue": "arXiv",
+        "year": 2026
+      },
+      "retrieved_at": "2026-12-06T00:44:21.522535Z",
+      "status": "found"
     },
     "openalex:title:fb340d40c31aef19cd32e2a782bdc6d277b51df718403568682586ec0e9a55db": {
       "expires_at": "2026-12-05T00:40:55.400178Z",

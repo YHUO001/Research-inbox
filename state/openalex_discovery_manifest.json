@@ -1,26 +1,25 @@
 {
   "accepted_candidate_ids": [
-    "5bb637392371960cef960eb1",
-    "8e5a63f52125b696c9803d32",
-    "93a68f548d5bc5f7514f9f52",
-    "faa0cfb19b09c5d4fda3bf26"
+    "2bee14e0dfa00130e2b6b776",
+    "643e683801e94fb02440c7af",
+    "e4fc72590a22ef6275d0e3cc"
   ],
-  "accepted_count": 4,
-  "built_at": "2026-12-05T00:41:28.639160Z",
+  "accepted_count": 3,
+  "built_at": "2026-12-06T00:44:04.421874Z",
   "discovery_version": 1,
-  "duplicate_count": 2,
+  "duplicate_count": 4,
   "duplicate_reasons": {
-    "openalex_work_id": 2
+    "openalex_work_id": 4
   },
   "filtered_count": 81,
   "invalid_count": 0,
   "query_error_count": 0,
   "query_summaries": [
     {
-      "accepted": 0,
+      "accepted": 2,
       "duplicates": 0,
       "error": null,
-      "filtered": 10,
+      "filtered": 8,
       "invalid": 0,
       "project_id": "optical-neural-networks",
       "query_id": "optical-neural-network",
@@ -67,10 +66,10 @@
       "raw_results": 10
     },
     {
-      "accepted": 1,
+      "accepted": 0,
       "duplicates": 0,
       "error": null,
-      "filtered": 9,
+      "filtered": 10,
       "invalid": 0,
       "project_id": "optical-neural-networks",
       "query_id": "physical-neural-network-training",
@@ -87,8 +86,8 @@
       "raw_results": 10
     },
     {
-      "accepted": 2,
-      "duplicates": 0,
+      "accepted": 0,
+      "duplicates": 2,
       "error": null,
       "filtered": 8,
       "invalid": 0,
@@ -100,18 +99,18 @@
       "accepted": 0,
       "duplicates": 1,
       "error": null,
-      "filtered": 6,
+      "filtered": 7,
       "invalid": 0,
       "project_id": "zeroth-order-optimization",
       "query_id": "zeroth-order-optical",
-      "raw_results": 7
+      "raw_results": 8
     }
   ],
-  "raw_result_count": 87,
-  "registry_candidate_count": 932,
-  "registry_sha256": "65ee78e3193c376b83b39ff465ce44f7073c10dd4e696d93a918d131f876a6da",
+  "raw_result_count": 88,
+  "registry_candidate_count": 953,
+  "registry_sha256": "673c3243195ebdaeb8c3a9c631ee521a962ab7f37e7852183d0f81161dffb061",
   "schema_version": 1,
   "status": "completed",
-  "window_end": "2026-12-05",
-  "window_start": "2026-12-01"
+  "window_end": "2026-12-06",
+  "window_start": "2026-12-02"
 }

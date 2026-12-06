@@ -1,10 +1,34 @@
 # Research Inbox 长期知识库索引
 
-- 论文数：`154`
-- 更新时间：`2026-12-05T00:42:48.947668Z`
+- 论文数：`157`
+- 更新时间：`2026-12-06T00:45:17.709775Z`
 - 正文原文：`不保存`
 
 ## optical-neural-networks
+
+### Reconfigurable and Trainable Electro-Optic Nonlinear Activation Functions with a Power-Driven Coupling-Modulated Microring Resonator
+
+- DOI/链接：[10.3390/photonics13121138](https://doi.org/10.3390/photonics13121138)
+- 期刊/年份：Photonics，2026
+- 摘要日期：`2026-12-06`
+- 候选 ID：`d8f90ebccf2a02a1e6dbf6d7`
+- 标签：application:fashion-mnist 图像分类, application:mnist 手写数字分类, architecture:unclear, hardware_validation:simulation_only, project:optical-neural-networks
+
+### Metasurface accelerated neural networks for gaze estimation in AR and VR
+
+- DOI/链接：[10.1038/s41467-026-80377-z](https://doi.org/10.1038/s41467-026-80377-z)
+- 期刊/年份：Nature Communications，2026
+- 摘要日期：`2026-12-06`
+- 候选 ID：`5a394fde83e132aa35b9f155`
+- 标签：application:注视估计, application:眼部分割, architecture:unclear, hardware_validation:physical_experiment, project:optical-neural-networks
+
+### DRONE: Diffractive Optical Neural Networks for Ultra-Light-Weight Medical Image Segmentation
+
+- DOI/链接：[10.48550/arxiv.2612.01070](https://doi.org/10.48550/arxiv.2612.01070)
+- 期刊/年份：arXiv，2026
+- 摘要日期：`2026-12-06`
+- 候选 ID：`afee785f2cd126a0f7b3c12d`
+- 标签：application:皮肤病灶分割, architecture:free_space, hardware_validation:simulation_only, project:optical-neural-networks
 
 ### Integrated time-synthetic photonic processor with programmable network topology
 
