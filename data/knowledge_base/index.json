@@ -99,6 +99,15 @@
       "summary_record_sha256": "72de678c7f19fb47152aa7abaa573c88b7cf0df11e1fbd68631ac8944a2adf50",
       "title": "Quantum-limited imaging using diffractive optical neural networks"
     },
+    "0d1e773eb34b848f0d940339": {
+      "digest_date": "2026-12-07",
+      "doi": "10.48550/arxiv.2612.03361",
+      "matched_projects": [
+        "zeroth-order-optimization"
+      ],
+      "summary_record_sha256": "7565af07406ca8a70e106d5fa3f669856b36b8f951fb33fb1c00becbfb4b9dbf",
+      "title": "Stabilizing Zeroth-Order Fine-Tuning of Mixture-of-Experts via One-Sided Estimation and Expert Replay"
+    },
     "0e5c75b6132afcfb1f7afb17": {
       "digest_date": "2026-08-09",
       "doi": "10.1145/3837864",
@@ -990,6 +999,15 @@
       "summary_record_sha256": "eb16a9abfaba800a9417e2580eb97490c2dc0909d36a3235cc533bffcd1c331d",
       "title": "All‐Optical Meta‐Convolutional Neural Networks for Reconfigurable Image Identification"
     },
+    "b4c978cb84b7e7dc07e2ed3f": {
+      "digest_date": "2026-12-07",
+      "doi": "10.1007/978-981-92-8119-0_9",
+      "matched_projects": [
+        "zeroth-order-optimization"
+      ],
+      "summary_record_sha256": "7d6d16b8ea64cee633cbbb8ee59d5fb7d0c94121e0abdea8a7d7320724158c7a",
+      "title": "CAPA: Curvature-Aware Perturbation Alignment for Federated Zeroth-Order Fine-Tuning"
+    },
     "b55d3108932c3bfbf5a93ca7": {
       "digest_date": "2026-10-05",
       "doi": "10.48550/arxiv.2610.00276",
@@ -1368,6 +1386,15 @@
       "summary_record_sha256": "93d132ef6f192ed5f0f02b7d685091dd1f864e69c0c4e7df7a8d49a103c5a72c",
       "title": "Graphene-enhanced dual-gate electro-optic micro-ring modulator: An optical neural network design"
     },
+    "f789be48c60693b68513d282": {
+      "digest_date": "2026-12-07",
+      "doi": "10.48550/arxiv.2611.41358",
+      "matched_projects": [
+        "zeroth-order-optimization"
+      ],
+      "summary_record_sha256": "060db7c1597979361802628c3ff6b036f49fa6fdb723bd90de4d1ad63238fcaf",
+      "title": "Learning Probability Distributions for Black-Box Optimization with Projected Entangled Pair States"
+    },
     "faa0cfb19b09c5d4fda3bf26": {
       "digest_date": "2026-12-05",
       "doi": "10.5281/zenodo.24782246",
@@ -1725,6 +1752,11 @@
       "5a394fde83e132aa35b9f155",
       "afee785f2cd126a0f7b3c12d",
       "d8f90ebccf2a02a1e6dbf6d7"
+    ],
+    "2026-12-07": [
+      "0d1e773eb34b848f0d940339",
+      "b4c978cb84b7e7dc07e2ed3f",
+      "f789be48c60693b68513d282"
     ]
   },
   "by_doi": {
@@ -1740,6 +1772,7 @@
     "10.1002/nap2.70302": "93f3ffb1741a00e1480b8ab2",
     "10.1002/nap2.70315": "879145cdb2d594dd2d392a9e",
     "10.1002/nap2.70342": "6584a28300e4e24252061ccc",
+    "10.1007/978-981-92-8119-0_9": "b4c978cb84b7e7dc07e2ed3f",
     "10.1007/s10589-026-00835-8": "c55f09d580d098a54f7078e7",
     "10.1007/s10589-026-00855-4": "ecaf6dd689741a7c3c9a1daf",
     "10.1007/s10915-026-03433-2": "7719ae17086cb97168bebbc5",
@@ -1863,7 +1896,9 @@
     "10.48550/arxiv.2611.34313": "58d8c9b41ad1aabc1edc9450",
     "10.48550/arxiv.2611.35193": "de6176193f686bf8757f9d69",
     "10.48550/arxiv.2611.36805": "0154538e33538267b74f67cc",
+    "10.48550/arxiv.2611.41358": "f789be48c60693b68513d282",
     "10.48550/arxiv.2612.01070": "afee785f2cd126a0f7b3c12d",
+    "10.48550/arxiv.2612.03361": "0d1e773eb34b848f0d940339",
     "10.5281/zenodo.22849810": "4b1739e45289d2156d3b1ed3",
     "10.5281/zenodo.23337932": "c9dee369fd4e64c2389af927",
     "10.5281/zenodo.23422324": "1bbef7ba5398ff216f60580f",
@@ -1993,6 +2028,7 @@
     ],
     "zeroth-order-optimization": [
       "05e945a039d8b6cce82abff1",
+      "0d1e773eb34b848f0d940339",
       "0e5c75b6132afcfb1f7afb17",
       "1075bd8698bce3acb3ce9376",
       "142dc76f41fc25448b82c91e",
@@ -2023,6 +2059,7 @@
       "9e604f17f644449b1f294680",
       "a390258440d82a472251969b",
       "b03b6320be57edd77b3ad7e5",
+      "b4c978cb84b7e7dc07e2ed3f",
       "b55d3108932c3bfbf5a93ca7",
       "b91ab4fbb6d16173353fae91",
       "c55f09d580d098a54f7078e7",
@@ -2043,6 +2080,7 @@
       "f0cf0b80e6f1f53ea347c136",
       "f180e20173fd0995c081891b",
       "f4c6106a0a433a224abb3d56",
+      "f789be48c60693b68513d282",
       "faa0cfb19b09c5d4fda3bf26",
       "fca2cfc597728ee01e2a6032"
     ]
@@ -3033,6 +3071,7 @@
     ],
     "project:zeroth-order-optimization": [
       "05e945a039d8b6cce82abff1",
+      "0d1e773eb34b848f0d940339",
       "0e5c75b6132afcfb1f7afb17",
       "1075bd8698bce3acb3ce9376",
       "142dc76f41fc25448b82c91e",
@@ -3063,6 +3102,7 @@
       "9e604f17f644449b1f294680",
       "a390258440d82a472251969b",
       "b03b6320be57edd77b3ad7e5",
+      "b4c978cb84b7e7dc07e2ed3f",
       "b55d3108932c3bfbf5a93ca7",
       "b91ab4fbb6d16173353fae91",
       "c55f09d580d098a54f7078e7",
@@ -3083,11 +3123,13 @@
       "f0cf0b80e6f1f53ea347c136",
       "f180e20173fd0995c081891b",
       "f4c6106a0a433a224abb3d56",
+      "f789be48c60693b68513d282",
       "faa0cfb19b09c5d4fda3bf26",
       "fca2cfc597728ee01e2a6032"
     ],
     "zo:forward_only": [
       "05e945a039d8b6cce82abff1",
+      "0d1e773eb34b848f0d940339",
       "0e5c75b6132afcfb1f7afb17",
       "1075bd8698bce3acb3ce9376",
       "142dc76f41fc25448b82c91e",
@@ -3116,6 +3158,7 @@
       "9e604f17f644449b1f294680",
       "a390258440d82a472251969b",
       "b03b6320be57edd77b3ad7e5",
+      "b4c978cb84b7e7dc07e2ed3f",
       "b55d3108932c3bfbf5a93ca7",
       "b91ab4fbb6d16173353fae91",
       "c55f09d580d098a54f7078e7",
@@ -3134,11 +3177,13 @@
       "f0cf0b80e6f1f53ea347c136",
       "f180e20173fd0995c081891b",
       "f4c6106a0a433a224abb3d56",
+      "f789be48c60693b68513d282",
       "faa0cfb19b09c5d4fda3bf26",
       "fca2cfc597728ee01e2a6032"
     ],
     "zo:low_rank_or_subspace": [
       "05e945a039d8b6cce82abff1",
+      "0d1e773eb34b848f0d940339",
       "0e5c75b6132afcfb1f7afb17",
       "1075bd8698bce3acb3ce9376",
       "142dc76f41fc25448b82c91e",
@@ -3166,6 +3211,7 @@
       "8e5a63f52125b696c9803d32",
       "9e604f17f644449b1f294680",
       "b03b6320be57edd77b3ad7e5",
+      "b4c978cb84b7e7dc07e2ed3f",
       "b55d3108932c3bfbf5a93ca7",
       "b91ab4fbb6d16173353fae91",
       "c8eab601a12e0edc6ea689c7",
@@ -3183,11 +3229,13 @@
       "f0cf0b80e6f1f53ea347c136",
       "f180e20173fd0995c081891b",
       "f4c6106a0a433a224abb3d56",
+      "f789be48c60693b68513d282",
       "faa0cfb19b09c5d4fda3bf26",
       "fca2cfc597728ee01e2a6032"
     ],
     "zo:query_reuse": [
       "05e945a039d8b6cce82abff1",
+      "0d1e773eb34b848f0d940339",
       "0e5c75b6132afcfb1f7afb17",
       "1075bd8698bce3acb3ce9376",
       "142dc76f41fc25448b82c91e",
@@ -3214,6 +3262,7 @@
       "8e5a63f52125b696c9803d32",
       "9e604f17f644449b1f294680",
       "b03b6320be57edd77b3ad7e5",
+      "b4c978cb84b7e7dc07e2ed3f",
       "b55d3108932c3bfbf5a93ca7",
       "b91ab4fbb6d16173353fae91",
       "c8eab601a12e0edc6ea689c7",
@@ -3231,11 +3280,13 @@
       "f0cf0b80e6f1f53ea347c136",
       "f180e20173fd0995c081891b",
       "f4c6106a0a433a224abb3d56",
+      "f789be48c60693b68513d282",
       "faa0cfb19b09c5d4fda3bf26",
       "fca2cfc597728ee01e2a6032"
     ],
     "zo:structured_perturbation": [
       "05e945a039d8b6cce82abff1",
+      "0d1e773eb34b848f0d940339",
       "0e5c75b6132afcfb1f7afb17",
       "1075bd8698bce3acb3ce9376",
       "142dc76f41fc25448b82c91e",
@@ -3264,6 +3315,7 @@
       "9e604f17f644449b1f294680",
       "a390258440d82a472251969b",
       "b03b6320be57edd77b3ad7e5",
+      "b4c978cb84b7e7dc07e2ed3f",
       "b55d3108932c3bfbf5a93ca7",
       "b91ab4fbb6d16173353fae91",
       "c55f09d580d098a54f7078e7",
@@ -3282,6 +3334,7 @@
       "f0cf0b80e6f1f53ea347c136",
       "f180e20173fd0995c081891b",
       "f4c6106a0a433a224abb3d56",
+      "f789be48c60693b68513d282",
       "faa0cfb19b09c5d4fda3bf26",
       "fca2cfc597728ee01e2a6032"
     ],
@@ -3364,6 +3417,9 @@
     ],
     "CLEO 2026": [
       "5017adbd33e6ddd5c320a4c4"
+    ],
+    "Communications in Computer and Information Science": [
+      "b4c978cb84b7e7dc07e2ed3f"
     ],
     "Computational Optimization and Applications": [
       "c55f09d580d098a54f7078e7",
@@ -3541,11 +3597,13 @@
     ],
     "arXiv": [
       "0154538e33538267b74f67cc",
+      "0d1e773eb34b848f0d940339",
       "2b7ef6139e7a54382d357653",
       "58d8c9b41ad1aabc1edc9450",
       "afee785f2cd126a0f7b3c12d",
       "cc966b67931977a5d14f4380",
-      "de6176193f686bf8757f9d69"
+      "de6176193f686bf8757f9d69",
+      "f789be48c60693b68513d282"
     ],
     "arXiv (Cornell University)": [
       "05e945a039d8b6cce82abff1",
@@ -3608,6 +3666,7 @@
       "0a7a6a25b0c077322aee6b4e",
       "0aaf9a70d0dd89f86bd1e549",
       "0cbf41592278a3ad1b89e219",
+      "0d1e773eb34b848f0d940339",
       "0e5c75b6132afcfb1f7afb17",
       "0ea189a90da076d72e313576",
       "0f1a5e84ef96f969a3a8a8c8",
@@ -3745,6 +3804,7 @@
       "f2cd711300f77a6dfcbc3f64",
       "f4c6106a0a433a224abb3d56",
       "f4eaa19659c54d93478a40d5",
+      "f789be48c60693b68513d282",
       "faa0cfb19b09c5d4fda3bf26",
       "fb9e976eb7e8f5a651e59b29",
       "fca2cfc597728ee01e2a6032",
@@ -3755,10 +3815,11 @@
       "20f009663f332c42eac6aa26",
       "35ca2b5d96e48aa3071b5073",
       "790fd87bc9a673947dfbaac6",
+      "b4c978cb84b7e7dc07e2ed3f",
       "c01ea24e589c31ebd4af01d6"
     ]
   },
-  "paper_count": 157,
+  "paper_count": 160,
   "schema_version": 1,
-  "updated_at": "2026-12-06T00:45:17.709775Z"
+  "updated_at": "2026-12-07T00:46:19.504093Z"
 }

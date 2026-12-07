@@ -1,0 +1,53 @@
+{
+  "built_at": "2026-12-07T00:45:28.353676Z",
+  "digest_date": "2026-12-07",
+  "digest_version": 1,
+  "pending_summary_count": 3,
+  "safety": {
+    "email_enabled": false,
+    "full_text_used": false,
+    "llm_enabled": false,
+    "summary_history_updated": false
+  },
+  "schema_version": 1,
+  "sections": {
+    "must_read": [
+      {
+        "candidate_id": "0d1e773eb34b848f0d940339",
+        "landing_page": "https://arxiv.org/abs/2612.03361",
+        "mandatory": false,
+        "score": 0.8925,
+        "source_type": "google_scholar_email",
+        "status": "pending_model_summary",
+        "title": "Stabilizing Zeroth-Order Fine-Tuning of Mixture-of-Experts via One-Sided Estimation and Expert Replay",
+        "venue": "arXiv",
+        "year": 2026
+      },
+      {
+        "candidate_id": "b4c978cb84b7e7dc07e2ed3f",
+        "landing_page": "https://doi.org/10.1007/978-981-92-8119-0_9",
+        "mandatory": false,
+        "score": 0.74,
+        "source_type": "google_scholar_email",
+        "status": "pending_model_summary",
+        "title": "CAPA: Curvature-Aware Perturbation Alignment for Federated Zeroth-Order Fine-Tuning",
+        "venue": "Communications in Computer and Information Science",
+        "year": 2027
+      },
+      {
+        "candidate_id": "f789be48c60693b68513d282",
+        "landing_page": "https://arxiv.org/abs/2611.41358",
+        "mandatory": false,
+        "score": 0.74,
+        "source_type": "google_scholar_email",
+        "status": "pending_model_summary",
+        "title": "Learning Probability Distributions for Black-Box Optimization with Projected Entangled Pair States",
+        "venue": "arXiv",
+        "year": 2026
+      }
+    ],
+    "next_candidates": []
+  },
+  "status": "preview_pending_model",
+  "summary_count": 0
+}

@@ -1,7 +1,7 @@
 # Research Inbox 长期知识库索引
 
-- 论文数：`157`
-- 更新时间：`2026-12-06T00:45:17.709775Z`
+- 论文数：`160`
+- 更新时间：`2026-12-07T00:46:19.504093Z`
 - 正文原文：`不保存`
 
 ## optical-neural-networks
@@ -863,6 +863,30 @@ Perception
 - 标签：未提供
 
 ## zeroth-order-optimization
+
+### Stabilizing Zeroth-Order Fine-Tuning of Mixture-of-Experts via One-Sided Estimation and Expert Replay
+
+- DOI/链接：[10.48550/arxiv.2612.03361](https://doi.org/10.48550/arxiv.2612.03361)
+- 期刊/年份：arXiv，2026
+- 摘要日期：`2026-12-07`
+- 候选 ID：`0d1e773eb34b848f0d940339`
+- 标签：project:zeroth-order-optimization, zo:forward_only, zo:low_rank_or_subspace, zo:query_reuse, zo:structured_perturbation
+
+### Learning Probability Distributions for Black-Box Optimization with Projected Entangled Pair States
+
+- DOI/链接：[10.48550/arxiv.2611.41358](https://doi.org/10.48550/arxiv.2611.41358)
+- 期刊/年份：arXiv，2026
+- 摘要日期：`2026-12-07`
+- 候选 ID：`f789be48c60693b68513d282`
+- 标签：project:zeroth-order-optimization, zo:forward_only, zo:low_rank_or_subspace, zo:query_reuse, zo:structured_perturbation
+
+### CAPA: Curvature-Aware Perturbation Alignment for Federated Zeroth-Order Fine-Tuning
+
+- DOI/链接：[10.1007/978-981-92-8119-0_9](https://doi.org/10.1007/978-981-92-8119-0_9)
+- 期刊/年份：Communications in Computer and Information Science，2027
+- 摘要日期：`2026-12-07`
+- 候选 ID：`b4c978cb84b7e7dc07e2ed3f`
+- 标签：project:zeroth-order-optimization, zo:forward_only, zo:low_rank_or_subspace, zo:query_reuse, zo:structured_perturbation
 
 ### Experimental Runs for On Zeroth-Order Methods for Large Language Model Post-Training
 
