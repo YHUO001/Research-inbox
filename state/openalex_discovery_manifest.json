@@ -1,21 +1,23 @@
 {
-  "accepted_candidate_ids": [],
-  "accepted_count": 0,
-  "built_at": "2026-12-07T00:45:08.123023Z",
+  "accepted_candidate_ids": [
+    "5f789bc8e18c70857032864d"
+  ],
+  "accepted_count": 1,
+  "built_at": "2026-12-08T00:41:23.399212Z",
   "discovery_version": 1,
-  "duplicate_count": 5,
+  "duplicate_count": 2,
   "duplicate_reasons": {
-    "openalex_work_id": 5
+    "openalex_work_id": 2
   },
-  "filtered_count": 77,
+  "filtered_count": 79,
   "invalid_count": 0,
   "query_error_count": 0,
   "query_summaries": [
     {
       "accepted": 0,
-      "duplicates": 2,
+      "duplicates": 0,
       "error": null,
-      "filtered": 8,
+      "filtered": 10,
       "invalid": 0,
       "project_id": "optical-neural-networks",
       "query_id": "optical-neural-network",
@@ -32,10 +34,10 @@
       "raw_results": 10
     },
     {
-      "accepted": 0,
+      "accepted": 1,
       "duplicates": 0,
       "error": null,
-      "filtered": 10,
+      "filtered": 9,
       "invalid": 0,
       "project_id": "optical-neural-networks",
       "query_id": "diffractive-optical-neural-network",
@@ -83,9 +85,9 @@
     },
     {
       "accepted": 0,
-      "duplicates": 2,
+      "duplicates": 1,
       "error": null,
-      "filtered": 8,
+      "filtered": 9,
       "invalid": 0,
       "project_id": "zeroth-order-optimization",
       "query_id": "zeroth-order-llm",
@@ -103,10 +105,10 @@
     }
   ],
   "raw_result_count": 82,
-  "registry_candidate_count": 969,
-  "registry_sha256": "2bafbe865d9c043c18ad4396c6218140012f9a4fcf8545c00710d8711ef17a82",
+  "registry_candidate_count": 970,
+  "registry_sha256": "751c2b62b17cba8217ca88e8177d27324fee13dcf997b91e7efbe98f2890ad07",
   "schema_version": 1,
   "status": "completed",
-  "window_end": "2026-12-07",
-  "window_start": "2026-12-03"
+  "window_end": "2026-12-08",
+  "window_start": "2026-12-04"
 }

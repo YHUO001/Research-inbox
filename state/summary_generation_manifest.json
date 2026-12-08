@@ -1,141 +1,59 @@
 {
   "abstract_fallback_candidate_ids": [
-    "b4c978cb84b7e7dc07e2ed3f"
+    "5f789bc8e18c70857032864d"
   ],
   "abstract_fallback_count": 1,
   "architecture_evidence": {
-    "0d1e773eb34b848f0d940339": {
+    "5f789bc8e18c70857032864d": {
       "changed": false,
       "free_space_evidence": [],
       "integrated_evidence": [],
-      "previous_type": null,
-      "resolved_type": "unclear"
-    },
-    "b4c978cb84b7e7dc07e2ed3f": {
-      "changed": false,
-      "free_space_evidence": [],
-      "integrated_evidence": [],
-      "previous_type": null,
-      "resolved_type": "unclear"
-    },
-    "f789be48c60693b68513d282": {
-      "changed": false,
-      "free_space_evidence": [],
-      "integrated_evidence": [],
-      "previous_type": null,
+      "previous_type": "unclear",
       "resolved_type": "unclear"
     }
   },
   "architecture_repairs": 0,
   "automatic_history_pending": false,
-  "automatic_queue_candidate_count": 3,
-  "completed_at": "2026-12-07T00:46:19.504093Z",
+  "automatic_queue_candidate_count": 1,
+  "completed_at": "2026-12-08T00:41:58.287627Z",
   "completed_candidate_filtered_count": 0,
   "completed_candidate_ids": [
-    "0d1e773eb34b848f0d940339",
-    "b4c978cb84b7e7dc07e2ed3f",
-    "f789be48c60693b68513d282"
+    "5f789bc8e18c70857032864d"
   ],
   "completion_mode": "automatic_daily_batch_after_local_validation",
   "daily_digest_pending": true,
-  "digest_date": "2026-12-07",
-  "digest_json_file": "runtime-state/data/digests/2026-12-07.generated.json",
-  "digest_markdown_file": "runtime-state/data/digests/2026-12-07.generated.md",
+  "digest_date": "2026-12-08",
+  "digest_json_file": "runtime-state/data/digests/2026-12-08.generated.json",
+  "digest_markdown_file": "runtime-state/data/digests/2026-12-08.generated.md",
   "email_enabled": false,
-  "estimated_cost_cny": 0.0618122,
+  "estimated_cost_cny": 0.0127742,
   "execution_mode": "automatic_daily_batch",
   "failure_count": 0,
   "failures": [],
   "full_text_method_contexts": {
-    "0d1e773eb34b848f0d940339": {
-      "abstract_available": true,
-      "attempt_count": 1,
-      "candidate_id": "0d1e773eb34b848f0d940339",
-      "character_count": 12000,
-      "content_sha256": "fdf79cca1fe875ecba9d25be487c38911d6ea429c81531d03c71db1ad6677a91",
-      "elapsed_seconds": 0.616,
-      "error": null,
-      "fallback_decision": "use_full_text",
-      "media_type": "text/html",
-      "section_headings": [
-        "4 Method",
-        "Appendix A Experimental Setup",
-        "Central-difference methods.",
-        "Late-training behavior.",
-        "Clean training-loss diagnostic."
-      ],
-      "source_url": "https://arxiv.org/html/2612.03361",
-      "status": "used",
-      "text_persisted": false
-    },
-    "b4c978cb84b7e7dc07e2ed3f": {
+    "5f789bc8e18c70857032864d": {
       "abstract_available": true,
       "attempt_count": 3,
-      "candidate_id": "b4c978cb84b7e7dc07e2ed3f",
+      "candidate_id": "5f789bc8e18c70857032864d",
       "character_count": 0,
       "content_sha256": null,
-      "elapsed_seconds": 1.168,
-      "error": "Springer Open Access HTTP 404; fell back to abstract; full-text retrieval failed after 3 attempts; fell back to abstract",
+      "elapsed_seconds": 11.913,
+      "error": "Springer Open Access returned no method-oriented JATS content; fell back to abstract; full-text retrieval failed after 3 attempts; fell back to abstract",
       "fallback_decision": "generate_from_abstract",
       "media_type": "application/xml+jats",
       "section_headings": [],
-      "source_url": "https://api.springernature.com/openaccess/jats?q=doi%3A10.1007%2F978-981-92-8119-0_9&p=1",
+      "source_url": "https://api.springernature.com/openaccess/jats?q=doi%3A10.1038%2Fs41467-026-80330-0&p=1",
       "status": "not_available",
-      "text_persisted": false
-    },
-    "f789be48c60693b68513d282": {
-      "abstract_available": true,
-      "attempt_count": 1,
-      "candidate_id": "f789be48c60693b68513d282",
-      "character_count": 12000,
-      "content_sha256": "db04ed247d04f3eebcb4e60ed826f9c8617b9a71e8cad169b94a549f333a0da5",
-      "elapsed_seconds": 0.304,
-      "error": null,
-      "fallback_decision": "use_full_text",
-      "media_type": "text/html",
-      "section_headings": [
-        "In this sense, robust global optimization methods are especially",
-        "Gradient-free methods look for a search strategy only from",
-        "In this work, we are interested in methods that maintain a",
-        "However, existing tensor network optimization methods have predominantly relied on tensor train representations",
-        "presents benchmark results across various optimization problems where we compare our method to standard gradient-free optimizers. Finally, Section",
-        ". Unlike methods using Markov chains",
-        "method",
-        "To maintain exploration independently of the fitting method,",
-        "circuits. These applications test the method in rather different",
-        "The PEPS-Opt searches a discrete grid and the Nevergrad methods search",
-        "optimization (PSO), using their default implementations",
-        ". The methods are compared",
-        "functions favoring PEPS-Opt, the competing methods",
-        "where PEPS-Opt overtakes the leading Nevergrad methods only",
-        "whereas the other methods share the same bounded search",
-        "10 seeds per point). Shaded regions are the 25th–75th percentiles. All methods",
-        "and warm-started COBYLA. All methods optimize the",
-        "distribution. These methods are initialized",
-        "Since all methods use the same Fourier parameterization,",
-        "From a methodological perspective, adaptive discretization",
-        "Training saturation in layerwise quantum approximate optimization",
-        "A tutorial on the cross-entropy method",
-        "Adam: a method for stochastic optimization",
-        "Derivative-free optimization methods",
-        "Cons-training tensor networks: Embedding and optimization over discrete linear constraints",
-        "The cross-entropy method: a unified approach to combinatorial optimization, monte carlo simulation, and machine learning",
-        "The cross-entropy method for combinatorial and continuous optimization",
-        "Methodology and Computing in Applied Probability",
-        "Quantum approximate optimization algorithm: performance, mechanism, and implementation on near-term devices"
-      ],
-      "source_url": "https://arxiv.org/html/2611.41358",
-      "status": "used",
       "text_persisted": false
     }
   },
   "full_text_persisted": false,
-  "full_text_used": true,
+  "full_text_used": false,
   "history_path": "runtime-state/state/summary_history.json",
-  "information_basis": "title_metadata_abstract_and_optional_open_full_text_methods",
+  "information_basis": "title_metadata_and_abstract_only",
   "knowledge_base_pending": true,
   "model": "deepseek-v4-pro",
-  "newly_completed_candidate_count": 3,
+  "newly_completed_candidate_count": 1,
   "numeric_grounding_scope": "title_abstract_and_open_full_text_loose",
   "numeric_matching": {
     "absolute_tolerance": 0.02,
@@ -151,190 +69,84 @@
     "unsupported_claim_policy": "full_evidence_deterministic_redaction_then_reject"
   },
   "output_language": "zh-CN",
-  "prepared_request_count": 3,
+  "prepared_request_count": 1,
   "provider": "deepseek",
-  "queue_sha256": "9ad144dfb6636754af7068775fa840085b9594ece034dc9d0b04c1087564f9f7",
-  "request_count": 3,
-  "request_file": "runtime-state/data/summary_requests/2026-12-07.jsonl",
-  "request_sha256": "48e0bf72a2efc00644840103e84830b1cb9df11877e3cdc6001ceae18d84e86d",
+  "queue_sha256": "86fdc12d93f3a86b3072d183e7739ea5869622a57c73390f6e3b39a420cc8075",
+  "request_count": 1,
+  "request_file": "runtime-state/data/summary_requests/2026-12-08.jsonl",
+  "request_sha256": "4f53c89dae6aaa10bf2c12c31ddf832f83d7e0b06dee428f304198de5f4769aa",
   "review_required": false,
   "schema_version": 1,
-  "selection_manifest_sha256": "ee3f494789d3dca67918b6ca6b8f212ce81356f320c01396769851f5fe81063b",
+  "selection_manifest_sha256": "317713fd01a1fac147071081c435236055bd5b83b0071b707bcc98092c7053c1",
   "skipped_no_abstract_candidate_ids": [],
   "skipped_no_abstract_count": 0,
-  "source_queue_candidate_count": 3,
+  "source_queue_candidate_count": 1,
   "stage_timings": {
-    "full_text_preparation_seconds": 2.094,
+    "full_text_preparation_seconds": 11.917,
     "model_api_calls": [
       {
         "attempt": 1,
-        "candidate_id": "0d1e773eb34b848f0d940339",
-        "elapsed_seconds": 19.921,
+        "candidate_id": "5f789bc8e18c70857032864d",
+        "elapsed_seconds": 12.536,
         "status": "response_received",
         "usage": {
-          "completion_tokens": 2092,
-          "prompt_cache_hit_tokens": 1920,
-          "prompt_cache_miss_tokens": 4777,
-          "prompt_tokens": 6697,
-          "total_tokens": 8789
-        }
-      },
-      {
-        "attempt": 1,
-        "candidate_id": "b4c978cb84b7e7dc07e2ed3f",
-        "elapsed_seconds": 7.658,
-        "status": "response_received",
-        "usage": {
-          "completion_tokens": 862,
+          "completion_tokens": 1398,
           "prompt_cache_hit_tokens": 2048,
-          "prompt_cache_miss_tokens": 1209,
-          "prompt_tokens": 3257,
-          "total_tokens": 4119
-        }
-      },
-      {
-        "attempt": 1,
-        "candidate_id": "f789be48c60693b68513d282",
-        "elapsed_seconds": 19.458,
-        "status": "response_received",
-        "usage": {
-          "completion_tokens": 2050,
-          "prompt_cache_hit_tokens": 1920,
-          "prompt_cache_miss_tokens": 4561,
-          "prompt_tokens": 6481,
-          "total_tokens": 8531
+          "prompt_cache_miss_tokens": 1445,
+          "prompt_tokens": 3493,
+          "total_tokens": 4891
         }
       }
     ],
-    "model_generation_and_validation_seconds": 47.055
+    "model_generation_and_validation_seconds": 12.552
   },
   "status": "completed_automatic",
-  "summary_count": 3,
-  "summary_file": "runtime-state/data/summaries/2026-12-07.jsonl",
+  "summary_count": 1,
+  "summary_file": "runtime-state/data/summaries/2026-12-08.jsonl",
   "summary_generation_version": 8,
   "summary_history_updated": true,
-  "summary_slot_count": 3,
+  "summary_slot_count": 1,
   "thinking_enabled": false,
   "transport_repairs": {
     "architecture_evidence": {
-      "0d1e773eb34b848f0d940339": {
+      "5f789bc8e18c70857032864d": {
         "free_space_evidence": [],
         "integrated_evidence": [],
-        "model_value": null,
-        "repaired": false,
-        "resolved_type": "unclear"
-      },
-      "b4c978cb84b7e7dc07e2ed3f": {
-        "free_space_evidence": [],
-        "integrated_evidence": [],
-        "model_value": null,
-        "repaired": false,
-        "resolved_type": "unclear"
-      },
-      "f789be48c60693b68513d282": {
-        "free_space_evidence": [],
-        "integrated_evidence": [],
-        "model_value": null,
-        "repaired": false,
+        "model_value": "free_space",
+        "repaired": true,
         "resolved_type": "unclear"
       }
     },
-    "architecture_repairs": 0,
-    "candidate_id_repair_responses": 0,
+    "architecture_repairs": 1,
+    "candidate_id_repair_responses": 1,
     "full_text_method_contexts": {
-      "0d1e773eb34b848f0d940339": {
-        "abstract_available": true,
-        "attempt_count": 1,
-        "candidate_id": "0d1e773eb34b848f0d940339",
-        "character_count": 12000,
-        "content_sha256": "fdf79cca1fe875ecba9d25be487c38911d6ea429c81531d03c71db1ad6677a91",
-        "elapsed_seconds": 0.616,
-        "error": null,
-        "fallback_decision": "use_full_text",
-        "media_type": "text/html",
-        "section_headings": [
-          "4 Method",
-          "Appendix A Experimental Setup",
-          "Central-difference methods.",
-          "Late-training behavior.",
-          "Clean training-loss diagnostic."
-        ],
-        "source_url": "https://arxiv.org/html/2612.03361",
-        "status": "used",
-        "text_persisted": false
-      },
-      "b4c978cb84b7e7dc07e2ed3f": {
+      "5f789bc8e18c70857032864d": {
         "abstract_available": true,
         "attempt_count": 3,
-        "candidate_id": "b4c978cb84b7e7dc07e2ed3f",
+        "candidate_id": "5f789bc8e18c70857032864d",
         "character_count": 0,
         "content_sha256": null,
-        "elapsed_seconds": 1.168,
-        "error": "Springer Open Access HTTP 404; fell back to abstract; full-text retrieval failed after 3 attempts; fell back to abstract",
+        "elapsed_seconds": 11.913,
+        "error": "Springer Open Access returned no method-oriented JATS content; fell back to abstract; full-text retrieval failed after 3 attempts; fell back to abstract",
         "fallback_decision": "generate_from_abstract",
         "media_type": "application/xml+jats",
         "section_headings": [],
-        "source_url": "https://api.springernature.com/openaccess/jats?q=doi%3A10.1007%2F978-981-92-8119-0_9&p=1",
+        "source_url": "https://api.springernature.com/openaccess/jats?q=doi%3A10.1038%2Fs41467-026-80330-0&p=1",
         "status": "not_available",
-        "text_persisted": false
-      },
-      "f789be48c60693b68513d282": {
-        "abstract_available": true,
-        "attempt_count": 1,
-        "candidate_id": "f789be48c60693b68513d282",
-        "character_count": 12000,
-        "content_sha256": "db04ed247d04f3eebcb4e60ed826f9c8617b9a71e8cad169b94a549f333a0da5",
-        "elapsed_seconds": 0.304,
-        "error": null,
-        "fallback_decision": "use_full_text",
-        "media_type": "text/html",
-        "section_headings": [
-          "In this sense, robust global optimization methods are especially",
-          "Gradient-free methods look for a search strategy only from",
-          "In this work, we are interested in methods that maintain a",
-          "However, existing tensor network optimization methods have predominantly relied on tensor train representations",
-          "presents benchmark results across various optimization problems where we compare our method to standard gradient-free optimizers. Finally, Section",
-          ". Unlike methods using Markov chains",
-          "method",
-          "To maintain exploration independently of the fitting method,",
-          "circuits. These applications test the method in rather different",
-          "The PEPS-Opt searches a discrete grid and the Nevergrad methods search",
-          "optimization (PSO), using their default implementations",
-          ". The methods are compared",
-          "functions favoring PEPS-Opt, the competing methods",
-          "where PEPS-Opt overtakes the leading Nevergrad methods only",
-          "whereas the other methods share the same bounded search",
-          "10 seeds per point). Shaded regions are the 25th–75th percentiles. All methods",
-          "and warm-started COBYLA. All methods optimize the",
-          "distribution. These methods are initialized",
-          "Since all methods use the same Fourier parameterization,",
-          "From a methodological perspective, adaptive discretization",
-          "Training saturation in layerwise quantum approximate optimization",
-          "A tutorial on the cross-entropy method",
-          "Adam: a method for stochastic optimization",
-          "Derivative-free optimization methods",
-          "Cons-training tensor networks: Embedding and optimization over discrete linear constraints",
-          "The cross-entropy method: a unified approach to combinatorial optimization, monte carlo simulation, and machine learning",
-          "The cross-entropy method for combinatorial and continuous optimization",
-          "Methodology and Computing in Applied Probability",
-          "Quantum approximate optimization algorithm: performance, mechanism, and implementation on near-term devices"
-        ],
-        "source_url": "https://arxiv.org/html/2611.41358",
-        "status": "used",
         "text_persisted": false
       }
     },
     "generation_metadata_repair_responses": 1,
     "numeric_grounding_repair_responses": 0,
     "numeric_grounding_repairs": {},
-    "tops_alias_expansions": 56,
-    "unit_format_normalization_responses": 1
+    "tops_alias_expansions": 0,
+    "unit_format_normalization_responses": 0
   },
   "usage": {
-    "completion_tokens": 5004,
-    "prompt_cache_hit_tokens": 5888,
-    "prompt_cache_miss_tokens": 10547,
-    "prompt_tokens": 16435,
-    "total_tokens": 21439
+    "completion_tokens": 1398,
+    "prompt_cache_hit_tokens": 2048,
+    "prompt_cache_miss_tokens": 1445,
+    "prompt_tokens": 3493,
+    "total_tokens": 4891
   }
 }

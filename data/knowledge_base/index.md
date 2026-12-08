@@ -1,10 +1,18 @@
 # Research Inbox 长期知识库索引
 
-- 论文数：`160`
-- 更新时间：`2026-12-07T00:46:19.504093Z`
+- 论文数：`161`
+- 更新时间：`2026-12-08T00:41:58.287627Z`
 - 正文原文：`不保存`
 
 ## optical-neural-networks
+
+### High-accuracy Braille interaction through synaptic tactile visualization and optical neural network processing
+
+- DOI/链接：[10.1038/s41467-026-80330-0](https://doi.org/10.1038/s41467-026-80330-0)
+- 期刊/年份：Nature Communications，2026
+- 摘要日期：`2026-12-08`
+- 候选 ID：`5f789bc8e18c70857032864d`
+- 标签：application:盲文图案分类, architecture:unclear, hardware_validation:mixed, project:optical-neural-networks
 
 ### Reconfigurable and Trainable Electro-Optic Nonlinear Activation Functions with a Power-Driven Coupling-Modulated Microring Resonator
 

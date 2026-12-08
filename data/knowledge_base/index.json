@@ -575,6 +575,15 @@
       "summary_record_sha256": "c4a650b558f2867b4d73c876388ad09254a36180d047f41114481ae0a2f0f520",
       "title": "All-optical control of nonlinear emission from resonant metasurfaces"
     },
+    "5f789bc8e18c70857032864d": {
+      "digest_date": "2026-12-08",
+      "doi": "10.1038/s41467-026-80330-0",
+      "matched_projects": [
+        "optical-neural-networks"
+      ],
+      "summary_record_sha256": "f0e3206dc140a8ce6ef0b74162430a201b9628adcc7187283f51da1c12074d98",
+      "title": "High-accuracy Braille interaction through synaptic tactile visualization and optical neural network processing"
+    },
     "613738348c3064572d16e38f": {
       "digest_date": "2026-11-16",
       "doi": "10.48550/arxiv.2611.10792",
@@ -1757,6 +1766,9 @@
       "0d1e773eb34b848f0d940339",
       "b4c978cb84b7e7dc07e2ed3f",
       "f789be48c60693b68513d282"
+    ],
+    "2026-12-08": [
+      "5f789bc8e18c70857032864d"
     ]
   },
   "by_doi": {
@@ -1794,6 +1806,7 @@
     "10.1038/s41467-026-77376-5": "d2a55bdec24bc3bc4b04467b",
     "10.1038/s41467-026-77397-0": "8ed2e70c4b7d42f84e3676a7",
     "10.1038/s41467-026-77768-7": "1bef6ee27ae84b878da0c512",
+    "10.1038/s41467-026-80330-0": "5f789bc8e18c70857032864d",
     "10.1038/s41467-026-80377-z": "5a394fde83e132aa35b9f155",
     "10.1038/s41598-026-69259-y": "37a9533a60e5cdd68ef3c483",
     "10.1038/s41598-026-77326-7": "03aabdb282e176e5097616a7",
@@ -1966,6 +1979,7 @@
       "5a394fde83e132aa35b9f155",
       "5e8f619911f39f5434b3167d",
       "5ec8e35ad02131d8ed156970",
+      "5f789bc8e18c70857032864d",
       "61dad77fe7c2ef7687ce5b21",
       "6584a28300e4e24252061ccc",
       "6dc0459f08567bbd051cc579",
@@ -2567,6 +2581,9 @@
     "application:目标分类": [
       "0aaf9a70d0dd89f86bd1e549"
     ],
+    "application:盲文图案分类": [
+      "5f789bc8e18c70857032864d"
+    ],
     "application:相关定量细节未在标题、摘要或公开正文方法上下文中提供。": [
       "de6176193f686bf8757f9d69"
     ],
@@ -2817,6 +2834,7 @@
       "58d8c9b41ad1aabc1edc9450",
       "5a394fde83e132aa35b9f155",
       "5ec8e35ad02131d8ed156970",
+      "5f789bc8e18c70857032864d",
       "6584a28300e4e24252061ccc",
       "6fb09da00d0f94c49f1e76ff",
       "790fd87bc9a673947dfbaac6",
@@ -2867,6 +2885,7 @@
       "1e35265ce8678ca96adb8b93",
       "2b5f9302fe96c2793d48540e",
       "5e8f619911f39f5434b3167d",
+      "5f789bc8e18c70857032864d",
       "6584a28300e4e24252061ccc",
       "7e9d9924bce580000ddda36d",
       "879145cdb2d594dd2d392a9e",
@@ -3009,6 +3028,7 @@
       "5a394fde83e132aa35b9f155",
       "5e8f619911f39f5434b3167d",
       "5ec8e35ad02131d8ed156970",
+      "5f789bc8e18c70857032864d",
       "61dad77fe7c2ef7687ce5b21",
       "6584a28300e4e24252061ccc",
       "6dc0459f08567bbd051cc579",
@@ -3491,6 +3511,7 @@
     "Nature Communications": [
       "1bef6ee27ae84b878da0c512",
       "5a394fde83e132aa35b9f155",
+      "5f789bc8e18c70857032864d",
       "7edb19b24759fe609707ba01",
       "8ce6ad350a786420a01c4dd8",
       "8ed2e70c4b7d42f84e3676a7",
@@ -3717,6 +3738,7 @@
       "5e49047e7ce2004f7954debb",
       "5e8f619911f39f5434b3167d",
       "5ec8e35ad02131d8ed156970",
+      "5f789bc8e18c70857032864d",
       "613738348c3064572d16e38f",
       "61dad77fe7c2ef7687ce5b21",
       "6584a28300e4e24252061ccc",
@@ -3819,7 +3841,7 @@
       "c01ea24e589c31ebd4af01d6"
     ]
   },
-  "paper_count": 160,
+  "paper_count": 161,
   "schema_version": 1,
-  "updated_at": "2026-12-07T00:46:19.504093Z"
+  "updated_at": "2026-12-08T00:41:58.287627Z"
 }

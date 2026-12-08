@@ -5738,6 +5738,60 @@
       "retrieved_at": "2026-11-18T00:42:41.563012Z",
       "status": "found"
     },
+    "crossref:doi:10.1038/s41467-026-80330-0": {
+      "expires_at": "2027-01-07T00:41:28.731451Z",
+      "record": {
+        "abstract": null,
+        "arxiv_id": null,
+        "authors": [
+          {
+            "name": "Bing Yang",
+            "orcid": null
+          },
+          {
+            "name": "Keer Zhang",
+            "orcid": null
+          },
+          {
+            "name": "Fangzhen Hu",
+            "orcid": null
+          },
+          {
+            "name": "Elena Goi",
+            "orcid": null
+          },
+          {
+            "name": "Haoyi Yu",
+            "orcid": "https://orcid.org/0000-0002-9480-8443"
+          },
+          {
+            "name": "Jiapeng Zheng",
+            "orcid": null
+          },
+          {
+            "name": "Xi Chen",
+            "orcid": "https://orcid.org/0000-0002-5211-1904"
+          },
+          {
+            "name": "Min Gu",
+            "orcid": "https://orcid.org/0000-0003-4078-253X"
+          }
+        ],
+        "cited_by_count": 0,
+        "doi": "10.1038/s41467-026-80330-0",
+        "landing_page": "https://doi.org/10.1038/s41467-026-80330-0",
+        "open_access_url": null,
+        "openalex_id": null,
+        "provider": "crossref",
+        "provider_id": "10.1038/s41467-026-80330-0",
+        "publication_date": "2026-12-06",
+        "title": "High-accuracy Braille interaction through synaptic tactile visualization and optical neural network processing",
+        "venue": "Nature Communications",
+        "year": 2026
+      },
+      "retrieved_at": "2026-12-08T00:41:28.731451Z",
+      "status": "found"
+    },
     "crossref:doi:10.1038/s41586-026-10891-z": {
       "expires_at": "2026-09-17T04:25:13.547391Z",
       "record": {
@@ -29424,6 +29478,60 @@
         "year": 2026
       },
       "retrieved_at": "2026-11-18T00:42:41.701306Z",
+      "status": "found"
+    },
+    "openalex:doi:10.1038/s41467-026-80330-0": {
+      "expires_at": "2027-01-07T00:41:28.807850Z",
+      "record": {
+        "abstract": "With over 285 million visually impaired individuals relying on Braille, developing high-accuracy assistive technologies remains a critical challenge. Current neuromorphic Braille recognition suffers from insufficient feature distinctiveness, limiting accuracy to below 97%, far from the 0.01% standard error rate for published materials. Here, we present a high-accuracy Braille interaction system enabling synaptic tactile visualization and optical neural network processing. The approach integrates a pressure-sensing array with an electrochromic array to convert Braille patterns into binary images. The electrochromic material exhibits volatile and non-volatile synaptic transmittance responses, enabling the distinctiveness of each Braille pattern. Next, the Braille patterns are input into optical neural networks for classification. An electrochromic-based diffractive neural network and biased transmittance computing achieve 100% accuracy through programmable optical levels. A photoresist-based diffractive neural network achieves 100% algorithm-based classification accuracy for 44 Braille patterns (error rate below 0.01%). With CMOS integration, it achieves 99.9% hardware-based accuracy with 127 phase-modulation levels. The interaction system offers high accuracy and instantaneous computing, representing a transformative advancement in accessible assistive technology.",
+        "arxiv_id": null,
+        "authors": [
+          {
+            "name": "Bing Yang",
+            "orcid": null
+          },
+          {
+            "name": "Keer Zhang",
+            "orcid": "https://orcid.org/0000-0003-2924-1249"
+          },
+          {
+            "name": "Fangzhen Hu",
+            "orcid": "https://orcid.org/0009-0004-1555-3123"
+          },
+          {
+            "name": "Elena Goi",
+            "orcid": null
+          },
+          {
+            "name": "Haoyi Yu",
+            "orcid": "https://orcid.org/0000-0002-9480-8443"
+          },
+          {
+            "name": "Jiapeng Zheng",
+            "orcid": "https://orcid.org/0000-0002-1786-0643"
+          },
+          {
+            "name": "Xi Chen",
+            "orcid": "https://orcid.org/0000-0002-5211-1904"
+          },
+          {
+            "name": "Miṅ Gu",
+            "orcid": "https://orcid.org/0000-0003-4078-253X"
+          }
+        ],
+        "cited_by_count": 0,
+        "doi": "10.1038/s41467-026-80330-0",
+        "landing_page": "https://doi.org/10.1038/s41467-026-80330-0",
+        "open_access_url": "https://doi.org/10.1038/s41467-026-80330-0",
+        "openalex_id": "https://openalex.org/W7246155347",
+        "provider": "openalex",
+        "provider_id": "https://openalex.org/W7246155347",
+        "publication_date": "2026-12-06",
+        "title": "High-accuracy Braille interaction through synaptic tactile visualization and optical neural network processing",
+        "venue": "Nature Communications",
+        "year": 2026
+      },
+      "retrieved_at": "2026-12-08T00:41:28.807850Z",
       "status": "found"
     },
     "openalex:doi:10.1038/s41467-026-80377-z": {

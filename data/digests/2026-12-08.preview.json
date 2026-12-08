@@ -1,0 +1,31 @@
+{
+  "built_at": "2026-12-08T00:41:31.448655Z",
+  "digest_date": "2026-12-08",
+  "digest_version": 1,
+  "pending_summary_count": 1,
+  "safety": {
+    "email_enabled": false,
+    "full_text_used": false,
+    "llm_enabled": false,
+    "summary_history_updated": false
+  },
+  "schema_version": 1,
+  "sections": {
+    "must_read": [
+      {
+        "candidate_id": "5f789bc8e18c70857032864d",
+        "landing_page": "https://doi.org/10.1038/s41467-026-80330-0",
+        "mandatory": false,
+        "score": 0.93,
+        "source_type": "openalex",
+        "status": "pending_model_summary",
+        "title": "High-accuracy Braille interaction through synaptic tactile visualization and optical neural network processing",
+        "venue": "Nature Communications",
+        "year": 2026
+      }
+    ],
+    "next_candidates": []
+  },
+  "status": "preview_pending_model",
+  "summary_count": 0
+}
