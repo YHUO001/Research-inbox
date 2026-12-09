@@ -1,10 +1,36 @@
 # Research Inbox 长期知识库索引
 
-- 论文数：`161`
-- 更新时间：`2026-12-08T00:41:58.287627Z`
+- 论文数：`164`
+- 更新时间：`2026-12-09T00:43:05.444985Z`
 - 正文原文：`不保存`
 
 ## optical-neural-networks
+
+### Scalable Plasmonic
+Metasurface-Enabled Physics-Guided
+Self-Supervised Cellular Imaging
+
+- DOI/链接：[10.1021/acs.nanolett.6c03149](https://doi.org/10.1021/acs.nanolett.6c03149)
+- 期刊/年份：Nano Letters，2026
+- 摘要日期：`2026-12-09`
+- 候选 ID：`3df5eb2b8ecdfcb7e0c8c498`
+- 标签：application:热点阵列上的多重局部荧光传感（稀疏标记）, application:细胞骨架结构成像（致密标记）, architecture:integrated, hardware_validation:physical_experiment, project:optical-neural-networks
+
+### Orthogonal frequency-polarization multiplexing in a four-channel cascaded-metasurface diffractive neural network
+
+- DOI/链接：[10.1364/oe.618969](https://doi.org/10.1364/oe.618969)
+- 期刊/年份：Optics Express，2026
+- 摘要日期：`2026-12-09`
+- 候选 ID：`728fddf7e60ee612a731e36e`
+- 标签：application:四个九类分类任务，覆盖三十六个emnist字符类, architecture:free_space, hardware_validation:mixed, project:optical-neural-networks
+
+### Optical computing architecture based on 32x32 arrayed waveguide grating routers and convolution acceleration application in LeNet-5
+
+- DOI/链接：[10.1117/12.3120348](https://doi.org/10.1117/12.3120348)
+- 期刊/年份：Artificial Intelligence in Photonics II，2026
+- 摘要日期：`2026-12-09`
+- 候选 ID：`05b0854197c0614a3d8a4703`
+- 标签：application:光学卷积, application:卷积神经网络加速, application:图像分类（lenet-5）, architecture:unclear, hardware_validation:physical_experiment, project:optical-neural-networks
 
 ### High-accuracy Braille interaction through synaptic tactile visualization and optical neural network processing
 

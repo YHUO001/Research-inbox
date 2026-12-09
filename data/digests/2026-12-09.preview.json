@@ -1,0 +1,53 @@
+{
+  "built_at": "2026-12-09T00:42:09.379911Z",
+  "digest_date": "2026-12-09",
+  "digest_version": 1,
+  "pending_summary_count": 3,
+  "safety": {
+    "email_enabled": false,
+    "full_text_used": false,
+    "llm_enabled": false,
+    "summary_history_updated": false
+  },
+  "schema_version": 1,
+  "sections": {
+    "must_read": [
+      {
+        "candidate_id": "728fddf7e60ee612a731e36e",
+        "landing_page": "https://doi.org/10.1364/oe.618969",
+        "mandatory": false,
+        "score": 0.81,
+        "source_type": "openalex",
+        "status": "pending_model_summary",
+        "title": "Orthogonal frequency-polarization multiplexing in a four-channel cascaded-metasurface diffractive neural network",
+        "venue": "Optics Express",
+        "year": 2026
+      },
+      {
+        "candidate_id": "3df5eb2b8ecdfcb7e0c8c498",
+        "landing_page": "https://doi.org/10.1021/acs.nanolett.6c03149",
+        "mandatory": false,
+        "score": 0.79,
+        "source_type": "openalex",
+        "status": "pending_model_summary",
+        "title": "Scalable Plasmonic\nMetasurface-Enabled Physics-Guided\nSelf-Supervised Cellular Imaging",
+        "venue": "Nano Letters",
+        "year": 2026
+      },
+      {
+        "candidate_id": "05b0854197c0614a3d8a4703",
+        "landing_page": "https://doi.org/10.1117/12.3120348",
+        "mandatory": false,
+        "score": 0.73,
+        "source_type": "google_scholar_email",
+        "status": "pending_model_summary",
+        "title": "Optical computing architecture based on 32x32 arrayed waveguide grating routers and convolution acceleration application in LeNet-5",
+        "venue": "Artificial Intelligence in Photonics II",
+        "year": 2026
+      }
+    ],
+    "next_candidates": []
+  },
+  "status": "preview_pending_model",
+  "summary_count": 0
+}

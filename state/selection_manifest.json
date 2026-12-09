@@ -1,25 +1,25 @@
 {
-  "after_scoring_candidate_count": 1,
-  "built_at": "2026-12-08T00:41:31.448655Z",
-  "completed_candidate_count": 163,
+  "after_scoring_candidate_count": 3,
+  "built_at": "2026-12-09T00:42:09.379911Z",
+  "completed_candidate_count": 164,
   "decision_counts": {
-    "archive": 85,
+    "archive": 86,
     "mandatory": 6,
-    "retain_without_summary": 179,
-    "summarize": 111,
+    "retain_without_summary": 181,
+    "summarize": 113,
     "urgent": 22
   },
-  "eligible_candidate_count": 1,
+  "eligible_candidate_count": 3,
   "email_enabled": false,
-  "enriched_registry_sha256": "afb25ec3872434744ea67237c60bfe8f666049def348705519f1a97e6e1714d5",
-  "llm_candidate_count": 1,
+  "enriched_registry_sha256": "a033b5871d139f50f98545daa84d82ee6436ab3be47d680831578a02086d2171",
+  "llm_candidate_count": 3,
   "llm_enabled": false,
   "mandatory_carry_forward_ids": [],
   "mandatory_pending_count": 0,
-  "recognition_results_sha256": "c0d20387402a89f8543e62ecd761b43b840e0479cc43c6768b8621f952b33d5b",
+  "recognition_results_sha256": "8dc834a65429bafd0fb8dd6e6d207d5495a9cf74379eeef8b346419ae7190a53",
   "schema_version": 1,
-  "scored_candidate_count": 403,
+  "scored_candidate_count": 408,
   "scoring_version": 2,
-  "source_registry_sha256": "9ee96195bd99fc70d75eaf396f5ed64f0ea976989a50b0a9f2da458a9d5fd9a5",
-  "summary_slot_count": 1
+  "source_registry_sha256": "4bb78ac6eecad2e7998fdbec0dd5542839278912f34ed573650a650167088ef1",
+  "summary_slot_count": 3
 }

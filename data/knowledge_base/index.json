@@ -45,6 +45,15 @@
       "summary_record_sha256": "ade5dd93d18b01bd728091a7e624d7a05a4e0e879d0214f99d0e7b280b9f8817",
       "title": "Spatiotemporal all-optical diffractive neural networks empowered by spatiotemporal light field manipulation"
     },
+    "05b0854197c0614a3d8a4703": {
+      "digest_date": "2026-12-09",
+      "doi": "10.1117/12.3120348",
+      "matched_projects": [
+        "optical-neural-networks"
+      ],
+      "summary_record_sha256": "919268fd0c7954986314a53e856c92f20b26d6b4cc44d55596894e45ecc555dd",
+      "title": "Optical computing architecture based on 32x32 arrayed waveguide grating routers and convolution acceleration application in LeNet-5"
+    },
     "05e945a039d8b6cce82abff1": {
       "digest_date": "2026-10-15",
       "doi": "10.48550/arxiv.2610.12566",
@@ -395,6 +404,15 @@
       "summary_record_sha256": "a2b4d24b4f8b1735e5f0f3a6a46d29dbe7b84e4b033fa92adcabe3f5063010b4",
       "title": "MpSub: A Momentum $p$-Dimensional Subspace Trust-Region Method for Derivative-Free Fine-Tuning of Large Language Models"
     },
+    "3df5eb2b8ecdfcb7e0c8c498": {
+      "digest_date": "2026-12-09",
+      "doi": "10.1021/acs.nanolett.6c03149",
+      "matched_projects": [
+        "optical-neural-networks"
+      ],
+      "summary_record_sha256": "ab29798fa447ecf34f74719628fce92c6fd22d6933b56726610f0ca68ac18828",
+      "title": "Scalable Plasmonic\nMetasurface-Enabled Physics-Guided\nSelf-Supervised Cellular Imaging"
+    },
     "447bcc656bdfd73659483dbf": {
       "digest_date": "2026-11-07",
       "doi": "10.48550/arxiv.2611.01373",
@@ -673,6 +691,15 @@
       ],
       "summary_record_sha256": "91a541f689b3ba4264887eab117199926b7dd3f438be6993a29048a9e6919f99",
       "title": "Training with ML-labeled Data via Stochastic First- and Zeroth-Order Optimization"
+    },
+    "728fddf7e60ee612a731e36e": {
+      "digest_date": "2026-12-09",
+      "doi": "10.1364/oe.618969",
+      "matched_projects": [
+        "optical-neural-networks"
+      ],
+      "summary_record_sha256": "a20f3b51ae269b20cb73c8cff5573f3e45cea7d3f9dacf4477f0c1dae1173426",
+      "title": "Orthogonal frequency-polarization multiplexing in a four-channel cascaded-metasurface diffractive neural network"
     },
     "7719ae17086cb97168bebbc5": {
       "digest_date": "2026-08-23",
@@ -1769,6 +1796,11 @@
     ],
     "2026-12-08": [
       "5f789bc8e18c70857032864d"
+    ],
+    "2026-12-09": [
+      "05b0854197c0614a3d8a4703",
+      "3df5eb2b8ecdfcb7e0c8c498",
+      "728fddf7e60ee612a731e36e"
     ]
   },
   "by_doi": {
@@ -1791,6 +1823,7 @@
     "10.1016/j.optlaseng.2026.110178": "790fd87bc9a673947dfbaac6",
     "10.1016/j.optlaseng.2026.110244": "35ca2b5d96e48aa3071b5073",
     "10.1016/j.optlastec.2026.116573": "f4eaa19659c54d93478a40d5",
+    "10.1021/acs.nanolett.6c03149": "3df5eb2b8ecdfcb7e0c8c498",
     "10.1021/acsphotonics.6c00831": "2eb28d7201afb356d747693a",
     "10.1021/acsphotonics.6c01155": "d69a4f93ca6340969e1077a8",
     "10.1021/acsphotonics.6c01531": "5e8f619911f39f5434b3167d",
@@ -1838,6 +1871,7 @@
     "10.1117/12.3116253": "7d6c2a059923ebe445a1cdf7",
     "10.1117/12.3117698": "099f50640efd207890cbb62b",
     "10.1117/12.3118799": "9351be654a20f4a2f7121847",
+    "10.1117/12.3120348": "05b0854197c0614a3d8a4703",
     "10.1117/12.3121864": "b8423ccc73119513c6a02810",
     "10.1117/12.3122162": "fb9e976eb7e8f5a651e59b29",
     "10.1126/sciadv.aee9649": "44fa3bd6f72c84820ce42dab",
@@ -1856,6 +1890,7 @@
     "10.1364/oe.607573": "8a0187dc3ef13553d43f5bef",
     "10.1364/oe.609758": "d2fce890434b1e8464e61eb0",
     "10.1364/oe.613930": "0aaf9a70d0dd89f86bd1e549",
+    "10.1364/oe.618969": "728fddf7e60ee612a731e36e",
     "10.1364/ol.615383": "ff3bd3c093ca85c51723cea8",
     "10.1364/optica.591264": "1cf1fcd769c5ace951188b8c",
     "10.1364/prj.591330": "a15033db64285e5d4c8a46c9",
@@ -1938,6 +1973,7 @@
       "038bab63c7432a64fc594009",
       "03aabdb282e176e5097616a7",
       "04bdf084776bcfe0d6f912cb",
+      "05b0854197c0614a3d8a4703",
       "099f50640efd207890cbb62b",
       "09e1a0ed403ef22abbd9b189",
       "0a7a6a25b0c077322aee6b4e",
@@ -1964,6 +2000,7 @@
       "37a9533a60e5cdd68ef3c483",
       "380b726618cccff0a9e5514f",
       "39df3bfb1d1f1919bbf17668",
+      "3df5eb2b8ecdfcb7e0c8c498",
       "44fa3bd6f72c84820ce42dab",
       "4ac97d5e03fb7df3ed448fc2",
       "4b1739e45289d2156d3b1ed3",
@@ -1984,6 +2021,7 @@
       "6584a28300e4e24252061ccc",
       "6dc0459f08567bbd051cc579",
       "6fb09da00d0f94c49f1e76ff",
+      "728fddf7e60ee612a731e36e",
       "790fd87bc9a673947dfbaac6",
       "79855d774b83ef6c7c8a8a47",
       "7bc9d4230ed283852c3248a7",
@@ -2242,6 +2280,9 @@
     "application:光学信息存储": [
       "8ce6ad350a786420a01c4dd8"
     ],
+    "application:光学卷积": [
+      "05b0854197c0614a3d8a4703"
+    ],
     "application:光学图像分类": [
       "916e8199aaabe1372544d280"
     ],
@@ -2336,6 +2377,9 @@
     "application:单步光学线性加权": [
       "8ed2e70c4b7d42f84e3676a7"
     ],
+    "application:卷积神经网络加速": [
+      "05b0854197c0614a3d8a4703"
+    ],
     "application:原位元学习": [
       "4ac97d5e03fb7df3ed448fc2"
     ],
@@ -2350,6 +2394,9 @@
     ],
     "application:噪声鲁棒光学推理": [
       "ff3bd3c093ca85c51723cea8"
+    ],
+    "application:四个九类分类任务，覆盖三十六个emnist字符类": [
+      "728fddf7e60ee612a731e36e"
     ],
     "application:四类fashion-mnist图像分类（t恤、裤子、运动鞋、包）": [
       "39df3bfb1d1f1919bbf17668"
@@ -2372,6 +2419,9 @@
     ],
     "application:图像分类（digit mnist、fashion mnist、raf面部表情、medmnist医学图像）": [
       "1e35265ce8678ca96adb8b93"
+    ],
+    "application:图像分类（lenet-5）": [
+      "05b0854197c0614a3d8a4703"
     ],
     "application:图像分类（mnist、fashion-mnist、kmnist）": [
       "8a0187dc3ef13553d43f5bef"
@@ -2560,6 +2610,9 @@
     "application:激光雷达信号处理与多目标运动场景实时重建": [
       "04bdf084776bcfe0d6f912cb"
     ],
+    "application:热点阵列上的多重局部荧光传感（稀疏标记）": [
+      "3df5eb2b8ecdfcb7e0c8c498"
+    ],
     "application:物体分类": [
       "f21edc0449744abc1fb2536f"
     ],
@@ -2634,6 +2687,9 @@
     ],
     "application:纵向场工程": [
       "1229908a36775c08f23d92f8"
+    ],
+    "application:细胞骨架结构成像（致密标记）": [
+      "3df5eb2b8ecdfcb7e0c8c498"
     ],
     "application:股票价格预测（rnn）": [
       "0154538e33538267b74f67cc"
@@ -2774,6 +2830,7 @@
       "35ca2b5d96e48aa3071b5073",
       "5017adbd33e6ddd5c320a4c4",
       "61dad77fe7c2ef7687ce5b21",
+      "728fddf7e60ee612a731e36e",
       "7e9d9924bce580000ddda36d",
       "9351be654a20f4a2f7121847",
       "a15033db64285e5d4c8a46c9",
@@ -2790,6 +2847,7 @@
       "0e5c75b6132afcfb1f7afb17",
       "1cf1fcd769c5ace951188b8c",
       "380b726618cccff0a9e5514f",
+      "3df5eb2b8ecdfcb7e0c8c498",
       "557b41cb542bf10e84da81f2",
       "5e8f619911f39f5434b3167d",
       "6dc0459f08567bbd051cc579",
@@ -2803,6 +2861,7 @@
       "038bab63c7432a64fc594009",
       "03aabdb282e176e5097616a7",
       "04bdf084776bcfe0d6f912cb",
+      "05b0854197c0614a3d8a4703",
       "099f50640efd207890cbb62b",
       "09e1a0ed403ef22abbd9b189",
       "0a7a6a25b0c077322aee6b4e",
@@ -2887,6 +2946,7 @@
       "5e8f619911f39f5434b3167d",
       "5f789bc8e18c70857032864d",
       "6584a28300e4e24252061ccc",
+      "728fddf7e60ee612a731e36e",
       "7e9d9924bce580000ddda36d",
       "879145cdb2d594dd2d392a9e",
       "8ed2e70c4b7d42f84e3676a7",
@@ -2899,6 +2959,7 @@
     "hardware_validation:physical_experiment": [
       "0154538e33538267b74f67cc",
       "04bdf084776bcfe0d6f912cb",
+      "05b0854197c0614a3d8a4703",
       "0a7a6a25b0c077322aee6b4e",
       "0aaf9a70d0dd89f86bd1e549",
       "0f1a5e84ef96f969a3a8a8c8",
@@ -2910,6 +2971,7 @@
       "35ca2b5d96e48aa3071b5073",
       "35ff63ef9d3333099ee28868",
       "39df3bfb1d1f1919bbf17668",
+      "3df5eb2b8ecdfcb7e0c8c498",
       "4cf08afde3b5592300752bae",
       "5017adbd33e6ddd5c320a4c4",
       "5228362e834f7a6b9567811b",
@@ -2987,6 +3049,7 @@
       "038bab63c7432a64fc594009",
       "03aabdb282e176e5097616a7",
       "04bdf084776bcfe0d6f912cb",
+      "05b0854197c0614a3d8a4703",
       "099f50640efd207890cbb62b",
       "09e1a0ed403ef22abbd9b189",
       "0a7a6a25b0c077322aee6b4e",
@@ -3013,6 +3076,7 @@
       "37a9533a60e5cdd68ef3c483",
       "380b726618cccff0a9e5514f",
       "39df3bfb1d1f1919bbf17668",
+      "3df5eb2b8ecdfcb7e0c8c498",
       "44fa3bd6f72c84820ce42dab",
       "4ac97d5e03fb7df3ed448fc2",
       "4b1739e45289d2156d3b1ed3",
@@ -3033,6 +3097,7 @@
       "6584a28300e4e24252061ccc",
       "6dc0459f08567bbd051cc579",
       "6fb09da00d0f94c49f1e76ff",
+      "728fddf7e60ee612a731e36e",
       "790fd87bc9a673947dfbaac6",
       "79855d774b83ef6c7c8a8a47",
       "7bc9d4230ed283852c3248a7",
@@ -3435,6 +3500,9 @@
     "Applied System Innovation": [
       "c66af551e0b88c81e0533e7c"
     ],
+    "Artificial Intelligence in Photonics II": [
+      "05b0854197c0614a3d8a4703"
+    ],
     "CLEO 2026": [
       "5017adbd33e6ddd5c320a4c4"
     ],
@@ -3503,6 +3571,9 @@
     "NPG Asia Materials": [
       "83a830ace13b5158f346c392"
     ],
+    "Nano Letters": [
+      "3df5eb2b8ecdfcb7e0c8c498"
+    ],
     "Nanophotonics": [
       "6584a28300e4e24252061ccc",
       "879145cdb2d594dd2d392a9e",
@@ -3539,6 +3610,7 @@
     ],
     "Optics Express": [
       "0aaf9a70d0dd89f86bd1e549",
+      "728fddf7e60ee612a731e36e",
       "8a0187dc3ef13553d43f5bef",
       "b832199d8494cc67a559fec5",
       "d2fce890434b1e8464e61eb0"
@@ -3681,6 +3753,7 @@
       "038bab63c7432a64fc594009",
       "03aabdb282e176e5097616a7",
       "04bdf084776bcfe0d6f912cb",
+      "05b0854197c0614a3d8a4703",
       "05e945a039d8b6cce82abff1",
       "099f50640efd207890cbb62b",
       "09e1a0ed403ef22abbd9b189",
@@ -3718,6 +3791,7 @@
       "380b726618cccff0a9e5514f",
       "39df3bfb1d1f1919bbf17668",
       "3c46ab2b3d315aef47db028e",
+      "3df5eb2b8ecdfcb7e0c8c498",
       "447bcc656bdfd73659483dbf",
       "44fa3bd6f72c84820ce42dab",
       "4ac97d5e03fb7df3ed448fc2",
@@ -3749,6 +3823,7 @@
       "6fb09da00d0f94c49f1e76ff",
       "70212be2c4a63d741872ace0",
       "7229499f7f76fe2e28f08e50",
+      "728fddf7e60ee612a731e36e",
       "7719ae17086cb97168bebbc5",
       "79855d774b83ef6c7c8a8a47",
       "7a45515c829cdcf2bd96f41f",
@@ -3841,7 +3916,7 @@
       "c01ea24e589c31ebd4af01d6"
     ]
   },
-  "paper_count": 161,
+  "paper_count": 164,
   "schema_version": 1,
-  "updated_at": "2026-12-08T00:41:58.287627Z"
+  "updated_at": "2026-12-09T00:43:05.444985Z"
 }
