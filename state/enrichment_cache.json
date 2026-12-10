@@ -7066,6 +7066,48 @@
       "retrieved_at": "2026-12-04T01:12:13.696193Z",
       "status": "found"
     },
+    "crossref:doi:10.1103/yxj3-ht4k": {
+      "expires_at": "2027-01-09T00:49:54.386539Z",
+      "record": {
+        "abstract": null,
+        "arxiv_id": null,
+        "authors": [
+          {
+            "name": "Amanuel Anteneh",
+            "orcid": null
+          },
+          {
+            "name": "Kyungeun Kim",
+            "orcid": null
+          },
+          {
+            "name": "J. M. Schwarz",
+            "orcid": null
+          },
+          {
+            "name": "Israel Klich",
+            "orcid": null
+          },
+          {
+            "name": "Olivier Pfister",
+            "orcid": null
+          }
+        ],
+        "cited_by_count": 0,
+        "doi": "10.1103/yxj3-ht4k",
+        "landing_page": "https://doi.org/10.1103/yxj3-ht4k",
+        "open_access_url": null,
+        "openalex_id": null,
+        "provider": "crossref",
+        "provider_id": "10.1103/yxj3-ht4k",
+        "publication_date": "2026-12-08",
+        "title": "Laser interferometry as a robust neuromorphic platform for machine learning",
+        "venue": "Physical Review Applied",
+        "year": 2026
+      },
+      "retrieved_at": "2026-12-10T00:49:54.386539Z",
+      "status": "found"
+    },
     "crossref:doi:10.1108/ria-04-2025-0121/1401918": {
       "expires_at": "2026-11-15T00:57:54.542719Z",
       "record": null,
@@ -31796,6 +31838,48 @@
         "year": 2026
       },
       "retrieved_at": "2026-12-04T01:12:13.906366Z",
+      "status": "found"
+    },
+    "openalex:doi:10.1103/yxj3-ht4k": {
+      "expires_at": "2027-01-09T00:49:54.574166Z",
+      "record": {
+        "abstract": "We present a method for implementing an optical neural network using only linear optical resources, namely field displacement and interferometry applied to coherent states of light. The nonlinearity required for learning in a neural network is realized via an encoding of the input into phase shifts allowing for far more straightforward experimental implementation compared to previous proposals for, and demonstrations of, in situ inference. Beyond in situ inference, the method enables in situ training by utilizing established techniques like parameter shift methods or physical backpropagation to extract gradients directly from measurements of the linear optical circuit. We also investigate the effect of photon losses and find the model to be very resilient to these.",
+        "arxiv_id": "https://arxiv.org/abs/2601.18047",
+        "authors": [
+          {
+            "name": "Amanuel Anteneh",
+            "orcid": "https://orcid.org/0000-0003-3715-3783"
+          },
+          {
+            "name": "Kyungeun Kim",
+            "orcid": null
+          },
+          {
+            "name": "Jennifer M. Schwarz",
+            "orcid": "https://orcid.org/0000-0001-9880-9999"
+          },
+          {
+            "name": "Israel Klich",
+            "orcid": "https://orcid.org/0000-0002-8979-0170"
+          },
+          {
+            "name": "Olivier Pfister",
+            "orcid": "https://orcid.org/0000-0003-3386-9661"
+          }
+        ],
+        "cited_by_count": 1,
+        "doi": "10.1103/yxj3-ht4k",
+        "landing_page": "https://doi.org/10.1103/yxj3-ht4k",
+        "open_access_url": "http://arxiv.org/abs/2601.18047",
+        "openalex_id": "https://openalex.org/W7125825957",
+        "provider": "openalex",
+        "provider_id": "https://openalex.org/W7125825957",
+        "publication_date": "2026-12-08",
+        "title": "Laser interferometry as a robust neuromorphic platform for machine learning",
+        "venue": "Physical Review Applied",
+        "year": 2026
+      },
+      "retrieved_at": "2026-12-10T00:49:54.574166Z",
       "status": "found"
     },
     "openalex:doi:10.1108/ria-04-2025-0121/1401918": {

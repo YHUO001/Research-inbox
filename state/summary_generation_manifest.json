@@ -1,291 +1,34 @@
 {
-  "abstract_fallback_candidate_ids": [
-    "728fddf7e60ee612a731e36e",
-    "3df5eb2b8ecdfcb7e0c8c498",
-    "05b0854197c0614a3d8a4703"
-  ],
-  "abstract_fallback_count": 3,
-  "architecture_evidence": {
-    "05b0854197c0614a3d8a4703": {
-      "changed": false,
-      "free_space_evidence": [],
-      "integrated_evidence": [],
-      "previous_type": "unclear",
-      "resolved_type": "unclear"
-    },
-    "3df5eb2b8ecdfcb7e0c8c498": {
-      "changed": false,
-      "free_space_evidence": [],
-      "integrated_evidence": [
-        "Our work combines scalable nanophotonic hardware and self-supervised computational imaging and provides a platform for structural bioimaging and on-chip live-cell biosensing using conventional wide-field microscopy."
-      ],
-      "previous_type": "integrated",
-      "resolved_type": "integrated"
-    },
-    "728fddf7e60ee612a731e36e": {
-      "changed": false,
-      "free_space_evidence": [
-        "For the same 72 manually selected test inputs, grayscale simulation and free-space measurement both yield 68/72 correct classifications (94.44%), compared with 67/72 (93.06%) for binary-input simulation."
-      ],
-      "integrated_evidence": [],
-      "previous_type": "free_space",
-      "resolved_type": "free_space"
-    }
-  },
-  "architecture_repairs": 0,
-  "automatic_history_pending": false,
-  "automatic_queue_candidate_count": 3,
-  "completed_at": "2026-12-09T00:43:05.444985Z",
+  "actual_summary_count": 0,
+  "author_metadata_enriched_count": 0,
+  "author_metadata_fallback_count": 0,
+  "author_metadata_mode": "selected_openalex_work_metadata_with_safe_fallback",
+  "automatic_queue_candidate_count": 0,
+  "built_at": "2026-12-10T00:49:56.435743Z",
   "completed_candidate_filtered_count": 0,
-  "completed_candidate_ids": [
-    "05b0854197c0614a3d8a4703",
-    "3df5eb2b8ecdfcb7e0c8c498",
-    "728fddf7e60ee612a731e36e"
-  ],
-  "completion_mode": "automatic_daily_batch_after_local_validation",
-  "daily_digest_pending": true,
-  "digest_date": "2026-12-09",
-  "digest_json_file": "runtime-state/data/digests/2026-12-09.generated.json",
-  "digest_markdown_file": "runtime-state/data/digests/2026-12-09.generated.md",
+  "daily_digest_pending": false,
+  "digest_date": "2026-12-10",
+  "digest_json_file": "runtime-state/data/digests/2026-12-10.preview.json",
+  "digest_markdown_file": "runtime-state/data/digests/2026-12-10.preview.md",
   "email_enabled": false,
-  "estimated_cost_cny": 0.044019,
   "execution_mode": "automatic_daily_batch",
-  "failure_count": 0,
-  "failures": [],
-  "full_text_method_contexts": {
-    "05b0854197c0614a3d8a4703": {
-      "abstract_available": true,
-      "attempt_count": 3,
-      "candidate_id": "05b0854197c0614a3d8a4703",
-      "character_count": 0,
-      "content_sha256": null,
-      "elapsed_seconds": 1.236,
-      "error": "https://www.spiedigitallibrary.org/conference-proceedings-of-spie/14343/3120348/Optical-computing-architecture-based-on-32x32-arrayed-waveguide-grating-routers/10.1117/12.3120348.full: no method-oriented HTML section found; full-text retrieval failed after 3 attempts; fell back to abstract",
-      "fallback_decision": "generate_from_abstract",
-      "media_type": null,
-      "section_headings": [],
-      "source_url": "https://doi.org/10.1117/12.3120348",
-      "status": "not_available",
-      "text_persisted": false
-    },
-    "3df5eb2b8ecdfcb7e0c8c498": {
-      "abstract_available": true,
-      "attempt_count": 3,
-      "candidate_id": "3df5eb2b8ecdfcb7e0c8c498",
-      "character_count": 0,
-      "content_sha256": null,
-      "elapsed_seconds": 0.343,
-      "error": "https://doi.org/10.1021/acs.nanolett.6c03149: HTTPError: HTTP Error 403: Forbidden; full-text retrieval failed after 3 attempts; fell back to abstract",
-      "fallback_decision": "generate_from_abstract",
-      "media_type": null,
-      "section_headings": [],
-      "source_url": "https://doi.org/10.1021/acs.nanolett.6c03149",
-      "status": "not_available",
-      "text_persisted": false
-    },
-    "728fddf7e60ee612a731e36e": {
-      "abstract_available": true,
-      "attempt_count": 3,
-      "candidate_id": "728fddf7e60ee612a731e36e",
-      "character_count": 0,
-      "content_sha256": null,
-      "elapsed_seconds": 3.904,
-      "error": "https://opg.optica.org/oe/viewmedia.cfm?uri=oe-34-25-48118&html=true: no method-oriented HTML section found; full-text retrieval failed after 3 attempts; fell back to abstract",
-      "fallback_decision": "generate_from_abstract",
-      "media_type": null,
-      "section_headings": [],
-      "source_url": "https://doi.org/10.1364/oe.618969",
-      "status": "not_available",
-      "text_persisted": false
-    }
-  },
-  "full_text_persisted": false,
   "full_text_used": false,
   "history_path": "runtime-state/state/summary_history.json",
-  "information_basis": "title_metadata_and_abstract_only",
-  "knowledge_base_pending": true,
-  "model": "deepseek-v4-pro",
-  "newly_completed_candidate_count": 3,
-  "numeric_grounding_scope": "title_abstract_and_open_full_text_loose",
-  "numeric_matching": {
-    "absolute_tolerance": 0.02,
-    "approximation_markers_ignored": true,
-    "evidence_sources": [
-      "title",
-      "abstract",
-      "temporary_open_full_text_methods"
-    ],
-    "full_text_unsupported_sentence_action": "deterministic_redaction",
-    "relative_tolerance": 0.02,
-    "unit_format_ignored": true,
-    "unsupported_claim_policy": "full_evidence_deterministic_redaction_then_reject"
-  },
+  "knowledge_base_pending": false,
+  "llm_enabled": true,
   "output_language": "zh-CN",
-  "prepared_request_count": 3,
-  "provider": "deepseek",
-  "queue_sha256": "118220d653426ece36aa359eeeaa3b947645efaf983a11d173f4afbacbce2e75",
-  "request_count": 3,
-  "request_file": "runtime-state/data/summary_requests/2026-12-09.jsonl",
-  "request_sha256": "358e42e2b741f5f2f646be14c16d743f8cd4671d6c06f0ae3b29a074e6de55df",
+  "provider": "not_configured",
+  "queue_candidate_count": 0,
+  "queue_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "request_count": 0,
+  "request_file": "runtime-state/data/summary_requests/2026-12-10.jsonl",
+  "request_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
   "review_required": false,
   "schema_version": 1,
-  "selection_manifest_sha256": "21104db9cec00c9887f010b57bf961696160dbcdc2ec0920ecda40db8d9724fe",
-  "skipped_no_abstract_candidate_ids": [],
-  "skipped_no_abstract_count": 0,
-  "source_queue_candidate_count": 3,
-  "stage_timings": {
-    "full_text_preparation_seconds": 5.487,
-    "model_api_calls": [
-      {
-        "attempt": 1,
-        "candidate_id": "728fddf7e60ee612a731e36e",
-        "elapsed_seconds": 12.633,
-        "status": "response_received",
-        "usage": {
-          "completion_tokens": 1394,
-          "prompt_cache_hit_tokens": 2048,
-          "prompt_cache_miss_tokens": 1430,
-          "prompt_tokens": 3478,
-          "total_tokens": 4872
-        }
-      },
-      {
-        "attempt": 1,
-        "candidate_id": "3df5eb2b8ecdfcb7e0c8c498",
-        "elapsed_seconds": 10.926,
-        "status": "response_received",
-        "usage": {
-          "completion_tokens": 1118,
-          "prompt_cache_hit_tokens": 2048,
-          "prompt_cache_miss_tokens": 1409,
-          "prompt_tokens": 3457,
-          "total_tokens": 4575
-        }
-      },
-      {
-        "attempt": 1,
-        "candidate_id": "05b0854197c0614a3d8a4703",
-        "elapsed_seconds": 13.234,
-        "status": "response_received",
-        "usage": {
-          "completion_tokens": 1379,
-          "prompt_cache_hit_tokens": 2048,
-          "prompt_cache_miss_tokens": 1464,
-          "prompt_tokens": 3512,
-          "total_tokens": 4891
-        }
-      },
-      {
-        "attempt": 2,
-        "candidate_id": "05b0854197c0614a3d8a4703",
-        "elapsed_seconds": 11.476,
-        "status": "response_received",
-        "usage": {
-          "completion_tokens": 1199,
-          "prompt_cache_hit_tokens": 3456,
-          "prompt_cache_miss_tokens": 110,
-          "prompt_tokens": 3566,
-          "total_tokens": 4765
-        }
-      }
-    ],
-    "model_generation_and_validation_seconds": 48.283
-  },
-  "status": "completed_automatic",
-  "summary_count": 3,
-  "summary_file": "runtime-state/data/summaries/2026-12-09.jsonl",
+  "selection_manifest_sha256": "3587d3bcab61d08826cd6e719b613a901ce4ac3b700bcebbb6bbaad01d04efa4",
+  "source_queue_candidate_count": 0,
+  "status": "no_candidates",
   "summary_generation_version": 8,
-  "summary_history_updated": true,
-  "summary_slot_count": 3,
-  "thinking_enabled": false,
-  "transport_repairs": {
-    "architecture_evidence": {
-      "05b0854197c0614a3d8a4703": {
-        "free_space_evidence": [],
-        "integrated_evidence": [],
-        "model_value": "hybrid",
-        "repaired": true,
-        "resolved_type": "unclear"
-      },
-      "3df5eb2b8ecdfcb7e0c8c498": {
-        "free_space_evidence": [],
-        "integrated_evidence": [
-          "Our work combines scalable nanophotonic hardware and self-supervised computational imaging and provides a platform for structural bioimaging and on-chip live-cell biosensing using conventional wide-field microscopy."
-        ],
-        "model_value": "hybrid",
-        "repaired": true,
-        "resolved_type": "integrated"
-      },
-      "728fddf7e60ee612a731e36e": {
-        "free_space_evidence": [
-          "For the same 72 manually selected test inputs, grayscale simulation and free-space measurement both yield 68/72 correct classifications (94.44%), compared with 67/72 (93.06%) for binary-input simulation."
-        ],
-        "integrated_evidence": [],
-        "model_value": "free_space",
-        "repaired": false,
-        "resolved_type": "free_space"
-      }
-    },
-    "architecture_repairs": 3,
-    "candidate_id_repair_responses": 0,
-    "full_text_method_contexts": {
-      "05b0854197c0614a3d8a4703": {
-        "abstract_available": true,
-        "attempt_count": 3,
-        "candidate_id": "05b0854197c0614a3d8a4703",
-        "character_count": 0,
-        "content_sha256": null,
-        "elapsed_seconds": 1.236,
-        "error": "https://www.spiedigitallibrary.org/conference-proceedings-of-spie/14343/3120348/Optical-computing-architecture-based-on-32x32-arrayed-waveguide-grating-routers/10.1117/12.3120348.full: no method-oriented HTML section found; full-text retrieval failed after 3 attempts; fell back to abstract",
-        "fallback_decision": "generate_from_abstract",
-        "media_type": null,
-        "section_headings": [],
-        "source_url": "https://doi.org/10.1117/12.3120348",
-        "status": "not_available",
-        "text_persisted": false
-      },
-      "3df5eb2b8ecdfcb7e0c8c498": {
-        "abstract_available": true,
-        "attempt_count": 3,
-        "candidate_id": "3df5eb2b8ecdfcb7e0c8c498",
-        "character_count": 0,
-        "content_sha256": null,
-        "elapsed_seconds": 0.343,
-        "error": "https://doi.org/10.1021/acs.nanolett.6c03149: HTTPError: HTTP Error 403: Forbidden; full-text retrieval failed after 3 attempts; fell back to abstract",
-        "fallback_decision": "generate_from_abstract",
-        "media_type": null,
-        "section_headings": [],
-        "source_url": "https://doi.org/10.1021/acs.nanolett.6c03149",
-        "status": "not_available",
-        "text_persisted": false
-      },
-      "728fddf7e60ee612a731e36e": {
-        "abstract_available": true,
-        "attempt_count": 3,
-        "candidate_id": "728fddf7e60ee612a731e36e",
-        "character_count": 0,
-        "content_sha256": null,
-        "elapsed_seconds": 3.904,
-        "error": "https://opg.optica.org/oe/viewmedia.cfm?uri=oe-34-25-48118&html=true: no method-oriented HTML section found; full-text retrieval failed after 3 attempts; fell back to abstract",
-        "fallback_decision": "generate_from_abstract",
-        "media_type": null,
-        "section_headings": [],
-        "source_url": "https://doi.org/10.1364/oe.618969",
-        "status": "not_available",
-        "text_persisted": false
-      }
-    },
-    "generation_metadata_repair_responses": 4,
-    "numeric_grounding_repair_responses": 0,
-    "numeric_grounding_repairs": {},
-    "tops_alias_expansions": 0,
-    "unit_format_normalization_responses": 0
-  },
-  "usage": {
-    "completion_tokens": 5090,
-    "prompt_cache_hit_tokens": 9600,
-    "prompt_cache_miss_tokens": 4413,
-    "prompt_tokens": 14013,
-    "total_tokens": 19103
-  }
+  "summary_history_updated": false,
+  "summary_slot_count": 0
 }
