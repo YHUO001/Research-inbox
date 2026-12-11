@@ -1,0 +1,53 @@
+{
+  "built_at": "2026-12-11T00:48:45.461710Z",
+  "digest_date": "2026-12-11",
+  "digest_version": 1,
+  "pending_summary_count": 3,
+  "safety": {
+    "email_enabled": false,
+    "full_text_used": false,
+    "llm_enabled": false,
+    "summary_history_updated": false
+  },
+  "schema_version": 1,
+  "sections": {
+    "must_read": [
+      {
+        "candidate_id": "6530e39ebd92d53dfd9ce63c",
+        "landing_page": "https://doi.org/10.60893/figshare.app.c.8829850",
+        "mandatory": false,
+        "score": 0.89,
+        "source_type": "openalex",
+        "status": "pending_model_summary",
+        "title": "Physics-Aware Optical Diffractive Neural Networks for Robust Quantitative Phase Cell Classification",
+        "venue": "AIP Publishing",
+        "year": 2026
+      },
+      {
+        "candidate_id": "3234a7289be914db692eb23b",
+        "landing_page": "https://arxiv.org/abs/2612.14221",
+        "mandatory": false,
+        "score": 0.76,
+        "source_type": "openalex",
+        "status": "pending_model_summary",
+        "title": "Robust diffractive optical inference through coupling-aware design",
+        "venue": "arXiv",
+        "year": 2026
+      },
+      {
+        "candidate_id": "aea6d8cd6bf9d819102190df",
+        "landing_page": "https://doi.org/10.1117/1.apn.6.1.016017",
+        "mandatory": false,
+        "score": 0.74,
+        "source_type": "openalex",
+        "status": "pending_model_summary",
+        "title": "Physics-informed neural operators for predicting 3D electromagnetic fields transformed by metasurfaces",
+        "venue": "Advanced Photonics Nexus",
+        "year": 2026
+      }
+    ],
+    "next_candidates": []
+  },
+  "status": "preview_pending_model",
+  "summary_count": 0
+}
