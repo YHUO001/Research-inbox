@@ -323,6 +323,15 @@
       "summary_record_sha256": "d5c687b47aea4f27d0c98bf932dd266e5a941b9ab7c8b404f464c290f35658d6",
       "title": "ZOMP: Zeroth-Order Multi-Modal Prompt Tuning for Vision-Language Models"
     },
+    "3234a7289be914db692eb23b": {
+      "digest_date": "2026-12-11",
+      "doi": null,
+      "matched_projects": [
+        "optical-neural-networks"
+      ],
+      "summary_record_sha256": "083cc020a148e7e034b967c68da2c4adfdfa4caac92be95478a2f277ae01fa25",
+      "title": "Robust diffractive optical inference through coupling-aware design"
+    },
     "328b1572ba0e31f8f8a6dac1": {
       "digest_date": "2026-08-18",
       "doi": "10.1038/s44335-026-00086-0",
@@ -619,6 +628,15 @@
       ],
       "summary_record_sha256": "ca126135e2348aa3493960ea3107987ebbc261357cf933d0a0904ef47fcf7274",
       "title": "Gigahertz thin-film lithium niobate phase-SLM architecture for true matrix–matrix multiplication in photonic AI accelerators: design and physical-layer simulation"
+    },
+    "6530e39ebd92d53dfd9ce63c": {
+      "digest_date": "2026-12-11",
+      "doi": "10.60893/figshare.app.c.8829850",
+      "matched_projects": [
+        "optical-neural-networks"
+      ],
+      "summary_record_sha256": "f23729ef1af2e3e167e1530671f20ab863f328d0b295e1087d44041e6afcafab",
+      "title": "Physics-Aware Optical Diffractive Neural Networks for Robust Quantitative Phase Cell Classification"
     },
     "6584a28300e4e24252061ccc": {
       "digest_date": "2026-11-03",
@@ -1007,6 +1025,15 @@
       ],
       "summary_record_sha256": "3b05dae40072efe77b4c02e121f88740ac719b2dfa20ce4c82c80df992ff9470",
       "title": "Recent advances in neuromorphic photonics: Devices, architectures, and physical learning systems (2022–2026)"
+    },
+    "aea6d8cd6bf9d819102190df": {
+      "digest_date": "2026-12-11",
+      "doi": "10.1117/1.apn.6.1.016017",
+      "matched_projects": [
+        "optical-neural-networks"
+      ],
+      "summary_record_sha256": "37cf46cf41ac8da1fd588faf92e1d80c9e7358f858871527d3ebec3c36c6cd01",
+      "title": "Physics-informed neural operators for predicting 3D electromagnetic fields transformed by metasurfaces"
     },
     "afee785f2cd126a0f7b3c12d": {
       "digest_date": "2026-12-06",
@@ -1801,6 +1828,11 @@
       "05b0854197c0614a3d8a4703",
       "3df5eb2b8ecdfcb7e0c8c498",
       "728fddf7e60ee612a731e36e"
+    ],
+    "2026-12-11": [
+      "3234a7289be914db692eb23b",
+      "6530e39ebd92d53dfd9ce63c",
+      "aea6d8cd6bf9d819102190df"
     ]
   },
   "by_doi": {
@@ -1863,6 +1895,7 @@
     "10.1117/1.ap.8.5.056010": "0a7a6a25b0c077322aee6b4e",
     "10.1117/1.ap.8.5.056013": "4cf08afde3b5592300752bae",
     "10.1117/1.apn.6.1.016013": "be4f32539948d47eadbd18c0",
+    "10.1117/1.apn.6.1.016017": "aea6d8cd6bf9d819102190df",
     "10.1117/1.oe.65.7.073102": "541094f286db8902f2fe6077",
     "10.1117/12.3110867": "2b5f9302fe96c2793d48540e",
     "10.1117/12.3111755": "a6c0cee36e01933034e775f2",
@@ -1962,6 +1995,7 @@
     "10.6084/m9.figshare.c.8610155.v1": "d162b179119ee09c86ad3708",
     "10.6084/m9.figshare.c.8809089": "5779863299dcab370c05c0ca",
     "10.60893/figshare.app.c.8604716.v1": "973790e22c46d30721660799",
+    "10.60893/figshare.app.c.8829850": "6530e39ebd92d53dfd9ce63c",
     "10.62311/nesx/rp2ag-30082026": "7bc9d4230ed283852c3248a7",
     "10.7498/aps.76.20261148": "c01ea24e589c31ebd4af01d6",
     "10.7498/aps.76.20261352": "20f009663f332c42eac6aa26"
@@ -1993,6 +2027,7 @@
       "2b5f9302fe96c2793d48540e",
       "2c2645700d900a5b3f00a38c",
       "2eb28d7201afb356d747693a",
+      "3234a7289be914db692eb23b",
       "328b1572ba0e31f8f8a6dac1",
       "3520b216d2d106e9b55c56bc",
       "35ca2b5d96e48aa3071b5073",
@@ -2018,6 +2053,7 @@
       "5ec8e35ad02131d8ed156970",
       "5f789bc8e18c70857032864d",
       "61dad77fe7c2ef7687ce5b21",
+      "6530e39ebd92d53dfd9ce63c",
       "6584a28300e4e24252061ccc",
       "6dc0459f08567bbd051cc579",
       "6fb09da00d0f94c49f1e76ff",
@@ -2050,6 +2086,7 @@
       "a8e0009f7e1a37a95d04c8dc",
       "aaf22dbcd3252d085a360afb",
       "ae3adee8419a5db7be7ec3b2",
+      "aea6d8cd6bf9d819102190df",
       "afee785f2cd126a0f7b3c12d",
       "b0e6482dfe5e39ae511f80e4",
       "b832199d8494cc67a559fec5",
@@ -2214,6 +2251,9 @@
     "application:sipakmed 医学图像分类": [
       "aaf22dbcd3252d085a360afb"
     ],
+    "application:三类分类实验任务": [
+      "3234a7289be914db692eb23b"
+    ],
     "application:两位逻辑运算": [
       "a8e0009f7e1a37a95d04c8dc"
     ],
@@ -2228,6 +2268,9 @@
     ],
     "application:二维/三维全息重建": [
       "c82f6c2f7b8ae52a84e4eb29"
+    ],
+    "application:五类分类仿真任务": [
+      "3234a7289be914db692eb23b"
     ],
     "application:交通标志分类": [
       "5e8f619911f39f5434b3167d"
@@ -2463,6 +2506,9 @@
     "application:基于实测电导更新特性的手写数字识别仿真，分类准确率98.02%": [
       "d69a4f93ca6340969e1077a8"
     ],
+    "application:基于梯度的电磁波控制设计": [
+      "aea6d8cd6bf9d819102190df"
+    ],
     "application:声呐任务分类（准确率97以上）": [
       "2c2645700d900a5b3f00a38c"
     ],
@@ -2546,6 +2592,9 @@
     ],
     "application:无人机实时障碍物感知": [
       "557b41cb542bf10e84da81f2"
+    ],
+    "application:无标记定量相位细胞分类": [
+      "6530e39ebd92d53dfd9ce63c"
     ],
     "application:时尚产品分类": [
       "a8e0009f7e1a37a95d04c8dc"
@@ -2805,6 +2854,12 @@
     "application:面部识别训练过程模拟": [
       "a7f4407333af25ddc7630e14"
     ],
+    "application:预测三维电磁场": [
+      "aea6d8cd6bf9d819102190df"
+    ],
+    "application:预测超表面的衍射效率": [
+      "aea6d8cd6bf9d819102190df"
+    ],
     "application:高光谱地球观测": [
       "7bc9d4230ed283852c3248a7"
     ],
@@ -2877,6 +2932,7 @@
       "2b5f9302fe96c2793d48540e",
       "2c2645700d900a5b3f00a38c",
       "2eb28d7201afb356d747693a",
+      "3234a7289be914db692eb23b",
       "328b1572ba0e31f8f8a6dac1",
       "3520b216d2d106e9b55c56bc",
       "35ff63ef9d3333099ee28868",
@@ -2894,6 +2950,7 @@
       "5a394fde83e132aa35b9f155",
       "5ec8e35ad02131d8ed156970",
       "5f789bc8e18c70857032864d",
+      "6530e39ebd92d53dfd9ce63c",
       "6584a28300e4e24252061ccc",
       "6fb09da00d0f94c49f1e76ff",
       "790fd87bc9a673947dfbaac6",
@@ -2918,6 +2975,7 @@
       "a7f4407333af25ddc7630e14",
       "a8e0009f7e1a37a95d04c8dc",
       "aaf22dbcd3252d085a360afb",
+      "aea6d8cd6bf9d819102190df",
       "b0e6482dfe5e39ae511f80e4",
       "be4f32539948d47eadbd18c0",
       "c01ea24e589c31ebd4af01d6",
@@ -2943,6 +3001,7 @@
       "1cf1fcd769c5ace951188b8c",
       "1e35265ce8678ca96adb8b93",
       "2b5f9302fe96c2793d48540e",
+      "3234a7289be914db692eb23b",
       "5e8f619911f39f5434b3167d",
       "5f789bc8e18c70857032864d",
       "6584a28300e4e24252061ccc",
@@ -2979,6 +3038,7 @@
       "56dc775d182273c3cd77748e",
       "5a394fde83e132aa35b9f155",
       "5ec8e35ad02131d8ed156970",
+      "6530e39ebd92d53dfd9ce63c",
       "6fb09da00d0f94c49f1e76ff",
       "7edb19b24759fe609707ba01",
       "973790e22c46d30721660799",
@@ -3069,6 +3129,7 @@
       "2b5f9302fe96c2793d48540e",
       "2c2645700d900a5b3f00a38c",
       "2eb28d7201afb356d747693a",
+      "3234a7289be914db692eb23b",
       "328b1572ba0e31f8f8a6dac1",
       "3520b216d2d106e9b55c56bc",
       "35ca2b5d96e48aa3071b5073",
@@ -3094,6 +3155,7 @@
       "5ec8e35ad02131d8ed156970",
       "5f789bc8e18c70857032864d",
       "61dad77fe7c2ef7687ce5b21",
+      "6530e39ebd92d53dfd9ce63c",
       "6584a28300e4e24252061ccc",
       "6dc0459f08567bbd051cc579",
       "6fb09da00d0f94c49f1e76ff",
@@ -3126,6 +3188,7 @@
       "a8e0009f7e1a37a95d04c8dc",
       "aaf22dbcd3252d085a360afb",
       "ae3adee8419a5db7be7ec3b2",
+      "aea6d8cd6bf9d819102190df",
       "afee785f2cd126a0f7b3c12d",
       "b0e6482dfe5e39ae511f80e4",
       "b832199d8494cc67a559fec5",
@@ -3465,6 +3528,7 @@
       "d69a4f93ca6340969e1077a8"
     ],
     "AIP Publishing": [
+      "6530e39ebd92d53dfd9ce63c",
       "973790e22c46d30721660799"
     ],
     "Acta Physica Sinica": [
@@ -3482,6 +3546,7 @@
       "916e8199aaabe1372544d280"
     ],
     "Advanced Photonics Nexus": [
+      "aea6d8cd6bf9d819102190df",
       "be4f32539948d47eadbd18c0"
     ],
     "Advanced Science": [
@@ -3692,6 +3757,7 @@
       "0154538e33538267b74f67cc",
       "0d1e773eb34b848f0d940339",
       "2b7ef6139e7a54382d357653",
+      "3234a7289be914db692eb23b",
       "58d8c9b41ad1aabc1edc9450",
       "afee785f2cd126a0f7b3c12d",
       "cc966b67931977a5d14f4380",
@@ -3783,6 +3849,7 @@
       "2c2645700d900a5b3f00a38c",
       "2eb28d7201afb356d747693a",
       "2f9953028e4e0e3b934222c8",
+      "3234a7289be914db692eb23b",
       "328b1572ba0e31f8f8a6dac1",
       "3520b216d2d106e9b55c56bc",
       "35ff63ef9d3333099ee28868",
@@ -3815,6 +3882,7 @@
       "5f789bc8e18c70857032864d",
       "613738348c3064572d16e38f",
       "61dad77fe7c2ef7687ce5b21",
+      "6530e39ebd92d53dfd9ce63c",
       "6584a28300e4e24252061ccc",
       "66a3dfd38d666af70d0ac4a7",
       "66c84fb1444bbf71b05ac0d7",
@@ -3857,6 +3925,7 @@
       "a8e0009f7e1a37a95d04c8dc",
       "aaf22dbcd3252d085a360afb",
       "ae3adee8419a5db7be7ec3b2",
+      "aea6d8cd6bf9d819102190df",
       "afee785f2cd126a0f7b3c12d",
       "b03b6320be57edd77b3ad7e5",
       "b0e6482dfe5e39ae511f80e4",
@@ -3916,7 +3985,7 @@
       "c01ea24e589c31ebd4af01d6"
     ]
   },
-  "paper_count": 164,
+  "paper_count": 167,
   "schema_version": 1,
-  "updated_at": "2026-12-09T00:43:05.444985Z"
+  "updated_at": "2026-12-11T12:55:12.424468Z"
 }

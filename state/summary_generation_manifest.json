@@ -4,21 +4,49 @@
     "aea6d8cd6bf9d819102190df"
   ],
   "abstract_fallback_count": 2,
+  "architecture_evidence": {
+    "3234a7289be914db692eb23b": {
+      "changed": false,
+      "free_space_evidence": [],
+      "integrated_evidence": [],
+      "previous_type": "unclear",
+      "resolved_type": "unclear"
+    },
+    "6530e39ebd92d53dfd9ce63c": {
+      "changed": false,
+      "free_space_evidence": [],
+      "integrated_evidence": [],
+      "previous_type": "unclear",
+      "resolved_type": "unclear"
+    },
+    "aea6d8cd6bf9d819102190df": {
+      "changed": false,
+      "free_space_evidence": [],
+      "integrated_evidence": [],
+      "previous_type": "unclear",
+      "resolved_type": "unclear"
+    }
+  },
+  "architecture_repairs": 0,
   "automatic_history_pending": false,
   "automatic_queue_candidate_count": 3,
+  "completed_at": "2026-12-11T12:55:12.424468Z",
   "completed_candidate_filtered_count": 0,
-  "daily_digest_pending": false,
-  "digest_date": "2026-12-11",
-  "email_enabled": false,
-  "estimated_cost_cny": 0.062241,
-  "execution_mode": "automatic_daily_batch",
-  "failure_count": 1,
-  "failures": [
-    {
-      "candidate_id": "3234a7289be914db692eb23b",
-      "reason": "summary 3234a7289be914db692eb23b failed schema validation: 'full_text_methods' is not one of ['abstract', 'title_and_metadata', 'not_available']; 'full_text_methods' is not one of ['abstract', 'title_and_metadata', 'not_available']"
-    }
+  "completed_candidate_ids": [
+    "3234a7289be914db692eb23b",
+    "6530e39ebd92d53dfd9ce63c",
+    "aea6d8cd6bf9d819102190df"
   ],
+  "completion_mode": "automatic_daily_batch_after_local_validation",
+  "daily_digest_pending": true,
+  "digest_date": "2026-12-11",
+  "digest_json_file": "runtime-state/data/digests/2026-12-11.generated.json",
+  "digest_markdown_file": "runtime-state/data/digests/2026-12-11.generated.md",
+  "email_enabled": false,
+  "estimated_cost_cny": 0.0311054,
+  "execution_mode": "automatic_daily_batch",
+  "failure_count": 0,
+  "failures": [],
   "full_text_method_contexts": {
     "3234a7289be914db692eb23b": {
       "abstract_available": true,
@@ -26,7 +54,7 @@
       "candidate_id": "3234a7289be914db692eb23b",
       "character_count": 12000,
       "content_sha256": "a8b83389af10d609d5857f9f30dd8328bf9ba8eb5e850ca80036c4162add27c9",
-      "elapsed_seconds": 1.381,
+      "elapsed_seconds": 1.672,
       "error": null,
       "fallback_decision": "use_full_text",
       "media_type": "application/pdf",
@@ -49,7 +77,7 @@
       "candidate_id": "6530e39ebd92d53dfd9ce63c",
       "character_count": 0,
       "content_sha256": null,
-      "elapsed_seconds": 2.783,
+      "elapsed_seconds": 4.089,
       "error": "https://aip.figshare.com/collections/Physics-Aware_Optical_Diffractive_Neural_Networks_for_Robust_Quantitative_Phase_Cell_Classification/8829850: no method-oriented HTML section found; full-text retrieval failed after 3 attempts; fell back to abstract",
       "fallback_decision": "generate_from_abstract",
       "media_type": null,
@@ -64,7 +92,7 @@
       "candidate_id": "aea6d8cd6bf9d819102190df",
       "character_count": 0,
       "content_sha256": null,
-      "elapsed_seconds": 31.1,
+      "elapsed_seconds": 31.151,
       "error": "https://www.spiedigitallibrary.org/journals/advanced-photonics-nexus/volume-6/issue-01/016017/Physics-informed-neural-operators-for-predicting-3D-electromagnetic-fields-transformed/10.1117/1.APN.6.1.016017.full: no method-oriented HTML section found; full-text retrieval failed after 3 attempts; fell back to abstract",
       "fallback_decision": "generate_from_abstract",
       "media_type": null,
@@ -78,8 +106,9 @@
   "full_text_used": true,
   "history_path": "runtime-state/state/summary_history.json",
   "information_basis": "title_metadata_abstract_and_optional_open_full_text_methods",
-  "knowledge_base_pending": false,
+  "knowledge_base_pending": true,
   "model": "deepseek-v4-pro",
+  "newly_completed_candidate_count": 3,
   "numeric_grounding_scope": "title_abstract_and_open_full_text_loose",
   "numeric_matching": {
     "absolute_tolerance": 0.02,
@@ -100,75 +129,63 @@
   "queue_sha256": "d2c43f367c759c10084260e09fca0db135e1438f828949bb1778c3cabeeba72f",
   "request_count": 3,
   "request_file": "runtime-state/data/summary_requests/2026-12-11.jsonl",
-  "request_sha256": "1ad11c257218fc674514cbf7a28c0276a7d4a5cab0ab84fef6c4488cce125804",
+  "request_sha256": "9d904de45a4ab13bab6f83172fc3786e3ac9c4f5bc99e6a38f61c60ab960076f",
   "review_required": false,
   "schema_version": 1,
-  "selection_manifest_sha256": "89ca6ca00d7acc2086ff7c4b76b4449d0fd4c03b64363fe529b4ad90d71604fe",
+  "selection_manifest_sha256": "ccef343f72474100a9dcd5f1b154568d649713442e58000d4b386e8aefc0df58",
   "skipped_no_abstract_candidate_ids": [],
   "skipped_no_abstract_count": 0,
   "source_queue_candidate_count": 3,
   "stage_timings": {
-    "full_text_preparation_seconds": 35.271,
+    "full_text_preparation_seconds": 36.919,
     "model_api_calls": [
       {
         "attempt": 1,
         "candidate_id": "6530e39ebd92d53dfd9ce63c",
-        "elapsed_seconds": 15.665,
+        "elapsed_seconds": 20.629,
         "status": "response_received",
         "usage": {
-          "completion_tokens": 1683,
-          "prompt_cache_hit_tokens": 2048,
-          "prompt_cache_miss_tokens": 1506,
+          "completion_tokens": 1827,
+          "prompt_cache_hit_tokens": 3456,
+          "prompt_cache_miss_tokens": 98,
           "prompt_tokens": 3554,
-          "total_tokens": 5237
+          "total_tokens": 5381
         }
       },
       {
         "attempt": 1,
         "candidate_id": "3234a7289be914db692eb23b",
-        "elapsed_seconds": 17.971,
+        "elapsed_seconds": 20.13,
         "status": "response_received",
         "usage": {
-          "completion_tokens": 1955,
-          "prompt_cache_hit_tokens": 1920,
-          "prompt_cache_miss_tokens": 3691,
-          "prompt_tokens": 5611,
-          "total_tokens": 7566
-        }
-      },
-      {
-        "attempt": 2,
-        "candidate_id": "3234a7289be914db692eb23b",
-        "elapsed_seconds": 17.13,
-        "status": "response_received",
-        "usage": {
-          "completion_tokens": 1878,
+          "completion_tokens": 1820,
           "prompt_cache_hit_tokens": 5504,
-          "prompt_cache_miss_tokens": 158,
-          "prompt_tokens": 5662,
-          "total_tokens": 7540
+          "prompt_cache_miss_tokens": 107,
+          "prompt_tokens": 5611,
+          "total_tokens": 7431
         }
       },
       {
         "attempt": 1,
         "candidate_id": "aea6d8cd6bf9d819102190df",
-        "elapsed_seconds": 11.592,
+        "elapsed_seconds": 14.552,
         "status": "response_received",
         "usage": {
-          "completion_tokens": 1411,
-          "prompt_cache_hit_tokens": 2048,
-          "prompt_cache_miss_tokens": 1442,
+          "completion_tokens": 1366,
+          "prompt_cache_hit_tokens": 3456,
+          "prompt_cache_miss_tokens": 34,
           "prompt_tokens": 3490,
-          "total_tokens": 4901
+          "total_tokens": 4856
         }
       }
     ],
-    "model_generation_and_validation_seconds": 62.387
+    "model_generation_and_validation_seconds": 55.335
   },
-  "status": "failed_validation",
-  "summary_count": 2,
+  "status": "completed_automatic",
+  "summary_count": 3,
+  "summary_file": "runtime-state/data/summaries/2026-12-11.jsonl",
   "summary_generation_version": 8,
-  "summary_history_updated": false,
+  "summary_history_updated": true,
   "summary_slot_count": 3,
   "thinking_enabled": false,
   "transport_repairs": {
@@ -195,7 +212,7 @@
         "resolved_type": "unclear"
       }
     },
-    "architecture_repairs": 4,
+    "architecture_repairs": 3,
     "candidate_id_repair_responses": 0,
     "full_text_method_contexts": {
       "3234a7289be914db692eb23b": {
@@ -204,7 +221,7 @@
         "candidate_id": "3234a7289be914db692eb23b",
         "character_count": 12000,
         "content_sha256": "a8b83389af10d609d5857f9f30dd8328bf9ba8eb5e850ca80036c4162add27c9",
-        "elapsed_seconds": 1.381,
+        "elapsed_seconds": 1.672,
         "error": null,
         "fallback_decision": "use_full_text",
         "media_type": "application/pdf",
@@ -227,7 +244,7 @@
         "candidate_id": "6530e39ebd92d53dfd9ce63c",
         "character_count": 0,
         "content_sha256": null,
-        "elapsed_seconds": 2.783,
+        "elapsed_seconds": 4.089,
         "error": "https://aip.figshare.com/collections/Physics-Aware_Optical_Diffractive_Neural_Networks_for_Robust_Quantitative_Phase_Cell_Classification/8829850: no method-oriented HTML section found; full-text retrieval failed after 3 attempts; fell back to abstract",
         "fallback_decision": "generate_from_abstract",
         "media_type": null,
@@ -242,7 +259,7 @@
         "candidate_id": "aea6d8cd6bf9d819102190df",
         "character_count": 0,
         "content_sha256": null,
-        "elapsed_seconds": 31.1,
+        "elapsed_seconds": 31.151,
         "error": "https://www.spiedigitallibrary.org/journals/advanced-photonics-nexus/volume-6/issue-01/016017/Physics-informed-neural-operators-for-predicting-3D-electromagnetic-fields-transformed/10.1117/1.APN.6.1.016017.full: no method-oriented HTML section found; full-text retrieval failed after 3 attempts; fell back to abstract",
         "fallback_decision": "generate_from_abstract",
         "media_type": null,
@@ -252,17 +269,17 @@
         "text_persisted": false
       }
     },
-    "generation_metadata_repair_responses": 4,
+    "generation_metadata_repair_responses": 3,
     "numeric_grounding_repair_responses": 0,
     "numeric_grounding_repairs": {},
     "tops_alias_expansions": 36,
     "unit_format_normalization_responses": 0
   },
   "usage": {
-    "completion_tokens": 6927,
-    "prompt_cache_hit_tokens": 11520,
-    "prompt_cache_miss_tokens": 6797,
-    "prompt_tokens": 18317,
-    "total_tokens": 25244
+    "completion_tokens": 5013,
+    "prompt_cache_hit_tokens": 12416,
+    "prompt_cache_miss_tokens": 239,
+    "prompt_tokens": 12655,
+    "total_tokens": 17668
   }
 }

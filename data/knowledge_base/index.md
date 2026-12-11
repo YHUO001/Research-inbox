@@ -1,10 +1,34 @@
 # Research Inbox 长期知识库索引
 
-- 论文数：`164`
-- 更新时间：`2026-12-09T00:43:05.444985Z`
+- 论文数：`167`
+- 更新时间：`2026-12-11T12:55:12.424468Z`
 - 正文原文：`不保存`
 
 ## optical-neural-networks
+
+### Robust diffractive optical inference through coupling-aware design
+
+- DOI/链接：https://arxiv.org/abs/2612.14221
+- 期刊/年份：arXiv，2026
+- 摘要日期：`2026-12-11`
+- 候选 ID：`3234a7289be914db692eb23b`
+- 标签：application:三类分类实验任务, application:五类分类仿真任务, architecture:unclear, hardware_validation:mixed, project:optical-neural-networks
+
+### Physics-informed neural operators for predicting 3D electromagnetic fields transformed by metasurfaces
+
+- DOI/链接：[10.1117/1.apn.6.1.016017](https://doi.org/10.1117/1.apn.6.1.016017)
+- 期刊/年份：Advanced Photonics Nexus，2026
+- 摘要日期：`2026-12-11`
+- 候选 ID：`aea6d8cd6bf9d819102190df`
+- 标签：application:基于梯度的电磁波控制设计, application:预测三维电磁场, application:预测超表面的衍射效率, architecture:unclear, project:optical-neural-networks
+
+### Physics-Aware Optical Diffractive Neural Networks for Robust Quantitative Phase Cell Classification
+
+- DOI/链接：[10.60893/figshare.app.c.8829850](https://doi.org/10.60893/figshare.app.c.8829850)
+- 期刊/年份：AIP Publishing，2026
+- 摘要日期：`2026-12-11`
+- 候选 ID：`6530e39ebd92d53dfd9ce63c`
+- 标签：application:无标记定量相位细胞分类, architecture:unclear, hardware_validation:physical_experiment, project:optical-neural-networks
 
 ### Scalable Plasmonic
 Metasurface-Enabled Physics-Guided
