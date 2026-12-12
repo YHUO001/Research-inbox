@@ -1,10 +1,38 @@
 # Research Inbox 长期知识库索引
 
-- 论文数：`167`
-- 更新时间：`2026-12-11T12:55:12.424468Z`
+- 论文数：`170`
+- 更新时间：`2026-12-12T00:49:43.363723Z`
 - 正文原文：`不保存`
 
 ## optical-neural-networks
+
+### Ultracompact Optical Neural Networks Using Multimode Interferometry in a Programmable Silicon Photonics–Sb
+                    <sub>2</sub>
+                    Se
+                    <sub>3</sub>
+                    Platform
+
+- DOI/链接：[10.1002/adpr.70318](https://doi.org/10.1002/adpr.70318)
+- 期刊/年份：Advanced Photonics Research，2026
+- 摘要日期：`2026-12-12`
+- 候选 ID：`bbddd5d9bcdaf1d11e199f5b`
+- 标签：application:iris花卉数据集分类, application:传输矩阵综合, architecture:unclear, hardware_validation:simulation_only, project:optical-neural-networks
+
+### Robust orbital angular momentum-multiplexed diffractive inference under partial coherence
+
+- DOI/链接：[10.48550/arxiv.2612.11110](https://doi.org/10.48550/arxiv.2612.11110)
+- 期刊/年份：arXiv，2026
+- 摘要日期：`2026-12-12`
+- 候选 ID：`e1803a55a3f55d543508d362`
+- 标签：application:不同相干长度下的鲁棒分类验证, application:九任务36类图像分类（mnist、fashion-mnist、emnist），轨道角动量复用并行推理, architecture:unclear, hardware_validation:mixed, project:optical-neural-networks
+
+### A High-Linearity Photonic Convolution Processor Based on MZI-Embedded Microring with Wavelength-Mode Multiplexing
+
+- DOI/链接：[10.1109/jlt.2026.3760754](https://doi.org/10.1109/jlt.2026.3760754)
+- 期刊/年份：Journal of Lightwave Technology，2026
+- 摘要日期：`2026-12-12`
+- 候选 ID：`ccb8855beecaf7816b67d5b2`
+- 标签：application:3×3 卷积层计算, application:mnist 手写数字识别, architecture:integrated, hardware_validation:physical_experiment, project:optical-neural-networks
 
 ### Robust diffractive optical inference through coupling-aware design
 

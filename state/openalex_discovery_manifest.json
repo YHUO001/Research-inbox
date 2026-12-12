@@ -1,20 +1,18 @@
 {
   "accepted_candidate_ids": [
-    "3234a7289be914db692eb23b",
-    "4e22aedef962d51b82591545",
-    "6530e39ebd92d53dfd9ce63c",
-    "80dba4a92392a62e830c6171",
-    "abc44761f83bc5c340ee8448",
-    "aea6d8cd6bf9d819102190df"
+    "12cc04ac4e3a5800179cd866",
+    "2f2cd2ef9eca4de1eef64310",
+    "6dbfe5f21e43d23c5ee744b5",
+    "dae7de773c7e4151b80bc342"
   ],
-  "accepted_count": 6,
-  "built_at": "2026-12-11T00:48:30.872555Z",
+  "accepted_count": 4,
+  "built_at": "2026-12-12T00:48:29.227872Z",
   "discovery_version": 1,
-  "duplicate_count": 6,
+  "duplicate_count": 5,
   "duplicate_reasons": {
-    "openalex_work_id": 6
+    "openalex_work_id": 5
   },
-  "filtered_count": 76,
+  "filtered_count": 78,
   "invalid_count": 0,
   "query_error_count": 0,
   "query_summaries": [
@@ -39,10 +37,10 @@
       "raw_results": 10
     },
     {
-      "accepted": 2,
-      "duplicates": 2,
+      "accepted": 1,
+      "duplicates": 0,
       "error": null,
-      "filtered": 6,
+      "filtered": 9,
       "invalid": 0,
       "project_id": "optical-neural-networks",
       "query_id": "diffractive-optical-neural-network",
@@ -50,9 +48,9 @@
     },
     {
       "accepted": 0,
-      "duplicates": 1,
+      "duplicates": 0,
       "error": null,
-      "filtered": 9,
+      "filtered": 10,
       "invalid": 0,
       "project_id": "optical-neural-networks",
       "query_id": "free-space-optical-computing",
@@ -60,27 +58,27 @@
     },
     {
       "accepted": 0,
-      "duplicates": 1,
+      "duplicates": 2,
       "error": null,
-      "filtered": 9,
+      "filtered": 8,
       "invalid": 0,
       "project_id": "optical-neural-networks",
       "query_id": "optical-nonlinear-activation",
       "raw_results": 10
     },
     {
-      "accepted": 1,
+      "accepted": 0,
       "duplicates": 2,
       "error": null,
-      "filtered": 7,
+      "filtered": 8,
       "invalid": 0,
       "project_id": "optical-neural-networks",
       "query_id": "physical-neural-network-training",
       "raw_results": 10
     },
     {
-      "accepted": 1,
-      "duplicates": 0,
+      "accepted": 0,
+      "duplicates": 1,
       "error": null,
       "filtered": 9,
       "invalid": 0,
@@ -89,10 +87,10 @@
       "raw_results": 10
     },
     {
-      "accepted": 0,
+      "accepted": 1,
       "duplicates": 0,
       "error": null,
-      "filtered": 10,
+      "filtered": 9,
       "invalid": 0,
       "project_id": "zeroth-order-optimization",
       "query_id": "zeroth-order-llm",
@@ -102,18 +100,18 @@
       "accepted": 0,
       "duplicates": 0,
       "error": null,
-      "filtered": 8,
+      "filtered": 7,
       "invalid": 0,
       "project_id": "zeroth-order-optimization",
       "query_id": "zeroth-order-optical",
-      "raw_results": 8
+      "raw_results": 7
     }
   ],
-  "raw_result_count": 88,
-  "registry_candidate_count": 988,
-  "registry_sha256": "ae94760dfc2e833b758b8478c4f0241a49b4855397fdfeeaad6ab3e90984be64",
+  "raw_result_count": 87,
+  "registry_candidate_count": 1012,
+  "registry_sha256": "e08dcb2e08b49f385def100d36f310dc1c5dcd68d61e1bbb44b14199c772bb12",
   "schema_version": 1,
   "status": "completed",
-  "window_end": "2026-12-11",
-  "window_start": "2026-12-07"
+  "window_end": "2026-12-12",
+  "window_start": "2026-12-08"
 }

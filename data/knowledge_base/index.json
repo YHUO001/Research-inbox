@@ -1107,6 +1107,15 @@
       "summary_record_sha256": "7c7a12b6e04b7f6c104d809bdb1b276e0099c666a0d52d29028ffab792425c7a",
       "title": "Median clipping for zeroth-order non-smooth optimization and multi-armed bandit"
     },
+    "bbddd5d9bcdaf1d11e199f5b": {
+      "digest_date": "2026-12-12",
+      "doi": "10.1002/adpr.70318",
+      "matched_projects": [
+        "optical-neural-networks"
+      ],
+      "summary_record_sha256": "6e9d8e4bc5ad042868faaffd45e2dd41ab65d45a15104dbe566ab6186d3da4c0",
+      "title": "Ultracompact Optical Neural Networks Using Multimode Interferometry in a Programmable Silicon Photonics–Sb\n                    <sub>2</sub>\n                    Se\n                    <sub>3</sub>\n                    Platform"
+    },
     "be4f32539948d47eadbd18c0": {
       "digest_date": "2026-11-28",
       "doi": "10.1117/1.apn.6.1.016013",
@@ -1223,6 +1232,15 @@
       ],
       "summary_record_sha256": "d1def9e630c880ef395719f9f9118009ce929638179292e1706f59bc89fddae1",
       "title": "AutoClip-DPZO: Practical Private Clipping Selection for Differentially Private Zeroth-Order LLM Fine-Tuning"
+    },
+    "ccb8855beecaf7816b67d5b2": {
+      "digest_date": "2026-12-12",
+      "doi": "10.1109/jlt.2026.3760754",
+      "matched_projects": [
+        "optical-neural-networks"
+      ],
+      "summary_record_sha256": "9b918a1dc5e10a9151d56f26dae493cb8330cb7428be9990c78c621ebd8d949a",
+      "title": "A High-Linearity Photonic Convolution Processor Based on MZI-Embedded Microring with Wavelength-Mode Multiplexing"
     },
     "ccd82d84305d463a6c33398d": {
       "digest_date": "2026-08-19",
@@ -1358,6 +1376,15 @@
       ],
       "summary_record_sha256": "ae286b6a76f679b4feed8f026ff8ec5322fb8fe66f7d66da9e83c1dfc6756e25",
       "title": "All-Optical Neural Network by First-Photon Detection"
+    },
+    "e1803a55a3f55d543508d362": {
+      "digest_date": "2026-12-12",
+      "doi": "10.48550/arxiv.2612.11110",
+      "matched_projects": [
+        "optical-neural-networks"
+      ],
+      "summary_record_sha256": "600ff817c730f5be5a8b0623b4ab7b121dc568e30bdfe8aa777fa5398c130cec",
+      "title": "Robust orbital angular momentum-multiplexed diffractive inference under partial coherence"
     },
     "e76ce8e7abb50e84a9c3324f": {
       "digest_date": "2026-10-05",
@@ -1833,12 +1860,18 @@
       "3234a7289be914db692eb23b",
       "6530e39ebd92d53dfd9ce63c",
       "aea6d8cd6bf9d819102190df"
+    ],
+    "2026-12-12": [
+      "bbddd5d9bcdaf1d11e199f5b",
+      "ccb8855beecaf7816b67d5b2",
+      "e1803a55a3f55d543508d362"
     ]
   },
   "by_doi": {
     "10.1002/adom.71567": "ccd82d84305d463a6c33398d",
     "10.1002/adom.71712": "c82f6c2f7b8ae52a84e4eb29",
     "10.1002/adom.71870": "95fe7b58392c34e07c8b2616",
+    "10.1002/adpr.70318": "bbddd5d9bcdaf1d11e199f5b",
     "10.1002/advs.78340": "aaf22dbcd3252d085a360afb",
     "10.1002/lpor.71857": "15e7193239d6058f661ff180",
     "10.1002/lpor.72106": "2c2645700d900a5b3f00a38c",
@@ -1887,6 +1920,7 @@
     "10.1109/dcna72004.2026.11733422": "ce453bfbb1da74c9ff0d3143",
     "10.1109/ichci71425.2026.11739849": "6da55cf29e6e5024311c8a8a",
     "10.1109/icocn70692.2026.11656217": "c3474ba19a69c715eb87d391",
+    "10.1109/jlt.2026.3760754": "ccb8855beecaf7816b67d5b2",
     "10.1109/jstqe.2026.3758220": "134c24a53433b0f0c1cd9241",
     "10.1109/pgc72042.2026.11780498": "3520b216d2d106e9b55c56bc",
     "10.1109/tac.2026.3750789": "d022b854580fba55dade4302",
@@ -1980,6 +2014,7 @@
     "10.48550/arxiv.2611.41358": "f789be48c60693b68513d282",
     "10.48550/arxiv.2612.01070": "afee785f2cd126a0f7b3c12d",
     "10.48550/arxiv.2612.03361": "0d1e773eb34b848f0d940339",
+    "10.48550/arxiv.2612.11110": "e1803a55a3f55d543508d362",
     "10.5281/zenodo.22849810": "4b1739e45289d2156d3b1ed3",
     "10.5281/zenodo.23337932": "c9dee369fd4e64c2389af927",
     "10.5281/zenodo.23422324": "1bbef7ba5398ff216f60580f",
@@ -2091,6 +2126,7 @@
       "b0e6482dfe5e39ae511f80e4",
       "b832199d8494cc67a559fec5",
       "b8423ccc73119513c6a02810",
+      "bbddd5d9bcdaf1d11e199f5b",
       "be4f32539948d47eadbd18c0",
       "c01ea24e589c31ebd4af01d6",
       "c1e890d592087a69465d1299",
@@ -2099,6 +2135,7 @@
       "c7b91f881a121b7e1651e2f2",
       "c82f6c2f7b8ae52a84e4eb29",
       "c9dee369fd4e64c2389af927",
+      "ccb8855beecaf7816b67d5b2",
       "ccd82d84305d463a6c33398d",
       "ce092fd32303d2ddfac44b92",
       "d162b179119ee09c86ad3708",
@@ -2108,6 +2145,7 @@
       "d69a4f93ca6340969e1077a8",
       "d8f90ebccf2a02a1e6dbf6d7",
       "de6176193f686bf8757f9d69",
+      "e1803a55a3f55d543508d362",
       "f21edc0449744abc1fb2536f",
       "f2cd711300f77a6dfcbc3f64",
       "f4eaa19659c54d93478a40d5",
@@ -2178,6 +2216,9 @@
     "application:2 位模数转换": [
       "6fb09da00d0f94c49f1e76ff"
     ],
+    "application:3×3 卷积层计算": [
+      "ccb8855beecaf7816b67d5b2"
+    ],
     "application:6g 通信": [
       "7bc9d4230ed283852c3248a7"
     ],
@@ -2211,6 +2252,9 @@
     "application:iris数据集分类": [
       "fb9e976eb7e8f5a651e59b29"
     ],
+    "application:iris花卉数据集分类": [
+      "bbddd5d9bcdaf1d11e199f5b"
+    ],
     "application:ising动力学模拟": [
       "58d8c9b41ad1aabc1edc9450"
     ],
@@ -2231,7 +2275,8 @@
     ],
     "application:mnist 手写数字识别": [
       "557b41cb542bf10e84da81f2",
-      "b0e6482dfe5e39ae511f80e4"
+      "b0e6482dfe5e39ae511f80e4",
+      "ccb8855beecaf7816b67d5b2"
     ],
     "application:mnist手写数字分类": [
       "973790e22c46d30721660799"
@@ -2254,8 +2299,14 @@
     "application:三类分类实验任务": [
       "3234a7289be914db692eb23b"
     ],
+    "application:不同相干长度下的鲁棒分类验证": [
+      "e1803a55a3f55d543508d362"
+    ],
     "application:两位逻辑运算": [
       "a8e0009f7e1a37a95d04c8dc"
+    ],
+    "application:九任务36类图像分类（mnist、fashion-mnist、emnist），轨道角动量复用并行推理": [
+      "e1803a55a3f55d543508d362"
     ],
     "application:九类方向识别": [
       "6584a28300e4e24252061ccc"
@@ -2292,6 +2343,9 @@
     ],
     "application:传感器内计算": [
       "83a830ace13b5158f346c392"
+    ],
+    "application:传输矩阵综合": [
+      "bbddd5d9bcdaf1d11e199f5b"
     ],
     "application:低维和高维偏微分方程求解": [
       "0e5c75b6132afcfb1f7afb17"
@@ -2909,6 +2963,7 @@
       "973790e22c46d30721660799",
       "b8423ccc73119513c6a02810",
       "c66af551e0b88c81e0533e7c",
+      "ccb8855beecaf7816b67d5b2",
       "fd6f281418ac4d412744b2ac"
     ],
     "architecture:unclear": [
@@ -2977,6 +3032,7 @@
       "aaf22dbcd3252d085a360afb",
       "aea6d8cd6bf9d819102190df",
       "b0e6482dfe5e39ae511f80e4",
+      "bbddd5d9bcdaf1d11e199f5b",
       "be4f32539948d47eadbd18c0",
       "c01ea24e589c31ebd4af01d6",
       "c1e890d592087a69465d1299",
@@ -2992,6 +3048,7 @@
       "d33b2e7c6586f37945facb32",
       "d8f90ebccf2a02a1e6dbf6d7",
       "de6176193f686bf8757f9d69",
+      "e1803a55a3f55d543508d362",
       "f2cd711300f77a6dfcbc3f64",
       "f4eaa19659c54d93478a40d5",
       "fb9e976eb7e8f5a651e59b29",
@@ -3013,6 +3070,7 @@
       "95fe7b58392c34e07c8b2616",
       "be4f32539948d47eadbd18c0",
       "c82f6c2f7b8ae52a84e4eb29",
+      "e1803a55a3f55d543508d362",
       "f2cd711300f77a6dfcbc3f64"
     ],
     "hardware_validation:physical_experiment": [
@@ -3049,6 +3107,7 @@
       "b0e6482dfe5e39ae511f80e4",
       "b8423ccc73119513c6a02810",
       "c7b91f881a121b7e1651e2f2",
+      "ccb8855beecaf7816b67d5b2",
       "ce092fd32303d2ddfac44b92",
       "d2a55bdec24bc3bc4b04467b",
       "d69a4f93ca6340969e1077a8",
@@ -3078,6 +3137,7 @@
       "a390258440d82a472251969b",
       "afee785f2cd126a0f7b3c12d",
       "b832199d8494cc67a559fec5",
+      "bbddd5d9bcdaf1d11e199f5b",
       "c01ea24e589c31ebd4af01d6",
       "c1e890d592087a69465d1299",
       "c66af551e0b88c81e0533e7c",
@@ -3193,6 +3253,7 @@
       "b0e6482dfe5e39ae511f80e4",
       "b832199d8494cc67a559fec5",
       "b8423ccc73119513c6a02810",
+      "bbddd5d9bcdaf1d11e199f5b",
       "be4f32539948d47eadbd18c0",
       "c01ea24e589c31ebd4af01d6",
       "c1e890d592087a69465d1299",
@@ -3201,6 +3262,7 @@
       "c7b91f881a121b7e1651e2f2",
       "c82f6c2f7b8ae52a84e4eb29",
       "c9dee369fd4e64c2389af927",
+      "ccb8855beecaf7816b67d5b2",
       "ccd82d84305d463a6c33398d",
       "ce092fd32303d2ddfac44b92",
       "d162b179119ee09c86ad3708",
@@ -3210,6 +3272,7 @@
       "d69a4f93ca6340969e1077a8",
       "d8f90ebccf2a02a1e6dbf6d7",
       "de6176193f686bf8757f9d69",
+      "e1803a55a3f55d543508d362",
       "f21edc0449744abc1fb2536f",
       "f2cd711300f77a6dfcbc3f64",
       "f4eaa19659c54d93478a40d5",
@@ -3549,6 +3612,9 @@
       "aea6d8cd6bf9d819102190df",
       "be4f32539948d47eadbd18c0"
     ],
+    "Advanced Photonics Research": [
+      "bbddd5d9bcdaf1d11e199f5b"
+    ],
     "Advanced Science": [
       "aaf22dbcd3252d085a360afb"
     ],
@@ -3604,6 +3670,9 @@
     ],
     "International Journal of Academic and Industrial Research Innovations(IJAIRI)": [
       "7bc9d4230ed283852c3248a7"
+    ],
+    "Journal of Lightwave Technology": [
+      "ccb8855beecaf7816b67d5b2"
     ],
     "Journal of Scientific Computing": [
       "7719ae17086cb97168bebbc5"
@@ -3762,6 +3831,7 @@
       "afee785f2cd126a0f7b3c12d",
       "cc966b67931977a5d14f4380",
       "de6176193f686bf8757f9d69",
+      "e1803a55a3f55d543508d362",
       "f789be48c60693b68513d282"
     ],
     "arXiv (Cornell University)": [
@@ -3933,6 +4003,7 @@
       "b832199d8494cc67a559fec5",
       "b8423ccc73119513c6a02810",
       "b91ab4fbb6d16173353fae91",
+      "bbddd5d9bcdaf1d11e199f5b",
       "be4f32539948d47eadbd18c0",
       "c1e890d592087a69465d1299",
       "c3474ba19a69c715eb87d391",
@@ -3945,6 +4016,7 @@
       "ca00b2160d3deb8b79b61e6e",
       "cadf2190f4abdc8ebf66da38",
       "cc966b67931977a5d14f4380",
+      "ccb8855beecaf7816b67d5b2",
       "ccd82d84305d463a6c33398d",
       "ce092fd32303d2ddfac44b92",
       "ce453bfbb1da74c9ff0d3143",
@@ -3960,6 +4032,7 @@
       "dbd89d73b4422f4357c86181",
       "dd2f544b89860edf2c2a51ae",
       "de6176193f686bf8757f9d69",
+      "e1803a55a3f55d543508d362",
       "e76ce8e7abb50e84a9c3324f",
       "e8de222ab87bdb274102d640",
       "ead3d4ba8c5090acac05878a",
@@ -3985,7 +4058,7 @@
       "c01ea24e589c31ebd4af01d6"
     ]
   },
-  "paper_count": 167,
+  "paper_count": 170,
   "schema_version": 1,
-  "updated_at": "2026-12-11T12:55:12.424468Z"
+  "updated_at": "2026-12-12T00:49:43.363723Z"
 }

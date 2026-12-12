@@ -1,0 +1,76 @@
+{
+  "built_at": "2026-12-12T00:48:54.070305Z",
+  "digest_date": "2026-12-12",
+  "digest_version": 1,
+  "pending_summary_count": 3,
+  "safety": {
+    "email_enabled": false,
+    "full_text_used": false,
+    "llm_enabled": false,
+    "summary_history_updated": false
+  },
+  "schema_version": 1,
+  "sections": {
+    "must_read": [
+      {
+        "candidate_id": "e1803a55a3f55d543508d362",
+        "landing_page": "https://arxiv.org/abs/2612.11110",
+        "mandatory": false,
+        "score": 0.81,
+        "source_type": "google_scholar_email",
+        "status": "pending_model_summary",
+        "title": "Robust orbital angular momentum-multiplexed diffractive inference under partial coherence",
+        "venue": "arXiv",
+        "year": 2026
+      },
+      {
+        "candidate_id": "bbddd5d9bcdaf1d11e199f5b",
+        "landing_page": "https://doi.org/10.1002/adpr.70318",
+        "mandatory": false,
+        "score": 0.79,
+        "source_type": "google_scholar_email",
+        "status": "pending_model_summary",
+        "title": "Ultracompact Optical Neural Networks Using Multimode Interferometry in a Programmable Silicon Photonics–Sb\n                    <sub>2</sub>\n                    Se\n                    <sub>3</sub>\n                    Platform",
+        "venue": "Advanced Photonics Research",
+        "year": 2026
+      },
+      {
+        "candidate_id": "ccb8855beecaf7816b67d5b2",
+        "landing_page": "https://doi.org/10.1109/jlt.2026.3760754",
+        "mandatory": false,
+        "score": 0.77,
+        "source_type": "google_scholar_email",
+        "status": "pending_model_summary",
+        "title": "A High-Linearity Photonic Convolution Processor Based on MZI-Embedded Microring with Wavelength-Mode Multiplexing",
+        "venue": "Journal of Lightwave Technology",
+        "year": 2026
+      }
+    ],
+    "next_candidates": [
+      {
+        "candidate_id": "dae7de773c7e4151b80bc342",
+        "landing_page": "https://doi.org/10.5281/zenodo.25052426",
+        "mandatory": false,
+        "score": 0.76,
+        "source_type": "openalex",
+        "status": "budgeted_not_in_summary_slot",
+        "title": "OAM generation and optical diffractive neural network-based sorting",
+        "venue": "Zenodo (CERN European Organization for Nuclear Research)",
+        "year": 2026
+      },
+      {
+        "candidate_id": "6dbfe5f21e43d23c5ee744b5",
+        "landing_page": "https://arxiv.org/abs/2612.15221",
+        "mandatory": false,
+        "score": 0.76,
+        "source_type": "openalex",
+        "status": "budgeted_not_in_summary_slot",
+        "title": "DiZO: Sample-Heterogeneity-Aware Direction Reweighting for Zeroth-Order Fine-Tuning of Large Language Models",
+        "venue": "arXiv",
+        "year": 2026
+      }
+    ]
+  },
+  "status": "preview_pending_model",
+  "summary_count": 0
+}
