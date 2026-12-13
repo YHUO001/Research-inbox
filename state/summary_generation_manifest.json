@@ -1,101 +1,81 @@
 {
   "abstract_fallback_candidate_ids": [
-    "bbddd5d9bcdaf1d11e199f5b",
-    "ccb8855beecaf7816b67d5b2"
+    "dae7de773c7e4151b80bc342"
   ],
-  "abstract_fallback_count": 2,
-  "architecture_evidence": {
-    "bbddd5d9bcdaf1d11e199f5b": {
-      "changed": false,
-      "free_space_evidence": [],
-      "integrated_evidence": [],
-      "previous_type": "unclear",
-      "resolved_type": "unclear"
-    },
-    "ccb8855beecaf7816b67d5b2": {
-      "changed": false,
-      "free_space_evidence": [],
-      "integrated_evidence": [
-        "On-chip photonic neural networks are regarded as a promising candidate for next-generation computing due to their compact footprint, low power consumption, and high computational density."
-      ],
-      "previous_type": "integrated",
-      "resolved_type": "integrated"
-    },
-    "e1803a55a3f55d543508d362": {
-      "changed": false,
-      "free_space_evidence": [],
-      "integrated_evidence": [],
-      "previous_type": "unclear",
-      "resolved_type": "unclear"
-    }
-  },
-  "architecture_repairs": 0,
+  "abstract_fallback_count": 1,
   "automatic_history_pending": false,
-  "automatic_queue_candidate_count": 5,
-  "completed_at": "2026-12-12T00:49:43.363723Z",
+  "automatic_queue_candidate_count": 4,
   "completed_candidate_filtered_count": 0,
-  "completed_candidate_ids": [
-    "bbddd5d9bcdaf1d11e199f5b",
-    "ccb8855beecaf7816b67d5b2",
-    "e1803a55a3f55d543508d362"
-  ],
-  "completion_mode": "automatic_daily_batch_after_local_validation",
-  "daily_digest_pending": true,
-  "digest_date": "2026-12-12",
-  "digest_json_file": "runtime-state/data/digests/2026-12-12.generated.json",
-  "digest_markdown_file": "runtime-state/data/digests/2026-12-12.generated.md",
+  "daily_digest_pending": false,
+  "digest_date": "2026-12-13",
   "email_enabled": false,
-  "estimated_cost_cny": 0.0508924,
+  "estimated_cost_cny": 0.0848052,
   "execution_mode": "automatic_daily_batch",
-  "failure_count": 0,
-  "failures": [],
+  "failure_count": 2,
+  "failures": [
+    {
+      "candidate_id": "dae7de773c7e4151b80bc342",
+      "reason": "summary dae7de773c7e4151b80bc342 failed schema validation: '未提供。' is too short"
+    },
+    {
+      "candidate_id": "b799676ba5c366cd9c9de1d0",
+      "reason": "summary b799676ba5c366cd9c9de1d0 failed schema validation: '相关定量细节未在标题、摘要或公开正文方法上下文中提供。具体实验和硬件执行细节未提供。' is too short"
+    }
+  ],
   "full_text_method_contexts": {
-    "bbddd5d9bcdaf1d11e199f5b": {
-      "abstract_available": true,
-      "attempt_count": 3,
-      "candidate_id": "bbddd5d9bcdaf1d11e199f5b",
-      "character_count": 0,
-      "content_sha256": null,
-      "elapsed_seconds": 0.587,
-      "error": "https://doi.org/10.1002/adpr.70318: HTTPError: HTTP Error 403: Forbidden; full-text retrieval failed after 3 attempts; fell back to abstract",
-      "fallback_decision": "generate_from_abstract",
-      "media_type": null,
-      "section_headings": [],
-      "source_url": "https://doi.org/10.1002/adpr.70318",
-      "status": "not_available",
-      "text_persisted": false
-    },
-    "ccb8855beecaf7816b67d5b2": {
-      "abstract_available": true,
-      "attempt_count": 3,
-      "candidate_id": "ccb8855beecaf7816b67d5b2",
-      "character_count": 0,
-      "content_sha256": null,
-      "elapsed_seconds": 0.624,
-      "error": "https://ieeexplore.ieee.org/document/11829763/: no method-oriented HTML section found; full-text retrieval failed after 3 attempts; fell back to abstract",
-      "fallback_decision": "generate_from_abstract",
-      "media_type": null,
-      "section_headings": [],
-      "source_url": "https://doi.org/10.1109/jlt.2026.3760754",
-      "status": "not_available",
-      "text_persisted": false
-    },
-    "e1803a55a3f55d543508d362": {
+    "6dbfe5f21e43d23c5ee744b5": {
       "abstract_available": true,
       "attempt_count": 1,
-      "candidate_id": "e1803a55a3f55d543508d362",
-      "character_count": 9200,
-      "content_sha256": "85c9488fa3e67b3fe533657c10ffa8a06e119a54fb26185e579caf752c8b36d1",
-      "elapsed_seconds": 0.304,
+      "candidate_id": "6dbfe5f21e43d23c5ee744b5",
+      "character_count": 8189,
+      "content_sha256": "3e7f9017778837d5e4dd2d48ea2cf88f90ec24c0bd77e2173a83b845bdc0b481",
+      "elapsed_seconds": 0.794,
       "error": null,
       "fallback_decision": "use_full_text",
       "media_type": "text/html",
       "section_headings": [
-        "2.2 Training coherence and classification across coherence conditions",
-        "Methods"
+        "Method"
       ],
-      "source_url": "https://arxiv.org/html/2612.11110",
+      "source_url": "https://arxiv.org/html/2612.15221",
       "status": "used",
+      "text_persisted": false
+    },
+    "b799676ba5c366cd9c9de1d0": {
+      "abstract_available": true,
+      "attempt_count": 1,
+      "candidate_id": "b799676ba5c366cd9c9de1d0",
+      "character_count": 12000,
+      "content_sha256": "818faad0865dea7c2bbb68ca08a3e5e46b250ec3ec891a9e56065d2a8791604d",
+      "elapsed_seconds": 0.931,
+      "error": null,
+      "fallback_decision": "use_full_text",
+      "media_type": "text/html",
+      "section_headings": [
+        ". Our proposed method achieves strictly better simple regrets than all baseline",
+        "Our analysis formalizes this tradeoff, showing that single-convex-support methods share a fundamental",
+        "Multidimensional stochastic approximation methods",
+        "Kernel-based methods for bandit convex optimization",
+        "Convergence rates of finite difference stochastic approximation algorithms part ii: implementation via common random numbers",
+        "Stochastic first-and zeroth-order methods for nonconvex stochastic programming",
+        "The single-hyperellipsoid estimator represents a significant advancement over isotropic methods by attempting to adapt to the problem instance’s geometry"
+      ],
+      "source_url": "https://arxiv.org/html/2612.07429",
+      "status": "used",
+      "text_persisted": false
+    },
+    "dae7de773c7e4151b80bc342": {
+      "abstract_available": true,
+      "attempt_count": 3,
+      "candidate_id": "dae7de773c7e4151b80bc342",
+      "character_count": 0,
+      "content_sha256": null,
+      "elapsed_seconds": 4.281,
+      "error": "https://zenodo.org/records/25052427: no method-oriented HTML section found; full-text retrieval failed after 3 attempts; fell back to abstract",
+      "fallback_decision": "generate_from_abstract",
+      "media_type": null,
+      "section_headings": [],
+      "source_url": "https://doi.org/10.5281/zenodo.25052426",
+      "status": "not_available",
       "text_persisted": false
     }
   },
@@ -103,9 +83,8 @@
   "full_text_used": true,
   "history_path": "runtime-state/state/summary_history.json",
   "information_basis": "title_metadata_abstract_and_optional_open_full_text_methods",
-  "knowledge_base_pending": true,
+  "knowledge_base_pending": false,
   "model": "deepseek-v4-pro",
-  "newly_completed_candidate_count": 3,
   "numeric_grounding_scope": "title_abstract_and_open_full_text_loose",
   "numeric_matching": {
     "absolute_tolerance": 0.02,
@@ -123,157 +102,238 @@
   "output_language": "zh-CN",
   "prepared_request_count": 3,
   "provider": "deepseek",
-  "queue_sha256": "0d9e429151f41f20c59b9782f851b11902f17a8aacf2af11cc44c1e998bdd41b",
+  "queue_sha256": "502c34b6de47178538755c345122c4b1b4697f2e06e01ae8803c545a122defe5",
   "request_count": 3,
-  "request_file": "runtime-state/data/summary_requests/2026-12-12.jsonl",
-  "request_sha256": "d06600683465e3115a07a7cdaf315f6df7fb84d98cb6c4ceb74f0a37053b20af",
+  "request_file": "runtime-state/data/summary_requests/2026-12-13.jsonl",
+  "request_sha256": "aa6b91ff6083f3c6fb689a3ddbdd6f5f6dce3b8db5c51fe74d2d4efd8209812d",
   "review_required": false,
   "schema_version": 1,
-  "selection_manifest_sha256": "27b0c20923d6fafcecb9e571114912c7c7d09b7e3b2bbda17aa5748c97d27e56",
+  "selection_manifest_sha256": "adfb8e4ba41cc9446561d815364c9241a7e2ac2c069f756ff3e8c12d34efc6e1",
   "skipped_no_abstract_candidate_ids": [],
   "skipped_no_abstract_count": 0,
-  "source_queue_candidate_count": 5,
+  "source_queue_candidate_count": 4,
   "stage_timings": {
-    "full_text_preparation_seconds": 1.575,
+    "full_text_preparation_seconds": 6.015,
     "model_api_calls": [
       {
         "attempt": 1,
-        "candidate_id": "e1803a55a3f55d543508d362",
-        "elapsed_seconds": 21.054,
+        "candidate_id": "dae7de773c7e4151b80bc342",
+        "elapsed_seconds": 15.955,
         "status": "response_received",
         "usage": {
-          "completion_tokens": 2472,
+          "completion_tokens": 1792,
+          "prompt_cache_hit_tokens": 2048,
+          "prompt_cache_miss_tokens": 1533,
+          "prompt_tokens": 3581,
+          "total_tokens": 5373
+        }
+      },
+      {
+        "attempt": 2,
+        "candidate_id": "dae7de773c7e4151b80bc342",
+        "elapsed_seconds": 12.438,
+        "status": "response_received",
+        "usage": {
+          "completion_tokens": 1340,
+          "prompt_cache_hit_tokens": 3456,
+          "prompt_cache_miss_tokens": 188,
+          "prompt_tokens": 3644,
+          "total_tokens": 4984
+        }
+      },
+      {
+        "attempt": 1,
+        "candidate_id": "6dbfe5f21e43d23c5ee744b5",
+        "elapsed_seconds": 13.347,
+        "status": "response_received",
+        "usage": {
+          "completion_tokens": 1659,
           "prompt_cache_hit_tokens": 1920,
-          "prompt_cache_miss_tokens": 3576,
-          "prompt_tokens": 5496,
-          "total_tokens": 7968
+          "prompt_cache_miss_tokens": 3373,
+          "prompt_tokens": 5293,
+          "total_tokens": 6952
         }
       },
       {
         "attempt": 1,
-        "candidate_id": "bbddd5d9bcdaf1d11e199f5b",
-        "elapsed_seconds": 13.086,
+        "candidate_id": "b799676ba5c366cd9c9de1d0",
+        "elapsed_seconds": 18.372,
         "status": "response_received",
         "usage": {
-          "completion_tokens": 1418,
-          "prompt_cache_hit_tokens": 2048,
-          "prompt_cache_miss_tokens": 1497,
-          "prompt_tokens": 3545,
-          "total_tokens": 4963
+          "completion_tokens": 2082,
+          "prompt_cache_hit_tokens": 1920,
+          "prompt_cache_miss_tokens": 4949,
+          "prompt_tokens": 6869,
+          "total_tokens": 8951
         }
       },
       {
-        "attempt": 1,
-        "candidate_id": "ccb8855beecaf7816b67d5b2",
-        "elapsed_seconds": 11.195,
+        "attempt": 2,
+        "candidate_id": "b799676ba5c366cd9c9de1d0",
+        "elapsed_seconds": 18.209,
         "status": "response_received",
         "usage": {
-          "completion_tokens": 1300,
-          "prompt_cache_hit_tokens": 2048,
-          "prompt_cache_miss_tokens": 1461,
-          "prompt_tokens": 3509,
-          "total_tokens": 4809
+          "completion_tokens": 2104,
+          "prompt_cache_hit_tokens": 6784,
+          "prompt_cache_miss_tokens": 137,
+          "prompt_tokens": 6921,
+          "total_tokens": 9025
         }
       }
     ],
-    "model_generation_and_validation_seconds": 45.36
+    "model_generation_and_validation_seconds": 78.355
   },
-  "status": "completed_automatic",
-  "summary_count": 3,
-  "summary_file": "runtime-state/data/summaries/2026-12-12.jsonl",
+  "status": "failed_validation",
+  "summary_count": 1,
   "summary_generation_version": 8,
-  "summary_history_updated": true,
+  "summary_history_updated": false,
   "summary_slot_count": 3,
   "thinking_enabled": false,
   "transport_repairs": {
     "architecture_evidence": {
-      "bbddd5d9bcdaf1d11e199f5b": {
+      "6dbfe5f21e43d23c5ee744b5": {
         "free_space_evidence": [],
         "integrated_evidence": [],
-        "model_value": "integrated",
-        "repaired": true,
+        "model_value": null,
+        "repaired": false,
         "resolved_type": "unclear"
       },
-      "ccb8855beecaf7816b67d5b2": {
+      "b799676ba5c366cd9c9de1d0": {
         "free_space_evidence": [],
-        "integrated_evidence": [
-          "On-chip photonic neural networks are regarded as a promising candidate for next-generation computing due to their compact footprint, low power consumption, and high computational density."
-        ],
-        "model_value": "integrated",
+        "integrated_evidence": [],
+        "model_value": null,
         "repaired": false,
-        "resolved_type": "integrated"
+        "resolved_type": "unclear"
       },
-      "e1803a55a3f55d543508d362": {
-        "free_space_evidence": [],
+      "dae7de773c7e4151b80bc342": {
+        "free_space_evidence": [
+          "Initial public release accompanying the manuscript on a two-layer diffractive optical neural network (ODNN) orbital angular momentum (OAM) mode sorter under atmospheric turbulence and optical misalignments, together with metasurface OAM superposition generation and modal analysis scripts."
+        ],
         "integrated_evidence": [],
         "model_value": "free_space",
-        "repaired": true,
-        "resolved_type": "unclear"
+        "repaired": false,
+        "resolved_type": "free_space"
       }
     },
-    "architecture_repairs": 2,
+    "architecture_repairs": 0,
     "candidate_id_repair_responses": 0,
     "full_text_method_contexts": {
-      "bbddd5d9bcdaf1d11e199f5b": {
-        "abstract_available": true,
-        "attempt_count": 3,
-        "candidate_id": "bbddd5d9bcdaf1d11e199f5b",
-        "character_count": 0,
-        "content_sha256": null,
-        "elapsed_seconds": 0.587,
-        "error": "https://doi.org/10.1002/adpr.70318: HTTPError: HTTP Error 403: Forbidden; full-text retrieval failed after 3 attempts; fell back to abstract",
-        "fallback_decision": "generate_from_abstract",
-        "media_type": null,
-        "section_headings": [],
-        "source_url": "https://doi.org/10.1002/adpr.70318",
-        "status": "not_available",
-        "text_persisted": false
-      },
-      "ccb8855beecaf7816b67d5b2": {
-        "abstract_available": true,
-        "attempt_count": 3,
-        "candidate_id": "ccb8855beecaf7816b67d5b2",
-        "character_count": 0,
-        "content_sha256": null,
-        "elapsed_seconds": 0.624,
-        "error": "https://ieeexplore.ieee.org/document/11829763/: no method-oriented HTML section found; full-text retrieval failed after 3 attempts; fell back to abstract",
-        "fallback_decision": "generate_from_abstract",
-        "media_type": null,
-        "section_headings": [],
-        "source_url": "https://doi.org/10.1109/jlt.2026.3760754",
-        "status": "not_available",
-        "text_persisted": false
-      },
-      "e1803a55a3f55d543508d362": {
+      "6dbfe5f21e43d23c5ee744b5": {
         "abstract_available": true,
         "attempt_count": 1,
-        "candidate_id": "e1803a55a3f55d543508d362",
-        "character_count": 9200,
-        "content_sha256": "85c9488fa3e67b3fe533657c10ffa8a06e119a54fb26185e579caf752c8b36d1",
-        "elapsed_seconds": 0.304,
+        "candidate_id": "6dbfe5f21e43d23c5ee744b5",
+        "character_count": 8189,
+        "content_sha256": "3e7f9017778837d5e4dd2d48ea2cf88f90ec24c0bd77e2173a83b845bdc0b481",
+        "elapsed_seconds": 0.794,
         "error": null,
         "fallback_decision": "use_full_text",
         "media_type": "text/html",
         "section_headings": [
-          "2.2 Training coherence and classification across coherence conditions",
-          "Methods"
+          "Method"
         ],
-        "source_url": "https://arxiv.org/html/2612.11110",
+        "source_url": "https://arxiv.org/html/2612.15221",
         "status": "used",
+        "text_persisted": false
+      },
+      "b799676ba5c366cd9c9de1d0": {
+        "abstract_available": true,
+        "attempt_count": 1,
+        "candidate_id": "b799676ba5c366cd9c9de1d0",
+        "character_count": 12000,
+        "content_sha256": "818faad0865dea7c2bbb68ca08a3e5e46b250ec3ec891a9e56065d2a8791604d",
+        "elapsed_seconds": 0.931,
+        "error": null,
+        "fallback_decision": "use_full_text",
+        "media_type": "text/html",
+        "section_headings": [
+          ". Our proposed method achieves strictly better simple regrets than all baseline",
+          "Our analysis formalizes this tradeoff, showing that single-convex-support methods share a fundamental",
+          "Multidimensional stochastic approximation methods",
+          "Kernel-based methods for bandit convex optimization",
+          "Convergence rates of finite difference stochastic approximation algorithms part ii: implementation via common random numbers",
+          "Stochastic first-and zeroth-order methods for nonconvex stochastic programming",
+          "The single-hyperellipsoid estimator represents a significant advancement over isotropic methods by attempting to adapt to the problem instance’s geometry"
+        ],
+        "source_url": "https://arxiv.org/html/2612.07429",
+        "status": "used",
+        "text_persisted": false
+      },
+      "dae7de773c7e4151b80bc342": {
+        "abstract_available": true,
+        "attempt_count": 3,
+        "candidate_id": "dae7de773c7e4151b80bc342",
+        "character_count": 0,
+        "content_sha256": null,
+        "elapsed_seconds": 4.281,
+        "error": "https://zenodo.org/records/25052427: no method-oriented HTML section found; full-text retrieval failed after 3 attempts; fell back to abstract",
+        "fallback_decision": "generate_from_abstract",
+        "media_type": null,
+        "section_headings": [],
+        "source_url": "https://doi.org/10.5281/zenodo.25052426",
+        "status": "not_available",
         "text_persisted": false
       }
     },
-    "generation_metadata_repair_responses": 2,
-    "numeric_grounding_repair_responses": 0,
-    "numeric_grounding_repairs": {},
-    "tops_alias_expansions": 62,
+    "generation_metadata_repair_responses": 4,
+    "numeric_grounding_repair_responses": 2,
+    "numeric_grounding_repairs": {
+      "b799676ba5c366cd9c9de1d0": [
+        {
+          "action": "redacted_unsupported_sentence",
+          "original_excerpt": "虽然论文未提供具体数值实验代码，但理论分析中给出了 SGE 的简单遗憾上界为 ρ^{2/3}/(T^{2/3}) * (Σ_i H_i^{-3/5})^{5/3}，其中求和为 d 项，每项为特征值的 -3/5 次方。",
+          "path": "method_implementation[3]",
+          "replacement": "相关定量细节未在标题、摘要或公开正文方法上下文中提供。",
+          "tokens": [
+            "-3"
+          ]
+        },
+        {
+          "action": "redacted_unsupported_sentence",
+          "original_excerpt": "SGE 的简单遗憾上界为 O(ρ^{2/3}/(T^{2/3}) * (Σ_{i=1}^d d_i^{-2/5} H_i^{-3/5})^{5/3})，比所有基线方案严格更低。",
+          "path": "reported_results[0].claim",
+          "replacement": "相关定量结果未在标题、摘要或公开正文方法上下文中提供。",
+          "tokens": [
+            "-2",
+            "-3"
+          ]
+        },
+        {
+          "action": "redacted_unsupported_sentence",
+          "original_excerpt": "作者报告了简单遗憾界，例如球形估计器为 O(ρ^(2/3) d^(1/3) / (T^(2/3) H_min^(1/3)) (∑ H_i^{-1})^(2/3))，广义椭球为 O(ρ^(2/3)/(T^(2/3) H_min^(1/3)) (∑ H_i^{-2/3}))，而所提出的 SGE 在表 1 中给出了更优的依赖界。",
+          "path": "method_implementation[3]",
+          "replacement": "相关定量细节未在标题、摘要或公开正文方法上下文中提供。",
+          "tokens": [
+            "-2"
+          ]
+        },
+        {
+          "action": "redacted_unsupported_sentence",
+          "original_excerpt": "广义单椭球估计器的简单遗憾界为 O(ρ^(2/3)/(T^(2/3) H_min^(1/3)) (∑ H_i^{-2/3}))。",
+          "path": "reported_results[2].claim",
+          "replacement": "相关定量结果未在标题、摘要或公开正文方法上下文中提供。",
+          "tokens": [
+            "-2"
+          ]
+        },
+        {
+          "action": "redacted_unsupported_sentence",
+          "original_excerpt": "逐坐标估计器的简单遗憾界为 O(ρ^(2/3)/T^(2/3) (∑ H_i^{-3/5})^(5/3))。",
+          "path": "reported_results[3].claim",
+          "replacement": "相关定量结果未在标题、摘要或公开正文方法上下文中提供。",
+          "tokens": [
+            "-3"
+          ]
+        }
+      ]
+    },
+    "tops_alias_expansions": 94,
     "unit_format_normalization_responses": 0
   },
   "usage": {
-    "completion_tokens": 5190,
-    "prompt_cache_hit_tokens": 6016,
-    "prompt_cache_miss_tokens": 6534,
-    "prompt_tokens": 12550,
-    "total_tokens": 17740
+    "completion_tokens": 8977,
+    "prompt_cache_hit_tokens": 16128,
+    "prompt_cache_miss_tokens": 10180,
+    "prompt_tokens": 26308,
+    "total_tokens": 35285
   }
 }

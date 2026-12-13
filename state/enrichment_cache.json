@@ -4528,6 +4528,60 @@
       "retrieved_at": "2026-11-10T00:39:58.331830Z",
       "status": "found"
     },
+    "crossref:doi:10.1016/j.optlaseng.2026.110315": {
+      "expires_at": "2027-01-12T00:52:55.444746Z",
+      "record": {
+        "abstract": null,
+        "arxiv_id": null,
+        "authors": [
+          {
+            "name": "Yibin Yu",
+            "orcid": null
+          },
+          {
+            "name": "Manna Gu",
+            "orcid": null
+          },
+          {
+            "name": "Ying Xiao",
+            "orcid": null
+          },
+          {
+            "name": "Dongping Zhang",
+            "orcid": null
+          },
+          {
+            "name": "Ying Tian",
+            "orcid": null
+          },
+          {
+            "name": "Bo Fang",
+            "orcid": null
+          },
+          {
+            "name": "Chenxia Li",
+            "orcid": "https://orcid.org/0000-0003-1871-3482"
+          },
+          {
+            "name": "Xufeng Jing",
+            "orcid": null
+          }
+        ],
+        "cited_by_count": 0,
+        "doi": "10.1016/j.optlaseng.2026.110315",
+        "landing_page": "https://doi.org/10.1016/j.optlaseng.2026.110315",
+        "open_access_url": null,
+        "openalex_id": null,
+        "provider": "crossref",
+        "provider_id": "10.1016/j.optlaseng.2026.110315",
+        "publication_date": "2027-03",
+        "title": "Target recognition using 3D printed metasurface diffractive neural networks incorporating physical constraints",
+        "venue": "Optics and Lasers in Engineering",
+        "year": 2027
+      },
+      "retrieved_at": "2026-12-13T00:52:55.444746Z",
+      "status": "found"
+    },
     "crossref:doi:10.1016/j.optlastec.2026.116572": {
       "expires_at": "2026-11-04T01:13:35.352209Z",
       "record": {
@@ -8751,6 +8805,92 @@
         "year": 2026
       },
       "retrieved_at": "2026-09-27T01:11:29.096039Z",
+      "status": "found"
+    },
+    "crossref:doi:10.1126/sciadv.aej4830": {
+      "expires_at": "2027-01-12T00:52:55.547253Z",
+      "record": {
+        "abstract": "Physical neural networks typically train linear synaptic weights while leaving device nonlinearities fixed. We show the opposite—by training the synaptic nonlinearity itself, as in Kolmogorov-Arnold network (KAN) architectures, we yield markedly higher task performance per physical resource and improved performance–parameter scaling than conventional linear weight networks. We experimentally realize physical KANs in silicon-on-insulator devices we term “synaptic nonlinear elements” (SYNEs), operating at room temperature, microampere currents, 2-megahertz speeds, and ∼750 femtojoules per single-device nonlinear operation, with no observed degradation over months-long timescales. We implement physical KAN computation in a time-multiplexed scheme across nonlinear function regression, classification, and prediction of lithium-ion battery dynamics from noisy sensor data. Physical KANs outperform equivalently parameterized multilayer perceptrons across a range of tasks, with up to two orders of magnitude fewer parameters. These results establish learned physical nonlinearity as a hardware-native computational primitive for compact and efficient learning systems and SYNE devices as effective substrates for heterogeneous nonlinear computing.",
+        "arxiv_id": null,
+        "authors": [
+          {
+            "name": "Fabiana Taglietti",
+            "orcid": "https://orcid.org/0000-0002-0354-4463"
+          },
+          {
+            "name": "Andrea Pulici",
+            "orcid": "https://orcid.org/0009-0008-6392-8451"
+          },
+          {
+            "name": "Maxwell Roxburgh",
+            "orcid": "https://orcid.org/0009-0006-2039-3966"
+          },
+          {
+            "name": "Gabriele Seguini",
+            "orcid": "https://orcid.org/0000-0002-7729-6212"
+          },
+          {
+            "name": "Ian Vidamour",
+            "orcid": "https://orcid.org/0000-0002-6909-2711"
+          },
+          {
+            "name": "Francesca Urban",
+            "orcid": "https://orcid.org/0000-0003-2109-1370"
+          },
+          {
+            "name": "Xing Chen",
+            "orcid": "https://orcid.org/0000-0002-9779-3857"
+          },
+          {
+            "name": "Federico Balducci",
+            "orcid": null
+          },
+          {
+            "name": "Edoardo Franco",
+            "orcid": "https://orcid.org/0009-0000-4527-0221"
+          },
+          {
+            "name": "Michele Laus",
+            "orcid": "https://orcid.org/0000-0002-4296-3732"
+          },
+          {
+            "name": "Stephan Menzel",
+            "orcid": "https://orcid.org/0000-0002-4258-2673"
+          },
+          {
+            "name": "Eleni Vasilaki",
+            "orcid": "https://orcid.org/0000-0003-3705-7070"
+          },
+          {
+            "name": "Michele Perego",
+            "orcid": "https://orcid.org/0000-0001-7431-1969"
+          },
+          {
+            "name": "Thomas J. Hayward",
+            "orcid": "https://orcid.org/0000-0002-3732-3095"
+          },
+          {
+            "name": "Marco Fanciulli",
+            "orcid": "https://orcid.org/0000-0003-2951-0859"
+          },
+          {
+            "name": "Jack C. Gartside",
+            "orcid": "https://orcid.org/0000-0002-7044-7399"
+          }
+        ],
+        "cited_by_count": 0,
+        "doi": "10.1126/sciadv.aej4830",
+        "landing_page": "https://doi.org/10.1126/sciadv.aej4830",
+        "open_access_url": null,
+        "openalex_id": null,
+        "provider": "crossref",
+        "provider_id": "10.1126/sciadv.aej4830",
+        "publication_date": "2026-12-11",
+        "title": "Learning nonlinear heterogeneity in physical Kolmogorov-Arnold networks",
+        "venue": "Science Advances",
+        "year": 2026
+      },
+      "retrieved_at": "2026-12-13T00:52:55.547253Z",
       "status": "found"
     },
     "crossref:doi:10.1139/cgj-2026-0055": {
@@ -28797,6 +28937,60 @@
       "retrieved_at": "2026-11-10T00:39:58.594746Z",
       "status": "found"
     },
+    "openalex:doi:10.1016/j.optlaseng.2026.110315": {
+      "expires_at": "2027-01-12T00:52:55.513721Z",
+      "record": {
+        "abstract": null,
+        "arxiv_id": null,
+        "authors": [
+          {
+            "name": "Yibin Yu",
+            "orcid": null
+          },
+          {
+            "name": "Manna Gu",
+            "orcid": "https://orcid.org/0009-0004-6946-7239"
+          },
+          {
+            "name": "Ying Xiao",
+            "orcid": null
+          },
+          {
+            "name": "Dongping Zhang",
+            "orcid": null
+          },
+          {
+            "name": "Ying Tian",
+            "orcid": null
+          },
+          {
+            "name": "Bo Fang",
+            "orcid": "https://orcid.org/0000-0003-1889-7269"
+          },
+          {
+            "name": "Chenxia Li",
+            "orcid": "https://orcid.org/0000-0003-1871-3482"
+          },
+          {
+            "name": "Jing Xu",
+            "orcid": "https://orcid.org/0000-0001-9886-5827"
+          }
+        ],
+        "cited_by_count": 0,
+        "doi": "10.1016/j.optlaseng.2026.110315",
+        "landing_page": "https://doi.org/10.1016/j.optlaseng.2026.110315",
+        "open_access_url": null,
+        "openalex_id": "https://openalex.org/W7250331487",
+        "provider": "openalex",
+        "provider_id": "https://openalex.org/W7250331487",
+        "publication_date": "2026-12-11",
+        "title": "Target recognition using 3D printed metasurface diffractive neural networks incorporating physical constraints",
+        "venue": "Optics and Lasers in Engineering",
+        "year": 2026
+      },
+      "retrieved_at": "2026-12-13T00:52:55.513721Z",
+      "status": "found"
+    },
     "openalex:doi:10.1016/j.optlastec.2026.116154": {
       "expires_at": "2026-09-17T04:25:34.997756Z",
       "record": {
@@ -36917,6 +37111,92 @@
         "year": 2026
       },
       "retrieved_at": "2026-09-27T01:11:29.436558Z",
+      "status": "found"
+    },
+    "openalex:doi:10.1126/sciadv.aej4830": {
+      "expires_at": "2027-01-12T00:52:55.775953Z",
+      "record": {
+        "abstract": "Physical neural networks typically train linear synaptic weights while leaving device nonlinearities fixed. We show the opposite—by training the synaptic nonlinearity itself, as in Kolmogorov-Arnold network (KAN) architectures, we yield markedly higher task performance per physical resource and improved performance–parameter scaling than conventional linear weight networks. We experimentally realize physical KANs in silicon-on-insulator devices we term “synaptic nonlinear elements” (SYNEs), operating at room temperature, microampere currents, 2-megahertz speeds, and ∼750 femtojoules per single-device nonlinear operation, with no observed degradation over months-long timescales. We implement physical KAN computation in a time-multiplexed scheme across nonlinear function regression, classification, and prediction of lithium-ion battery dynamics from noisy sensor data. Physical KANs outperform equivalently parameterized multilayer perceptrons across a range of tasks, with up to two orders of magnitude fewer parameters. These results establish learned physical nonlinearity as a hardware-native computational primitive for compact and efficient learning systems and SYNE devices as effective substrates for heterogeneous nonlinear computing.",
+        "arxiv_id": "https://arxiv.org/abs/2601.15340",
+        "authors": [
+          {
+            "name": "Fabiana Taglietti",
+            "orcid": "https://orcid.org/0000-0002-0354-4463"
+          },
+          {
+            "name": "Andrea Pulici",
+            "orcid": "https://orcid.org/0009-0008-6392-8451"
+          },
+          {
+            "name": "Maxwell Roxburgh",
+            "orcid": null
+          },
+          {
+            "name": "Gabriele Seguini",
+            "orcid": "https://orcid.org/0000-0002-7729-6212"
+          },
+          {
+            "name": "Ian T. Vidamour",
+            "orcid": "https://orcid.org/0000-0002-6909-2711"
+          },
+          {
+            "name": "Francesca Urban",
+            "orcid": "https://orcid.org/0000-0003-2109-1370"
+          },
+          {
+            "name": "Xing Chen",
+            "orcid": "https://orcid.org/0000-0002-9779-3857"
+          },
+          {
+            "name": "Federico Balducci",
+            "orcid": "https://orcid.org/0000-0002-4798-6386"
+          },
+          {
+            "name": "Edoardo Franco",
+            "orcid": null
+          },
+          {
+            "name": "Michele Laus",
+            "orcid": "https://orcid.org/0000-0002-4296-3732"
+          },
+          {
+            "name": "Stephan Menzel",
+            "orcid": "https://orcid.org/0000-0002-4258-2673"
+          },
+          {
+            "name": "Eleni Vasilaki",
+            "orcid": "https://orcid.org/0000-0003-3705-7070"
+          },
+          {
+            "name": "Michele Perego",
+            "orcid": "https://orcid.org/0000-0001-7431-1969"
+          },
+          {
+            "name": "Thomas J. Hayward",
+            "orcid": "https://orcid.org/0000-0002-3732-3095"
+          },
+          {
+            "name": "Marco Fanciulli",
+            "orcid": "https://orcid.org/0000-0003-2951-0859"
+          },
+          {
+            "name": "Jack C. Gartside",
+            "orcid": "https://orcid.org/0000-0002-7044-7399"
+          }
+        ],
+        "cited_by_count": 7,
+        "doi": "10.1126/sciadv.aej4830",
+        "landing_page": "https://doi.org/10.1126/sciadv.aej4830",
+        "open_access_url": "https://doi.org/10.1126/sciadv.aej4830",
+        "openalex_id": "https://openalex.org/W7125160914",
+        "provider": "openalex",
+        "provider_id": "https://openalex.org/W7125160914",
+        "publication_date": "2026-12-11",
+        "title": "Learning nonlinear heterogeneity in physical Kolmogorov-Arnold networks",
+        "venue": "Science Advances",
+        "year": 2026
+      },
+      "retrieved_at": "2026-12-13T00:52:55.775953Z",
       "status": "found"
     },
     "openalex:doi:10.1139/cgj-2026-0055": {
