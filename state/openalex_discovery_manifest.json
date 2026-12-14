@@ -1,32 +1,32 @@
 {
   "accepted_candidate_ids": [
-    "5d38b432f88fe4a6dfcc1d77",
-    "745eaaa479eb5c623d3a15f5"
+    "96e5b59bbbffb1d6e83d5a52",
+    "a29ad4cd85b8f49f865503ea"
   ],
   "accepted_count": 2,
-  "built_at": "2026-12-13T00:52:50.659431Z",
+  "built_at": "2026-12-14T00:53:06.566150Z",
   "discovery_version": 1,
-  "duplicate_count": 3,
+  "duplicate_count": 5,
   "duplicate_reasons": {
-    "openalex_work_id": 3
+    "openalex_work_id": 5
   },
-  "filtered_count": 79,
+  "filtered_count": 77,
   "invalid_count": 0,
   "query_error_count": 0,
   "query_summaries": [
     {
-      "accepted": 1,
+      "accepted": 0,
       "duplicates": 0,
       "error": null,
-      "filtered": 9,
+      "filtered": 10,
       "invalid": 0,
       "project_id": "optical-neural-networks",
       "query_id": "optical-neural-network",
       "raw_results": 10
     },
     {
-      "accepted": 0,
-      "duplicates": 1,
+      "accepted": 1,
+      "duplicates": 0,
       "error": null,
       "filtered": 9,
       "invalid": 0,
@@ -35,8 +35,8 @@
       "raw_results": 10
     },
     {
-      "accepted": 1,
-      "duplicates": 0,
+      "accepted": 0,
+      "duplicates": 1,
       "error": null,
       "filtered": 9,
       "invalid": 0,
@@ -56,9 +56,9 @@
     },
     {
       "accepted": 0,
-      "duplicates": 1,
+      "duplicates": 2,
       "error": null,
-      "filtered": 9,
+      "filtered": 8,
       "invalid": 0,
       "project_id": "optical-neural-networks",
       "query_id": "optical-nonlinear-activation",
@@ -66,19 +66,19 @@
     },
     {
       "accepted": 0,
-      "duplicates": 1,
+      "duplicates": 2,
       "error": null,
-      "filtered": 9,
+      "filtered": 8,
       "invalid": 0,
       "project_id": "optical-neural-networks",
       "query_id": "physical-neural-network-training",
       "raw_results": 10
     },
     {
-      "accepted": 0,
+      "accepted": 1,
       "duplicates": 0,
       "error": null,
-      "filtered": 10,
+      "filtered": 9,
       "invalid": 0,
       "project_id": "zeroth-order-optimization",
       "query_id": "zeroth-order-neural-network",
@@ -106,10 +106,10 @@
     }
   ],
   "raw_result_count": 84,
-  "registry_candidate_count": 1014,
-  "registry_sha256": "f4d980de0301bec0e70adf2dbb2c9981344c9df15c98ba7e66f6e511df23984a",
+  "registry_candidate_count": 1025,
+  "registry_sha256": "c3f0f4315e6d825c6d252266835359e68b7781063c082eb0758209a920ec1f30",
   "schema_version": 1,
   "status": "completed",
-  "window_end": "2026-12-13",
-  "window_start": "2026-12-09"
+  "window_end": "2026-12-14",
+  "window_start": "2026-12-10"
 }

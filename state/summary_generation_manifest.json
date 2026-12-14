@@ -1,31 +1,77 @@
 {
   "abstract_fallback_candidate_ids": [
+    "dae7de773c7e4151b80bc342",
+    "96e5b59bbbffb1d6e83d5a52"
+  ],
+  "abstract_fallback_count": 2,
+  "architecture_evidence": {
+    "96e5b59bbbffb1d6e83d5a52": {
+      "changed": false,
+      "free_space_evidence": [],
+      "integrated_evidence": [],
+      "previous_type": "unclear",
+      "resolved_type": "unclear"
+    },
+    "b4ebde254358e0c3c7b98b55": {
+      "changed": false,
+      "free_space_evidence": [],
+      "integrated_evidence": [],
+      "previous_type": null,
+      "resolved_type": "unclear"
+    },
+    "dae7de773c7e4151b80bc342": {
+      "changed": false,
+      "free_space_evidence": [
+        "Initial public release accompanying the manuscript on a two-layer diffractive optical neural network (ODNN) orbital angular momentum (OAM) mode sorter under atmospheric turbulence and optical misalignments, together with metasurface OAM superposition generation and modal analysis scripts."
+      ],
+      "integrated_evidence": [],
+      "previous_type": "free_space",
+      "resolved_type": "free_space"
+    }
+  },
+  "architecture_repairs": 0,
+  "automatic_history_pending": false,
+  "automatic_queue_candidate_count": 5,
+  "completed_at": "2026-12-14T00:54:57.158661Z",
+  "completed_candidate_filtered_count": 0,
+  "completed_candidate_ids": [
+    "96e5b59bbbffb1d6e83d5a52",
+    "b4ebde254358e0c3c7b98b55",
     "dae7de773c7e4151b80bc342"
   ],
-  "abstract_fallback_count": 1,
-  "automatic_history_pending": false,
-  "automatic_queue_candidate_count": 4,
-  "completed_candidate_filtered_count": 0,
-  "daily_digest_pending": false,
-  "digest_date": "2026-12-13",
+  "completion_mode": "automatic_daily_batch_after_local_validation",
+  "daily_digest_pending": true,
+  "digest_date": "2026-12-14",
+  "digest_json_file": "runtime-state/data/digests/2026-12-14.generated.json",
+  "digest_markdown_file": "runtime-state/data/digests/2026-12-14.generated.md",
   "email_enabled": false,
-  "estimated_cost_cny": 0.0485068,
+  "estimated_cost_cny": 0.0440246,
   "execution_mode": "automatic_daily_batch",
-  "failure_count": 1,
-  "failures": [
-    {
-      "candidate_id": "dae7de773c7e4151b80bc342",
-      "reason": "summary dae7de773c7e4151b80bc342 failed schema validation: Additional properties are not allowed ('main_contributions_highlight' was unexpected)"
-    }
-  ],
+  "failure_count": 0,
+  "failures": [],
   "full_text_method_contexts": {
-    "6dbfe5f21e43d23c5ee744b5": {
+    "96e5b59bbbffb1d6e83d5a52": {
+      "abstract_available": true,
+      "attempt_count": 3,
+      "candidate_id": "96e5b59bbbffb1d6e83d5a52",
+      "character_count": 0,
+      "content_sha256": null,
+      "elapsed_seconds": 2.51,
+      "error": "Springer Open Access returned no method-oriented JATS content; fell back to abstract; full-text retrieval failed after 3 attempts; fell back to abstract",
+      "fallback_decision": "generate_from_abstract",
+      "media_type": "application/xml+jats",
+      "section_headings": [],
+      "source_url": "https://api.springernature.com/openaccess/jats?q=doi%3A10.1038%2Fs41467-026-80140-4&p=1",
+      "status": "not_available",
+      "text_persisted": false
+    },
+    "b4ebde254358e0c3c7b98b55": {
       "abstract_available": true,
       "attempt_count": 1,
-      "candidate_id": "6dbfe5f21e43d23c5ee744b5",
+      "candidate_id": "b4ebde254358e0c3c7b98b55",
       "character_count": 8189,
       "content_sha256": "3e7f9017778837d5e4dd2d48ea2cf88f90ec24c0bd77e2173a83b845bdc0b481",
-      "elapsed_seconds": 0.359,
+      "elapsed_seconds": 0.478,
       "error": null,
       "fallback_decision": "use_full_text",
       "media_type": "text/html",
@@ -36,36 +82,13 @@
       "status": "used",
       "text_persisted": false
     },
-    "b799676ba5c366cd9c9de1d0": {
-      "abstract_available": true,
-      "attempt_count": 1,
-      "candidate_id": "b799676ba5c366cd9c9de1d0",
-      "character_count": 12000,
-      "content_sha256": "818faad0865dea7c2bbb68ca08a3e5e46b250ec3ec891a9e56065d2a8791604d",
-      "elapsed_seconds": 0.649,
-      "error": null,
-      "fallback_decision": "use_full_text",
-      "media_type": "text/html",
-      "section_headings": [
-        ". Our proposed method achieves strictly better simple regrets than all baseline",
-        "Our analysis formalizes this tradeoff, showing that single-convex-support methods share a fundamental",
-        "Multidimensional stochastic approximation methods",
-        "Kernel-based methods for bandit convex optimization",
-        "Convergence rates of finite difference stochastic approximation algorithms part ii: implementation via common random numbers",
-        "Stochastic first-and zeroth-order methods for nonconvex stochastic programming",
-        "The single-hyperellipsoid estimator represents a significant advancement over isotropic methods by attempting to adapt to the problem instance’s geometry"
-      ],
-      "source_url": "https://arxiv.org/html/2612.07429",
-      "status": "used",
-      "text_persisted": false
-    },
     "dae7de773c7e4151b80bc342": {
       "abstract_available": true,
       "attempt_count": 3,
       "candidate_id": "dae7de773c7e4151b80bc342",
       "character_count": 0,
       "content_sha256": null,
-      "elapsed_seconds": 3.789,
+      "elapsed_seconds": 4.993,
       "error": "https://zenodo.org/records/25052427: no method-oriented HTML section found; full-text retrieval failed after 3 attempts; fell back to abstract",
       "fallback_decision": "generate_from_abstract",
       "media_type": null,
@@ -79,8 +102,9 @@
   "full_text_used": true,
   "history_path": "runtime-state/state/summary_history.json",
   "information_basis": "title_metadata_abstract_and_optional_open_full_text_methods",
-  "knowledge_base_pending": false,
+  "knowledge_base_pending": true,
   "model": "deepseek-v4-pro",
+  "newly_completed_candidate_count": 3,
   "numeric_grounding_scope": "title_abstract_and_open_full_text_loose",
   "numeric_matching": {
     "absolute_tolerance": 0.02,
@@ -98,90 +122,78 @@
   "output_language": "zh-CN",
   "prepared_request_count": 3,
   "provider": "deepseek",
-  "queue_sha256": "502c34b6de47178538755c345122c4b1b4697f2e06e01ae8803c545a122defe5",
+  "queue_sha256": "6cc261b6c080e7a83a68d1dfd4cd290db5c521dd4566d30c0b0d1c1a17dbb8d0",
   "request_count": 3,
-  "request_file": "runtime-state/data/summary_requests/2026-12-13.jsonl",
-  "request_sha256": "ae0a43bd35f7c0e4602666b671df846a4047a05a850bf5a108c794ee177e162b",
+  "request_file": "runtime-state/data/summary_requests/2026-12-14.jsonl",
+  "request_sha256": "863c8fc06c4019de085dbc1e6dd55d3172a0fe3da4a8df612bf771ffa197b212",
   "review_required": false,
   "schema_version": 1,
-  "selection_manifest_sha256": "0ae7780b78219a7443f984a53c3fa17a35c1a0f99cef22c970c13657ae5bbd9b",
+  "selection_manifest_sha256": "6f8538f78a4c12aeeac9f11a9039380773206fe7e00648dc264af24e4c82d22c",
   "skipped_no_abstract_candidate_ids": [],
   "skipped_no_abstract_count": 0,
-  "source_queue_candidate_count": 4,
+  "source_queue_candidate_count": 5,
   "stage_timings": {
-    "full_text_preparation_seconds": 4.884,
+    "full_text_preparation_seconds": 7.986,
     "model_api_calls": [
       {
         "attempt": 1,
-        "candidate_id": "dae7de773c7e4151b80bc342",
-        "elapsed_seconds": 25.499,
+        "candidate_id": "b4ebde254358e0c3c7b98b55",
+        "elapsed_seconds": 14.401,
         "status": "response_received",
         "usage": {
-          "completion_tokens": 1534,
+          "completion_tokens": 1477,
+          "prompt_cache_hit_tokens": 1920,
+          "prompt_cache_miss_tokens": 3401,
+          "prompt_tokens": 5321,
+          "total_tokens": 6798
+        }
+      },
+      {
+        "attempt": 1,
+        "candidate_id": "dae7de773c7e4151b80bc342",
+        "elapsed_seconds": 16.217,
+        "status": "response_received",
+        "usage": {
+          "completion_tokens": 1586,
           "prompt_cache_hit_tokens": 3456,
           "prompt_cache_miss_tokens": 125,
           "prompt_tokens": 3581,
-          "total_tokens": 5115
-        }
-      },
-      {
-        "attempt": 2,
-        "candidate_id": "dae7de773c7e4151b80bc342",
-        "elapsed_seconds": 25.592,
-        "status": "response_received",
-        "usage": {
-          "completion_tokens": 1756,
-          "prompt_cache_hit_tokens": 3584,
-          "prompt_cache_miss_tokens": 49,
-          "prompt_tokens": 3633,
-          "total_tokens": 5389
+          "total_tokens": 5167
         }
       },
       {
         "attempt": 1,
-        "candidate_id": "6dbfe5f21e43d23c5ee744b5",
-        "elapsed_seconds": 26.56,
+        "candidate_id": "96e5b59bbbffb1d6e83d5a52",
+        "elapsed_seconds": 18.069,
         "status": "response_received",
         "usage": {
-          "completion_tokens": 1977,
-          "prompt_cache_hit_tokens": 5248,
-          "prompt_cache_miss_tokens": 45,
-          "prompt_tokens": 5293,
-          "total_tokens": 7270
-        }
-      },
-      {
-        "attempt": 1,
-        "candidate_id": "b799676ba5c366cd9c9de1d0",
-        "elapsed_seconds": 33.314,
-        "status": "response_received",
-        "usage": {
-          "completion_tokens": 2586,
-          "prompt_cache_hit_tokens": 6784,
-          "prompt_cache_miss_tokens": 85,
-          "prompt_tokens": 6869,
-          "total_tokens": 9455
+          "completion_tokens": 1785,
+          "prompt_cache_hit_tokens": 2048,
+          "prompt_cache_miss_tokens": 1391,
+          "prompt_tokens": 3439,
+          "total_tokens": 5224
         }
       }
     ],
-    "model_generation_and_validation_seconds": 110.985
+    "model_generation_and_validation_seconds": 48.702
   },
-  "status": "failed_validation",
-  "summary_count": 2,
+  "status": "completed_automatic",
+  "summary_count": 3,
+  "summary_file": "runtime-state/data/summaries/2026-12-14.jsonl",
   "summary_generation_version": 8,
-  "summary_history_updated": false,
+  "summary_history_updated": true,
   "summary_slot_count": 3,
   "thinking_enabled": false,
   "transport_repairs": {
     "architecture_evidence": {
-      "6dbfe5f21e43d23c5ee744b5": {
+      "96e5b59bbbffb1d6e83d5a52": {
         "free_space_evidence": [],
         "integrated_evidence": [],
-        "model_value": null,
-        "repaired": false,
+        "model_value": "free_space",
+        "repaired": true,
         "resolved_type": "unclear"
       },
-      "b799676ba5c366cd9c9de1d0": {
+      "b4ebde254358e0c3c7b98b55": {
         "free_space_evidence": [],
         "integrated_evidence": [],
         "model_value": null,
@@ -198,16 +210,31 @@
         "resolved_type": "free_space"
       }
     },
-    "architecture_repairs": 0,
+    "architecture_repairs": 1,
     "candidate_id_repair_responses": 0,
     "full_text_method_contexts": {
-      "6dbfe5f21e43d23c5ee744b5": {
+      "96e5b59bbbffb1d6e83d5a52": {
+        "abstract_available": true,
+        "attempt_count": 3,
+        "candidate_id": "96e5b59bbbffb1d6e83d5a52",
+        "character_count": 0,
+        "content_sha256": null,
+        "elapsed_seconds": 2.51,
+        "error": "Springer Open Access returned no method-oriented JATS content; fell back to abstract; full-text retrieval failed after 3 attempts; fell back to abstract",
+        "fallback_decision": "generate_from_abstract",
+        "media_type": "application/xml+jats",
+        "section_headings": [],
+        "source_url": "https://api.springernature.com/openaccess/jats?q=doi%3A10.1038%2Fs41467-026-80140-4&p=1",
+        "status": "not_available",
+        "text_persisted": false
+      },
+      "b4ebde254358e0c3c7b98b55": {
         "abstract_available": true,
         "attempt_count": 1,
-        "candidate_id": "6dbfe5f21e43d23c5ee744b5",
+        "candidate_id": "b4ebde254358e0c3c7b98b55",
         "character_count": 8189,
         "content_sha256": "3e7f9017778837d5e4dd2d48ea2cf88f90ec24c0bd77e2173a83b845bdc0b481",
-        "elapsed_seconds": 0.359,
+        "elapsed_seconds": 0.478,
         "error": null,
         "fallback_decision": "use_full_text",
         "media_type": "text/html",
@@ -218,36 +245,13 @@
         "status": "used",
         "text_persisted": false
       },
-      "b799676ba5c366cd9c9de1d0": {
-        "abstract_available": true,
-        "attempt_count": 1,
-        "candidate_id": "b799676ba5c366cd9c9de1d0",
-        "character_count": 12000,
-        "content_sha256": "818faad0865dea7c2bbb68ca08a3e5e46b250ec3ec891a9e56065d2a8791604d",
-        "elapsed_seconds": 0.649,
-        "error": null,
-        "fallback_decision": "use_full_text",
-        "media_type": "text/html",
-        "section_headings": [
-          ". Our proposed method achieves strictly better simple regrets than all baseline",
-          "Our analysis formalizes this tradeoff, showing that single-convex-support methods share a fundamental",
-          "Multidimensional stochastic approximation methods",
-          "Kernel-based methods for bandit convex optimization",
-          "Convergence rates of finite difference stochastic approximation algorithms part ii: implementation via common random numbers",
-          "Stochastic first-and zeroth-order methods for nonconvex stochastic programming",
-          "The single-hyperellipsoid estimator represents a significant advancement over isotropic methods by attempting to adapt to the problem instance’s geometry"
-        ],
-        "source_url": "https://arxiv.org/html/2612.07429",
-        "status": "used",
-        "text_persisted": false
-      },
       "dae7de773c7e4151b80bc342": {
         "abstract_available": true,
         "attempt_count": 3,
         "candidate_id": "dae7de773c7e4151b80bc342",
         "character_count": 0,
         "content_sha256": null,
-        "elapsed_seconds": 3.789,
+        "elapsed_seconds": 4.993,
         "error": "https://zenodo.org/records/25052427: no method-oriented HTML section found; full-text retrieval failed after 3 attempts; fell back to abstract",
         "fallback_decision": "generate_from_abstract",
         "media_type": null,
@@ -258,39 +262,16 @@
       }
     },
     "generation_metadata_repair_responses": 3,
-    "numeric_grounding_repair_responses": 1,
-    "numeric_grounding_repairs": {
-      "b799676ba5c366cd9c9de1d0": [
-        {
-          "action": "redacted_unsupported_sentence",
-          "original_excerpt": "分析表明 SGE 的遗憾界为 O(ρ^{2/3}/(T^{2/3}) · (Σ_i d_i^{-2/5} H_i^{-3/5})^{5/3})，而基线的界受 H_min 限制。",
-          "path": "method_implementation[4]",
-          "replacement": "相关定量细节未在标题、摘要或公开正文方法上下文中提供。",
-          "tokens": [
-            "-2",
-            "-3"
-          ]
-        },
-        {
-          "action": "redacted_unsupported_sentence",
-          "original_excerpt": "SGE 的简单遗憾界为 O(ρ^{2/3}/(T^{2/3}) · (Σ_{i=1}^d d_i^{-2/5} H_i^{-3/5})^{5/3})。",
-          "path": "reported_results[0].claim",
-          "replacement": "相关定量结果未在标题、摘要或公开正文方法上下文中提供。",
-          "tokens": [
-            "-2",
-            "-3"
-          ]
-        }
-      ]
-    },
-    "tops_alias_expansions": 94,
-    "unit_format_normalization_responses": 0
+    "numeric_grounding_repair_responses": 0,
+    "numeric_grounding_repairs": {},
+    "tops_alias_expansions": 18,
+    "unit_format_normalization_responses": 1
   },
   "usage": {
-    "completion_tokens": 7853,
-    "prompt_cache_hit_tokens": 19072,
-    "prompt_cache_miss_tokens": 304,
-    "prompt_tokens": 19376,
-    "total_tokens": 27229
+    "completion_tokens": 4848,
+    "prompt_cache_hit_tokens": 7424,
+    "prompt_cache_miss_tokens": 4917,
+    "prompt_tokens": 12341,
+    "total_tokens": 17189
   }
 }

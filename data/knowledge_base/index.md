@@ -1,10 +1,26 @@
 # Research Inbox 长期知识库索引
 
-- 论文数：`170`
-- 更新时间：`2026-12-12T00:49:43.363723Z`
+- 论文数：`173`
+- 更新时间：`2026-12-14T00:54:57.158661Z`
 - 正文原文：`不保存`
 
 ## optical-neural-networks
+
+### OAM generation and optical diffractive neural network-based sorting
+
+- DOI/链接：[10.5281/zenodo.25052426](https://doi.org/10.5281/zenodo.25052426)
+- 期刊/年份：Zenodo (CERN European Organization for Nuclear Research)，2026
+- 摘要日期：`2026-12-14`
+- 候选 ID：`dae7de773c7e4151b80bc342`
+- 标签：application:oam叠加光束生成与模态分析, application:oam模式分选, application:大气湍流和失准鲁棒性评估, architecture:free_space, hardware_validation:simulation_only, project:optical-neural-networks
+
+### Metafiber spectrometer enabled by TPP-printed volumetric freeform metasurfaces
+
+- DOI/链接：[10.1038/s41467-026-80140-4](https://doi.org/10.1038/s41467-026-80140-4)
+- 期刊/年份：Nature Communications，2026
+- 摘要日期：`2026-12-14`
+- 候选 ID：`96e5b59bbbffb1d6e83d5a52`
+- 标签：application:光纤布拉格光栅测温, application:光谱重建, application:法布里-珀罗腔解调, architecture:unclear, hardware_validation:physical_experiment, project:optical-neural-networks
 
 ### Ultracompact Optical Neural Networks Using Multimode Interferometry in a Programmable Silicon Photonics–Sb
                     <sub>2</sub>
@@ -949,6 +965,14 @@ Perception
 - 标签：未提供
 
 ## zeroth-order-optimization
+
+### DiZO: Sample-Heterogeneity-Aware Direction Reweighting for Zeroth-Order Fine-Tuning of Large Language Models
+
+- DOI/链接：[10.48550/arxiv.2612.15221](https://doi.org/10.48550/arxiv.2612.15221)
+- 期刊/年份：arXiv，2026
+- 摘要日期：`2026-12-14`
+- 候选 ID：`b4ebde254358e0c3c7b98b55`
+- 标签：project:zeroth-order-optimization, zo:forward_only, zo:low_rank_or_subspace, zo:query_reuse, zo:structured_perturbation
 
 ### Stabilizing Zeroth-Order Fine-Tuning of Mixture-of-Experts via One-Sided Estimation and Expert Replay
 
