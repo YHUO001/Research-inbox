@@ -7124,6 +7124,12 @@
       "retrieved_at": "2026-12-11T00:48:42.132474Z",
       "status": "found"
     },
+    "crossref:doi:10.1088/2040-8986/aeccf8/meta": {
+      "expires_at": "2027-01-14T00:48:49.541106Z",
+      "record": null,
+      "retrieved_at": "2026-12-15T00:48:49.541106Z",
+      "status": "not_found"
+    },
     "crossref:doi:10.1088/2515-7647/aebb7d": {
       "expires_at": "2026-12-01T00:47:10.882481Z",
       "record": {
@@ -12620,6 +12626,48 @@
       "retrieved_at": "2026-10-05T01:13:27.605794Z",
       "status": "found"
     },
+    "crossref:doi:10.67704/ioe.2026.260010": {
+      "expires_at": "2027-01-14T00:49:10.795624Z",
+      "record": {
+        "abstract": null,
+        "arxiv_id": null,
+        "authors": [
+          {
+            "name": "Jiangzhi Chen",
+            "orcid": null
+          },
+          {
+            "name": "Hui Zhang",
+            "orcid": null
+          },
+          {
+            "name": "Yang Long",
+            "orcid": null
+          },
+          {
+            "name": "Haoran Xue",
+            "orcid": null
+          },
+          {
+            "name": "Jie Ren",
+            "orcid": null
+          }
+        ],
+        "cited_by_count": 0,
+        "doi": "10.67704/ioe.2026.260010",
+        "landing_page": "https://doi.org/10.67704/ioe.2026.260010",
+        "open_access_url": null,
+        "openalex_id": null,
+        "provider": "crossref",
+        "provider_id": "10.67704/ioe.2026.260010",
+        "publication_date": "2026",
+        "title": "On-chip photonic computing: from classical to quantum artificial intelligence",
+        "venue": "Intelligent Opto-Electronics",
+        "year": 2026
+      },
+      "retrieved_at": "2026-12-15T00:49:10.795624Z",
+      "status": "found"
+    },
     "crossref:doi:10.67704/ioe.2026.260014": {
       "expires_at": "2026-11-08T01:12:20.339826Z",
       "record": {
@@ -13170,6 +13218,48 @@
       "record": null,
       "retrieved_at": "2026-12-06T00:44:11.090918Z",
       "status": "not_found"
+    },
+    "crossref:title:0ab41159a763e6e4171865e08921cc0bd46b130b6df390497eeecd9f22ef539f": {
+      "expires_at": "2026-12-22T00:48:51.829310Z",
+      "record": {
+        "abstract": "Abstract The rapid advancement of artificial intelligence has driven the widespread adoption of convolutional neural networks in image recognition. However, their high computational complexity and frequent data movement pose challenges for deployment in embedded and real time systems. In this work, we propose an end-to-end simulation framework to explore the application of metasurfaces in image classification. This method supports both single-channel and multi-channel input image classification. For single-channel inputs, grayscale image classification is achieved via transmission-phase modulation of the metasurface. For multi channel inputs, the polarization multiplexing capability of the metasurface is utilized, enabling image classification through control of the input and output polarization states of light. Simulation results show that the framework achieves classification accuracies of 98.690% on the MNIST dataset, 90.70% on the Fashion-MNIST dataset, and 87.84% on the CIFAR-10 dataset. These results demonstrate the feasibility of metasurface-assisted optical computing for image classification tasks.",
+        "arxiv_id": null,
+        "authors": [
+          {
+            "name": "Wanjun Wang",
+            "orcid": "https://orcid.org/0009-0007-4864-1113"
+          },
+          {
+            "name": "Jiayi Hu",
+            "orcid": "https://orcid.org/0009-0009-5959-5014"
+          },
+          {
+            "name": "Jiaqi Zhao",
+            "orcid": null
+          },
+          {
+            "name": "Siqi Li",
+            "orcid": null
+          },
+          {
+            "name": "Guoxi Wang",
+            "orcid": null
+          }
+        ],
+        "cited_by_count": 0,
+        "doi": "10.1088/2040-8986/aeccf8",
+        "landing_page": "https://doi.org/10.1088/2040-8986/aeccf8",
+        "open_access_url": null,
+        "openalex_id": null,
+        "provider": "crossref",
+        "provider_id": "10.1088/2040-8986/aeccf8",
+        "publication_date": "2026-12-10",
+        "title": "Numerical Investigation of an End-to-End Simulation Framework for Metasurface-Based Optical Convolutional Neural Networks for Image Classification",
+        "venue": "Journal of Optics",
+        "year": 2026
+      },
+      "retrieved_at": "2026-12-15T00:48:51.829310Z",
+      "status": "found"
     },
     "crossref:title:0b2b8d2722d135c87daa2805d6e11891e840cedca4e53ecde299b6913fdc6e36": {
       "expires_at": "2026-11-22T00:44:08.859975Z",
@@ -14647,6 +14737,12 @@
       "retrieved_at": "2026-08-18T04:25:18.155930Z",
       "status": "not_found"
     },
+    "crossref:title:285796962b8921cb4b83ecdef1745307ce2c8bb527f1f2327e517114a8e8e0aa": {
+      "expires_at": "2026-12-22T00:49:30.210387Z",
+      "record": null,
+      "retrieved_at": "2026-12-15T00:49:30.210387Z",
+      "status": "not_found"
+    },
     "crossref:title:28a846071264935614543b47f7157360b9a154acaaf1e83dac9eb6e460ade9b1": {
       "expires_at": "2026-11-22T00:44:06.330313Z",
       "record": null,
@@ -14738,6 +14834,12 @@
       },
       "retrieved_at": "2026-09-07T01:06:51.029914Z",
       "status": "found"
+    },
+    "crossref:title:2a718ca65fd418db203a148fc703065947f1374267d7b016cc1423dc686e178a": {
+      "expires_at": "2026-12-22T00:49:07.330684Z",
+      "record": null,
+      "retrieved_at": "2026-12-15T00:49:07.330684Z",
+      "status": "not_found"
     },
     "crossref:title:2a9cab2a467ef218d60eddf5e64f8fcaa66141fa2c4c734e4cc19521e7b252e9": {
       "expires_at": "2026-11-24T00:42:21.322588Z",
@@ -16281,6 +16383,12 @@
       "retrieved_at": "2026-09-21T01:07:24.517901Z",
       "status": "not_found"
     },
+    "crossref:title:4f2f954fb591a59e75d0601bb3d5511b290f9aae694c0ad32637e06bd39ee07e": {
+      "expires_at": "2026-12-22T00:48:57.629294Z",
+      "record": null,
+      "retrieved_at": "2026-12-15T00:48:57.629294Z",
+      "status": "not_found"
+    },
     "crossref:title:4f30aa89913f4fd1eb253c1e2168791104bc6e775be363f0cb6b4423ea0fd582": {
       "expires_at": "2026-10-25T01:05:06.022617Z",
       "record": null,
@@ -16310,6 +16418,32 @@
       "record": null,
       "retrieved_at": "2026-08-31T01:07:05.264641Z",
       "status": "not_found"
+    },
+    "crossref:title:51551a979d06c7cac1bc5372501cadca8aad3138101553fe9a849002a8e74eb6": {
+      "expires_at": "2026-12-22T00:49:40.054920Z",
+      "record": {
+        "abstract": "Échantillonnage de systèmes physiques assisté par l'apprentissage automatique L'échantillonnage de distributions de probabilité complexes et multimodales, telles que la mesure de Boltzmann-Gibbs, est un défi fondamental en physique et chimie computationnelles. Les méthodes traditionnelles comme les algorithmes MCMC se heurtent à de sévères limitations en raison de la métastabilité. Cette thèse explore comment l'apprentissage automatique génératif, et plus spécifiquement les flots normalisants (NFs), peut être intégré aux techniques d'échantillonnage amélioré pour pallier ces limites. Bien que les NFs offrent des densités calculables et un échantillonnage aisé, ils sont généralement difficiles à appliquer à des problèmes en grande dimension. Nous attaquons ce problème de passage à l'échelle par des améliorations algorithmiques et une réduction de dimensionnalité guidée par la physique. Ceci est accompli à travers trois contributions clés :Échantillonnage de Gibbs basé sur les flots : Nous introduisons un algorithme combinant des flots normalisants avec un schéma d'échantillonnage de Gibbs, améliorant l'efficacité de l'échantillonnage basé sur les flots pour des modèles imparfaits.MCMC guidé par CV : Nous proposons d'entraîner le flot normalisant dans un espace de dimension réduite défini par des variables collectives (CVs), un concept issu de l'échantillonnage amélioré. En utilisant des trajectoires hors équilibre, nous construisons un algorithme dans l'espace complet et prouvons sa réversibilité exacte pour des CVs linéaires et non linéaires.FlowOPES : Nous combinons les flots normalisants avec des techniques de biais adaptatif. En remplaçant les noyaux gaussiens traditionnels par un flot normalisant pour construire des potentiels de biais, FlowOPES promet d'étendre les méthodes de biais adaptatif à des espaces de CV de plus haute dimension.Cette thèse montre comment l'apprentissage automatique génératif et la physique et chimie computationnelles peuvent être combinés avec succès, en tirant parti de leurs forces complémentaires pour compenser leurs limites respectives et repousser les frontières de la simulation de systèmes complexes et multimodaux.",
+        "arxiv_id": null,
+        "authors": [
+          {
+            "name": "Christoph Schönle",
+            "orcid": null
+          }
+        ],
+        "cited_by_count": 0,
+        "doi": "10.70675/8d6a09abz5a59z4ad2zb6d7zc8e5e710a4d9",
+        "landing_page": "https://doi.org/10.70675/8d6a09abz5a59z4ad2zb6d7zc8e5e710a4d9",
+        "open_access_url": null,
+        "openalex_id": null,
+        "provider": "crossref",
+        "provider_id": "10.70675/8d6a09abz5a59z4ad2zb6d7zc8e5e710a4d9",
+        "publication_date": null,
+        "title": "Machine Learning Enhanced Sampling of Physical Systems",
+        "venue": null,
+        "year": null
+      },
+      "retrieved_at": "2026-12-15T00:49:40.054920Z",
+      "status": "found"
     },
     "crossref:title:516ba943226fb15098b89542b1db49ef4f038fb673b416bd583d199c848133ae": {
       "expires_at": "2026-10-11T01:36:05.454383Z",
@@ -16352,6 +16486,12 @@
       },
       "retrieved_at": "2026-09-28T01:11:31.776839Z",
       "status": "found"
+    },
+    "crossref:title:53d86a6a582af838a1e6fc4e229cacd3f48ba683e5803816365a3bfbdfd8c385": {
+      "expires_at": "2026-12-22T00:49:23.054565Z",
+      "record": null,
+      "retrieved_at": "2026-12-15T00:49:23.054565Z",
+      "status": "not_found"
     },
     "crossref:title:569bfc22d25d91d53c0cae46ed9c5efb021edc864023af252ff96d2957870e1e": {
       "expires_at": "2026-08-25T04:25:22.619748Z",
@@ -17129,6 +17269,12 @@
       "retrieved_at": "2026-12-04T01:12:26.473415Z",
       "status": "not_found"
     },
+    "crossref:title:67804a7abc8f827b66c9b42042bfba87536f50d27017290942619dc7d91e90fd": {
+      "expires_at": "2026-12-22T00:49:26.099915Z",
+      "record": null,
+      "retrieved_at": "2026-12-15T00:49:26.099915Z",
+      "status": "not_found"
+    },
     "crossref:title:6789c71e5c21bbcd48b9e2b0866f3b27ddf7dfdb2697ed9fbe36174fd6c5bec2": {
       "expires_at": "2026-12-12T00:41:35.267440Z",
       "record": null,
@@ -17405,6 +17551,56 @@
       "retrieved_at": "2026-10-04T01:36:02.423353Z",
       "status": "not_found"
     },
+    "crossref:title:7094e9132915576b92c87eae0bf76269e8a1067e6349d32ce872df8027400ada": {
+      "expires_at": "2026-12-22T00:49:17.148062Z",
+      "record": {
+        "abstract": null,
+        "arxiv_id": null,
+        "authors": [
+          {
+            "name": "Xiao Zhang",
+            "orcid": null
+          },
+          {
+            "name": "Yuxin Wang",
+            "orcid": null
+          },
+          {
+            "name": "Zemei Xiang",
+            "orcid": null
+          },
+          {
+            "name": "Shuhan Sun",
+            "orcid": null
+          },
+          {
+            "name": "Xianqiang Xiong",
+            "orcid": null
+          },
+          {
+            "name": "Laiyan Wu",
+            "orcid": null
+          },
+          {
+            "name": "Kangle Lv",
+            "orcid": "https://orcid.org/0000-0001-8764-0892"
+          }
+        ],
+        "cited_by_count": 0,
+        "doi": "10.1016/j.cclet.2026.113777",
+        "landing_page": "https://doi.org/10.1016/j.cclet.2026.113777",
+        "open_access_url": null,
+        "openalex_id": null,
+        "provider": "crossref",
+        "provider_id": "10.1016/j.cclet.2026.113777",
+        "publication_date": "2026-12",
+        "title": "Proton-coupled electron transfer induced electron and proton Co-localization over CoMoS3/Zn0.4Cd0.6S for dual-functional photocatalysis",
+        "venue": "Chinese Chemical Letters",
+        "year": 2026
+      },
+      "retrieved_at": "2026-12-15T00:49:17.148062Z",
+      "status": "found"
+    },
     "crossref:title:70956e3e60d2bf212edc1f7c38da1e9c1727dbb88358d5081cd81ff2b90d408b": {
       "expires_at": "2026-09-19T00:59:35.874315Z",
       "record": null,
@@ -17503,6 +17699,32 @@
         "year": 2026
       },
       "retrieved_at": "2026-08-04T09:38:19.407006Z",
+      "status": "found"
+    },
+    "crossref:title:716d49134061a40ea272f2b0ba1e8f2f594af5034471180e657c2db79370e444": {
+      "expires_at": "2026-12-22T00:49:20.277327Z",
+      "record": {
+        "abstract": "The adaptation of large language models to specialized downstream domains and human alignment criteria is fundamentally constrained by the prohibitive memory overhead of first-order backpropagation. Storing intermediate activation tensors, computational graphs, and high-dimensional optimizer states requires hardware resources that scale poorly with model parameterization and sequence length. This paper introduces Reward-Guided Adaptive Decoding for Zeroth-Order optimization, a unified framework that couples in-place stochastic weight perturbations with a step-wise reward-modulated decoding mechanism. By regulating token transition probabilities through a lightweight process reward evaluator and dynamically truncating uninformative generation trajectories, our approach stabilizes the directional derivative across discrete token spaces while substantially reducing forward-pass decoding latency. Theoretical analysis demonstrates that aligning decoding trajectories via reward-guided importance weighting bounds the variance of the zeroth-order gradient estimator independently of the maximum generation horizon. Extensive empirical evaluations across language models ranging from 7 billion to 70 billion parameters demonstrate that the proposed framework reduces peak memory consumption by up to 84 percent compared to standard first-order reinforcement learning from human feedback, while achieving superior convergence rates and downstream task accuracy relative to state-of-the-art zeroth-order baselines.",
+        "arxiv_id": null,
+        "authors": [
+          {
+            "name": "Karen Lo",
+            "orcid": null
+          }
+        ],
+        "cited_by_count": 0,
+        "doi": "10.66238/alg.intell.v2i3.65",
+        "landing_page": "https://doi.org/10.66238/alg.intell.v2i3.65",
+        "open_access_url": null,
+        "openalex_id": null,
+        "provider": "crossref",
+        "provider_id": "10.66238/alg.intell.v2i3.65",
+        "publication_date": "2026-10-11",
+        "title": "Efficient Zeroth-Order Language Model Fine-Tuning through Reward-Guided Adaptive Decoding",
+        "venue": "Algorithms and Intelligence",
+        "year": 2026
+      },
+      "retrieved_at": "2026-12-15T00:49:20.277327Z",
       "status": "found"
     },
     "crossref:title:71e7f3b9cb57495aef5e5061e5ab7193c9904ef47037b41f81170f0edc86fd72": {
@@ -17662,6 +17884,36 @@
       "record": null,
       "retrieved_at": "2026-11-12T00:42:19.005876Z",
       "status": "not_found"
+    },
+    "crossref:title:7635c64e7494615864f19999de884690850630b09dc8be772e0c1e33ad7a88b3": {
+      "expires_at": "2026-12-22T00:49:04.587906Z",
+      "record": {
+        "abstract": "The predictive fidelity of the k–ω shear stress transport (SST) model in industrial Reynolds-averaged Navier–Stokes applications is strongly affected by the choice of closure coefficients. The present study recalibrates the SST model on the combined NASA 2022 Collaborative Testing Challenge and ML4Fluids 2026 Closure Challenge portfolios using sensitivity-informed Reinforced Holistic Calibration. Across the NASA cases, κ, a1, and b1 emerge as the most influential coefficients, followed by β∗ and σω2 for selected free-shear and turbulent kinetic-energy targets. The retained candidates share an increase in β∗ (≈+30%) and a1 (≈+18%–21%), whereas κ is essentially unchanged. This coefficient shift reduces excessive eddy viscosity in free-shear and separated regions and improves axisymmetric jet, curved backward-facing step, periodic-hill, wall-mounted-hump, wing-body-junction, and Ahmed-body predictions relative to the default SST set. Quantitatively, Candidate 1 and Candidate 2 lower the overall ML4Fluids 2026 Closure Challenge velocity-magnitude score by 11.4% and 9.3%, respectively. It should be noted that near-wall turbulent kinetic energy peaks in separated shear layers remain under-predicted, and Prandtl's secondary motion in rectangular ducts is not recovered. It can therefore be concluded that coefficient recalibration improves transferable mean-flow accuracy within the linear eddy-viscosity envelope but does not remove structural Boussinesq limitations. Candidate 1 is recommended within the limits of the examined benchmarks.",
+        "arxiv_id": null,
+        "authors": [
+          {
+            "name": "Alperen Yildizeli",
+            "orcid": "https://orcid.org/0000-0002-1097-1359"
+          },
+          {
+            "name": "Sertac Cadirci",
+            "orcid": "https://orcid.org/0000-0002-2281-721X"
+          }
+        ],
+        "cited_by_count": 0,
+        "doi": "10.1063/5.0361550",
+        "landing_page": "https://doi.org/10.1063/5.0361550",
+        "open_access_url": null,
+        "openalex_id": null,
+        "provider": "crossref",
+        "provider_id": "10.1063/5.0361550",
+        "publication_date": "2026-12-01",
+        "title": "Recalibration of the\n                    <i>k</i>\n                    –ω shear stress transport model for incompressible flow benchmarks",
+        "venue": "Physics of Fluids",
+        "year": 2026
+      },
+      "retrieved_at": "2026-12-15T00:49:04.587906Z",
+      "status": "found"
     },
     "crossref:title:76561bfd8fb29a4fdcfb722e5e8630685deafbc0d79670dd43f05ea1fffb9946": {
       "expires_at": "2026-12-06T00:45:22.713684Z",
@@ -18279,6 +18531,12 @@
       "expires_at": "2026-10-30T01:02:44.347275Z",
       "record": null,
       "retrieved_at": "2026-10-23T01:02:44.347275Z",
+      "status": "not_found"
+    },
+    "crossref:title:861d1a4b853b30038fe0142f4ea6113ccc1a9c145ff247d41d02f0e5a1d59984": {
+      "expires_at": "2026-12-22T00:48:54.499055Z",
+      "record": null,
+      "retrieved_at": "2026-12-15T00:48:54.499055Z",
       "status": "not_found"
     },
     "crossref:title:86599e5ae385dfcd91e3ebf2dee6160e6596b26621a6ea3b79ee1f7138ace847": {
@@ -20861,6 +21119,48 @@
       "retrieved_at": "2026-10-18T01:05:03.472041Z",
       "status": "not_found"
     },
+    "crossref:title:c72d1517a049f220be9cc102977f7df34e789730adfbec14229dba859420bd97": {
+      "expires_at": "2026-12-22T00:49:35.881564Z",
+      "record": {
+        "abstract": null,
+        "arxiv_id": null,
+        "authors": [
+          {
+            "name": "Jiangyu Wang",
+            "orcid": "https://orcid.org/0000-0002-0309-8109"
+          },
+          {
+            "name": "Ding Wang",
+            "orcid": "https://orcid.org/0000-0002-7149-5712"
+          },
+          {
+            "name": "Jinna Li",
+            "orcid": "https://orcid.org/0000-0001-9985-6308"
+          },
+          {
+            "name": "Junfei Qiao",
+            "orcid": "https://orcid.org/0000-0003-0950-7900"
+          },
+          {
+            "name": "Frank L. Lewis",
+            "orcid": "https://orcid.org/0000-0003-4074-1615"
+          }
+        ],
+        "cited_by_count": 0,
+        "doi": "10.1109/tsmc.2026.3756394",
+        "landing_page": "https://doi.org/10.1109/tsmc.2026.3756394",
+        "open_access_url": null,
+        "openalex_id": null,
+        "provider": "crossref",
+        "provider_id": "10.1109/tsmc.2026.3756394",
+        "publication_date": "2026",
+        "title": "Integrated Designs for Efficient Adaptive Dynamic Programming: A Survey",
+        "venue": "IEEE Transactions on Systems, Man, and Cybernetics: Systems",
+        "year": 2026
+      },
+      "retrieved_at": "2026-12-15T00:49:35.881564Z",
+      "status": "found"
+    },
     "crossref:title:c790b3a89feba3ef3222707de42e252fb1e112497909f19e700c7080da6421b2": {
       "expires_at": "2026-09-16T01:02:04.231175Z",
       "record": {
@@ -21577,6 +21877,12 @@
       "expires_at": "2026-09-11T01:00:24.274409Z",
       "record": null,
       "retrieved_at": "2026-09-04T01:00:24.274409Z",
+      "status": "not_found"
+    },
+    "crossref:title:d7a56ca8edd805522f061389f1217d963f9775741f5a8ed56d799b0b43473bf6": {
+      "expires_at": "2026-12-22T00:49:10.384970Z",
+      "record": null,
+      "retrieved_at": "2026-12-15T00:49:10.384970Z",
       "status": "not_found"
     },
     "crossref:title:d83f470288b8278c6c2595d43c0da3da5113b445c8a79e121a0b4c6c87d49e84": {
@@ -23537,6 +23843,12 @@
       "retrieved_at": "2026-08-18T04:25:24.453947Z",
       "status": "found"
     },
+    "crossref:title:fa4d210a7793f71a64311ffe028a7144bde90a4321e9e87cd3d1d34b1d9151e2": {
+      "expires_at": "2026-12-22T00:49:14.162776Z",
+      "record": null,
+      "retrieved_at": "2026-12-15T00:49:14.162776Z",
+      "status": "not_found"
+    },
     "crossref:title:fa527404fc2ffdb53b24508ad450ab4a6d4d249c0a884a1363faae354a7ac757": {
       "expires_at": "2026-11-29T00:44:47.011672Z",
       "record": null,
@@ -23571,6 +23883,12 @@
       "expires_at": "2026-10-12T01:13:26.252351Z",
       "record": null,
       "retrieved_at": "2026-10-05T01:13:26.252351Z",
+      "status": "not_found"
+    },
+    "crossref:title:fc8ea029187c23fe07d99f8b5aa13211424e70f4d565de4a1def643eac3a06ab": {
+      "expires_at": "2026-12-22T00:49:00.509424Z",
+      "record": null,
+      "retrieved_at": "2026-12-15T00:49:00.509424Z",
       "status": "not_found"
     },
     "crossref:title:fcac13842883e1e414ff3bd294e54ddebf4338542e31e6f28802435ce612983c": {
@@ -28337,6 +28655,56 @@
       "retrieved_at": "2026-10-28T00:48:21.935380Z",
       "status": "found"
     },
+    "openalex:doi:10.1016/j.cclet.2026.113777": {
+      "expires_at": "2027-01-14T00:49:17.218487Z",
+      "record": {
+        "abstract": null,
+        "arxiv_id": null,
+        "authors": [
+          {
+            "name": "Xiao Zhang",
+            "orcid": "https://orcid.org/0000-0003-0165-1561"
+          },
+          {
+            "name": "Yuxin Wang",
+            "orcid": null
+          },
+          {
+            "name": "Zemei Xiang",
+            "orcid": null
+          },
+          {
+            "name": "Shuhan Sun",
+            "orcid": null
+          },
+          {
+            "name": "Xianqiang Xiong",
+            "orcid": "https://orcid.org/0000-0001-9337-4500"
+          },
+          {
+            "name": "Laiyan Wu",
+            "orcid": null
+          },
+          {
+            "name": "Kangle Lv",
+            "orcid": "https://orcid.org/0000-0001-8764-0892"
+          }
+        ],
+        "cited_by_count": 0,
+        "doi": "10.1016/j.cclet.2026.113777",
+        "landing_page": "https://doi.org/10.1016/j.cclet.2026.113777",
+        "open_access_url": null,
+        "openalex_id": "https://openalex.org/W7250233333",
+        "provider": "openalex",
+        "provider_id": "https://openalex.org/W7250233333",
+        "publication_date": "2026-12-01",
+        "title": "Proton-coupled electron transfer induced electron and proton Co-localization over CoMoS3/Zn0.4Cd0.6S for dual-functional photocatalysis",
+        "venue": "Chinese Chemical Letters",
+        "year": 2026
+      },
+      "retrieved_at": "2026-12-15T00:49:17.218487Z",
+      "status": "found"
+    },
     "openalex:doi:10.1016/j.compstruc.2026.108521": {
       "expires_at": "2026-12-12T00:42:19.983940Z",
       "record": {
@@ -32631,6 +32999,36 @@
       "retrieved_at": "2026-12-14T00:53:49.431123Z",
       "status": "found"
     },
+    "openalex:doi:10.1063/5.0361550": {
+      "expires_at": "2027-01-14T00:49:04.688110Z",
+      "record": {
+        "abstract": "The predictive fidelity of the k–ω shear stress transport (SST) model in industrial Reynolds-averaged Navier–Stokes applications is strongly affected by the choice of closure coefficients. The present study recalibrates the SST model on the combined NASA 2022 Collaborative Testing Challenge and ML4Fluids 2026 Closure Challenge portfolios using sensitivity-informed Reinforced Holistic Calibration. Across the NASA cases, κ, a1, and b1 emerge as the most influential coefficients, followed by β∗ and σω2 for selected free-shear and turbulent kinetic-energy targets. The retained candidates share an increase in β∗ (≈+30%) and a1 (≈+18%–21%), whereas κ is essentially unchanged. This coefficient shift reduces excessive eddy viscosity in free-shear and separated regions and improves axisymmetric jet, curved backward-facing step, periodic-hill, wall-mounted-hump, wing-body-junction, and Ahmed-body predictions relative to the default SST set. Quantitatively, Candidate 1 and Candidate 2 lower the overall ML4Fluids 2026 Closure Challenge velocity-magnitude score by 11.4% and 9.3%, respectively. It should be noted that near-wall turbulent kinetic energy peaks in separated shear layers remain under-predicted, and Prandtl's secondary motion in rectangular ducts is not recovered. It can therefore be concluded that coefficient recalibration improves transferable mean-flow accuracy within the linear eddy-viscosity envelope but does not remove structural Boussinesq limitations. Candidate 1 is recommended within the limits of the examined benchmarks.",
+        "arxiv_id": null,
+        "authors": [
+          {
+            "name": "Alperen Yıldızeli",
+            "orcid": "https://orcid.org/0000-0002-1097-1359"
+          },
+          {
+            "name": "Sertaç Çadırcı",
+            "orcid": "https://orcid.org/0000-0002-2281-721X"
+          }
+        ],
+        "cited_by_count": 0,
+        "doi": "10.1063/5.0361550",
+        "landing_page": "https://doi.org/10.1063/5.0361550",
+        "open_access_url": null,
+        "openalex_id": "https://openalex.org/W7250383769",
+        "provider": "openalex",
+        "provider_id": "https://openalex.org/W7250383769",
+        "publication_date": "2026-12-01",
+        "title": "Recalibration of the k –ω shear stress transport model for incompressible flow benchmarks",
+        "venue": "Physics of Fluids",
+        "year": 2026
+      },
+      "retrieved_at": "2026-12-15T00:49:04.688110Z",
+      "status": "found"
+    },
     "openalex:doi:10.1080/15376494.2026.2732116": {
       "expires_at": "2026-10-22T01:02:21.177865Z",
       "record": {
@@ -32916,6 +33314,12 @@
       },
       "retrieved_at": "2026-12-11T00:48:42.293341Z",
       "status": "found"
+    },
+    "openalex:doi:10.1088/2040-8986/aeccf8/meta": {
+      "expires_at": "2027-01-14T00:48:49.670658Z",
+      "record": null,
+      "retrieved_at": "2026-12-15T00:48:49.670658Z",
+      "status": "not_found"
     },
     "openalex:doi:10.1088/2515-7647/aebb7d": {
       "expires_at": "2026-12-01T00:47:11.081409Z",
@@ -36075,6 +36479,48 @@
         "year": 2026
       },
       "retrieved_at": "2026-11-07T00:39:24.524860Z",
+      "status": "found"
+    },
+    "openalex:doi:10.1109/tsmc.2026.3756394": {
+      "expires_at": "2027-01-14T00:49:35.973840Z",
+      "record": {
+        "abstract": "As an intelligent control approach, adaptive dynamic programming (ADP) learns policies through interaction with the environment to minimize long-term costs. To improve ADP efficiency, multiple design components can be considered jointly. However, relationships among design components and their implications for efficiency are not readily captured by existing classifications of ADP methods. In this survey, recent ADP advances are organized within a tripartite framework covering theoretical foundations, efficient mechanisms, and intelligent paradigms. At the theoretical level, integrated designs are reviewed for reliability guarantees. At the mechanistic level, integration is examined for improvements in efficiency and safety. At the paradigmatic level, coordination between learning and decision stages is analyzed. Connections among these technical routes are examined to clarify their roles in efficient ADP design and practical deployment. Future research directions are discussed for integrated solutions to large-scale problems and closer connections between theoretical analysis and practical implementation.",
+        "arxiv_id": null,
+        "authors": [
+          {
+            "name": "Jiangyu Wang",
+            "orcid": "https://orcid.org/0000-0002-0309-8109"
+          },
+          {
+            "name": "Ding Wang",
+            "orcid": "https://orcid.org/0000-0002-7149-5712"
+          },
+          {
+            "name": "Jinna Li",
+            "orcid": "https://orcid.org/0000-0001-9985-6308"
+          },
+          {
+            "name": "Jun-fei Qiao",
+            "orcid": "https://orcid.org/0000-0003-0950-7900"
+          },
+          {
+            "name": "Frank L. Lewis",
+            "orcid": "https://orcid.org/0000-0003-4074-1615"
+          }
+        ],
+        "cited_by_count": 0,
+        "doi": "10.1109/tsmc.2026.3756394",
+        "landing_page": "https://doi.org/10.1109/tsmc.2026.3756394",
+        "open_access_url": null,
+        "openalex_id": "https://openalex.org/W7249491518",
+        "provider": "openalex",
+        "provider_id": "https://openalex.org/W7249491518",
+        "publication_date": "2026-01-01",
+        "title": "Integrated Designs for Efficient Adaptive Dynamic Programming: A Survey",
+        "venue": "IEEE Transactions on Systems Man and Cybernetics Systems",
+        "year": 2026
+      },
+      "retrieved_at": "2026-12-15T00:49:35.973840Z",
       "status": "found"
     },
     "openalex:doi:10.1109/tsp.2026.3754875": {
@@ -45823,6 +46269,32 @@
       "retrieved_at": "2026-08-18T04:25:15.288051Z",
       "status": "found"
     },
+    "openalex:doi:10.66238/alg.intell.v2i3.65": {
+      "expires_at": "2027-01-14T00:49:20.396943Z",
+      "record": {
+        "abstract": "The adaptation of large language models to specialized downstream domains and human alignment criteria is fundamentally constrained by the prohibitive memory overhead of first-order backpropagation. Storing intermediate activation tensors, computational graphs, and high-dimensional optimizer states requires hardware resources that scale poorly with model parameterization and sequence length. This paper introduces Reward-Guided Adaptive Decoding for Zeroth-Order optimization, a unified framework that couples in-place stochastic weight perturbations with a step-wise reward-modulated decoding mechanism. By regulating token transition probabilities through a lightweight process reward evaluator and dynamically truncating uninformative generation trajectories, our approach stabilizes the directional derivative across discrete token spaces while substantially reducing forward-pass decoding latency. Theoretical analysis demonstrates that aligning decoding trajectories via reward-guided importance weighting bounds the variance of the zeroth-order gradient estimator independently of the maximum generation horizon. Extensive empirical evaluations across language models ranging from 7 billion to 70 billion parameters demonstrate that the proposed framework reduces peak memory consumption by up to 84 percent compared to standard first-order reinforcement learning from human feedback, while achieving superior convergence rates and downstream task accuracy relative to state-of-the-art zeroth-order baselines.",
+        "arxiv_id": null,
+        "authors": [
+          {
+            "name": "Karen Lo",
+            "orcid": null
+          }
+        ],
+        "cited_by_count": 0,
+        "doi": "10.66238/alg.intell.v2i3.65",
+        "landing_page": "https://doi.org/10.66238/alg.intell.v2i3.65",
+        "open_access_url": "https://doi.org/10.66238/alg.intell.v2i3.65",
+        "openalex_id": "https://openalex.org/W7250398552",
+        "provider": "openalex",
+        "provider_id": "https://openalex.org/W7250398552",
+        "publication_date": "2026-10-11",
+        "title": "Efficient Zeroth-Order Language Model Fine-Tuning through Reward-Guided Adaptive Decoding",
+        "venue": "Algorithms and Intelligence",
+        "year": 2026
+      },
+      "retrieved_at": "2026-12-15T00:49:20.396943Z",
+      "status": "found"
+    },
     "openalex:doi:10.67704/ioe.2026.260005": {
       "expires_at": "2026-11-04T01:13:28.004765Z",
       "record": {
@@ -45875,6 +46347,48 @@
         "year": 2026
       },
       "retrieved_at": "2026-10-05T01:13:28.004765Z",
+      "status": "found"
+    },
+    "openalex:doi:10.67704/ioe.2026.260010": {
+      "expires_at": "2027-01-14T00:49:10.870975Z",
+      "record": {
+        "abstract": "Photonic computing has emerged as a promising paradigm to overcome the physical limits of electronic hardware in artificial intelligence and machine learning. Classical on-chip photonic neural networks (PNNs) are built using devices such as Mach–Zehnder interferometers, microring resonators, and phase shifters. These devices, integrated on material platforms such as silicon and lithium niobate, provide efficient near-term solutions with high bandwidth, low latency, and reduced energy consumption. Building on these advances, quantum photonics on a chip adds single-photon sources, low-loss waveguides, and quantum gates. These elements make it possible to create scalable circuits that use superposition and entanglement, opening the way to quantum-enhanced learning. This review examines recent progress in classical and quantum on-chip photonic computing. It begins with the fundamental building blocks of classical PNNs, and then highlights breakthroughs in quantum hardware and emerging photonic machine learning paradigms. Finally, the review discusses current challenges and outlines future directions for integrated platforms that connect classical acceleration with quantum artificial intelligence.",
+        "arxiv_id": null,
+        "authors": [
+          {
+            "name": "Jiangzhi Chen",
+            "orcid": "https://orcid.org/0000-0002-2320-8942"
+          },
+          {
+            "name": "Hui Zhang",
+            "orcid": null
+          },
+          {
+            "name": "Yang Long",
+            "orcid": "https://orcid.org/0000-0001-7600-3396"
+          },
+          {
+            "name": "Haoran Xue",
+            "orcid": null
+          },
+          {
+            "name": "Jie Ren",
+            "orcid": null
+          }
+        ],
+        "cited_by_count": 0,
+        "doi": "10.67704/ioe.2026.260010",
+        "landing_page": "https://doi.org/10.67704/ioe.2026.260010",
+        "open_access_url": "https://doi.org/10.67704/ioe.2026.260010",
+        "openalex_id": "https://openalex.org/W7249869008",
+        "provider": "openalex",
+        "provider_id": "https://openalex.org/W7249869008",
+        "publication_date": "2026-01-01",
+        "title": "On-chip photonic computing: from classical to quantum artificial intelligence",
+        "venue": "Intelligent Opto-Electronics",
+        "year": 2026
+      },
+      "retrieved_at": "2026-12-15T00:49:10.870975Z",
       "status": "found"
     },
     "openalex:doi:10.67704/ioe.2026.260014": {
@@ -45995,6 +46509,32 @@
         "year": 2026
       },
       "retrieved_at": "2026-12-07T00:45:22.435992Z",
+      "status": "found"
+    },
+    "openalex:doi:10.70675/8d6a09abz5a59z4ad2zb6d7zc8e5e710a4d9": {
+      "expires_at": "2027-01-14T00:49:40.153351Z",
+      "record": {
+        "abstract": "Échantillonnage de systèmes physiques assisté par l'apprentissage automatique L'échantillonnage de distributions de probabilité complexes et multimodales, telles que la mesure de Boltzmann-Gibbs, est un défi fondamental en physique et chimie computationnelles. Les méthodes traditionnelles comme les algorithmes MCMC se heurtent à de sévères limitations en raison de la métastabilité. Cette thèse explore comment l'apprentissage automatique génératif, et plus spécifiquement les flots normalisants (NFs), peut être intégré aux techniques d'échantillonnage amélioré pour pallier ces limites. Bien que les NFs offrent des densités calculables et un échantillonnage aisé, ils sont généralement difficiles à appliquer à des problèmes en grande dimension. Nous attaquons ce problème de passage à l'échelle par des améliorations algorithmiques et une réduction de dimensionnalité guidée par la physique. Ceci est accompli à travers trois contributions clés :Échantillonnage de Gibbs basé sur les flots : Nous introduisons un algorithme combinant des flots normalisants avec un schéma d'échantillonnage de Gibbs, améliorant l'efficacité de l'échantillonnage basé sur les flots pour des modèles imparfaits.MCMC guidé par CV : Nous proposons d'entraîner le flot normalisant dans un espace de dimension réduite défini par des variables collectives (CVs), un concept issu de l'échantillonnage amélioré. En utilisant des trajectoires hors équilibre, nous construisons un algorithme dans l'espace complet et prouvons sa réversibilité exacte pour des CVs linéaires et non linéaires. FlowOPES : Nous combinons les flots normalisants avec des techniques de biais adaptatif. En remplaçant les noyaux gaussiens traditionnels par un flot normalisant pour construire des potentiels de biais, FlowOPES promet d'étendre les méthodes de biais adaptatif à des espaces de CV de plus haute dimension. Cette thèse montre comment l'apprentissage automatique génératif et la physique et chimie computationnelles peuvent être combinés avec succès, en tirant parti de leurs forces complémentaires pour compenser leurs limites respectives et repousser les frontières de la simulation de systèmes complexes et multimodaux.",
+        "arxiv_id": null,
+        "authors": [
+          {
+            "name": "Christoph Schönle",
+            "orcid": "https://orcid.org/0000-0003-0295-437X"
+          }
+        ],
+        "cited_by_count": 0,
+        "doi": "10.70675/8d6a09abz5a59z4ad2zb6d7zc8e5e710a4d9",
+        "landing_page": "https://doi.org/10.70675/8d6a09abz5a59z4ad2zb6d7zc8e5e710a4d9",
+        "open_access_url": "https://theses.fr/2026IPPAX073/document",
+        "openalex_id": "https://openalex.org/W7250399469",
+        "provider": "openalex",
+        "provider_id": "https://openalex.org/W7250399469",
+        "publication_date": "2026-10-16",
+        "title": "Machine Learning Enhanced Sampling of Physical Systems",
+        "venue": "theses.fr (ABES)",
+        "year": 2026
+      },
+      "retrieved_at": "2026-12-15T00:49:40.153351Z",
       "status": "found"
     },
     "openalex:doi:10.71010/2996-4954/jcetai-e109": {
@@ -46553,6 +47093,48 @@
       "record": null,
       "retrieved_at": "2026-12-06T00:44:11.300240Z",
       "status": "not_found"
+    },
+    "openalex:title:0ab41159a763e6e4171865e08921cc0bd46b130b6df390497eeecd9f22ef539f": {
+      "expires_at": "2026-12-22T00:48:52.106617Z",
+      "record": {
+        "abstract": "The rapid advancement of artificial intelligence has driven the widespread adoption of convolutional neural networks in image recognition. However, their high computational complexity and frequent data movement pose challenges for deployment in embedded and real time systems. In this work, we propose an end-to-end simulation framework to explore the application of metasurfaces in image classification. This method supports both single-channel and multi-channel input image classification. For single-channel inputs, grayscale image classification is achieved via transmission-phase modulation of the metasurface. For multi channel inputs, the polarization multiplexing capability of the metasurface is utilized, enabling image classification through control of the input and output polarization states of light. Simulation results show that the framework achieves classification accuracies of 98.690% on the MNIST dataset, 90.70% on the Fashion-MNIST dataset, and 87.84% on the CIFAR-10 dataset. These results demonstrate the feasibility of metasurface-assisted optical computing for image classification tasks.",
+        "arxiv_id": null,
+        "authors": [
+          {
+            "name": "Wanjun Wang",
+            "orcid": "https://orcid.org/0009-0007-4864-1113"
+          },
+          {
+            "name": "Jiayi Hu",
+            "orcid": "https://orcid.org/0000-0003-4263-9454"
+          },
+          {
+            "name": "Jiaqi Zhao",
+            "orcid": null
+          },
+          {
+            "name": "Siqi Li",
+            "orcid": null
+          },
+          {
+            "name": "Guoxi Wang",
+            "orcid": "https://orcid.org/0000-0002-6445-1068"
+          }
+        ],
+        "cited_by_count": 0,
+        "doi": "10.1088/2040-8986/aeccf8",
+        "landing_page": "https://doi.org/10.1088/2040-8986/aeccf8",
+        "open_access_url": "https://doi.org/10.1088/2040-8986/aeccf8",
+        "openalex_id": "https://openalex.org/W7250257939",
+        "provider": "openalex",
+        "provider_id": "https://openalex.org/W7250257939",
+        "publication_date": "2026-12-10",
+        "title": "Numerical Investigation of an End-to-End Simulation Framework for Metasurface-Based Optical Convolutional Neural Networks for Image Classification",
+        "venue": "Journal of Optics",
+        "year": 2026
+      },
+      "retrieved_at": "2026-12-15T00:48:52.106617Z",
+      "status": "found"
     },
     "openalex:title:0c33755d6a2894feebc406bce7bbf52bfaca24f41cae949389b38d192ec8f017": {
       "expires_at": "2026-10-07T01:10:16.543987Z",
@@ -47436,6 +48018,56 @@
       "retrieved_at": "2026-08-18T04:25:18.566103Z",
       "status": "not_found"
     },
+    "openalex:title:285796962b8921cb4b83ecdef1745307ce2c8bb527f1f2327e517114a8e8e0aa": {
+      "expires_at": "2026-12-22T00:49:30.645305Z",
+      "record": {
+        "abstract": "On-device collaborative fine-tuning of Large Language Models (LLMs) is crucial for tailoring models to specific tasks while maintaining data privacy at the edge, but heterogeneous edge accelerators pose significant challenges due to their different computational capabilities. In particular, the backward performance of some edge neural processing units (e-NPUs) can be up to 10 times lower than their forward performance. To address this, we propose HybridOP, a hybrid optimization pipeline parallelism that employs zeroth-order optimization to estimate gradients without any backward propagation on e-NPUs, while using conventional first-order optimization on e-GPUs for accurate gradient computation. To efficiently coordinate these heterogeneous devices, we develop a cost model that captures the distinct costs of unperturbed forward/backward computation and repeated perturbed forward passes, together with communication and memory overhead. Based on this model, we design a heterogeneity-aware layer partition planner that jointly searches the e-NPU/e-GPU layer boundary and two execution-time limits, decomposing the global partition problem into two dynamic programming subproblems to efficiently find the layer allocation with minimum modeled latency. We further introduce a zeroth-order early-exit fine-tuning mechanism that uses otherwise idle e-NPU time for additional local perturbation passes, without traversing the e-GPUs. We implement HybridOP on a heterogeneous testbed with 4 e-NPUs and 6 e-GPUs, and evaluate it using LLaMA-3.2-3B and LLaMA-3.1-8B. Experimental results show that HybridOP achieves up to 1.8x higher throughput, reduces time to target performance by up to 46.9%, and improves computation utilization by up to 27.7% compared with Asteroid, while maintaining comparable task performance.",
+        "arxiv_id": "https://arxiv.org/abs/2612.17900",
+        "authors": [
+          {
+            "name": "Yan Li",
+            "orcid": null
+          },
+          {
+            "name": "Xiao Zhang",
+            "orcid": null
+          },
+          {
+            "name": "宋天恩",
+            "orcid": null
+          },
+          {
+            "name": "Mingyi Li",
+            "orcid": "https://orcid.org/0009-0006-9432-1068"
+          },
+          {
+            "name": "Mengbai Xiao",
+            "orcid": "https://orcid.org/0000-0002-6305-8125"
+          },
+          {
+            "name": "Xu Chen",
+            "orcid": null
+          },
+          {
+            "name": "Dongxiao Yu",
+            "orcid": null
+          }
+        ],
+        "cited_by_count": 0,
+        "doi": null,
+        "landing_page": "https://arxiv.org/abs/2612.17900",
+        "open_access_url": "https://arxiv.org/abs/2612.17900",
+        "openalex_id": "https://openalex.org/W7251523712",
+        "provider": "openalex",
+        "provider_id": "https://openalex.org/W7251523712",
+        "publication_date": "2026-12-11",
+        "title": "Breaking the Wall: Unifying Heterogeneous Edge Accelerators into Pipeline Parallelism for Collaborative LLMs Fine-tuning",
+        "venue": "arXiv",
+        "year": 2026
+      },
+      "retrieved_at": "2026-12-15T00:49:30.645305Z",
+      "status": "found"
+    },
     "openalex:title:28a846071264935614543b47f7157360b9a154acaaf1e83dac9eb6e460ade9b1": {
       "expires_at": "2026-11-22T00:44:06.833682Z",
       "record": {
@@ -47490,6 +48122,12 @@
       "expires_at": "2026-12-05T00:40:59.306691Z",
       "record": null,
       "retrieved_at": "2026-11-28T00:40:59.306691Z",
+      "status": "not_found"
+    },
+    "openalex:title:2a718ca65fd418db203a148fc703065947f1374267d7b016cc1423dc686e178a": {
+      "expires_at": "2026-12-22T00:49:07.911616Z",
+      "record": null,
+      "retrieved_at": "2026-12-15T00:49:07.911616Z",
       "status": "not_found"
     },
     "openalex:title:2abd8358c5e135ef185b3b78ed3f5475c359d1af107f01f939b67a77f3137e95": {
@@ -49050,6 +49688,36 @@
       "retrieved_at": "2026-09-21T01:07:25.310656Z",
       "status": "not_found"
     },
+    "openalex:title:4f2f954fb591a59e75d0601bb3d5511b290f9aae694c0ad32637e06bd39ee07e": {
+      "expires_at": "2026-12-22T00:48:58.024285Z",
+      "record": {
+        "abstract": "Backward-differentiable beam dynamics simulations compute gradients with respect to many beam and lattice parameters at a computational cost that does not grow with the number of parameters, which makes them attractive for inverse problems and digital twins of particle accelerators. Today's implementations store all intermediate simulation states on a so-called tape, whose memory grows linearly with the number of tracking steps and limits the length and fidelity of simulated beamlines. This work introduces a tape-free adjoint method for particle tracking. With reversible maps, the backward pass recovers each simulation state from the next one by tracking each element in reverse, and the required memory stays constant in the number of tracking steps. Maps that are also symplectic bound the round-off error that each backward step adds. The method extends the beam dynamics code ImpactX, with element-wise vector-Jacobian products derived symbolically from its existing high-performance implementation, which supports distributed-memory parallelism on many CPUs and GPUs. The additional memory does not depend on the lattice length and amounts to six adjoint values per particle, plus temporary values for the parameters of the current element. In a test on a FODO lattice, the memory stays constant beyond the lattice length at which a tape-based code runs out of memory, and with 200 parameters, the forward and backward pass together take only 3.6 times as long as a gradient-free simulation. Benchmarked on the Integrable Optics Test Accelerator ring, the implementation tunes 39 quadrupoles for the conservation of both invariants of the nonlinear insert over 1,000 turns with 1M particles in 6.7s per gradient evaluation on four GPUs, where a tape would need about 37TiB of memory. This work also describes how to extend the method to collective effects with well-known particle-in-cell primitives.",
+        "arxiv_id": "https://arxiv.org/abs/2612.17314",
+        "authors": [
+          {
+            "name": "A. Huebl",
+            "orcid": "https://orcid.org/0000-0003-1943-7141"
+          },
+          {
+            "name": "Chad E. Mitchell",
+            "orcid": "https://orcid.org/0000-0002-1986-9852"
+          }
+        ],
+        "cited_by_count": 0,
+        "doi": "10.48550/arxiv.2612.17314",
+        "landing_page": "https://arxiv.org/abs/2612.17314",
+        "open_access_url": "https://arxiv.org/abs/2612.17314",
+        "openalex_id": "https://openalex.org/W7250389182",
+        "provider": "openalex",
+        "provider_id": "https://openalex.org/W7250389182",
+        "publication_date": "2026-12-10",
+        "title": "Scaling Backward-Differentiable Beam Dynamics Simulations with the Adjoint Method: Reversibility Is All You Need",
+        "venue": "arXiv",
+        "year": 2026
+      },
+      "retrieved_at": "2026-12-15T00:48:58.024285Z",
+      "status": "found"
+    },
     "openalex:title:4f30aa89913f4fd1eb253c1e2168791104bc6e775be363f0cb6b4423ea0fd582": {
       "expires_at": "2026-10-25T01:05:06.591169Z",
       "record": {
@@ -49274,6 +49942,40 @@
         "year": 2026
       },
       "retrieved_at": "2026-11-24T00:38:53.374237Z",
+      "status": "found"
+    },
+    "openalex:title:53d86a6a582af838a1e6fc4e229cacd3f48ba683e5803816365a3bfbdfd8c385": {
+      "expires_at": "2026-12-22T00:49:23.532131Z",
+      "record": {
+        "abstract": "Coherent quantum learning trains a parameterized quantum model by letting a register of parameters evolve under a Hamiltonian whose potential encodes the loss. We ask how fast such a register can learn. The answer is governed by the loss action, the time integral of the strength of the loss potential, which counts coherent model evaluations and is invariant under any reparametrization of time. We prove that a barren plateau pins the register to its free evolution until the loss action reaches the inverse standard deviation of the loss, so coherent training inherits the exponential cost of hybrid training. On unrestricted black-box landscapes the gain over a classical optimization loop is at most quadratic, and coherent phase learning obeys the Heisenberg limit. We also derive speed limits for the process of learning. Locating a low-loss region that carries $k$ bits of information about an unstructured landscape requires a loss action exponential in $k/2$. Any larger advantage must therefore come from structure in the landscape. For a constant change in output probability and at fixed confidence, the inverse-standard-deviation action bound is the square root of the minimax shot complexity for resolving a Bernoulli loss at the same scale, making the coherent-sampling tradeoff explicit.",
+        "arxiv_id": "https://arxiv.org/abs/2612.15679",
+        "authors": [
+          {
+            "name": "Adam Wesołwski",
+            "orcid": null
+          },
+          {
+            "name": "Jens Eisert",
+            "orcid": "https://orcid.org/0000-0003-3033-1292"
+          },
+          {
+            "name": "Lirandë Pira",
+            "orcid": "https://orcid.org/0000-0002-6305-1150"
+          }
+        ],
+        "cited_by_count": 0,
+        "doi": "10.48550/arxiv.2612.15679",
+        "landing_page": "https://arxiv.org/abs/2612.15679",
+        "open_access_url": "https://arxiv.org/abs/2612.15679",
+        "openalex_id": "https://openalex.org/W7250277198",
+        "provider": "openalex",
+        "provider_id": "https://openalex.org/W7250277198",
+        "publication_date": "2026-12-09",
+        "title": "Speed limits for coherent quantum learning",
+        "venue": "arXiv",
+        "year": 2026
+      },
+      "retrieved_at": "2026-12-15T00:49:23.532131Z",
       "status": "found"
     },
     "openalex:title:56a0b1289affcdba3eef08f164503b294ad7d609f0c92288669b209e91cd9217": {
@@ -49919,6 +50621,36 @@
       "record": null,
       "retrieved_at": "2026-12-04T01:12:27.057767Z",
       "status": "not_found"
+    },
+    "openalex:title:67804a7abc8f827b66c9b42042bfba87536f50d27017290942619dc7d91e90fd": {
+      "expires_at": "2026-12-22T00:49:26.395976Z",
+      "record": {
+        "abstract": "Simultaneous perturbation stochastic approximation (SPSA) is an approach to gradient-free optimization introduced by Spall. The single-observation version, 1SPSA, is the natural choice when each function evaluation is a new experiment on a running system. Two obstacles limit its use: existing theory assumes that the estimates are bounded, and the variance of the estimates grows as the exploration gain $\\varepsilon$ is reduced. This paper removes both. (i) Stabilization: with an exploration gain that does not depend on the estimates, 1SPSA may diverge, even for a quadratic objective, while a state-dependent exploration gain ensures convergence from every initial condition. (ii) A tradeoff: for a general Markovian exploration sequence, the Polyak-Ruppert covariance and the asymptotic bias are identified to leading order in $\\varepsilon$. Exploration with memory, such as zig-zag exploration, reduces the covariance from order $\\varepsilon^{-2}$ to order $\\varepsilon^{2}$, but the same memory creates an asymptotic bias of order $\\varepsilon^{-2}$. (iii) Acceleration: a tamed washout filter, which subtracts a running estimate of the mean from a normalized observation, escapes the tradeoff: with i.i.d. exploration the covariance and the asymptotic bias are both of order $\\varepsilon^2$. Finite-$n$ bounds are obtained, and an application to the tuning of a PI controller illustrates the theory.",
+        "arxiv_id": "https://arxiv.org/abs/2612.16645",
+        "authors": [
+          {
+            "name": "Caio Kalil Lauand",
+            "orcid": "https://orcid.org/0000-0002-9555-9733"
+          },
+          {
+            "name": "Sean Meyn",
+            "orcid": "https://orcid.org/0000-0002-8558-365X"
+          }
+        ],
+        "cited_by_count": 0,
+        "doi": "10.48550/arxiv.2612.16645",
+        "landing_page": "https://arxiv.org/abs/2612.16645",
+        "open_access_url": "https://arxiv.org/abs/2612.16645",
+        "openalex_id": "https://openalex.org/W7250386439",
+        "provider": "openalex",
+        "provider_id": "https://openalex.org/W7250386439",
+        "publication_date": "2026-12-10",
+        "title": "Stabilization and Acceleration of Single-Observation Gradient-Free Optimization via State-Dependent Exploration and Zig-Zag Probing",
+        "venue": "arXiv",
+        "year": 2026
+      },
+      "retrieved_at": "2026-12-15T00:49:26.395976Z",
+      "status": "found"
     },
     "openalex:title:6789c71e5c21bbcd48b9e2b0866f3b27ddf7dfdb2697ed9fbe36174fd6c5bec2": {
       "expires_at": "2026-12-12T00:41:35.688595Z",
@@ -50887,6 +51619,48 @@
       "record": null,
       "retrieved_at": "2026-10-23T01:02:44.971277Z",
       "status": "not_found"
+    },
+    "openalex:title:861d1a4b853b30038fe0142f4ea6113ccc1a9c145ff247d41d02f0e5a1d59984": {
+      "expires_at": "2026-12-22T00:48:54.759330Z",
+      "record": {
+        "abstract": "Delayed feedback is well understood in online convex optimization, but the reductions that turn online linear optimization into algorithms for structured non-concave objectives, such as DR-submodular functions, assume immediate feedback. We introduce $\\mathtt{DOLIL}$, a reduction that runs one immediate-feedback online linear learner on surrogate vectors in the order in which they arrive, while the learner plays an action computed from its internal iterate. Adapting the analysis of delayed online gradient descent, we bound the regret by the regret of the linear learner, a drift caused by stale feedback, and a drift caused by out-of-order feedback. With projected online gradient ascent, $\\mathtt{DOLIL}$ attains static $α$-regret $O(\\sqrt{T+d_{\\mathrm{tot}}})$, where $d_{\\mathrm{tot}}$ is the total delay, and dynamic regret whose out-of-order term vanishes when feedback arrives in order. Combined with blocking, smoothing, and one- or two-point value queries, the reduction gives static and dynamic guarantees under semi-bandit, bandit, and zeroth-order feedback. It recovers known delayed rates for convex losses and for two DR-submodular settings, and it gives new guarantees for non-monotone DR-submodular, weakly up-concave, and one-sided smooth objectives.",
+        "arxiv_id": "https://arxiv.org/abs/2612.18030",
+        "authors": [
+          {
+            "name": "Hareshkumar Jadav",
+            "orcid": null
+          },
+          {
+            "name": "Yiyang Lu",
+            "orcid": null
+          },
+          {
+            "name": "Mohammad Pedramfar",
+            "orcid": null
+          },
+          {
+            "name": "Ranveer Singh",
+            "orcid": null
+          },
+          {
+            "name": "Vaneet Aggarwal",
+            "orcid": "https://orcid.org/0000-0001-9131-4723"
+          }
+        ],
+        "cited_by_count": 0,
+        "doi": null,
+        "landing_page": "https://arxiv.org/abs/2612.18030",
+        "open_access_url": "https://arxiv.org/abs/2612.18030",
+        "openalex_id": "https://openalex.org/W7251522975",
+        "provider": "openalex",
+        "provider_id": "https://openalex.org/W7251522975",
+        "publication_date": "2026-12-11",
+        "title": "A Unified Reduction for Delayed Online Maximization of Structured Non-Concave Functions",
+        "venue": "arXiv",
+        "year": 2026
+      },
+      "retrieved_at": "2026-12-15T00:48:54.759330Z",
+      "status": "found"
     },
     "openalex:title:868b33466991620b31a192ee87b8df510a3ef61fed6e187284bb2224d98cfda0": {
       "expires_at": "2026-08-17T00:36:45.916459Z",
@@ -54488,6 +55262,12 @@
       "retrieved_at": "2026-09-04T01:00:25.102264Z",
       "status": "not_found"
     },
+    "openalex:title:d7a56ca8edd805522f061389f1217d963f9775741f5a8ed56d799b0b43473bf6": {
+      "expires_at": "2026-12-22T00:49:10.731112Z",
+      "record": null,
+      "retrieved_at": "2026-12-15T00:49:10.731112Z",
+      "status": "not_found"
+    },
     "openalex:title:d8c90d1607b0ce650fb3d6e3901c57398f53899a65ebd199f2b6ad727e7e1ebe": {
       "expires_at": "2026-10-16T01:12:13.039057Z",
       "record": {
@@ -55856,6 +56636,12 @@
       "retrieved_at": "2026-10-03T01:04:37.728555Z",
       "status": "found"
     },
+    "openalex:title:fa4d210a7793f71a64311ffe028a7144bde90a4321e9e87cd3d1d34b1d9151e2": {
+      "expires_at": "2026-12-22T00:49:14.526927Z",
+      "record": null,
+      "retrieved_at": "2026-12-15T00:49:14.526927Z",
+      "status": "not_found"
+    },
     "openalex:title:fa527404fc2ffdb53b24508ad450ab4a6d4d249c0a884a1363faae354a7ac757": {
       "expires_at": "2026-11-29T00:44:47.258324Z",
       "record": null,
@@ -56022,6 +56808,32 @@
         "year": 2026
       },
       "retrieved_at": "2026-10-05T01:13:26.819651Z",
+      "status": "found"
+    },
+    "openalex:title:fc8ea029187c23fe07d99f8b5aa13211424e70f4d565de4a1def643eac3a06ab": {
+      "expires_at": "2026-12-22T00:49:01.098511Z",
+      "record": {
+        "abstract": null,
+        "arxiv_id": null,
+        "authors": [
+          {
+            "name": "Ruiqi Wang",
+            "orcid": null
+          }
+        ],
+        "cited_by_count": 0,
+        "doi": "10.21985/n2-gga4-j786",
+        "landing_page": "https://doi.org/10.21985/n2-gga4-j786",
+        "open_access_url": "https://doi.org/10.21985/n2-gga4-j786",
+        "openalex_id": "https://openalex.org/W7250264748",
+        "provider": "openalex",
+        "provider_id": "https://openalex.org/W7250264748",
+        "publication_date": "2026-01-01",
+        "title": "Variance Reduction of Optimization Methods for Machine Learning",
+        "venue": "Arch",
+        "year": 2026
+      },
+      "retrieved_at": "2026-12-15T00:49:01.098511Z",
       "status": "found"
     },
     "openalex:title:fcd028a35931e26a390d8eeeeef2e0f4da92750a203ea95285158ffe2c0ce490": {

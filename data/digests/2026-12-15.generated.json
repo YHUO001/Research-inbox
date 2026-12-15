@@ -1,0 +1,238 @@
+{
+  "completion": {
+    "architecture_repairs": 0,
+    "completed_at": "2026-12-15T00:50:54.249307Z",
+    "mode": "automatic_daily_batch_after_local_validation"
+  },
+  "delivery": {
+    "mode": "separate_daily_digest_workflow",
+    "status": "pending"
+  },
+  "digest_date": "2026-12-15",
+  "digest_version": 2,
+  "model": "deepseek-v4-pro",
+  "output_language": "zh-CN",
+  "provider": "deepseek",
+  "safety": {
+    "email_enabled": false,
+    "full_text_persisted": false,
+    "full_text_used": true,
+    "information_basis": "title_metadata_abstract_and_optional_open_full_text_methods",
+    "numeric_grounding_scope": "title_and_abstract_only",
+    "review_required": false,
+    "summary_history_updated": true
+  },
+  "schema_version": 2,
+  "status": "completed_automatic",
+  "summaries": [
+    {
+      "candidate_id": "b799676ba5c366cd9c9de1d0",
+      "core_problem": "论文研究零阶随机优化中，当梯度不可获取、只能访问带噪声函数值时，如何设计梯度估计器和优化算法以利用局部 Hessian 几何，达到最优样本复杂度。具体目标是超越基于单个凸集采样的基准方法，消除由最小 Hessian 特征值引起的性能瓶颈。",
+      "distinction_from_prior_work": "与以往使用球形、单一椭球或逐坐标采样的零阶估计器不同，本文提出谱分组估计器（SGE），在 Hessian 谱的并集球形截面上进行非凸采样，从而消除了单一凸支撑方法共有的最小特征值瓶颈。作者证明了 SGE 具有严格更优的实例相关简单遗憾，并给出匹配的逆界，表明 SGE 相对于 Hessian 相关速率是普遍最优的。",
+      "limitations_and_open_questions": [
+        "对完全一般的凸体采样策略（包括多个凸体交替或随机化）的表征超出本文比较范围，未给出此类方法的最优界。",
+        "噪声假设包含次高斯性，虽然作者指出仅在引导阶段需要且可通过更精细设计移除，但本文未给出无次高斯假设的完整实现。",
+        "主要结果针对二阶光滑、强凸函数类，对于更一般的函数类（如非凸或非光滑）的适用性未提供。"
+      ],
+      "main_contributions": [
+        "提出谱分组估计器（SGE），将 Hessian 谱按二进分组并在非凸的球形截面并集上采样，实现了比基线更优的实例相关简单遗憾。",
+        "为三类基线估计器（球形、单一椭球和逐坐标）建立了最坏情况遗憾的紧界，揭示了最小特征值瓶颈和逐坐标方法的样本低效。",
+        "建立匹配的逆界，精确刻画了在全局最小点共享相同 Hessian 的一般函数子类中的最优样本复杂度，证明了 SGE 的普遍最优性。",
+        "解决了本文初步版本中提出的开放猜想。"
+      ],
+      "method_and_architecture": "算法采用分阶段局部化策略，利用谱分组估计器（SGE）作为梯度估计核心。系统在每轮选取查询点，观察带噪声函数值，利用梯度估计进行下降，逐步缩小到最优解附近。SGE 将 Hessian 谱按特征值大小分成二进组，在每组对应的球形截面上均匀采样，形成非凸支撑集，通过函数值差分构造梯度估计。",
+      "method_implementation": [
+        "算法设置在标准零阶随机优化框架下：未知目标函数 f 二阶光滑且强凸，Hessian Lipschitz 常数为 ρ，强凸参数为 M，最优解在半径为 R 的球内。每轮 t，算法根据历史观测选择查询点 x_t，观察到 y_t = f(x_t) + w_t，其中 w_t 是独立、零均值、方差不超过 1 的噪声。算法可自适应地调整查询点。",
+        "梯度估计器 SGE 的构造基于对 Hessian 谱的分组。假设在全局最优解 x* 处 Hessian H 的特征值为正，算法将特征值按大小划分成若干二进区间。对于每个区间，构造对应特征子空间上的球形截面（即该子空间内半径为 δ 的球面区域），所有组的球形截面构成非凸并集。然后在该非凸支撑上均匀采样扰动方向，通过函数值的中心差分估计梯度。每个组的估计使用了该组维数相关的比例系数。",
+        "算法采用分阶段局部化策略，与 Yu et al. (2024) 的框架类似。在初始阶段，算法从包含最优解的球内开始，不断使用 SGE 梯度估计进行投影梯度下降或类似更新，逐步缩小搜索区域。在每个阶段，算法分配一定数量的查询，并基于当前估计更新中心点和半径。半径按阶段递减，最终输出近似最优解。",
+        "相关定量细节未在标题、摘要或公开正文方法上下文中提供。此界与逆界匹配，证明了最优性。相比之下，球形和椭球估计器的界均包含 H_{min}^{-1/3} 因子。",
+        "数值比较通过理论界进行，图 2 给出了一个代表性实例（特征值等间隔分布 H_i = iM）的阶数增益。算法实现的代码或仿真细节未在正文提供。"
+      ],
+      "method_principle": "谱分组估计器的核心思想是利用 Hessian 的局部几何信息，将优化问题分解到不同尺度的特征子空间上。单一凸体采样（如球形或椭球）的估计精度受限于最小特征值方向，因为在该方向上的曲率低，函数值变化对扰动的响应弱，导致估计方差大。SGE 通过将特征值分成多个二进组，在每个组内部进行球形采样，而不同组之间构成非凸并集。这样，高曲率方向可以用较小的扰动半径获得精确估计，低曲率方向则用较大半径，从而避免了小特征值方向的瓶颈。各组估计相互独立，总估计方差由各组的加权和决定，实现对 Hessian 谱的自适应。该方案与逐坐标估计相比大幅节省了样本数，因为组内联合球形采样利用了旋转不变性，无需逐方向探测。整体算法结合局部化阶段，将总查询数在多个阶段中分配，最终获得 Hessian 相关的样本复杂度界。",
+      "optical_neural_network_analysis": null,
+      "output_language": "zh-CN",
+      "reported_results": [
+        {
+          "basis": "abstract",
+          "claim": "SGE 实现了严格更低的实例相关简单遗憾，优于所有基线估计器。",
+          "reported_by_authors": true
+        },
+        {
+          "basis": "abstract",
+          "claim": "球形和广义单一椭球估计器的简单遗憾始终受限于最小 Hessian 特征值 H_min，表现出小特征值瓶颈。",
+          "reported_by_authors": true
+        },
+        {
+          "basis": "abstract",
+          "claim": "对于多项式谱，估计器在维度 d 上实现了阶数改进的依赖。",
+          "reported_by_authors": true
+        },
+        {
+          "basis": "abstract",
+          "claim": "作者建立了匹配的逆界，证明了 SGE 相对于 Hessian 相关速率在一般函数子类中是普遍最优的。",
+          "reported_by_authors": true
+        }
+      ],
+      "research_value": "论文解决了零阶优化中利用 Hessian 几何的样本复杂度最优性问题，通过提出非凸采样几何的 SGE 打破单一凸支撑的瓶颈，建立了理论最优性。这为真实世界设计问题（如超参数调优、仿真优化）提供了更高效的算法设计原则，并揭示了采样几何结构对样本效率的本质影响。",
+      "schema_version": 2,
+      "summary_version": 2,
+      "verification": {
+        "full_text_method_context_used": true,
+        "full_text_method_source_url": "https://arxiv.org/html/2612.07429",
+        "information_basis": "title_metadata_abstract_and_open_full_text_methods",
+        "missing_information": [],
+        "unsupported_numbers_detected": false
+      },
+      "zeroth_order_analysis": {
+        "forward_only": "使用中心差分需要两个函数值（f(x+δu) 和 f(x-δu)），因此并非严格的仅前向执行。",
+        "low_rank_or_subspace": "SGE 通过 Hessian 谱分组在特征子空间上进行低维球形采样，利用了子空间结构。",
+        "per_step_vs_total_clarity": "摘要和正文表明 T 表示总样本数，简单遗憾以 T 的幂次表示，但未明确给出每步查询数的分解。",
+        "query_reuse": "算法在分阶段局部化框架中重用历史查询来更新中心和半径，但具体复用机制未详细说明。",
+        "structured_perturbation": "SGE 使用非凸并集的球形截面作为结构化扰动，而非各向同性扰动。",
+        "total_query_reduction_claim": "not_available"
+      }
+    },
+    {
+      "candidate_id": "1f41dcdb57c197e06c6dddcb",
+      "core_problem": "卷积神经网络在图像识别中广泛应用，但其高计算复杂度和频繁的数据搬运限制了其在嵌入式和实时系统中的应用。本文提出一种端到端仿真框架，利用超表面实现光学卷积神经网络，以降低计算负担并探索超表面辅助光学计算在图像分类任务中的可行性。",
+      "distinction_from_prior_work": "现有工作中，超表面光学神经网络多用于简单分类或单通道处理，本文通过端到端仿真框架明确将超表面与卷积神经网络结合，并扩展至多通道偏振复用，提高了输入信息容量和任务适用性。该框架统一了单通道和多通道处理，为超表面光学卷积神经网络的设计与评估提供了方法。",
+      "limitations_and_open_questions": [
+        "该工作仅为数值仿真，未进行实际超表面器件的制造和光学实验验证，硬件可行性仍需进一步研究。",
+        "未提供超表面的具体结构设计、纳米单元几何参数以及加工容差分析。",
+        "训练过程中使用的优化器、学习率、批大小等超参数未提供，可复现性有限。",
+        "对于CIFAR-10等彩色自然图像，多通道偏振复用方案的具体实现细节和性能限制未充分讨论。",
+        "未评估系统对制造误差、噪声和环境扰动的鲁棒性。"
+      ],
+      "main_contributions": [
+        "提出一种端到端仿真框架，用于基于超表面的光学卷积神经网络图像分类。",
+        "支持单通道和多通道输入图像分类，分别利用透射相位调制和偏振复用。",
+        "在模拟中展示了在MNIST、Fashion-MNIST和CIFAR-10数据集上的分类准确率，证明了超表面辅助光学计算的可行性。"
+      ],
+      "method_and_architecture": "该方法基于端到端仿真框架，利用超表面对光场的调制实现卷积操作。对于单通道输入，通过超表面的透射相位调制实现灰度图像分类；对于多通道输入，利用超表面的偏振复用能力，通过控制输入和输出偏振态实现多通道图像分类。整体架构将卷积神经网络的光学计算层映射到超表面调制上，形成光学卷积神经网络。",
+      "method_implementation": [
+        "该仿真框架构建了一个端到端的光学卷积神经网络模型。输入图像首先转换为光场分布：对于单通道灰度图像，像素强度映射为入射光的振幅分布；对于多通道图像，不同通道被编码到不同的偏振态上。然后，该光场通过模拟的超表面，超表面由一系列可调相位或偏振响应的纳米结构组成，每个纳米结构的参数作为网络权重。",
+        "在训练阶段，采用反向传播算法优化超表面参数。仿真中前向传播计算光场经过超表面后的输出强度或偏振分布，该输出作为特征图传递到后续的全连接分类层。损失函数基于分类交叉熵，梯度通过光学模型的物理传播方程反向计算，从而更新每个纳米结构的相位或偏振参数。训练过程在标准计算平台上进行，使用MNIST、Fashion-MNIST和CIFAR-10数据集，具体优化器、学习率和训练轮数未提供。",
+        "对于单通道情况，仿真直接使用透射相位调制，输出光强分布对应于卷积特征图。对于多通道情况，利用偏振复用，设置输入光的不同偏振态，并在输出端检测不同偏振分量，从而获得多个通道的特征图。整个光学前向传播在频域或空间域通过傅里叶光学方法计算，具体数值实现细节未提供。",
+        "训练完成后，将优化得到的超表面参数固定，用于测试图像的前向推理。推理过程同样通过模拟光学传播完成，最终由分类层给出预测标签。作者报告在模拟中分别实现了MNIST数据集98.690%、Fashion-MNIST数据集90.70%和CIFAR-10数据集87.84%的分类准确率，这些结果基于仿真验证，未涉及实际硬件实验。"
+      ],
+      "method_principle": "超表面由亚波长纳米结构阵列组成，能够对入射光的相位、振幅和偏振进行灵活调控。在该框架中，超表面被设计为光学卷积层：当携带图像信息的光场通过超表面时，每个纳米结构对光场的局部调制等效于卷积核与图像局部区域的乘加运算。对于单通道灰度图像，透射相位调制直接对光场强度分布进行空间滤波，实现特征提取。对于多通道输入，偏振复用允许不同偏振态的光独立经过同一超表面，分别对应不同的卷积核，从而同时处理多个通道；通过控制输入和输出偏振态，可以复用超表面结构并增加网络容量。这些光学卷积操作替代了传统电子卷积中的大量乘法累加运算，利用光的并行传播特性降低数据移动和计算延迟。仿真框架将超表面的物理响应建模为可训练的权重，通过端到端反向传播优化超表面设计参数，使光学卷积层的输出特征图能够直接用于分类任务。因此，该方法将卷积运算移到光域，利用超表面的高速、低功耗和并行处理能力，有望缓解传统CNN在边缘设备上的计算瓶颈。",
+      "optical_neural_network_analysis": {
+        "application_tasks": [
+          "图像分类"
+        ],
+        "architecture_type": "unclear",
+        "calibration_requirements": "未提供具体校准需求；由于是纯仿真研究，未涉及实际器件的校准或对准过程。",
+        "hardware_validation": "simulation_only",
+        "optical_nonlinearity": "未提供光学非线性；仿真中可能完全在线性光学范围内处理，非线性激活由后续电子层实现，但具体实现未明确说明。",
+        "training_method": "端到端仿真训练：将超表面物理响应建模为可训练参数，通过反向传播优化相位或偏振响应，使用分类交叉熵损失在MNIST、Fashion-MNIST和CIFAR-10数据集上进行训练。"
+      },
+      "output_language": "zh-CN",
+      "reported_results": [
+        {
+          "basis": "abstract",
+          "claim": "该框架在MNIST数据集上实现了98.690%的分类准确率。",
+          "reported_by_authors": true
+        },
+        {
+          "basis": "abstract",
+          "claim": "该框架在Fashion-MNIST数据集上实现了90.70%的分类准确率。",
+          "reported_by_authors": true
+        },
+        {
+          "basis": "abstract",
+          "claim": "该框架在CIFAR-10数据集上实现了87.84%的分类准确率。",
+          "reported_by_authors": true
+        }
+      ],
+      "research_value": "该研究展示了超表面在未来低功耗、高速图像识别硬件中的潜力，通过仿真验证了概念可行性，为后续的实际器件设计和实验研究提供了理论基础和设计参考。其端到端训练方法也为光学神经网络与电子训练框架的融合提供了思路。",
+      "schema_version": 2,
+      "summary_version": 2,
+      "verification": {
+        "full_text_method_context_used": true,
+        "full_text_method_source_url": "https://iopscience.iop.org/article/10.1088/2040-8986/aeccf8",
+        "information_basis": "title_metadata_abstract_and_open_full_text_methods",
+        "missing_information": [
+          "超表面具体设计参数和纳米结构形状",
+          "训练超参数（优化器、学习率、批大小等）",
+          "光学仿真的数值方法和分辨率",
+          "实际硬件实验或制造计划"
+        ],
+        "unsupported_numbers_detected": false
+      },
+      "zeroth_order_analysis": null
+    },
+    {
+      "candidate_id": "745eaaa479eb5c623d3a15f5",
+      "core_problem": "物理神经网络通常训练线性突触权重，而固定器件非线性；该研究提出相反路径：训练突触非线性本身，以在更少物理资源下实现更高任务性能，并改善性能与参数规模的缩放关系。",
+      "distinction_from_prior_work": "与训练线性突触权重而固定非线性的主流物理神经网络不同，这项工作训练突触非线性函数本身，采用KAN架构，在物理器件中实现可学习基函数，从而同时提高性能和资源效率。",
+      "limitations_and_open_questions": [
+        "摘要未提及训练方法的细节（如优化器、学习率、损失函数）。",
+        "摘要未提供与其他硬件平台的能效、面积或速度的定量对比。",
+        "未提供实验重复次数或统计误差。",
+        "未提供电池预测任务的长期性能数据。"
+      ],
+      "main_contributions": [
+        "证明训练突触非线性（如KAN架构）比传统线性权重网络性能更高。",
+        "实验实现硅光SOI平台上的SYNE器件。",
+        "实现时间复用物理KAN计算。",
+        "物理KAN以少至两个数量级的参数数量达到或多层感知机相当或更好的性能。"
+      ],
+      "method_and_architecture": "作者在绝缘体上硅器件中实现“突触非线性元件”（SYNE），其非线性函数可训练，采用时间复用方案构建物理Kolmogorov-Arnold网络（KAN）计算架构。",
+      "method_implementation": [
+        "在绝缘体上硅平台上制备SYNE器件。器件工作在室温，采用微安级电流，工作速度为两兆赫兹，每次单器件非线性操作能耗约750飞焦。器件非线性可通过电流或电压调节，并纳入神经网络训练流程以获得任务相关的非线性函数。",
+        "未提供训练数据规模、优化器、损失函数、批次大小和训练轮数等具体实现细节。",
+        "利用时间复用方案在单个或少数物理SYNE上实现多个虚拟KAN节点，按顺序处理输入信号并执行非线性变换，未提供电路控制方式、采样速度和多路复用时序细节。",
+        "将物理KAN应用于非线性函数回归、分类和锂离子电池动力学预测。输出由训练后的非线性响应产生。长期稳定性显示数月内未见退化，但具体测试条件未提供。"
+      ],
+      "method_principle": "物理KAN的核心原理是将可学习的基函数作为物理非线性，而不是固定激活函数。KAN架构把高维函数分解为单变量函数之和；在物理器件中，每个SYNE提供一个可训练的单变量非线性，通过电流等物理量实现。训练非线性本身能更高效地利用器件物理特性，在相同参数数量下比多层感知机获得更强的表示能力，从而提升资源效率和任务性能。时间复用允许多个虚拟神经元共享同一物理资源，减少硬件面积和能耗。",
+      "optical_neural_network_analysis": {
+        "application_tasks": [
+          "非线性函数回归",
+          "分类",
+          "锂离子电池动力学预测"
+        ],
+        "architecture_type": "unclear",
+        "calibration_requirements": "未提供",
+        "hardware_validation": "physical_experiment",
+        "optical_nonlinearity": "摘要描述器件为硅光平台上的突触非线性元件，具体非线性机制未提供。",
+        "training_method": "训练SYNE器件中的突触非线性，采用KAN架构；未提供训练算法细节。"
+      },
+      "output_language": "zh-CN",
+      "reported_results": [
+        {
+          "basis": "abstract",
+          "claim": "物理KAN在多个任务上优于同等参数量的多层感知机，参数数量可减少两个数量级。",
+          "reported_by_authors": true
+        },
+        {
+          "basis": "abstract",
+          "claim": "物理SYNE器件在室温、微安电流、两兆赫兹速度下工作，单次非线性操作约750飞焦。",
+          "reported_by_authors": true
+        },
+        {
+          "basis": "abstract",
+          "claim": "物理KAN器件数月未见性能退化。",
+          "reported_by_authors": true
+        }
+      ],
+      "research_value": "确立可学习物理非线性作为硬件本原，为紧凑高效学习系统提供基础，并证明SYNE器件适用于异构非线性计算。",
+      "schema_version": 2,
+      "summary_version": 2,
+      "verification": {
+        "full_text_method_context_used": false,
+        "full_text_method_source_url": null,
+        "information_basis": "title_metadata_and_abstract_only",
+        "missing_information": [
+          "训练算法、优化器、损失函数和超参数",
+          "时间复用方案的实施细节",
+          "器件物理模型和非线性函数形式",
+          "数据集和基线实现细节",
+          "公开全文已尝试获取 3 次但仍未取得；本条为摘要级短讯，仅依据题目、元数据和当前可用摘要或摘要片段生成。"
+        ],
+        "unsupported_numbers_detected": false
+      },
+      "zeroth_order_analysis": null
+    }
+  ],
+  "summary_count": 3
+}

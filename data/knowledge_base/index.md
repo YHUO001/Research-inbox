@@ -1,10 +1,26 @@
 # Research Inbox 长期知识库索引
 
-- 论文数：`173`
-- 更新时间：`2026-12-14T00:54:57.158661Z`
+- 论文数：`176`
+- 更新时间：`2026-12-15T00:50:54.249307Z`
 - 正文原文：`不保存`
 
 ## optical-neural-networks
+
+### Numerical Investigation of an End-to-End Simulation Framework for Metasurface-Based Optical Convolutional Neural Networks for Image Classification
+
+- DOI/链接：[10.1088/2040-8986/aeccf8](https://doi.org/10.1088/2040-8986/aeccf8)
+- 期刊/年份：Journal of Optics，2026
+- 摘要日期：`2026-12-15`
+- 候选 ID：`1f41dcdb57c197e06c6dddcb`
+- 标签：application:图像分类, architecture:unclear, hardware_validation:simulation_only, project:optical-neural-networks
+
+### Learning nonlinear heterogeneity in physical Kolmogorov-Arnold networks
+
+- DOI/链接：[10.1126/sciadv.aej4830](https://doi.org/10.1126/sciadv.aej4830)
+- 期刊/年份：Science Advances，2026
+- 摘要日期：`2026-12-15`
+- 候选 ID：`745eaaa479eb5c623d3a15f5`
+- 标签：application:分类, application:锂离子电池动力学预测, application:非线性函数回归, architecture:unclear, hardware_validation:physical_experiment, project:optical-neural-networks
 
 ### OAM generation and optical diffractive neural network-based sorting
 
@@ -965,6 +981,14 @@ Perception
 - 标签：未提供
 
 ## zeroth-order-optimization
+
+### Hessian-Dependent Sample Complexity in Zeroth-Order Stochastic Optimization: Suboptimality of Convex-Support Sampling and Optimal Sample Complexity
+
+- DOI/链接：[10.48550/arxiv.2612.07429](https://doi.org/10.48550/arxiv.2612.07429)
+- 期刊/年份：arXiv，2026
+- 摘要日期：`2026-12-15`
+- 候选 ID：`b799676ba5c366cd9c9de1d0`
+- 标签：project:zeroth-order-optimization, zo:forward_only, zo:low_rank_or_subspace, zo:query_reuse, zo:structured_perturbation
 
 ### DiZO: Sample-Heterogeneity-Aware Direction Reweighting for Zeroth-Order Fine-Tuning of Large Language Models
 
