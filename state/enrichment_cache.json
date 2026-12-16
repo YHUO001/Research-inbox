@@ -2972,6 +2972,44 @@
       "retrieved_at": "2026-09-29T01:08:34.391355Z",
       "status": "found"
     },
+    "crossref:doi:10.1007/s00340-026-08733-x": {
+      "expires_at": "2027-01-15T00:41:11.160949Z",
+      "record": {
+        "abstract": "Abstract Holographic displays can present three-dimensional images with correct focus cues, and neural networks can generate holograms in a single forward pass. Most models are trained with a pixel-wise loss, computed either on the hologram plane or on reconstructions after propagation, as in multi-plane and camera-in-the-loop training. Image quality, however, is determined at the reconstruction planes, and a pixel-wise loss tends to concentrate its gradient in the low spatial frequencies. Here, we introduce a frequency-weighted angular spectrum loss function, which compares predicted and ground-truth holograms in the spatial-frequency domain of their reconstructions across a focal stack, on amplitude rather than intensity and with a tunable high-pass weight. With min–max-normalized reconstructions, the proposed loss function improves PSNR by up to 2.47 dB over a hologram-plane loss across two datasets, and it improves on the same focal-stack loss without the weighting on both datasets. Under least-squares intensity scaling, the improvement over the hologram-plane loss is up to 1.69 dB on MIT-CGH-4K and absent on KOREATECH-CGH, whereas the improvement over the unweighted loss holds on both datasets. The improvement remains after simulated phase-only encoding, and the method adds no inference cost.",
+        "arxiv_id": null,
+        "authors": [
+          {
+            "name": "Kai Kumano",
+            "orcid": "https://orcid.org/0009-0006-6365-9664"
+          },
+          {
+            "name": "Fan Wang",
+            "orcid": null
+          },
+          {
+            "name": "Tomoyoshi Ito",
+            "orcid": null
+          },
+          {
+            "name": "Tomoyoshi Shimobaba",
+            "orcid": null
+          }
+        ],
+        "cited_by_count": 0,
+        "doi": "10.1007/s00340-026-08733-x",
+        "landing_page": "https://doi.org/10.1007/s00340-026-08733-x",
+        "open_access_url": null,
+        "openalex_id": null,
+        "provider": "crossref",
+        "provider_id": "10.1007/s00340-026-08733-x",
+        "publication_date": "2026-12-14",
+        "title": "Frequency-weighted multi-depth angular-spectrum loss for deep-learning computer-generated holography",
+        "venue": "Applied Physics B",
+        "year": 2026
+      },
+      "retrieved_at": "2026-12-16T00:41:11.160949Z",
+      "status": "found"
+    },
     "crossref:doi:10.1007/s00521-026-12462-9": {
       "expires_at": "2026-10-12T00:59:36.699649Z",
       "record": {
@@ -4668,6 +4706,80 @@
         "year": 2026
       },
       "retrieved_at": "2026-10-20T01:00:40.265526Z",
+      "status": "found"
+    },
+    "crossref:doi:10.1016/j.optlastec.2026.117289": {
+      "expires_at": "2027-01-15T00:41:10.615345Z",
+      "record": {
+        "abstract": null,
+        "arxiv_id": null,
+        "authors": [
+          {
+            "name": "Zhihao Guo",
+            "orcid": null
+          },
+          {
+            "name": "Fang-Yuan Qi",
+            "orcid": null
+          },
+          {
+            "name": "Ruichao Zhu",
+            "orcid": null
+          },
+          {
+            "name": "Zhe Qin",
+            "orcid": null
+          },
+          {
+            "name": "Jiechu liu",
+            "orcid": null
+          },
+          {
+            "name": "Hao Yang",
+            "orcid": null
+          },
+          {
+            "name": "Kaihao Zhou",
+            "orcid": null
+          },
+          {
+            "name": "Lixin Jiang",
+            "orcid": null
+          },
+          {
+            "name": "Lin Zheng",
+            "orcid": null
+          },
+          {
+            "name": "Hongya Chen",
+            "orcid": null
+          },
+          {
+            "name": "Wenjie Wang",
+            "orcid": null
+          },
+          {
+            "name": "Jiafu Wang",
+            "orcid": "https://orcid.org/0000-0001-7151-6395"
+          },
+          {
+            "name": "Yongfeng Li",
+            "orcid": null
+          }
+        ],
+        "cited_by_count": 0,
+        "doi": "10.1016/j.optlastec.2026.117289",
+        "landing_page": "https://doi.org/10.1016/j.optlastec.2026.117289",
+        "open_access_url": null,
+        "openalex_id": null,
+        "provider": "crossref",
+        "provider_id": "10.1016/j.optlastec.2026.117289",
+        "publication_date": "2027-05",
+        "title": "Breaking frequency limits: a physics-informed deep learning framework for metasurface extrapolation design",
+        "venue": "Optics &amp; Laser Technology",
+        "year": 2027
+      },
+      "retrieved_at": "2026-12-16T00:41:10.615345Z",
       "status": "found"
     },
     "crossref:doi:10.1016/j.swevo.2026.102514": {
@@ -11758,6 +11870,32 @@
       "record": null,
       "retrieved_at": "2026-12-07T00:45:24.016035Z",
       "status": "not_found"
+    },
+    "crossref:doi:10.26434/chemrxiv.15013897/v1": {
+      "expires_at": "2027-01-15T00:41:10.096319Z",
+      "record": {
+        "abstract": "Multiconfigurational second-order perturbation theory (CASPT2) inherits the slow, X−3 basis-set convergence of all wave function models that lack an explicit dependence on the interelectronic distance r12. We ask when an explicitly correlated (F12) correction actually matters for the relative energies for which CASPT2 is used, measured against the complete-basis-set limit of CASPT2 itself: valence versus chargetransfer excitation energies, reaction barriers and enthalpies, noncovalent interaction energies with and without counterpoise correction, and the electronic spectrum of a molecule with lone pairs and π orbitals for different zeroth-order Hamiltonians, and the energy and geometry of a conical intersection. In the cc-pVTZ-F12 basis the F12 correction brings barriers and isogyric reaction energies to within about 0.1 kcal/mol and bond-breaking energies to within 0.2 kcal/mol of the CASPT2 basis-set limit, makes the counterpoise correction unnecessary for molecular dimers (errors of about 0.05 kcal/mol without it), and changes excitation energies by only −0.03 to +0.03 eV, for charge-transfer states even less than for valence states; the F12 increment is independent of the zeroth-order Hamiltonian to within 7 meV. For the conical intersection of CH2NH + 2 it brings the energy to within 0.01 eV and the geometry to within 0.005 Å of the basis-set limit. The F12 correction is thus most valuable where electron pairs are formed or broken and for noncovalent interactions, and least for excitation energies. The calculations use a CASPT2-F12 implementation in OpenMolcas in which the geminal and CABS singles corrections are evaluated with the exact reduced density matrices, coupled to the fully internally contracted first-order space, and extended to multistate CASPT2 and to the IPEA and G1–G3 zeroth-order Hamiltonians.",
+        "arxiv_id": null,
+        "authors": [
+          {
+            "name": "Roland Lindh",
+            "orcid": "https://orcid.org/0000-0001-7567-8295"
+          }
+        ],
+        "cited_by_count": 0,
+        "doi": "10.26434/chemrxiv.15013897/v1",
+        "landing_page": "https://doi.org/10.26434/chemrxiv.15013897/v1",
+        "open_access_url": null,
+        "openalex_id": null,
+        "provider": "crossref",
+        "provider_id": "10.26434/chemrxiv.15013897/v1",
+        "publication_date": "2026-12-14",
+        "title": "When does explicit correlation matter for CASPT2 relative energies? Excitations, reactions and noncovalent interactions with CASPT2-F12",
+        "venue": null,
+        "year": 2026
+      },
+      "retrieved_at": "2026-12-16T00:41:10.096319Z",
+      "status": "found"
     },
     "crossref:doi:10.26599/bdma.2026.9020041": {
       "expires_at": "2026-11-05T01:07:11.526594Z",
@@ -27107,6 +27245,44 @@
       "retrieved_at": "2026-09-29T01:08:34.737987Z",
       "status": "found"
     },
+    "openalex:doi:10.1007/s00340-026-08733-x": {
+      "expires_at": "2027-01-15T00:41:11.379161Z",
+      "record": {
+        "abstract": "Holographic displays can present three-dimensional images with correct focus cues, and neural networks can generate holograms in a single forward pass. Most models are trained with a pixel-wise loss, computed either on the hologram plane or on reconstructions after propagation, as in multi-plane and camera-in-the-loop training. Image quality, however, is determined at the reconstruction planes, and a pixel-wise loss tends to concentrate its gradient in the low spatial frequencies. Here, we introduce a frequency-weighted angular spectrum loss function, which compares predicted and ground-truth holograms in the spatial-frequency domain of their reconstructions across a focal stack, on amplitude rather than intensity and with a tunable high-pass weight. With min–max-normalized reconstructions, the proposed loss function improves PSNR by up to 2.47 dB over a hologram-plane loss across two datasets, and it improves on the same focal-stack loss without the weighting on both datasets. Under least-squares intensity scaling, the improvement over the hologram-plane loss is up to 1.69 dB on MIT-CGH-4K and absent on KOREATECH-CGH, whereas the improvement over the unweighted loss holds on both datasets. The improvement remains after simulated phase-only encoding, and the method adds no inference cost.",
+        "arxiv_id": null,
+        "authors": [
+          {
+            "name": "Kai Kumano",
+            "orcid": "https://orcid.org/0009-0006-6365-9664"
+          },
+          {
+            "name": "Fan Wang",
+            "orcid": null
+          },
+          {
+            "name": "Tomoyoshi Ito",
+            "orcid": null
+          },
+          {
+            "name": "Tomoyoshi Shimobaba",
+            "orcid": "https://orcid.org/0000-0003-1638-7695"
+          }
+        ],
+        "cited_by_count": 0,
+        "doi": "10.1007/s00340-026-08733-x",
+        "landing_page": "https://doi.org/10.1007/s00340-026-08733-x",
+        "open_access_url": "https://doi.org/10.1007/s00340-026-08733-x",
+        "openalex_id": "https://openalex.org/W7251630540",
+        "provider": "openalex",
+        "provider_id": "https://openalex.org/W7251630540",
+        "publication_date": "2026-12-14",
+        "title": "Frequency-weighted multi-depth angular-spectrum loss for deep-learning computer-generated holography",
+        "venue": "Applied Physics B",
+        "year": 2026
+      },
+      "retrieved_at": "2026-12-16T00:41:11.379161Z",
+      "status": "found"
+    },
     "openalex:doi:10.1007/s00521-026-12462-9": {
       "expires_at": "2026-10-12T00:59:37.068250Z",
       "record": {
@@ -29917,6 +30093,80 @@
         "year": 2026
       },
       "retrieved_at": "2026-11-20T00:40:36.095941Z",
+      "status": "found"
+    },
+    "openalex:doi:10.1016/j.optlastec.2026.117289": {
+      "expires_at": "2027-01-15T00:41:10.844107Z",
+      "record": {
+        "abstract": null,
+        "arxiv_id": null,
+        "authors": [
+          {
+            "name": "Zhihao Guo",
+            "orcid": "https://orcid.org/0009-0007-7887-0443"
+          },
+          {
+            "name": "Fang-yuan Qi",
+            "orcid": "https://orcid.org/0009-0008-1913-9279"
+          },
+          {
+            "name": "Ruichao Zhu",
+            "orcid": "https://orcid.org/0000-0002-6015-8948"
+          },
+          {
+            "name": "Zhe Qin",
+            "orcid": "https://orcid.org/0000-0002-3941-2200"
+          },
+          {
+            "name": "J.-M. Liu",
+            "orcid": "https://orcid.org/0009-0003-1148-3837"
+          },
+          {
+            "name": "Hao Yang",
+            "orcid": null
+          },
+          {
+            "name": "Kaihao Zhou",
+            "orcid": "https://orcid.org/0009-0004-3266-3164"
+          },
+          {
+            "name": "Lixin Jiang",
+            "orcid": null
+          },
+          {
+            "name": "Lin Zheng",
+            "orcid": "https://orcid.org/0000-0003-0351-4827"
+          },
+          {
+            "name": "Hongya Chen",
+            "orcid": "https://orcid.org/0000-0003-4328-4499"
+          },
+          {
+            "name": "Wenjie Wang",
+            "orcid": "https://orcid.org/0000-0001-9087-0779"
+          },
+          {
+            "name": "Jiafu Wang",
+            "orcid": "https://orcid.org/0000-0001-7151-6395"
+          },
+          {
+            "name": "Yongfeng Li",
+            "orcid": "https://orcid.org/0000-0002-4395-7254"
+          }
+        ],
+        "cited_by_count": 0,
+        "doi": "10.1016/j.optlastec.2026.117289",
+        "landing_page": "https://doi.org/10.1016/j.optlastec.2026.117289",
+        "open_access_url": "https://doi.org/10.2139/ssrn.7451252",
+        "openalex_id": "https://openalex.org/W7212372749",
+        "provider": "openalex",
+        "provider_id": "https://openalex.org/W7212372749",
+        "publication_date": "2026-12-14",
+        "title": "Breaking frequency limits: a physics-informed deep learning framework for metasurface extrapolation design",
+        "venue": "Optics & Laser Technology",
+        "year": 2026
+      },
+      "retrieved_at": "2026-12-16T00:41:10.844107Z",
       "status": "found"
     },
     "openalex:doi:10.1016/j.simpat.2026.103359": {
@@ -42622,6 +42872,32 @@
       "record": null,
       "retrieved_at": "2026-12-07T00:45:24.189075Z",
       "status": "not_found"
+    },
+    "openalex:doi:10.26434/chemrxiv.15013897/v1": {
+      "expires_at": "2027-01-15T00:41:10.336965Z",
+      "record": {
+        "abstract": "Multiconfigurational second-order perturbation theory (CASPT2) inherits the slow, X−3 basis-set convergence of all wave function models that lack an explicit dependence on the interelectronic distance r12. We ask when an explicitly correlated (F12) correction actually matters for the relative energies for which CASPT2 is used, measured against the complete-basis-set limit of CASPT2 itself: valence versus chargetransfer excitation energies, reaction barriers and enthalpies, noncovalent interaction energies with and without counterpoise correction, and the electronic spectrum of a molecule with lone pairs and π orbitals for different zeroth-order Hamiltonians, and the energy and geometry of a conical intersection. In the cc-pVTZ-F12 basis the F12 correction brings barriers and isogyric reaction energies to within about 0.1 kcal/mol and bond-breaking energies to within 0.2 kcal/mol of the CASPT2 basis-set limit, makes the counterpoise correction unnecessary for molecular dimers (errors of about 0.05 kcal/mol without it), and changes excitation energies by only −0.03 to +0.03 eV, for charge-transfer states even less than for valence states; the F12 increment is independent of the zeroth-order Hamiltonian to within 7 meV. For the conical intersection of CH2NH + 2 it brings the energy to within 0.01 eV and the geometry to within 0.005 Å of the basis-set limit. The F12 correction is thus most valuable where electron pairs are formed or broken and for noncovalent interactions, and least for excitation energies. The calculations use a CASPT2-F12 implementation in OpenMolcas in which the geminal and CABS singles corrections are evaluated with the exact reduced density matrices, coupled to the fully internally contracted first-order space, and extended to multistate CASPT2 and to the IPEA and G1–G3 zeroth-order Hamiltonians.",
+        "arxiv_id": null,
+        "authors": [
+          {
+            "name": "Roland Lindh",
+            "orcid": "https://orcid.org/0000-0001-7567-8295"
+          }
+        ],
+        "cited_by_count": 0,
+        "doi": "10.26434/chemrxiv.15013897/v1",
+        "landing_page": "https://doi.org/10.26434/chemrxiv.15013897/v1",
+        "open_access_url": "https://doi.org/10.26434/chemrxiv.15013897/v1",
+        "openalex_id": "https://openalex.org/W7251769679",
+        "provider": "openalex",
+        "provider_id": "https://openalex.org/W7251769679",
+        "publication_date": "2026-12-14",
+        "title": "When does explicit correlation matter for CASPT2 relative energies? Excitations, reactions and noncovalent interactions with CASPT2-F12",
+        "venue": "ChemRxiv",
+        "year": 2026
+      },
+      "retrieved_at": "2026-12-16T00:41:10.336965Z",
+      "status": "found"
     },
     "openalex:doi:10.26599/bdma.2026.9020041": {
       "expires_at": "2026-11-05T01:07:12.074020Z",

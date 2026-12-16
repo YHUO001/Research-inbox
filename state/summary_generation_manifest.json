@@ -1,24 +1,8 @@
 {
-  "abstract_fallback_candidate_ids": [
-    "745eaaa479eb5c623d3a15f5"
-  ],
-  "abstract_fallback_count": 1,
+  "abstract_fallback_candidate_ids": [],
+  "abstract_fallback_count": 0,
   "architecture_evidence": {
-    "1f41dcdb57c197e06c6dddcb": {
-      "changed": false,
-      "free_space_evidence": [],
-      "integrated_evidence": [],
-      "previous_type": "unclear",
-      "resolved_type": "unclear"
-    },
-    "745eaaa479eb5c623d3a15f5": {
-      "changed": false,
-      "free_space_evidence": [],
-      "integrated_evidence": [],
-      "previous_type": "unclear",
-      "resolved_type": "unclear"
-    },
-    "b799676ba5c366cd9c9de1d0": {
+    "c7396bc9544823f78ce63ce1": {
       "changed": false,
       "free_space_evidence": [],
       "integrated_evidence": [],
@@ -28,77 +12,37 @@
   },
   "architecture_repairs": 0,
   "automatic_history_pending": false,
-  "automatic_queue_candidate_count": 4,
-  "completed_at": "2026-12-15T00:50:54.249307Z",
+  "automatic_queue_candidate_count": 1,
+  "completed_at": "2026-12-16T00:41:30.595728Z",
   "completed_candidate_filtered_count": 0,
   "completed_candidate_ids": [
-    "1f41dcdb57c197e06c6dddcb",
-    "745eaaa479eb5c623d3a15f5",
-    "b799676ba5c366cd9c9de1d0"
+    "c7396bc9544823f78ce63ce1"
   ],
   "completion_mode": "automatic_daily_batch_after_local_validation",
   "daily_digest_pending": true,
-  "digest_date": "2026-12-15",
-  "digest_json_file": "runtime-state/data/digests/2026-12-15.generated.json",
-  "digest_markdown_file": "runtime-state/data/digests/2026-12-15.generated.md",
+  "digest_date": "2026-12-16",
+  "digest_json_file": "runtime-state/data/digests/2026-12-16.generated.json",
+  "digest_markdown_file": "runtime-state/data/digests/2026-12-16.generated.md",
   "email_enabled": false,
-  "estimated_cost_cny": 0.0674118,
+  "estimated_cost_cny": 0.014895,
   "execution_mode": "automatic_daily_batch",
   "failure_count": 0,
   "failures": [],
   "full_text_method_contexts": {
-    "1f41dcdb57c197e06c6dddcb": {
+    "c7396bc9544823f78ce63ce1": {
       "abstract_available": true,
       "attempt_count": 1,
-      "candidate_id": "1f41dcdb57c197e06c6dddcb",
-      "character_count": 2987,
-      "content_sha256": "1424f4c6d229a686e2b2bd2d52bff83a04fde184faffaeb151f398e73f6cfdc6",
-      "elapsed_seconds": 0.668,
+      "candidate_id": "c7396bc9544823f78ce63ce1",
+      "character_count": 3600,
+      "content_sha256": "632a507cad20f8b8d2a686ad67ffc27de21847272a238deb22e19cd941c969e2",
+      "elapsed_seconds": 1.257,
       "error": null,
       "fallback_decision": "use_full_text",
       "media_type": "text/html",
       "section_headings": [
-        "Method"
+        "Zeroth-Order Optimization, Large Language Model Fine-Tuning, Reward-Guided Decoding, Memory-Efficient Training"
       ],
-      "source_url": "https://iopscience.iop.org/article/10.1088/2040-8986/aeccf8",
-      "status": "used",
-      "text_persisted": false
-    },
-    "745eaaa479eb5c623d3a15f5": {
-      "abstract_available": true,
-      "attempt_count": 3,
-      "candidate_id": "745eaaa479eb5c623d3a15f5",
-      "character_count": 0,
-      "content_sha256": null,
-      "elapsed_seconds": 0.883,
-      "error": "https://doi.org/10.1126/sciadv.aej4830: HTTPError: HTTP Error 403: Forbidden; full-text retrieval failed after 3 attempts; fell back to abstract",
-      "fallback_decision": "generate_from_abstract",
-      "media_type": null,
-      "section_headings": [],
-      "source_url": "https://doi.org/10.1126/sciadv.aej4830",
-      "status": "not_available",
-      "text_persisted": false
-    },
-    "b799676ba5c366cd9c9de1d0": {
-      "abstract_available": true,
-      "attempt_count": 1,
-      "candidate_id": "b799676ba5c366cd9c9de1d0",
-      "character_count": 12000,
-      "content_sha256": "818faad0865dea7c2bbb68ca08a3e5e46b250ec3ec891a9e56065d2a8791604d",
-      "elapsed_seconds": 0.978,
-      "error": null,
-      "fallback_decision": "use_full_text",
-      "media_type": "text/html",
-      "section_headings": [
-        ". Our proposed method achieves strictly better simple regrets than all baseline",
-        "Our analysis formalizes this tradeoff, showing that single-convex-support methods share a fundamental",
-        "Multidimensional stochastic approximation methods",
-        "Kernel-based methods for bandit convex optimization",
-        "Convergence rates of finite difference stochastic approximation algorithms part ii: implementation via common random numbers",
-        "Stochastic first-and zeroth-order methods for nonconvex stochastic programming",
-        "The single-hyperellipsoid estimator represents a significant advancement over isotropic methods by attempting to adapt to the problem instance’s geometry"
-      ],
-      "source_url": "https://arxiv.org/html/2612.07429",
+      "source_url": "https://www.algointel.org/index.php/algointel/article/view/65",
       "status": "used",
       "text_persisted": false
     }
@@ -109,7 +53,7 @@
   "information_basis": "title_metadata_abstract_and_optional_open_full_text_methods",
   "knowledge_base_pending": true,
   "model": "deepseek-v4-pro",
-  "newly_completed_candidate_count": 3,
+  "newly_completed_candidate_count": 1,
   "numeric_grounding_scope": "title_abstract_and_open_full_text_loose",
   "numeric_matching": {
     "absolute_tolerance": 0.02,
@@ -125,100 +69,47 @@
     "unsupported_claim_policy": "full_evidence_deterministic_redaction_then_reject"
   },
   "output_language": "zh-CN",
-  "prepared_request_count": 3,
+  "prepared_request_count": 1,
   "provider": "deepseek",
-  "queue_sha256": "3d1c70187d4346cf0b664122d81a3849bf5595a42547e4a289a50e1285a79afc",
-  "request_count": 3,
-  "request_file": "runtime-state/data/summary_requests/2026-12-15.jsonl",
-  "request_sha256": "4d0c8ceb1e9887478e6e7b3b3d1fcf7ec237f665daf6bea0edd9a182c3813f5a",
+  "queue_sha256": "3bd799cb1ff5176b6028ef9154463c1eb12dfaeb0612ac56454026fa17ff16cf",
+  "request_count": 1,
+  "request_file": "runtime-state/data/summary_requests/2026-12-16.jsonl",
+  "request_sha256": "8a201955e84dc75ba95f024ece8b4e5af987bd0b4475de13f3263249bb2bd366",
   "review_required": false,
   "schema_version": 1,
-  "selection_manifest_sha256": "90cc403c2c297ad57b3c289455f2fd5cc6a82b75d92f19544c2d57723d3b41e7",
+  "selection_manifest_sha256": "2282dc820fc5ae89d313d7d9fd891ab00a0497f534fda3525feb9398c9476107",
   "skipped_no_abstract_candidate_ids": [],
   "skipped_no_abstract_count": 0,
-  "source_queue_candidate_count": 4,
+  "source_queue_candidate_count": 1,
   "stage_timings": {
-    "full_text_preparation_seconds": 2.537,
+    "full_text_preparation_seconds": 1.261,
     "model_api_calls": [
       {
         "attempt": 1,
-        "candidate_id": "b799676ba5c366cd9c9de1d0",
-        "elapsed_seconds": 21.124,
+        "candidate_id": "c7396bc9544823f78ce63ce1",
+        "elapsed_seconds": 12.246,
         "status": "response_received",
         "usage": {
-          "completion_tokens": 2065,
+          "completion_tokens": 1323,
           "prompt_cache_hit_tokens": 1920,
-          "prompt_cache_miss_tokens": 4949,
-          "prompt_tokens": 6869,
-          "total_tokens": 8934
-        }
-      },
-      {
-        "attempt": 2,
-        "candidate_id": "b799676ba5c366cd9c9de1d0",
-        "elapsed_seconds": 18.836,
-        "status": "response_received",
-        "usage": {
-          "completion_tokens": 2025,
-          "prompt_cache_hit_tokens": 6784,
-          "prompt_cache_miss_tokens": 149,
-          "prompt_tokens": 6933,
-          "total_tokens": 8958
-        }
-      },
-      {
-        "attempt": 1,
-        "candidate_id": "1f41dcdb57c197e06c6dddcb",
-        "elapsed_seconds": 16.243,
-        "status": "response_received",
-        "usage": {
-          "completion_tokens": 1673,
-          "prompt_cache_hit_tokens": 1920,
-          "prompt_cache_miss_tokens": 2093,
-          "prompt_tokens": 4013,
-          "total_tokens": 5686
-        }
-      },
-      {
-        "attempt": 1,
-        "candidate_id": "745eaaa479eb5c623d3a15f5",
-        "elapsed_seconds": 10.374,
-        "status": "response_received",
-        "usage": {
-          "completion_tokens": 1103,
-          "prompt_cache_hit_tokens": 2048,
-          "prompt_cache_miss_tokens": 1442,
-          "prompt_tokens": 3490,
-          "total_tokens": 4593
+          "prompt_cache_miss_tokens": 2303,
+          "prompt_tokens": 4223,
+          "total_tokens": 5546
         }
       }
     ],
-    "model_generation_and_validation_seconds": 66.603
+    "model_generation_and_validation_seconds": 12.262
   },
   "status": "completed_automatic",
-  "summary_count": 3,
-  "summary_file": "runtime-state/data/summaries/2026-12-15.jsonl",
+  "summary_count": 1,
+  "summary_file": "runtime-state/data/summaries/2026-12-16.jsonl",
   "summary_generation_version": 8,
   "summary_history_updated": true,
-  "summary_slot_count": 3,
+  "summary_slot_count": 1,
   "thinking_enabled": false,
   "transport_repairs": {
     "architecture_evidence": {
-      "1f41dcdb57c197e06c6dddcb": {
-        "free_space_evidence": [],
-        "integrated_evidence": [],
-        "model_value": "free_space",
-        "repaired": true,
-        "resolved_type": "unclear"
-      },
-      "745eaaa479eb5c623d3a15f5": {
-        "free_space_evidence": [],
-        "integrated_evidence": [],
-        "model_value": "hybrid",
-        "repaired": true,
-        "resolved_type": "unclear"
-      },
-      "b799676ba5c366cd9c9de1d0": {
+      "c7396bc9544823f78ce63ce1": {
         "free_space_evidence": [],
         "integrated_evidence": [],
         "model_value": null,
@@ -226,98 +117,38 @@
         "resolved_type": "unclear"
       }
     },
-    "architecture_repairs": 2,
+    "architecture_repairs": 0,
     "candidate_id_repair_responses": 0,
     "full_text_method_contexts": {
-      "1f41dcdb57c197e06c6dddcb": {
+      "c7396bc9544823f78ce63ce1": {
         "abstract_available": true,
         "attempt_count": 1,
-        "candidate_id": "1f41dcdb57c197e06c6dddcb",
-        "character_count": 2987,
-        "content_sha256": "1424f4c6d229a686e2b2bd2d52bff83a04fde184faffaeb151f398e73f6cfdc6",
-        "elapsed_seconds": 0.668,
+        "candidate_id": "c7396bc9544823f78ce63ce1",
+        "character_count": 3600,
+        "content_sha256": "632a507cad20f8b8d2a686ad67ffc27de21847272a238deb22e19cd941c969e2",
+        "elapsed_seconds": 1.257,
         "error": null,
         "fallback_decision": "use_full_text",
         "media_type": "text/html",
         "section_headings": [
-          "Method"
+          "Zeroth-Order Optimization, Large Language Model Fine-Tuning, Reward-Guided Decoding, Memory-Efficient Training"
         ],
-        "source_url": "https://iopscience.iop.org/article/10.1088/2040-8986/aeccf8",
-        "status": "used",
-        "text_persisted": false
-      },
-      "745eaaa479eb5c623d3a15f5": {
-        "abstract_available": true,
-        "attempt_count": 3,
-        "candidate_id": "745eaaa479eb5c623d3a15f5",
-        "character_count": 0,
-        "content_sha256": null,
-        "elapsed_seconds": 0.883,
-        "error": "https://doi.org/10.1126/sciadv.aej4830: HTTPError: HTTP Error 403: Forbidden; full-text retrieval failed after 3 attempts; fell back to abstract",
-        "fallback_decision": "generate_from_abstract",
-        "media_type": null,
-        "section_headings": [],
-        "source_url": "https://doi.org/10.1126/sciadv.aej4830",
-        "status": "not_available",
-        "text_persisted": false
-      },
-      "b799676ba5c366cd9c9de1d0": {
-        "abstract_available": true,
-        "attempt_count": 1,
-        "candidate_id": "b799676ba5c366cd9c9de1d0",
-        "character_count": 12000,
-        "content_sha256": "818faad0865dea7c2bbb68ca08a3e5e46b250ec3ec891a9e56065d2a8791604d",
-        "elapsed_seconds": 0.978,
-        "error": null,
-        "fallback_decision": "use_full_text",
-        "media_type": "text/html",
-        "section_headings": [
-          ". Our proposed method achieves strictly better simple regrets than all baseline",
-          "Our analysis formalizes this tradeoff, showing that single-convex-support methods share a fundamental",
-          "Multidimensional stochastic approximation methods",
-          "Kernel-based methods for bandit convex optimization",
-          "Convergence rates of finite difference stochastic approximation algorithms part ii: implementation via common random numbers",
-          "Stochastic first-and zeroth-order methods for nonconvex stochastic programming",
-          "The single-hyperellipsoid estimator represents a significant advancement over isotropic methods by attempting to adapt to the problem instance’s geometry"
-        ],
-        "source_url": "https://arxiv.org/html/2612.07429",
+        "source_url": "https://www.algointel.org/index.php/algointel/article/view/65",
         "status": "used",
         "text_persisted": false
       }
     },
-    "generation_metadata_repair_responses": 3,
-    "numeric_grounding_repair_responses": 2,
-    "numeric_grounding_repairs": {
-      "b799676ba5c366cd9c9de1d0": [
-        {
-          "action": "redacted_unsupported_sentence",
-          "original_excerpt": "据所提供方法上下文，未明确给出每步查询数的完整分配公式，但总复杂度以 T 衡量，并通过 Table 1 展示不同估计器在 T 上的依赖均为 O(T^{-2/3}) 型，差异体现在与 Hessian 特征值相关的常数因子。",
-          "path": "zeroth_order_analysis.per_step_vs_total_clarity",
-          "replacement": "相关定量细节未在标题、摘要或公开正文方法上下文中提供。",
-          "tokens": [
-            "-2"
-          ]
-        },
-        {
-          "action": "redacted_unsupported_sentence",
-          "original_excerpt": "在理论分析中，作者证明 SGE 的简单遗憾上界为 O( (ρ^{2/3} / T^{2/3}) * ( Σ_{i=1}^{d} d_i^{-2/5} H_i^{-3/5} )^{5/3} )，其中 T 为总样本数，d_i 为第 i 个谱组的维数，H_i 为该组对应的特征值。",
-          "path": "method_implementation[3]",
-          "replacement": "相关定量细节未在标题、摘要或公开正文方法上下文中提供。",
-          "tokens": [
-            "-2",
-            "-3"
-          ]
-        }
-      ]
-    },
-    "tops_alias_expansions": 85,
+    "generation_metadata_repair_responses": 0,
+    "numeric_grounding_repair_responses": 0,
+    "numeric_grounding_repairs": {},
+    "tops_alias_expansions": 28,
     "unit_format_normalization_responses": 0
   },
   "usage": {
-    "completion_tokens": 6866,
-    "prompt_cache_hit_tokens": 12672,
-    "prompt_cache_miss_tokens": 8633,
-    "prompt_tokens": 21305,
-    "total_tokens": 28171
+    "completion_tokens": 1323,
+    "prompt_cache_hit_tokens": 1920,
+    "prompt_cache_miss_tokens": 2303,
+    "prompt_tokens": 4223,
+    "total_tokens": 5546
   }
 }

@@ -1,7 +1,7 @@
 # Research Inbox 长期知识库索引
 
-- 论文数：`176`
-- 更新时间：`2026-12-15T00:50:54.249307Z`
+- 论文数：`177`
+- 更新时间：`2026-12-16T00:41:30.595728Z`
 - 正文原文：`不保存`
 
 ## optical-neural-networks
@@ -981,6 +981,14 @@ Perception
 - 标签：未提供
 
 ## zeroth-order-optimization
+
+### Efficient Zeroth-Order Language Model Fine-Tuning through Reward-Guided Adaptive Decoding
+
+- DOI/链接：[10.66238/alg.intell.v2i3.65](https://doi.org/10.66238/alg.intell.v2i3.65)
+- 期刊/年份：Algorithms and Intelligence，2026
+- 摘要日期：`2026-12-16`
+- 候选 ID：`c7396bc9544823f78ce63ce1`
+- 标签：project:zeroth-order-optimization, zo:forward_only, zo:low_rank_or_subspace, zo:query_reuse, zo:structured_perturbation
 
 ### Hessian-Dependent Sample Complexity in Zeroth-Order Stochastic Optimization: Suboptimality of Convex-Support Sampling and Optimal Sample Complexity
 
