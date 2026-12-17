@@ -12607,6 +12607,27 @@
       "retrieved_at": "2026-11-06T00:41:01.955679Z",
       "status": "found"
     },
+    "crossref:doi:10.6084/m9.figshare.34832772": {
+      "expires_at": "2027-01-16T00:38:12.686487Z",
+      "record": {
+        "abstract": null,
+        "arxiv_id": null,
+        "authors": [],
+        "cited_by_count": 0,
+        "doi": "10.6084/m9.figshare.34832772",
+        "landing_page": "https://doi.org/10.6084/m9.figshare.34832772",
+        "open_access_url": null,
+        "openalex_id": null,
+        "provider": "crossref",
+        "provider_id": "10.6084/m9.figshare.34832772",
+        "publication_date": null,
+        "title": null,
+        "venue": null,
+        "year": null
+      },
+      "retrieved_at": "2026-12-17T00:38:12.686487Z",
+      "status": "found"
+    },
     "crossref:doi:10.6084/m9.figshare.34949947": {
       "expires_at": "2026-12-25T00:43:35.517890Z",
       "record": {
@@ -46189,6 +46210,68 @@
         "year": 2026
       },
       "retrieved_at": "2026-11-06T00:41:02.411810Z",
+      "status": "found"
+    },
+    "openalex:doi:10.6084/m9.figshare.34832772": {
+      "expires_at": "2027-01-16T00:38:13.100928Z",
+      "record": {
+        "abstract": null,
+        "arxiv_id": null,
+        "authors": [
+          {
+            "name": "Yi Guo",
+            "orcid": null
+          },
+          {
+            "name": "Shijie Zhang",
+            "orcid": null
+          },
+          {
+            "name": "Tingzhen Yan",
+            "orcid": "https://orcid.org/0000-0001-9186-1049"
+          },
+          {
+            "name": "Ruijin Hong",
+            "orcid": "https://orcid.org/0000-0001-7840-0600"
+          },
+          {
+            "name": "Yuanjin Zheng",
+            "orcid": null
+          },
+          {
+            "name": "Ziheng Xu",
+            "orcid": null
+          },
+          {
+            "name": "Tian Xing",
+            "orcid": "https://orcid.org/0000-0003-3706-326X"
+          },
+          {
+            "name": "yiwen yang",
+            "orcid": null
+          },
+          {
+            "name": "Jialin Ji",
+            "orcid": null
+          },
+          {
+            "name": "Chunxian Tao",
+            "orcid": null
+          }
+        ],
+        "cited_by_count": 0,
+        "doi": "10.6084/m9.figshare.34832772",
+        "landing_page": "https://doi.org/10.6084/m9.figshare.34832772",
+        "open_access_url": "https://doi.org/10.6084/m9.figshare.34832772",
+        "openalex_id": "https://openalex.org/W7252472842",
+        "provider": "openalex",
+        "provider_id": "https://openalex.org/W7252472842",
+        "publication_date": "2026-12-15",
+        "title": "Supplementary document for Cascaded Holographic-Diffractive Neural Network with Dual-Polarization Multiplexing for High-Security Optical Encryption - 8110069.pdf",
+        "venue": "Figshare",
+        "year": 2026
+      },
+      "retrieved_at": "2026-12-17T00:38:13.100928Z",
       "status": "found"
     },
     "openalex:doi:10.6084/m9.figshare.34949947": {
