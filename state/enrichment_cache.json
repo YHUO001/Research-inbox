@@ -6250,6 +6250,44 @@
       "retrieved_at": "2026-12-08T00:41:28.731451Z",
       "status": "found"
     },
+    "crossref:doi:10.1038/s41467-026-80548-y": {
+      "expires_at": "2027-01-17T00:38:33.830767Z",
+      "record": {
+        "abstract": null,
+        "arxiv_id": null,
+        "authors": [
+          {
+            "name": "Raúl López-March",
+            "orcid": "https://orcid.org/0009-0009-4515-172X"
+          },
+          {
+            "name": "Andrés Macho-Ortiz",
+            "orcid": "https://orcid.org/0000-0003-3783-6680"
+          },
+          {
+            "name": "Francisco Javier Fraile-Peláez",
+            "orcid": null
+          },
+          {
+            "name": "José Capmany",
+            "orcid": "https://orcid.org/0000-0002-6460-4167"
+          }
+        ],
+        "cited_by_count": 0,
+        "doi": "10.1038/s41467-026-80548-y",
+        "landing_page": "https://doi.org/10.1038/s41467-026-80548-y",
+        "open_access_url": null,
+        "openalex_id": null,
+        "provider": "crossref",
+        "provider_id": "10.1038/s41467-026-80548-y",
+        "publication_date": "2026-12-16",
+        "title": "Noise in the analog programmable-photonic computation model",
+        "venue": "Nature Communications",
+        "year": 2026
+      },
+      "retrieved_at": "2026-12-18T00:38:33.830767Z",
+      "status": "found"
+    },
     "crossref:doi:10.1038/s41586-026-10891-z": {
       "expires_at": "2026-09-17T04:25:13.547391Z",
       "record": {
@@ -10081,6 +10119,12 @@
       "retrieved_at": "2026-12-12T00:48:46.609617Z",
       "status": "found"
     },
+    "crossref:doi:10.1186/s40537-026-01593-4_reference": {
+      "expires_at": "2027-01-17T00:38:35.394434Z",
+      "record": null,
+      "retrieved_at": "2026-12-18T00:38:35.394434Z",
+      "status": "not_found"
+    },
     "crossref:doi:10.1186/s43067-026-00403-4": {
       "expires_at": "2026-11-03T01:36:06.200167Z",
       "record": {
@@ -10453,6 +10497,40 @@
         "year": 2026
       },
       "retrieved_at": "2026-11-25T00:43:27.279594Z",
+      "status": "found"
+    },
+    "crossref:doi:10.1364/josaa.619286": {
+      "expires_at": "2027-01-17T00:38:34.066682Z",
+      "record": {
+        "abstract": "To address the degradation in vortex-beam recognition accuracy caused by the combined effects of oceanic turbulence and off-axis displacement, an improved optoelectronic hybrid diffractive deep neural network (D 2 NN) is proposed. The network takes the complex-amplitude optical field as input and performs optical feature encoding through a D 2 NN with joint phase–amplitude modulation. A convolutional neural network (CNN) and a fully connected (FC) classifier are subsequently employed for deep feature extraction and mode classification, overcoming the limitation of conventional D 2 NNs that rely on predefined energy regions at the output plane for classification. A stratified slant-path oceanic turbulence channel is constructed using temperature and salinity measurements from an Argo float, based on which datasets of single-mode and superposition-state off-axis vortex beams under oceanic turbulence are generated. Simulation results demonstrate that the proposed model outperforms the conventional D 2 NN in convergence speed, training stability, and recognition performance, achieving a test accuracy of 96.76%. Ablation experiments further verify the effectiveness of the optoelectronic hybrid architecture and the joint phase–amplitude modulation scheme.",
+        "arxiv_id": null,
+        "authors": [
+          {
+            "name": "Dan Chen",
+            "orcid": "https://orcid.org/0000-0003-1596-3515"
+          },
+          {
+            "name": "Dingyin Zhang",
+            "orcid": null
+          },
+          {
+            "name": "Jiongxuan Li",
+            "orcid": null
+          }
+        ],
+        "cited_by_count": 0,
+        "doi": "10.1364/josaa.619286",
+        "landing_page": "https://doi.org/10.1364/josaa.619286",
+        "open_access_url": null,
+        "openalex_id": null,
+        "provider": "crossref",
+        "provider_id": "10.1364/josaa.619286",
+        "publication_date": "2027-01-01",
+        "title": "Off-axis vortex beam recognition based  on an improved optoelectronic hybrid diffractive  neural network under slant-path stratified oceanic turbulence",
+        "venue": "Journal of the Optical Society of America A",
+        "year": 2027
+      },
+      "retrieved_at": "2026-12-18T00:38:34.066682Z",
       "status": "found"
     },
     "crossref:doi:10.1364/oe.605087": {
@@ -12331,6 +12409,12 @@
       "retrieved_at": "2026-12-12T00:48:40.049613Z",
       "status": "not_found"
     },
+    "crossref:doi:10.48550/arxiv.2612.24408": {
+      "expires_at": "2027-01-17T00:38:36.466982Z",
+      "record": null,
+      "retrieved_at": "2026-12-18T00:38:36.466982Z",
+      "status": "not_found"
+    },
     "crossref:doi:10.5281/zenodo.21885998": {
       "expires_at": "2026-09-17T04:25:17.174341Z",
       "record": null,
@@ -12516,6 +12600,32 @@
       "record": null,
       "retrieved_at": "2026-12-14T00:53:47.579148Z",
       "status": "not_found"
+    },
+    "crossref:doi:10.5772/intechopen.1019218": {
+      "expires_at": "2027-01-17T00:38:34.319356Z",
+      "record": {
+        "abstract": "Optimal experimental design seeks to maximize the information obtained from limited experimental resources, but many modern design problems involve high-dimensional, constrained, or combinatorial search spaces that are computationally intractable for classical optimization techniques. Evolutionary algorithms (EAs) provide a flexible and derivative-free optimization framework capable of exploring complex design spaces while accommodating multiple objectives and practical constraints. This chapter reviews the use of EAs for optimal experimental design from both statistical and computational perspectives. It introduces the formulation of design optimization problems under classical and Bayesian optimality criteria and discusses how different EAs, such as genetic algorithms (GAs) and particle swarm optimization (PSO), have been adapted for constructing efficient experimental designs. Recent developments involving adaptive evolutionary algorithms, surrogate-assisted optimization, and artificial intelligence (AI)-integrated evolutionary methods are also discussed. This chapter concludes by identifying emerging research opportunities at the intersection of evolutionary computation, statistical learning, and trustworthy AI.",
+        "arxiv_id": null,
+        "authors": [
+          {
+            "name": "Trang Bui",
+            "orcid": null
+          }
+        ],
+        "cited_by_count": 0,
+        "doi": "10.5772/intechopen.1019218",
+        "landing_page": "https://doi.org/10.5772/intechopen.1019218",
+        "open_access_url": null,
+        "openalex_id": null,
+        "provider": "crossref",
+        "provider_id": "10.5772/intechopen.1019218",
+        "publication_date": "2026-12-15",
+        "title": "Evolutionary Algorithms for Optimal Experimental Designs",
+        "venue": "Neuromorphic Computing - Theory, Design, and Applications [Working Title]",
+        "year": 2026
+      },
+      "retrieved_at": "2026-12-18T00:38:34.319356Z",
+      "status": "found"
     },
     "crossref:doi:10.58168/pbht2026_225-229": {
       "expires_at": "2026-11-29T00:48:53.535481Z",
@@ -17182,6 +17292,12 @@
       "retrieved_at": "2026-09-02T01:02:17.114101Z",
       "status": "not_found"
     },
+    "crossref:title:60ca62f1177ec307c4a8effd0c3e082593eb8d2806bc42d2aad77dcbcfe0c51e": {
+      "expires_at": "2026-12-25T00:38:35.257901Z",
+      "record": null,
+      "retrieved_at": "2026-12-18T00:38:35.257901Z",
+      "status": "not_found"
+    },
     "crossref:title:617ce0c52b0f6a9f49b2067c43574f3dcab7e9c5395f927a4bd3b7798d5e2a57": {
       "expires_at": "2026-11-01T01:05:12.255922Z",
       "record": null,
@@ -17396,6 +17512,12 @@
       "expires_at": "2026-11-14T00:39:20.344605Z",
       "record": null,
       "retrieved_at": "2026-11-07T00:39:20.344605Z",
+      "status": "not_found"
+    },
+    "crossref:title:63dc8e310cee07e0d288845275ba0f55bb7045a778699bc622cf0160b50f795c": {
+      "expires_at": "2026-12-25T00:38:36.305591Z",
+      "record": null,
+      "retrieved_at": "2026-12-18T00:38:36.305591Z",
       "status": "not_found"
     },
     "crossref:title:648358518a9974eac6f8b62b388523955e55d7944a43980d6a2f30da1e699b08": {
@@ -32016,6 +32138,44 @@
       "retrieved_at": "2026-12-06T00:44:11.724042Z",
       "status": "found"
     },
+    "openalex:doi:10.1038/s41467-026-80548-y": {
+      "expires_at": "2027-01-17T00:38:33.920272Z",
+      "record": {
+        "abstract": "In the Analog Programmable-Photonic Computation (APC) model, information is represented using analog bits (anbits), which are physically implemented through coherent optical-wave superposition and computed by manipulating such superpositions using programmable integrated photonics (PIP). However, the continuous nature of optical waves implementing the anbits makes computational results intrinsically sensitive to random errors induced by system noise. Here, we establish a noise framework for this computational model using the geometric representation of the anbit in the generalized Bloch sphere (GBS). By describing the physical noise sources in PIP circuits as random photocurrent fluctuations at the output of the opto-electrical converter, and using error propagation theory, the noise statistics can be projected onto the GBS. This approach leads to specific noise maps in the GBS for each noise source, enabling the identification of the dominant noise sources within the APC system. Analytical predictions are numerically and experimentally validated on a fabricated silicon PIP chip. Beyond statistical characterization of system noise, the proposed model provides quantitative design criteria for noise-adapted analog constellations in the GBS, advancing APC toward scalable and robust optical computing systems, with potential applications in emerging paradigms such as photonic neuromorphic computing.",
+        "arxiv_id": "https://arxiv.org/abs/2604.24541",
+        "authors": [
+          {
+            "name": "Raúl López-March",
+            "orcid": null
+          },
+          {
+            "name": "Andrés Macho",
+            "orcid": "https://orcid.org/0000-0003-3783-6680"
+          },
+          {
+            "name": "Francisco Javier Fraile-Pelaez",
+            "orcid": "https://orcid.org/0000-0003-2708-8367"
+          },
+          {
+            "name": "José Capmany",
+            "orcid": "https://orcid.org/0000-0002-6460-4167"
+          }
+        ],
+        "cited_by_count": 1,
+        "doi": "10.1038/s41467-026-80548-y",
+        "landing_page": "https://doi.org/10.1038/s41467-026-80548-y",
+        "open_access_url": "https://doi.org/10.1038/s41467-026-80548-y",
+        "openalex_id": "https://openalex.org/W7156677885",
+        "provider": "openalex",
+        "provider_id": "https://openalex.org/W7156677885",
+        "publication_date": "2026-12-16",
+        "title": "Noise in the analog programmable-photonic computation model",
+        "venue": "Nature Communications",
+        "year": 2026
+      },
+      "retrieved_at": "2026-12-18T00:38:33.920272Z",
+      "status": "found"
+    },
     "openalex:doi:10.1038/s41586-026-10891-z": {
       "expires_at": "2026-09-17T04:25:13.860712Z",
       "record": {
@@ -39374,6 +39534,12 @@
       "retrieved_at": "2026-12-12T00:48:46.774266Z",
       "status": "found"
     },
+    "openalex:doi:10.1186/s40537-026-01593-4_reference": {
+      "expires_at": "2027-01-17T00:38:35.598771Z",
+      "record": null,
+      "retrieved_at": "2026-12-18T00:38:35.598771Z",
+      "status": "not_found"
+    },
     "openalex:doi:10.1186/s43067-026-00403-4": {
       "expires_at": "2026-11-03T01:36:06.531537Z",
       "record": {
@@ -40092,6 +40258,40 @@
         "year": 2026
       },
       "retrieved_at": "2026-09-25T01:02:47.339432Z",
+      "status": "found"
+    },
+    "openalex:doi:10.1364/josaa.619286": {
+      "expires_at": "2027-01-17T00:38:34.156672Z",
+      "record": {
+        "abstract": "To address the degradation in vortex-beam recognition accuracy caused by the combined effects of oceanic turbulence and off-axis displacement, an improved optoelectronic hybrid diffractive deep neural network (D 2 NN) is proposed. The network takes the complex-amplitude optical field as input and performs optical feature encoding through a D 2 NN with joint phase–amplitude modulation. A convolutional neural network (CNN) and a fully connected (FC) classifier are subsequently employed for deep feature extraction and mode classification, overcoming the limitation of conventional D 2 NNs that rely on predefined energy regions at the output plane for classification. A stratified slant-path oceanic turbulence channel is constructed using temperature and salinity measurements from an Argo float, based on which datasets of single-mode and superposition-state off-axis vortex beams under oceanic turbulence are generated. Simulation results demonstrate that the proposed model outperforms the conventional D 2 NN in convergence speed, training stability, and recognition performance, achieving a test accuracy of 96.76%. Ablation experiments further verify the effectiveness of the optoelectronic hybrid architecture and the joint phase–amplitude modulation scheme.",
+        "arxiv_id": null,
+        "authors": [
+          {
+            "name": "Dan Chen",
+            "orcid": "https://orcid.org/0009-0004-9675-7039"
+          },
+          {
+            "name": "DingYin ZHANG",
+            "orcid": null
+          },
+          {
+            "name": "Jian Li",
+            "orcid": "https://orcid.org/0009-0000-2992-0271"
+          }
+        ],
+        "cited_by_count": 0,
+        "doi": "10.1364/josaa.619286",
+        "landing_page": "https://doi.org/10.1364/josaa.619286",
+        "open_access_url": null,
+        "openalex_id": "https://openalex.org/W7238898621",
+        "provider": "openalex",
+        "provider_id": "https://openalex.org/W7238898621",
+        "publication_date": "2026-12-16",
+        "title": "Off-axis vortex beam recognition based on an improved optoelectronic hybrid diffractive neural network under slant-path stratified oceanic turbulence",
+        "venue": "Journal of the Optical Society of America A",
+        "year": 2026
+      },
+      "retrieved_at": "2026-12-18T00:38:34.156672Z",
       "status": "found"
     },
     "openalex:doi:10.1364/oe.592163": {
@@ -44906,6 +45106,36 @@
       "retrieved_at": "2026-12-12T00:48:40.208119Z",
       "status": "found"
     },
+    "openalex:doi:10.48550/arxiv.2612.24408": {
+      "expires_at": "2027-01-17T00:38:36.640199Z",
+      "record": {
+        "abstract": "Modern overparameterized models interpolate their training data, a regime known to accelerate first-order SGD. We study mini-batch zeroth-order SGD (ZO-SGD) under interpolation, with two-point estimators that give each sampled component its own random direction, and measure cost in function evaluations (NFE). With constant step sizes, ZO-SGD converges at an $\\mathcal{O}(d/k)$ rate for smooth convex objectives and linearly for strongly convex and Polyak-Lojasiewicz (PL) objectives, matching first-order interpolation rates up to a factor $d$. For strongly convex and PL objectives, our NFE guarantees depend on the batch size $m$, up to a constant factor, only through $DL_{\\mathrm{ES}} + (m-1)B$, where $D = Θ(d)$ and $L_{\\mathrm{ES}}$ is an expected-smoothness constant. When $L_{\\mathrm{ES}} \\le nL$, which holds for convex components, this yields a critical batch size $m_{\\mathrm{crit}} = DL_{\\mathrm{ES}}/B$, below which the guaranteed NFE barely depends on $m$ and above which it grows linearly. The single-sample choice $m = 1$ is a safe default: its guarantee is within a factor $1+(4d)^{-1}+\\mathcal{O}(d^{-2})$ of that of the best batch size, and within $d/(d-1)$ when $L_{\\mathrm{ES}} > nL$, whereas that of the full batch can be $1+Θ(n/m_{\\mathrm{crit}})$ times worse, a penalty that a worst-case lower bound shows to be intrinsic to constant-step ZO-SGD, up to a constant factor, in the strongly convex case. Without interpolation, the guarantee of $m = 1$ stays within a factor $d/(d-1)$ of that of the best batch size in the strongly convex case. We also show that sharing a single direction across the mini-batch, as in MeZO, divides the critical batch size of our guarantees by $D$. Experiments on synthetic problems, including a non-convex PL objective, are consistent with these predictions.",
+        "arxiv_id": "https://arxiv.org/abs/2612.24408",
+        "authors": [
+          {
+            "name": "K. Guillaume",
+            "orcid": "https://orcid.org/0009-0008-8529-9051"
+          },
+          {
+            "name": "Julien Chhor",
+            "orcid": null
+          }
+        ],
+        "cited_by_count": 0,
+        "doi": "10.48550/arxiv.2612.24408",
+        "landing_page": "https://arxiv.org/abs/2612.24408",
+        "open_access_url": "https://arxiv.org/abs/2612.24408",
+        "openalex_id": "https://openalex.org/W7252576880",
+        "provider": "openalex",
+        "provider_id": "https://openalex.org/W7252576880",
+        "publication_date": "2026-12-15",
+        "title": "Critical Batch Size and the Single-Sample Rule for Zeroth-Order SGD under Interpolation",
+        "venue": "arXiv",
+        "year": 2026
+      },
+      "retrieved_at": "2026-12-18T00:38:36.640199Z",
+      "status": "found"
+    },
     "openalex:doi:10.5194/egusphere-2026-6549": {
       "expires_at": "2026-12-31T00:59:36.345526Z",
       "record": {
@@ -45946,6 +46176,32 @@
         "year": 2026
       },
       "retrieved_at": "2026-12-09T00:41:59.924401Z",
+      "status": "found"
+    },
+    "openalex:doi:10.5772/intechopen.1019218": {
+      "expires_at": "2027-01-17T00:38:34.408198Z",
+      "record": {
+        "abstract": "Optimal experimental design seeks to maximize the information obtained from limited experimental resources, but many modern design problems involve high-dimensional, constrained, or combinatorial search spaces that are computationally intractable for classical optimization techniques. Evolutionary algorithms (EAs) provide a flexible and derivative-free optimization framework capable of exploring complex design spaces while accommodating multiple objectives and practical constraints. This chapter reviews the use of EAs for optimal experimental design from both statistical and computational perspectives. It introduces the formulation of design optimization problems under classical and Bayesian optimality criteria and discusses how different EAs, such as genetic algorithms (GAs) and particle swarm optimization (PSO), have been adapted for constructing efficient experimental designs. Recent developments involving adaptive evolutionary algorithms, surrogate-assisted optimization, and artificial intelligence (AI)-integrated evolutionary methods are also discussed. This chapter concludes by identifying emerging research opportunities at the intersection of evolutionary computation, statistical learning, and trustworthy AI.",
+        "arxiv_id": null,
+        "authors": [
+          {
+            "name": "Trang Bui",
+            "orcid": null
+          }
+        ],
+        "cited_by_count": 0,
+        "doi": "10.5772/intechopen.1019218",
+        "landing_page": "https://doi.org/10.5772/intechopen.1019218",
+        "open_access_url": "https://doi.org/10.5772/intechopen.1019218",
+        "openalex_id": "https://openalex.org/W7252435722",
+        "provider": "openalex",
+        "provider_id": "https://openalex.org/W7252435722",
+        "publication_date": "2026-12-15",
+        "title": "Evolutionary Algorithms for Optimal Experimental Designs",
+        "venue": "IntechOpen eBooks",
+        "year": 2026
+      },
+      "retrieved_at": "2026-12-18T00:38:34.408198Z",
       "status": "found"
     },
     "openalex:doi:10.58168/pbht2026_225-229": {
@@ -50653,6 +50909,12 @@
       "retrieved_at": "2026-09-02T01:02:17.716449Z",
       "status": "not_found"
     },
+    "openalex:title:60ca62f1177ec307c4a8effd0c3e082593eb8d2806bc42d2aad77dcbcfe0c51e": {
+      "expires_at": "2026-12-25T00:38:35.373998Z",
+      "record": null,
+      "retrieved_at": "2026-12-18T00:38:35.373998Z",
+      "status": "not_found"
+    },
     "openalex:title:617ce0c52b0f6a9f49b2067c43574f3dcab7e9c5395f927a4bd3b7798d5e2a57": {
       "expires_at": "2026-11-01T01:05:12.748345Z",
       "record": {
@@ -50841,6 +51103,12 @@
       "expires_at": "2026-11-14T00:39:20.723429Z",
       "record": null,
       "retrieved_at": "2026-11-07T00:39:20.723429Z",
+      "status": "not_found"
+    },
+    "openalex:title:63dc8e310cee07e0d288845275ba0f55bb7045a778699bc622cf0160b50f795c": {
+      "expires_at": "2026-12-25T00:38:36.444269Z",
+      "record": null,
+      "retrieved_at": "2026-12-18T00:38:36.444269Z",
       "status": "not_found"
     },
     "openalex:title:648358518a9974eac6f8b62b388523955e55d7944a43980d6a2f30da1e699b08": {

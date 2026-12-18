@@ -1,34 +1,266 @@
 {
-  "actual_summary_count": 0,
-  "author_metadata_enriched_count": 0,
-  "author_metadata_fallback_count": 0,
-  "author_metadata_mode": "selected_openalex_work_metadata_with_safe_fallback",
-  "automatic_queue_candidate_count": 0,
-  "built_at": "2026-12-17T00:38:15.907421Z",
+  "abstract_fallback_candidate_ids": [
+    "aadd892958fee543cb7fbfe6"
+  ],
+  "abstract_fallback_count": 1,
+  "architecture_evidence": {
+    "aadd892958fee543cb7fbfe6": {
+      "changed": false,
+      "free_space_evidence": [],
+      "integrated_evidence": [],
+      "previous_type": "unclear",
+      "resolved_type": "unclear"
+    },
+    "d70f6a28e912cadfdfecbae8": {
+      "changed": false,
+      "free_space_evidence": [],
+      "integrated_evidence": [],
+      "previous_type": null,
+      "resolved_type": "unclear"
+    }
+  },
+  "architecture_repairs": 0,
+  "automatic_history_pending": false,
+  "automatic_queue_candidate_count": 2,
+  "completed_at": "2026-12-18T00:39:38.648308Z",
   "completed_candidate_filtered_count": 0,
-  "daily_digest_pending": false,
-  "digest_date": "2026-12-17",
-  "digest_json_file": "runtime-state/data/digests/2026-12-17.preview.json",
-  "digest_markdown_file": "runtime-state/data/digests/2026-12-17.preview.md",
+  "completed_candidate_ids": [
+    "aadd892958fee543cb7fbfe6",
+    "d70f6a28e912cadfdfecbae8"
+  ],
+  "completion_mode": "automatic_daily_batch_after_local_validation",
+  "daily_digest_pending": true,
+  "digest_date": "2026-12-18",
+  "digest_json_file": "runtime-state/data/digests/2026-12-18.generated.json",
+  "digest_markdown_file": "runtime-state/data/digests/2026-12-18.generated.md",
   "email_enabled": false,
+  "estimated_cost_cny": 0.0563698,
   "execution_mode": "automatic_daily_batch",
-  "full_text_used": false,
+  "failure_count": 0,
+  "failures": [],
+  "full_text_method_contexts": {
+    "aadd892958fee543cb7fbfe6": {
+      "abstract_available": true,
+      "attempt_count": 3,
+      "candidate_id": "aadd892958fee543cb7fbfe6",
+      "character_count": 0,
+      "content_sha256": null,
+      "elapsed_seconds": 1.748,
+      "error": "https://opg.optica.org/josaa/abstract.cfm?uri=josaa-44-1-98: no method-oriented HTML section found; https://validate.perfdrive.com/?ssa=57943b16-0924-2e6a-8ee4-7adaec63c284&ssb=25939234938&ssc=https%3A%2F%2Fopg.optica.org%2Fjosaa%2Fviewmedia.cfm%3Furi%3Djosaa-44-1-98%26seq%3D0&ssi=f9b82a57-d3hy-4329-0d03-d43cda377ca9&ssk=botmanager_support@radware.com&ssm=47780051889106236104088339823438&ssn=61708bef78ee93ef4421c6f212c3de385937bd612782-2d47-1035-eb7f9d&sso=c675835-eb98-e518630907eb34ed25ea5531a8e09a63b93187b656536229&ssp=55745898951797504448179755272909553&ssq=04376925432128896975454321010406890999665&ssr=My40MS4yMTAuNzA=&sst=ResearchInbox%2F0.5%20%28%2Bhttps%3A%2F%2Fgithub.com%2FYHUO001%2FResearch-inbox%29&ssv=&ssw=: no method-oriented HTML section found; full-text retrieval failed after 3 attempts; fell back to abstract",
+      "fallback_decision": "generate_from_abstract",
+      "media_type": null,
+      "section_headings": [],
+      "source_url": "https://doi.org/10.1364/josaa.619286",
+      "status": "not_available",
+      "text_persisted": false
+    },
+    "d70f6a28e912cadfdfecbae8": {
+      "abstract_available": true,
+      "attempt_count": 1,
+      "candidate_id": "d70f6a28e912cadfdfecbae8",
+      "character_count": 709,
+      "content_sha256": "9cecd066f5c455845b290720fcbbf4b4588ac1cb270072e20b8e228991c2c4f1",
+      "elapsed_seconds": 1.158,
+      "error": null,
+      "fallback_decision": "use_full_text",
+      "media_type": "text/html",
+      "section_headings": [
+        "Variance-reduced ZO methods."
+      ],
+      "source_url": "https://arxiv.org/html/2612.24408",
+      "status": "used",
+      "text_persisted": false
+    }
+  },
+  "full_text_persisted": false,
+  "full_text_used": true,
   "history_path": "runtime-state/state/summary_history.json",
-  "knowledge_base_pending": false,
-  "llm_enabled": true,
+  "information_basis": "title_metadata_abstract_and_optional_open_full_text_methods",
+  "knowledge_base_pending": true,
+  "model": "deepseek-v4-pro",
+  "newly_completed_candidate_count": 2,
+  "numeric_grounding_scope": "title_abstract_and_open_full_text_loose",
+  "numeric_matching": {
+    "absolute_tolerance": 0.02,
+    "approximation_markers_ignored": true,
+    "evidence_sources": [
+      "title",
+      "abstract",
+      "temporary_open_full_text_methods"
+    ],
+    "full_text_unsupported_sentence_action": "deterministic_redaction",
+    "relative_tolerance": 0.02,
+    "unit_format_ignored": true,
+    "unsupported_claim_policy": "full_evidence_deterministic_redaction_then_reject"
+  },
   "output_language": "zh-CN",
-  "provider": "not_configured",
-  "queue_candidate_count": 0,
-  "queue_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
-  "request_count": 0,
-  "request_file": "runtime-state/data/summary_requests/2026-12-17.jsonl",
-  "request_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "prepared_request_count": 2,
+  "provider": "deepseek",
+  "queue_sha256": "dd6e7579483e15b3e8bedd471a9b06b81f2d2b5063f2f3fb0d3472bf19b7ee7b",
+  "request_count": 2,
+  "request_file": "runtime-state/data/summary_requests/2026-12-18.jsonl",
+  "request_sha256": "e2d810f525c3e857e32251dfc1f6d9d66e29708b324157e4cce1506e4190c800",
   "review_required": false,
   "schema_version": 1,
-  "selection_manifest_sha256": "89eb392e1e10bc99590bbd3ca2d0ac6c5e41631a5d7f1b24fa2151dbb51b355d",
-  "source_queue_candidate_count": 0,
-  "status": "no_candidates",
+  "selection_manifest_sha256": "d86b8fa56e99e1655d41299397bddb967f530efa9990a14ff6c7c967e50e31ab",
+  "skipped_no_abstract_candidate_ids": [],
+  "skipped_no_abstract_count": 0,
+  "source_queue_candidate_count": 2,
+  "stage_timings": {
+    "full_text_preparation_seconds": 2.922,
+    "model_api_calls": [
+      {
+        "attempt": 1,
+        "candidate_id": "aadd892958fee543cb7fbfe6",
+        "elapsed_seconds": 11.736,
+        "status": "response_received",
+        "usage": {
+          "completion_tokens": 1255,
+          "prompt_cache_hit_tokens": 0,
+          "prompt_cache_miss_tokens": 3459,
+          "prompt_tokens": 3459,
+          "total_tokens": 4714
+        }
+      },
+      {
+        "attempt": 1,
+        "candidate_id": "d70f6a28e912cadfdfecbae8",
+        "elapsed_seconds": 23.317,
+        "status": "response_received",
+        "usage": {
+          "completion_tokens": 2394,
+          "prompt_cache_hit_tokens": 0,
+          "prompt_cache_miss_tokens": 3731,
+          "prompt_tokens": 3731,
+          "total_tokens": 6125
+        }
+      },
+      {
+        "attempt": 2,
+        "candidate_id": "d70f6a28e912cadfdfecbae8",
+        "elapsed_seconds": 20.121,
+        "status": "response_received",
+        "usage": {
+          "completion_tokens": 2102,
+          "prompt_cache_hit_tokens": 3712,
+          "prompt_cache_miss_tokens": 67,
+          "prompt_tokens": 3779,
+          "total_tokens": 5881
+        }
+      }
+    ],
+    "model_generation_and_validation_seconds": 55.191
+  },
+  "status": "completed_automatic",
+  "summary_count": 2,
+  "summary_file": "runtime-state/data/summaries/2026-12-18.jsonl",
   "summary_generation_version": 8,
-  "summary_history_updated": false,
-  "summary_slot_count": 0
+  "summary_history_updated": true,
+  "summary_slot_count": 2,
+  "thinking_enabled": false,
+  "transport_repairs": {
+    "architecture_evidence": {
+      "aadd892958fee543cb7fbfe6": {
+        "free_space_evidence": [],
+        "integrated_evidence": [],
+        "model_value": "hybrid",
+        "repaired": true,
+        "resolved_type": "unclear"
+      },
+      "d70f6a28e912cadfdfecbae8": {
+        "free_space_evidence": [],
+        "integrated_evidence": [],
+        "model_value": null,
+        "repaired": false,
+        "resolved_type": "unclear"
+      }
+    },
+    "architecture_repairs": 1,
+    "candidate_id_repair_responses": 0,
+    "full_text_method_contexts": {
+      "aadd892958fee543cb7fbfe6": {
+        "abstract_available": true,
+        "attempt_count": 3,
+        "candidate_id": "aadd892958fee543cb7fbfe6",
+        "character_count": 0,
+        "content_sha256": null,
+        "elapsed_seconds": 1.748,
+        "error": "https://opg.optica.org/josaa/abstract.cfm?uri=josaa-44-1-98: no method-oriented HTML section found; https://validate.perfdrive.com/?ssa=57943b16-0924-2e6a-8ee4-7adaec63c284&ssb=25939234938&ssc=https%3A%2F%2Fopg.optica.org%2Fjosaa%2Fviewmedia.cfm%3Furi%3Djosaa-44-1-98%26seq%3D0&ssi=f9b82a57-d3hy-4329-0d03-d43cda377ca9&ssk=botmanager_support@radware.com&ssm=47780051889106236104088339823438&ssn=61708bef78ee93ef4421c6f212c3de385937bd612782-2d47-1035-eb7f9d&sso=c675835-eb98-e518630907eb34ed25ea5531a8e09a63b93187b656536229&ssp=55745898951797504448179755272909553&ssq=04376925432128896975454321010406890999665&ssr=My40MS4yMTAuNzA=&sst=ResearchInbox%2F0.5%20%28%2Bhttps%3A%2F%2Fgithub.com%2FYHUO001%2FResearch-inbox%29&ssv=&ssw=: no method-oriented HTML section found; full-text retrieval failed after 3 attempts; fell back to abstract",
+        "fallback_decision": "generate_from_abstract",
+        "media_type": null,
+        "section_headings": [],
+        "source_url": "https://doi.org/10.1364/josaa.619286",
+        "status": "not_available",
+        "text_persisted": false
+      },
+      "d70f6a28e912cadfdfecbae8": {
+        "abstract_available": true,
+        "attempt_count": 1,
+        "candidate_id": "d70f6a28e912cadfdfecbae8",
+        "character_count": 709,
+        "content_sha256": "9cecd066f5c455845b290720fcbbf4b4588ac1cb270072e20b8e228991c2c4f1",
+        "elapsed_seconds": 1.158,
+        "error": null,
+        "fallback_decision": "use_full_text",
+        "media_type": "text/html",
+        "section_headings": [
+          "Variance-reduced ZO methods."
+        ],
+        "source_url": "https://arxiv.org/html/2612.24408",
+        "status": "used",
+        "text_persisted": false
+      }
+    },
+    "generation_metadata_repair_responses": 3,
+    "numeric_grounding_repair_responses": 1,
+    "numeric_grounding_repairs": {
+      "d70f6a28e912cadfdfecbae8": [
+        {
+          "action": "redacted_unsupported_sentence",
+          "original_excerpt": "理论分析中取γ满足一定的小于条件，如γ ≤ 1/(2L̂)，其中L̂与期望光滑常数相关。",
+          "path": "method_implementation[1]",
+          "replacement": "相关定量细节未在标题、摘要或公开正文方法上下文中提供。",
+          "tokens": [
+            "2"
+          ]
+        },
+        {
+          "action": "redacted_unsupported_sentence",
+          "original_excerpt": "函数评估计数：每个样本的两点估计器需要两次函数评估（在x_k和x_k+μs_i处），因此每迭代m个样本需要2m次NFE。",
+          "path": "method_implementation[2]",
+          "replacement": "相关定量细节未在标题、摘要或公开正文方法上下文中提供。",
+          "tokens": [
+            "2"
+          ]
+        },
+        {
+          "action": "redacted_unsupported_sentence",
+          "original_excerpt": "在总预算T次函数评估下，迭代次数约为T/(2m)。",
+          "path": "method_implementation[2]",
+          "replacement": "相关定量细节未在标题、摘要或公开正文方法上下文中提供。",
+          "tokens": [
+            "2"
+          ]
+        },
+        {
+          "action": "redacted_unsupported_sentence",
+          "original_excerpt": "每步评估2m次函数，总评估次数为每步之和，理论保证以总NFE表示，并分析其与批量大小的依赖。",
+          "path": "zeroth_order_analysis.per_step_vs_total_clarity",
+          "replacement": "相关定量细节未在标题、摘要或公开正文方法上下文中提供。",
+          "tokens": [
+            "2"
+          ]
+        }
+      ]
+    },
+    "tops_alias_expansions": 4,
+    "unit_format_normalization_responses": 0
+  },
+  "usage": {
+    "completion_tokens": 5751,
+    "prompt_cache_hit_tokens": 3712,
+    "prompt_cache_miss_tokens": 7257,
+    "prompt_tokens": 10969,
+    "total_tokens": 16720
+  }
 }

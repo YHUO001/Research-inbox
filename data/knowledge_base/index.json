@@ -1035,6 +1035,15 @@
       "summary_record_sha256": "592ff89416bea26c3a784f8189892c473e6b7fa6930611e49521b10cbb35dfff",
       "title": "Cascaded Rotated Metasurface Neural Networks for Reconfigurable Diffractive Computing and Angle‐Keyed Holographic Encryption"
     },
+    "aadd892958fee543cb7fbfe6": {
+      "digest_date": "2026-12-18",
+      "doi": "10.1364/josaa.619286",
+      "matched_projects": [
+        "optical-neural-networks"
+      ],
+      "summary_record_sha256": "4c905c9ceec1c1bbfb3026df981acc35876e46042ee7d9e6be04f963054c91b9",
+      "title": "Off-axis vortex beam recognition based  on an improved optoelectronic hybrid diffractive  neural network under slant-path stratified oceanic turbulence"
+    },
     "aaf22dbcd3252d085a360afb": {
       "digest_date": "2026-10-20",
       "doi": "10.1002/advs.78340",
@@ -1385,6 +1394,15 @@
       ],
       "summary_record_sha256": "52959cb5fd5b523322a1c40829cf8ebe21d1b518a016c26ddc57329815fa8aea",
       "title": "Monolithically Integrated IGZO Synaptic Transistors\non a Silicon Nitride Waveguide for Optoelectronic Neuromorphic Computing"
+    },
+    "d70f6a28e912cadfdfecbae8": {
+      "digest_date": "2026-12-18",
+      "doi": "10.48550/arxiv.2612.24408",
+      "matched_projects": [
+        "zeroth-order-optimization"
+      ],
+      "summary_record_sha256": "708667e4f75aef73fbaca272ac7717cf824b4e4d9d14e21fc454186e43150dc1",
+      "title": "Critical Batch Size and the Single-Sample Rule for Zeroth-Order SGD under Interpolation"
     },
     "d8f90ebccf2a02a1e6dbf6d7": {
       "digest_date": "2026-12-06",
@@ -1941,6 +1959,10 @@
     ],
     "2026-12-16": [
       "c7396bc9544823f78ce63ce1"
+    ],
+    "2026-12-18": [
+      "aadd892958fee543cb7fbfe6",
+      "d70f6a28e912cadfdfecbae8"
     ]
   },
   "by_doi": {
@@ -2032,6 +2054,7 @@
     "10.1364/ao.611779": "61dad77fe7c2ef7687ce5b21",
     "10.1364/cleo_at.2026.jtu.84": "5017adbd33e6ddd5c320a4c4",
     "10.1364/josaa.608366": "6dc0459f08567bbd051cc579",
+    "10.1364/josaa.619286": "aadd892958fee543cb7fbfe6",
     "10.1364/oe.605087": "b832199d8494cc67a559fec5",
     "10.1364/oe.607573": "8a0187dc3ef13553d43f5bef",
     "10.1364/oe.609758": "d2fce890434b1e8464e61eb0",
@@ -2096,6 +2119,7 @@
     "10.48550/arxiv.2612.07429": "b799676ba5c366cd9c9de1d0",
     "10.48550/arxiv.2612.11110": "e1803a55a3f55d543508d362",
     "10.48550/arxiv.2612.15221": "b4ebde254358e0c3c7b98b55",
+    "10.48550/arxiv.2612.24408": "d70f6a28e912cadfdfecbae8",
     "10.5281/zenodo.22849810": "4b1739e45289d2156d3b1ed3",
     "10.5281/zenodo.23337932": "c9dee369fd4e64c2389af927",
     "10.5281/zenodo.23422324": "1bbef7ba5398ff216f60580f",
@@ -2205,6 +2229,7 @@
       "a6c0cee36e01933034e775f2",
       "a7f4407333af25ddc7630e14",
       "a8e0009f7e1a37a95d04c8dc",
+      "aadd892958fee543cb7fbfe6",
       "aaf22dbcd3252d085a360afb",
       "ae3adee8419a5db7be7ec3b2",
       "aea6d8cd6bf9d819102190df",
@@ -2287,6 +2312,7 @@
       "ce453bfbb1da74c9ff0d3143",
       "d022b854580fba55dade4302",
       "d11ea194238cf32852af6b74",
+      "d70f6a28e912cadfdfecbae8",
       "dad476a2b20ea06a98b64b6a",
       "dbd89d73b4422f4357c86181",
       "dd2f544b89860edf2c2a51ae",
@@ -2808,6 +2834,12 @@
     "application:注视估计": [
       "5a394fde83e132aa35b9f155"
     ],
+    "application:海洋湍流信道下的光束状态分类": [
+      "aadd892958fee543cb7fbfe6"
+    ],
+    "application:涡旋光束模式识别": [
+      "aadd892958fee543cb7fbfe6"
+    ],
     "application:液体混合物分类": [
       "c7b91f881a121b7e1651e2f2"
     ],
@@ -3149,6 +3181,7 @@
       "a6c0cee36e01933034e775f2",
       "a7f4407333af25ddc7630e14",
       "a8e0009f7e1a37a95d04c8dc",
+      "aadd892958fee543cb7fbfe6",
       "aaf22dbcd3252d085a360afb",
       "aea6d8cd6bf9d819102190df",
       "b0e6482dfe5e39ae511f80e4",
@@ -3258,6 +3291,7 @@
       "8ce6ad350a786420a01c4dd8",
       "9039d2d888f22d7a64bcfc06",
       "a390258440d82a472251969b",
+      "aadd892958fee543cb7fbfe6",
       "afee785f2cd126a0f7b3c12d",
       "b832199d8494cc67a559fec5",
       "bbddd5d9bcdaf1d11e199f5b",
@@ -3373,6 +3407,7 @@
       "a6c0cee36e01933034e775f2",
       "a7f4407333af25ddc7630e14",
       "a8e0009f7e1a37a95d04c8dc",
+      "aadd892958fee543cb7fbfe6",
       "aaf22dbcd3252d085a360afb",
       "ae3adee8419a5db7be7ec3b2",
       "aea6d8cd6bf9d819102190df",
@@ -3455,6 +3490,7 @@
       "ce453bfbb1da74c9ff0d3143",
       "d022b854580fba55dade4302",
       "d11ea194238cf32852af6b74",
+      "d70f6a28e912cadfdfecbae8",
       "dad476a2b20ea06a98b64b6a",
       "dbd89d73b4422f4357c86181",
       "dd2f544b89860edf2c2a51ae",
@@ -3512,6 +3548,7 @@
       "cadf2190f4abdc8ebf66da38",
       "d022b854580fba55dade4302",
       "d11ea194238cf32852af6b74",
+      "d70f6a28e912cadfdfecbae8",
       "dad476a2b20ea06a98b64b6a",
       "dbd89d73b4422f4357c86181",
       "dd2f544b89860edf2c2a51ae",
@@ -3567,6 +3604,7 @@
       "cadf2190f4abdc8ebf66da38",
       "d022b854580fba55dade4302",
       "d11ea194238cf32852af6b74",
+      "d70f6a28e912cadfdfecbae8",
       "dad476a2b20ea06a98b64b6a",
       "dbd89d73b4422f4357c86181",
       "dd2f544b89860edf2c2a51ae",
@@ -3621,6 +3659,7 @@
       "cadf2190f4abdc8ebf66da38",
       "d022b854580fba55dade4302",
       "d11ea194238cf32852af6b74",
+      "d70f6a28e912cadfdfecbae8",
       "dad476a2b20ea06a98b64b6a",
       "dbd89d73b4422f4357c86181",
       "dd2f544b89860edf2c2a51ae",
@@ -3678,6 +3717,7 @@
       "cadf2190f4abdc8ebf66da38",
       "d022b854580fba55dade4302",
       "d11ea194238cf32852af6b74",
+      "d70f6a28e912cadfdfecbae8",
       "dad476a2b20ea06a98b64b6a",
       "dbd89d73b4422f4357c86181",
       "dd2f544b89860edf2c2a51ae",
@@ -3711,6 +3751,7 @@
       "b55d3108932c3bfbf5a93ca7",
       "cadf2190f4abdc8ebf66da38",
       "d11ea194238cf32852af6b74",
+      "d70f6a28e912cadfdfecbae8",
       "dad476a2b20ea06a98b64b6a",
       "dd2f544b89860edf2c2a51ae",
       "e76ce8e7abb50e84a9c3324f",
@@ -3827,7 +3868,8 @@
       "7719ae17086cb97168bebbc5"
     ],
     "Journal of the Optical Society of America A": [
-      "6dc0459f08567bbd051cc579"
+      "6dc0459f08567bbd051cc579",
+      "aadd892958fee543cb7fbfe6"
     ],
     "King Abdullah University of Science and Technology Repository (King Abdullah University of Science and Technology)": [
       "1075bd8698bce3acb3ce9376"
@@ -3984,6 +4026,7 @@
       "b4ebde254358e0c3c7b98b55",
       "b799676ba5c366cd9c9de1d0",
       "cc966b67931977a5d14f4380",
+      "d70f6a28e912cadfdfecbae8",
       "de6176193f686bf8757f9d69",
       "e1803a55a3f55d543508d362",
       "f789be48c60693b68513d282"
@@ -4187,6 +4230,7 @@
       "d2fce890434b1e8464e61eb0",
       "d33b2e7c6586f37945facb32",
       "d69a4f93ca6340969e1077a8",
+      "d70f6a28e912cadfdfecbae8",
       "d8f90ebccf2a02a1e6dbf6d7",
       "dad476a2b20ea06a98b64b6a",
       "dae7de773c7e4151b80bc342",
@@ -4215,11 +4259,12 @@
       "20f009663f332c42eac6aa26",
       "35ca2b5d96e48aa3071b5073",
       "790fd87bc9a673947dfbaac6",
+      "aadd892958fee543cb7fbfe6",
       "b4c978cb84b7e7dc07e2ed3f",
       "c01ea24e589c31ebd4af01d6"
     ]
   },
-  "paper_count": 177,
+  "paper_count": 179,
   "schema_version": 1,
-  "updated_at": "2026-12-16T00:41:30.595728Z"
+  "updated_at": "2026-12-18T00:39:38.648308Z"
 }

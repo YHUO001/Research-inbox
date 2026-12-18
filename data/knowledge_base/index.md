@@ -1,10 +1,18 @@
 # Research Inbox 长期知识库索引
 
-- 论文数：`177`
-- 更新时间：`2026-12-16T00:41:30.595728Z`
+- 论文数：`179`
+- 更新时间：`2026-12-18T00:39:38.648308Z`
 - 正文原文：`不保存`
 
 ## optical-neural-networks
+
+### Off-axis vortex beam recognition based  on an improved optoelectronic hybrid diffractive  neural network under slant-path stratified oceanic turbulence
+
+- DOI/链接：[10.1364/josaa.619286](https://doi.org/10.1364/josaa.619286)
+- 期刊/年份：Journal of the Optical Society of America A，2027
+- 摘要日期：`2026-12-18`
+- 候选 ID：`aadd892958fee543cb7fbfe6`
+- 标签：application:海洋湍流信道下的光束状态分类, application:涡旋光束模式识别, architecture:unclear, hardware_validation:simulation_only, project:optical-neural-networks
 
 ### Numerical Investigation of an End-to-End Simulation Framework for Metasurface-Based Optical Convolutional Neural Networks for Image Classification
 
@@ -981,6 +989,14 @@ Perception
 - 标签：未提供
 
 ## zeroth-order-optimization
+
+### Critical Batch Size and the Single-Sample Rule for Zeroth-Order SGD under Interpolation
+
+- DOI/链接：[10.48550/arxiv.2612.24408](https://doi.org/10.48550/arxiv.2612.24408)
+- 期刊/年份：arXiv，2026
+- 摘要日期：`2026-12-18`
+- 候选 ID：`d70f6a28e912cadfdfecbae8`
+- 标签：project:zeroth-order-optimization, zo:forward_only, zo:low_rank_or_subspace, zo:query_reuse, zo:structured_perturbation, zo:total_query_reduction
 
 ### Efficient Zeroth-Order Language Model Fine-Tuning through Reward-Guided Adaptive Decoding
 
