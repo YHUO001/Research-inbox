@@ -1934,6 +1934,64 @@
       "retrieved_at": "2026-12-01T00:59:35.410421Z",
       "status": "found"
     },
+    "crossref:doi:10.1002/lpor.72337": {
+      "expires_at": "2027-01-18T00:37:15.261773Z",
+      "record": {
+        "abstract": "ABSTRACT Diffractive neural networks (DNNs) offer unique advantages in object recognition due to high speed and low power consumption. However, existing DNNs are limited to recognizing fixed‐orientation, single‐target standard datasets (digits, fashion), failing to handle real‐world object complexities of distance, position, class, direction, and multi‐target coexistence. To address this, we propose a multi‐pattern and multi‐target DNN (MPT‐DNN) based on a single‐layer terahertz metasurface. First, for multi‐pattern recognition (distance, position, class, direction), we innovatively introduce size‐based distance mapping and a polarization decoupling method, enabling the metasurface to simultaneously classify 16 vehicle categories. Meanwhile, a direction‐generalization training strategy is incorporated to learn orientation‐robust features of inputs. Experimental classification accuracies reach 95% and 93% for near and far vehicles, with accurate recognition across driving directions. Moreover, we for the first time demonstrate a distinct multi‐target classification method that directly trains single‐target images of four spatial sequences and exploits inherent output field orthogonality to naturally extend the network to multi‐target (2,3,4‐target) inputs. Unlike existing approaches, this method requires no additional multi‐target training and avoids deviations of phase multiplexing. Simulated accuracies exceed 80% for multi‐target vehicles, with the method experimentally validated. The metasurface‐enabled MPT‐DNN demonstrates significant potential for massively parallel processing and intelligent visual perception.",
+        "arxiv_id": null,
+        "authors": [
+          {
+            "name": "Zhichen Mao",
+            "orcid": "https://orcid.org/0009-0007-2384-044X"
+          },
+          {
+            "name": "Huijun Zhao",
+            "orcid": null
+          },
+          {
+            "name": "Yunyun Ji",
+            "orcid": "https://orcid.org/0000-0001-5008-9304"
+          },
+          {
+            "name": "Yu Hou",
+            "orcid": null
+          },
+          {
+            "name": "Mingyang Gong",
+            "orcid": null
+          },
+          {
+            "name": "Hao Wang",
+            "orcid": "https://orcid.org/0009-0001-3237-5005"
+          },
+          {
+            "name": "Jierong Cheng",
+            "orcid": "https://orcid.org/0000-0001-5471-5085"
+          },
+          {
+            "name": "Shengjiang Chang",
+            "orcid": "https://orcid.org/0000-0001-7127-4728"
+          },
+          {
+            "name": "Fei Fan",
+            "orcid": "https://orcid.org/0000-0001-7763-1992"
+          }
+        ],
+        "cited_by_count": 0,
+        "doi": "10.1002/lpor.72337",
+        "landing_page": "https://doi.org/10.1002/lpor.72337",
+        "open_access_url": null,
+        "openalex_id": null,
+        "provider": "crossref",
+        "provider_id": "10.1002/lpor.72337",
+        "publication_date": "2026-12-07",
+        "title": "Multi‐Pattern and Multi‐Target Diffractive Neural Network Using a Single‐Layer Terahertz Metasurface",
+        "venue": "Laser &amp; Photonics Reviews",
+        "year": 2026
+      },
+      "retrieved_at": "2026-12-19T00:37:15.261773Z",
+      "status": "found"
+    },
     "crossref:doi:10.1002/mats.70059": {
       "expires_at": "2026-10-17T01:02:53.132433Z",
       "record": {
@@ -7160,6 +7218,52 @@
       "retrieved_at": "2026-08-27T16:32:37.231842Z",
       "status": "found"
     },
+    "crossref:doi:10.1088/1361-6633/aed008": {
+      "expires_at": "2027-01-18T00:37:24.193333Z",
+      "record": {
+        "abstract": "Abstract Recent advances at the intersection of condensed matter physics and artificial intelligence are opening new directions in spintronics. As magnetic devices approach the nanometer scale, continued scaling is increasingly limited by superparamagnetic instability and Joule heating, posing challenges for conventional magnetic memory technologies and motivating the exploration of more complex magnetic phenomena, including topological spin textures and ultrafast antiferromagnetic dynamics. Traditional numerical methods face growing challenges due to rising computational costs and limited capabilities for inverse design. This topical review presents a roadmap for integrating Physics-Informed Neural Networks (PINNs) and Scientific Machine Learning (SciML) into spintronic research. Recent advances in differentiable micromagnetics, exemplified by NeuralMAG, are discussed alongside geometric deep-learning foundation models such as DeepH-pack, which enable efficient discovery of magnetic materials and estimation of Hamiltonian parameters from experimental imaging. Moving from modeling to engineering, the review highlights emerging approaches to inverse design, in which physics-constrained optimization enables the automated development of spintronic devices, including magnonic logic gates and skyrmion-based storage devices. The convergence of artificial intelligence and hardware is also examined, as spintronic devices evolve into neuromorphic platforms capable of implementing physical neural networks and stochastic solvers such as NeuroPDE. Finally, key challenges including spectral bias and stiff dynamics are discussed, together with emerging directions such as autonomous laboratories and quantum physics-informed learning.",
+        "arxiv_id": null,
+        "authors": [
+          {
+            "name": "Fengjun Zhuo",
+            "orcid": "https://orcid.org/0000-0001-9984-6329"
+          },
+          {
+            "name": "Zhenyu Dai",
+            "orcid": "https://orcid.org/0000-0001-6135-7749"
+          },
+          {
+            "name": "Mengchao Jiang",
+            "orcid": "https://orcid.org/0009-0005-1940-0666"
+          },
+          {
+            "name": "Aurelien Manchon",
+            "orcid": null
+          },
+          {
+            "name": "Hongxin Yang",
+            "orcid": null
+          },
+          {
+            "name": "Zhenxiang Cheng",
+            "orcid": "https://orcid.org/0000-0001-8721-7621"
+          }
+        ],
+        "cited_by_count": 0,
+        "doi": "10.1088/1361-6633/aed008",
+        "landing_page": "https://doi.org/10.1088/1361-6633/aed008",
+        "open_access_url": null,
+        "openalex_id": null,
+        "provider": "crossref",
+        "provider_id": "10.1088/1361-6633/aed008",
+        "publication_date": "2026-12-17",
+        "title": "Physics-informed machine learning in spintronics: From modeling and inverse problems to neuromorphic and autonomous systems",
+        "venue": "Reports on Progress in Physics",
+        "year": 2026
+      },
+      "retrieved_at": "2026-12-19T00:37:24.193333Z",
+      "status": "found"
+    },
     "crossref:doi:10.1088/1361-665x/aeb2ca/meta": {
       "expires_at": "2026-11-15T00:57:50.832979Z",
       "record": null,
@@ -7273,6 +7377,12 @@
       },
       "retrieved_at": "2026-12-11T00:48:42.132474Z",
       "status": "found"
+    },
+    "crossref:doi:10.1088/1742-6596/3373/1/012002/pdf": {
+      "expires_at": "2027-01-18T00:37:11.202104Z",
+      "record": null,
+      "retrieved_at": "2026-12-19T00:37:11.202104Z",
+      "status": "not_found"
     },
     "crossref:doi:10.1088/2040-8986/aeccf8/meta": {
       "expires_at": "2027-01-14T00:48:49.541106Z",
@@ -12601,6 +12711,12 @@
       "retrieved_at": "2026-12-14T00:53:47.579148Z",
       "status": "not_found"
     },
+    "crossref:doi:10.5281/zenodo.25319992": {
+      "expires_at": "2027-01-18T00:37:17.396494Z",
+      "record": null,
+      "retrieved_at": "2026-12-19T00:37:17.396494Z",
+      "status": "not_found"
+    },
     "crossref:doi:10.5772/intechopen.1019218": {
       "expires_at": "2027-01-17T00:38:34.319356Z",
       "record": {
@@ -13488,6 +13604,12 @@
       "retrieved_at": "2026-12-06T00:44:11.090918Z",
       "status": "not_found"
     },
+    "crossref:title:0a8929cf0b597fee39991d0e958f97055cf46ac50f6a8e006463b9f6edb0533a": {
+      "expires_at": "2026-12-26T00:37:27.810713Z",
+      "record": null,
+      "retrieved_at": "2026-12-19T00:37:27.810713Z",
+      "status": "not_found"
+    },
     "crossref:title:0ab41159a763e6e4171865e08921cc0bd46b130b6df390497eeecd9f22ef539f": {
       "expires_at": "2026-12-22T00:48:51.829310Z",
       "record": {
@@ -14232,6 +14354,12 @@
       "retrieved_at": "2026-08-04T09:38:30.607658Z",
       "status": "found"
     },
+    "crossref:title:189ac10c371bdc8fc2182ade069453e158b19776cf236334c85eba2b9f9b0468": {
+      "expires_at": "2026-12-26T00:37:03.943512Z",
+      "record": null,
+      "retrieved_at": "2026-12-19T00:37:03.943512Z",
+      "status": "not_found"
+    },
     "crossref:title:191215f2e5b226bc45eb8e92b38dad56f76360ff1352fdbc96b7ab8c5dac130b": {
       "expires_at": "2026-10-10T01:04:38.853601Z",
       "record": null,
@@ -14506,6 +14634,52 @@
       "retrieved_at": "2026-08-26T00:32:37.383677Z",
       "status": "not_found"
     },
+    "crossref:title:1da22ec41df945369ee9985ae9a2dc507419c122817ed1bf8ebb1a8fa2401ef8": {
+      "expires_at": "2026-12-26T00:37:22.294447Z",
+      "record": {
+        "abstract": null,
+        "arxiv_id": null,
+        "authors": [
+          {
+            "name": "Mingying Li",
+            "orcid": null
+          },
+          {
+            "name": "Pengkun Zou",
+            "orcid": null
+          },
+          {
+            "name": "Jinyu Liu",
+            "orcid": null
+          },
+          {
+            "name": "Ruoyi Hao",
+            "orcid": null
+          },
+          {
+            "name": "Hongliang Ren",
+            "orcid": null
+          },
+          {
+            "name": "Yang Zhang",
+            "orcid": "https://orcid.org/0000-0002-4170-4798"
+          }
+        ],
+        "cited_by_count": 0,
+        "doi": "10.1016/j.engappai.2026.116958",
+        "landing_page": "https://doi.org/10.1016/j.engappai.2026.116958",
+        "open_access_url": null,
+        "openalex_id": null,
+        "provider": "crossref",
+        "provider_id": "10.1016/j.engappai.2026.116958",
+        "publication_date": "2027-02",
+        "title": "Efficient fault detection for freight train images via training-free neural architecture search",
+        "venue": "Engineering Applications of Artificial Intelligence",
+        "year": 2027
+      },
+      "retrieved_at": "2026-12-19T00:37:22.294447Z",
+      "status": "found"
+    },
     "crossref:title:1e959e0ca2de3682c2ec75319b576b0f19300d6a31516cbace1652486f5661ec": {
       "expires_at": "2026-10-25T01:04:54.971743Z",
       "record": null,
@@ -14579,6 +14753,12 @@
       },
       "retrieved_at": "2026-08-04T09:38:48.118744Z",
       "status": "found"
+    },
+    "crossref:title:2006b33412dd0dc3e5bf98f9c360a0ace066b9fe98995c07230b0a7b1c38e914": {
+      "expires_at": "2026-12-26T00:37:23.854733Z",
+      "record": null,
+      "retrieved_at": "2026-12-19T00:37:23.854733Z",
+      "status": "not_found"
     },
     "crossref:title:20124dc583bcdaf6372182da433918432b759cc799e638ab919053b0e0222586": {
       "expires_at": "2026-08-11T09:38:54.653784Z",
@@ -16068,6 +16248,12 @@
       "retrieved_at": "2026-10-16T00:57:51.277009Z",
       "status": "found"
     },
+    "crossref:title:4273015f23e8460adbf05dbc77c559057da11a5c660286658db99cc8888eee0f": {
+      "expires_at": "2026-12-26T00:37:10.980623Z",
+      "record": null,
+      "retrieved_at": "2026-12-19T00:37:10.980623Z",
+      "status": "not_found"
+    },
     "crossref:title:429cf900145140d3770ae629c4b5d1ffee3d87d4cbc53247a7e13a950e55ed76": {
       "expires_at": "2026-10-30T01:02:32.685902Z",
       "record": null,
@@ -17328,6 +17514,40 @@
       "retrieved_at": "2026-09-04T01:00:18.125827Z",
       "status": "not_found"
     },
+    "crossref:title:625ab5920703ef80b54a0caf6c09b638139a5b009f563e5e4f22349931bc133e": {
+      "expires_at": "2026-12-26T00:37:14.802183Z",
+      "record": {
+        "abstract": "Abstract This research presents a time-domain analysis of a vehicle suspension system to determine its globally optimal structure. The quarter car suspension system is represented by a two-degree-of-freedom (2-DOF) linear mathematical model, supposing rigid body lumped masses for the sprung and unsprung components, linear spring and damper features. The main problem addressed is that united comfort-road handling objective function is non-smooth and arithmetically inconsistent due to switching dynamics which poses a massive challenge for standard gradient-based optimization, causing traditional gradient-based algorithms to fail. To overcome this, a gradient-free Global Search optimization framework is implemented. The optimization variables include both sprung stiffness and damping coefficients behaviour are analysed across different levels of control authority. The algorithm evaluates a single objective function to minimize a weighted combination of sprung mass acceleration (ride comfort) and tire deflection (road handling). This optimization is bounded by the suspension working space limits like the suspension deflection between the sprung mass (the vehicle body) and unsprung mass (the wheel assembly) to prevent bottoming out. Previous studies suggest handling non-smoothness by expanding finite difference step sizes, while Global Search approach (a gradient-free method) escaping local minima without altering gradient steps.",
+        "arxiv_id": null,
+        "authors": [
+          {
+            "name": "Muna Khalil Shehan",
+            "orcid": null
+          },
+          {
+            "name": "Haydar M. Razoqe",
+            "orcid": null
+          },
+          {
+            "name": "Abdulsatar Kh. Shihan Al-Jumaili",
+            "orcid": null
+          }
+        ],
+        "cited_by_count": 0,
+        "doi": "10.1088/1742-6596/3373/1/012002",
+        "landing_page": "https://doi.org/10.1088/1742-6596/3373/1/012002",
+        "open_access_url": null,
+        "openalex_id": null,
+        "provider": "crossref",
+        "provider_id": "10.1088/1742-6596/3373/1/012002",
+        "publication_date": "2026-12-01",
+        "title": "Optimal Design of an Active Suspension System Using Global Search Optimization",
+        "venue": "Journal of Physics: Conference Series",
+        "year": 2026
+      },
+      "retrieved_at": "2026-12-19T00:37:14.802183Z",
+      "status": "found"
+    },
     "crossref:title:62c0750b3a408f95d27f8707c7b6687e675c53f2a5ee1bd2d13501d6039bfb6f": {
       "expires_at": "2026-12-01T00:38:53.720472Z",
       "record": {
@@ -17526,6 +17746,12 @@
       "retrieved_at": "2026-12-06T00:44:20.966929Z",
       "status": "not_found"
     },
+    "crossref:title:652770b7fd905356382cdfecf864da2b3506b5018ad3faacdbd522b9315fee0e": {
+      "expires_at": "2026-12-26T00:37:25.815601Z",
+      "record": null,
+      "retrieved_at": "2026-12-19T00:37:25.815601Z",
+      "status": "not_found"
+    },
     "crossref:title:65682cd3f8f8d72a258c27fe5b06c5cd8785ca5eff0893e8417209e5d07066bc": {
       "expires_at": "2026-12-19T00:48:51.702803Z",
       "record": null,
@@ -17683,6 +17909,12 @@
       },
       "retrieved_at": "2026-08-09T00:36:03.053032Z",
       "status": "found"
+    },
+    "crossref:title:6ac2a093e51414b9ae49018667c5d72618ed9fbd44536c0a3996f20129cad465": {
+      "expires_at": "2026-12-26T00:37:17.081790Z",
+      "record": null,
+      "retrieved_at": "2026-12-19T00:37:17.081790Z",
+      "status": "not_found"
     },
     "crossref:title:6b0115533826a064ee0bb7aa6182c508efe8a7595937efe4b349e391caa7cfe7": {
       "expires_at": "2026-08-25T04:25:14.459167Z",
@@ -18820,6 +19052,12 @@
       "retrieved_at": "2026-12-15T00:48:54.499055Z",
       "status": "not_found"
     },
+    "crossref:title:8646d6fc1af03108591808f433a7f7e735f334fd0aeb838636e3622051741d94": {
+      "expires_at": "2026-12-26T00:37:20.091195Z",
+      "record": null,
+      "retrieved_at": "2026-12-19T00:37:20.091195Z",
+      "status": "not_found"
+    },
     "crossref:title:86599e5ae385dfcd91e3ebf2dee6160e6596b26621a6ea3b79ee1f7138ace847": {
       "expires_at": "2026-08-11T09:38:57.262698Z",
       "record": {
@@ -18933,6 +19171,84 @@
       "record": null,
       "retrieved_at": "2026-08-18T04:25:28.127246Z",
       "status": "not_found"
+    },
+    "crossref:title:89f600e070018f2979adb74e21abc005da3f61928ae9bdea5d95071c081e23a2": {
+      "expires_at": "2026-12-26T00:37:06.854585Z",
+      "record": {
+        "abstract": "Abstract Machine vision for real-time spatiotemporal data processing is ubiquitous at the edge, from smartphones to robotics. However, processing optical data electronically faces fundamental bottlenecks in energy-time efficiency and spatiotemporal resolution. Here, we utilize persistent-luminescence memlumors to construct an all-optical reservoir-computing system capable of directly processing real-world video signals. Optical inputs passively update the memlumor’s metastable state, producing history-dependent photoluminescence that co-locates sensing, fading memory, and nonlinear feature mapping. This physical reservoir achieves sub-1 μm spatial addressability, stores femtosecond-duration excitation pulses, and feeds a passive optical readout with a 2.67 ns propagation latency. Beyond demonstrating fully optical noise reduction and motion perception, our end-to-end architecture performs human-action recognition with 90.37% action accuracy, 99.92% direction accuracy, and 0.072 arb. units speed-estimation MAE. By entirely eliminating electronic signal processing during inference, these results establish memristive luminescence as a physical reservoir layer for all-optical machine vision for edge intelligence.",
+        "arxiv_id": null,
+        "authors": [
+          {
+            "name": "Dingchen Wang",
+            "orcid": null
+          },
+          {
+            "name": "Anran Yuan",
+            "orcid": null
+          },
+          {
+            "name": "Songrui Wei",
+            "orcid": "https://orcid.org/0000-0002-3337-3466"
+          },
+          {
+            "name": "Shaocong Wang",
+            "orcid": "https://orcid.org/0000-0002-7195-8676"
+          },
+          {
+            "name": "Shilei Dai",
+            "orcid": "https://orcid.org/0000-0002-5849-0503"
+          },
+          {
+            "name": "Yang Jiang",
+            "orcid": "https://orcid.org/0000-0002-5430-2931"
+          },
+          {
+            "name": "Xiao Tang",
+            "orcid": null
+          },
+          {
+            "name": "Kunbin Huang",
+            "orcid": null
+          },
+          {
+            "name": "Zhongjun Li",
+            "orcid": null
+          },
+          {
+            "name": "Jianqing Li",
+            "orcid": "https://orcid.org/0000-0002-6768-1483"
+          },
+          {
+            "name": "Renjing Xu",
+            "orcid": null
+          },
+          {
+            "name": "Shiming Zhang",
+            "orcid": "https://orcid.org/0000-0002-9727-028X"
+          },
+          {
+            "name": "Han Zhang",
+            "orcid": "https://orcid.org/0000-0002-3185-5680"
+          },
+          {
+            "name": "Zhongrui Wang",
+            "orcid": "https://orcid.org/0000-0003-2264-0677"
+          }
+        ],
+        "cited_by_count": 0,
+        "doi": "10.1038/s41467-026-80117-3",
+        "landing_page": "https://doi.org/10.1038/s41467-026-80117-3",
+        "open_access_url": null,
+        "openalex_id": null,
+        "provider": "crossref",
+        "provider_id": "10.1038/s41467-026-80117-3",
+        "publication_date": "2026-12-15",
+        "title": "Memristive luminescence for all-optical machine vision",
+        "venue": "Nature Communications",
+        "year": 2026
+      },
+      "retrieved_at": "2026-12-19T00:37:06.854585Z",
+      "status": "found"
     },
     "crossref:title:8ab23b9cbb37740681160df3b8bd4b4a27bf41a25f427de83fc9b80dfdb3e724": {
       "expires_at": "2026-10-19T01:18:20.577879Z",
@@ -19292,6 +19608,12 @@
       "expires_at": "2026-09-14T01:06:40.796980Z",
       "record": null,
       "retrieved_at": "2026-09-07T01:06:40.796980Z",
+      "status": "not_found"
+    },
+    "crossref:title:942b24a4dc673d49bba53e6e7c34e0b30cf741dfc29e8e0f8de6fb70c81aa96e": {
+      "expires_at": "2026-12-26T00:36:59.139776Z",
+      "record": null,
+      "retrieved_at": "2026-12-19T00:36:59.139776Z",
       "status": "not_found"
     },
     "crossref:title:9457f9a62a9cc67ae43a3406a08c7fea78015add55f2786d1e5d1d276b30a0c4": {
@@ -20664,6 +20986,12 @@
       "expires_at": "2026-12-09T00:55:18.912037Z",
       "record": null,
       "retrieved_at": "2026-12-02T00:55:18.912037Z",
+      "status": "not_found"
+    },
+    "crossref:title:b67f0c1526806d73db1d060e1d26b41b6c8b38854fee67b06c28c245529e4f39": {
+      "expires_at": "2026-12-26T00:37:08.667507Z",
+      "record": null,
+      "retrieved_at": "2026-12-19T00:37:08.667507Z",
       "status": "not_found"
     },
     "crossref:title:b6bc135d4b05678fe79ea75798a3299c14588cf0abc03f086b53d0a38f0ad0d6": {
@@ -23714,6 +24042,12 @@
       "retrieved_at": "2026-09-18T01:02:29.783219Z",
       "status": "found"
     },
+    "crossref:title:f1b581e452142aa6a4ba683fc78a4e1dfe8c29e231a8ae1a44fb5d42dfdc9f41": {
+      "expires_at": "2026-12-26T00:37:01.635986Z",
+      "record": null,
+      "retrieved_at": "2026-12-19T00:37:01.635986Z",
+      "status": "not_found"
+    },
     "crossref:title:f2e1b5b286ffb2c826fb063e3e0eebaca5af8c1a7146595e4bd056202262058e": {
       "expires_at": "2026-09-22T01:03:35.043496Z",
       "record": {
@@ -26260,6 +26594,64 @@
         "year": 2026
       },
       "retrieved_at": "2026-12-01T00:59:35.729721Z",
+      "status": "found"
+    },
+    "openalex:doi:10.1002/lpor.72337": {
+      "expires_at": "2027-01-18T00:37:15.328029Z",
+      "record": {
+        "abstract": "Diffractive neural networks (DNNs) offer unique advantages in object recognition due to high speed and low power consumption. However, existing DNNs are limited to recognizing fixed‐orientation, single‐target standard datasets (digits, fashion), failing to handle real‐world object complexities of distance, position, class, direction, and multi‐target coexistence. To address this, we propose a multi‐pattern and multi‐target DNN (MPT‐DNN) based on a single‐layer terahertz metasurface. First, for multi‐pattern recognition (distance, position, class, direction), we innovatively introduce size‐based distance mapping and a polarization decoupling method, enabling the metasurface to simultaneously classify 16 vehicle categories. Meanwhile, a direction‐generalization training strategy is incorporated to learn orientation‐robust features of inputs. Experimental classification accuracies reach 95% and 93% for near and far vehicles, with accurate recognition across driving directions. Moreover, we for the first time demonstrate a distinct multi‐target classification method that directly trains single‐target images of four spatial sequences and exploits inherent output field orthogonality to naturally extend the network to multi‐target (2,3,4‐target) inputs. Unlike existing approaches, this method requires no additional multi‐target training and avoids deviations of phase multiplexing. Simulated accuracies exceed 80% for multi‐target vehicles, with the method experimentally validated. The metasurface‐enabled MPT‐DNN demonstrates significant potential for massively parallel processing and intelligent visual perception.",
+        "arxiv_id": null,
+        "authors": [
+          {
+            "name": "Zhichen Mao",
+            "orcid": "https://orcid.org/0009-0007-2384-044X"
+          },
+          {
+            "name": "Huijun Zhao",
+            "orcid": null
+          },
+          {
+            "name": "Yunyun Ji",
+            "orcid": "https://orcid.org/0000-0001-5008-9304"
+          },
+          {
+            "name": "Yu Hou",
+            "orcid": null
+          },
+          {
+            "name": "Mingyang Gong",
+            "orcid": null
+          },
+          {
+            "name": "Hao Wang",
+            "orcid": "https://orcid.org/0009-0001-3237-5005"
+          },
+          {
+            "name": "Jierong Cheng",
+            "orcid": "https://orcid.org/0000-0001-5471-5085"
+          },
+          {
+            "name": "Shengjiang Chang",
+            "orcid": "https://orcid.org/0000-0001-7127-4728"
+          },
+          {
+            "name": "Fei Fan",
+            "orcid": "https://orcid.org/0000-0001-7763-1992"
+          }
+        ],
+        "cited_by_count": 0,
+        "doi": "10.1002/lpor.72337",
+        "landing_page": "https://doi.org/10.1002/lpor.72337",
+        "open_access_url": null,
+        "openalex_id": "https://openalex.org/W7247715677",
+        "provider": "openalex",
+        "provider_id": "https://openalex.org/W7247715677",
+        "publication_date": "2026-12-07",
+        "title": "Multi‐Pattern and Multi‐Target Diffractive Neural Network Using a Single‐Layer Terahertz Metasurface",
+        "venue": "Laser & Photonics Review",
+        "year": 2026
+      },
+      "retrieved_at": "2026-12-19T00:37:15.328029Z",
       "status": "found"
     },
     "openalex:doi:10.1002/mats.70059": {
@@ -29242,6 +29634,52 @@
       "retrieved_at": "2026-09-22T01:02:19.827392Z",
       "status": "found"
     },
+    "openalex:doi:10.1016/j.engappai.2026.116958": {
+      "expires_at": "2027-01-18T00:37:22.403171Z",
+      "record": {
+        "abstract": null,
+        "arxiv_id": "https://arxiv.org/abs/2612.19938",
+        "authors": [
+          {
+            "name": "Mingying Li",
+            "orcid": null
+          },
+          {
+            "name": "Pengkun Zou",
+            "orcid": null
+          },
+          {
+            "name": "Jinyu Liu",
+            "orcid": null
+          },
+          {
+            "name": "Ruoyi Hao",
+            "orcid": "https://orcid.org/0009-0000-0341-6763"
+          },
+          {
+            "name": "Hongliang Ren",
+            "orcid": null
+          },
+          {
+            "name": "Yang Zhang",
+            "orcid": "https://orcid.org/0000-0002-4170-4798"
+          }
+        ],
+        "cited_by_count": 0,
+        "doi": "10.1016/j.engappai.2026.116958",
+        "landing_page": "https://doi.org/10.1016/j.engappai.2026.116958",
+        "open_access_url": "https://arxiv.org/abs/2612.19938",
+        "openalex_id": "https://openalex.org/W7252307943",
+        "provider": "openalex",
+        "provider_id": "https://openalex.org/W7252307943",
+        "publication_date": "2026-12-16",
+        "title": "Efficient fault detection for freight train images via training-free neural architecture search",
+        "venue": "Engineering Applications of Artificial Intelligence",
+        "year": 2026
+      },
+      "retrieved_at": "2026-12-19T00:37:22.403171Z",
+      "status": "found"
+    },
     "openalex:doi:10.1016/j.engstruct.2026.124076": {
       "expires_at": "2026-12-15T00:44:13.756562Z",
       "record": {
@@ -31968,6 +32406,84 @@
       "retrieved_at": "2026-11-18T00:42:41.701306Z",
       "status": "found"
     },
+    "openalex:doi:10.1038/s41467-026-80117-3": {
+      "expires_at": "2027-01-18T00:37:06.932781Z",
+      "record": {
+        "abstract": "Machine vision for real-time spatiotemporal data processing is ubiquitous at the edge, from smartphones to robotics. However, processing optical data electronically faces fundamental bottlenecks in energy-time efficiency and spatiotemporal resolution. Here, we utilize persistent-luminescence memlumors to construct an all-optical reservoir-computing system capable of directly processing real-world video signals. Optical inputs passively update the memlumor’s metastable state, producing history-dependent photoluminescence that co-locates sensing, fading memory, and nonlinear feature mapping. This physical reservoir achieves sub-1 μm spatial addressability, stores femtosecond-duration excitation pulses, and feeds a passive optical readout with a 2.67 ns propagation latency. Beyond demonstrating fully optical noise reduction and motion perception, our end-to-end architecture performs human-action recognition with 90.37% action accuracy, 99.92% direction accuracy, and 0.072 arb. units speed-estimation MAE. By entirely eliminating electronic signal processing during inference, these results establish memristive luminescence as a physical reservoir layer for all-optical machine vision for edge intelligence.",
+        "arxiv_id": null,
+        "authors": [
+          {
+            "name": "Dingchen Wang",
+            "orcid": "https://orcid.org/0000-0003-3747-1626"
+          },
+          {
+            "name": "Anran Yuan",
+            "orcid": null
+          },
+          {
+            "name": "Songrui Wei",
+            "orcid": "https://orcid.org/0000-0002-3337-3466"
+          },
+          {
+            "name": "Shaocong Wang",
+            "orcid": "https://orcid.org/0000-0002-7195-8676"
+          },
+          {
+            "name": "Shilei Dai",
+            "orcid": "https://orcid.org/0000-0002-5849-0503"
+          },
+          {
+            "name": "Yang Jiang",
+            "orcid": "https://orcid.org/0000-0002-5430-2931"
+          },
+          {
+            "name": "Xiao Tang",
+            "orcid": null
+          },
+          {
+            "name": "Kunbin Huang",
+            "orcid": null
+          },
+          {
+            "name": "Zhongjun Li",
+            "orcid": null
+          },
+          {
+            "name": "Jianqing Li",
+            "orcid": "https://orcid.org/0000-0002-6768-1483"
+          },
+          {
+            "name": "Renjing Xu",
+            "orcid": null
+          },
+          {
+            "name": "Shiming Zhang",
+            "orcid": "https://orcid.org/0000-0002-9727-028X"
+          },
+          {
+            "name": "Han Zhang",
+            "orcid": "https://orcid.org/0000-0002-3185-5680"
+          },
+          {
+            "name": "Zhongrui Wang",
+            "orcid": "https://orcid.org/0000-0003-2264-0677"
+          }
+        ],
+        "cited_by_count": 0,
+        "doi": "10.1038/s41467-026-80117-3",
+        "landing_page": "https://doi.org/10.1038/s41467-026-80117-3",
+        "open_access_url": "https://doi.org/10.1038/s41467-026-80117-3",
+        "openalex_id": "https://openalex.org/W7252492966",
+        "provider": "openalex",
+        "provider_id": "https://openalex.org/W7252492966",
+        "publication_date": "2026-12-15",
+        "title": "Memristive luminescence for all-optical machine vision",
+        "venue": "Nature Communications",
+        "year": 2026
+      },
+      "retrieved_at": "2026-12-19T00:37:06.932781Z",
+      "status": "found"
+    },
     "openalex:doi:10.1038/s41467-026-80140-4": {
       "expires_at": "2027-01-13T00:53:47.386110Z",
       "record": {
@@ -33632,6 +34148,52 @@
       "retrieved_at": "2026-08-27T16:32:37.782031Z",
       "status": "found"
     },
+    "openalex:doi:10.1088/1361-6633/aed008": {
+      "expires_at": "2027-01-18T00:37:24.293981Z",
+      "record": {
+        "abstract": "Recent advances at the intersection of condensed matter physics and artificial intelligence are opening new directions in spintronics. As magnetic devices approach the nanometer scale, continued scaling is increasingly limited by superparamagnetic instability and Joule heating, posing challenges for conventional magnetic memory technologies and motivating the exploration of more complex magnetic phenomena, including topological spin textures and ultrafast antiferromagnetic dynamics. Traditional numerical methods face growing challenges due to rising computational costs and limited capabilities for inverse design. This topical review presents a roadmap for integrating Physics-Informed Neural Networks (PINNs) and Scientific Machine Learning (SciML) into spintronic research. Recent advances in differentiable micromagnetics, exemplified by NeuralMAG, are discussed alongside geometric deep-learning foundation models such as DeepH-pack, which enable efficient discovery of magnetic materials and estimation of Hamiltonian parameters from experimental imaging. Moving from modeling to engineering, the review highlights emerging approaches to inverse design, in which physics-constrained optimization enables the automated development of spintronic devices, including magnonic logic gates and skyrmion-based storage devices. The convergence of artificial intelligence and hardware is also examined, as spintronic devices evolve into neuromorphic platforms capable of implementing physical neural networks and stochastic solvers such as NeuroPDE. Finally, key challenges including spectral bias and stiff dynamics are discussed, together with emerging directions such as autonomous laboratories and quantum physics-informed learning.",
+        "arxiv_id": "https://arxiv.org/abs/2612.21899",
+        "authors": [
+          {
+            "name": "Fengjun Zhuo",
+            "orcid": "https://orcid.org/0000-0001-9984-6329"
+          },
+          {
+            "name": "Zhenyu Dai",
+            "orcid": "https://orcid.org/0000-0001-6135-7749"
+          },
+          {
+            "name": "Mengchao Jiang",
+            "orcid": null
+          },
+          {
+            "name": "Aurélien Manchon",
+            "orcid": "https://orcid.org/0000-0002-4768-293X"
+          },
+          {
+            "name": "Hongxin Yang",
+            "orcid": "https://orcid.org/0000-0003-2627-0888"
+          },
+          {
+            "name": "Zhenxiang Cheng",
+            "orcid": null
+          }
+        ],
+        "cited_by_count": 0,
+        "doi": "10.1088/1361-6633/aed008",
+        "landing_page": "https://doi.org/10.1088/1361-6633/aed008",
+        "open_access_url": "https://arxiv.org/abs/2612.21899",
+        "openalex_id": "https://openalex.org/W7252486798",
+        "provider": "openalex",
+        "provider_id": "https://openalex.org/W7252486798",
+        "publication_date": "2026-12-17",
+        "title": "Physics-informed machine learning in spintronics: From modeling and inverse problems to neuromorphic and autonomous systems",
+        "venue": "Reports on Progress in Physics",
+        "year": 2026
+      },
+      "retrieved_at": "2026-12-19T00:37:24.293981Z",
+      "status": "found"
+    },
     "openalex:doi:10.1088/1361-665x/aeb2ca/meta": {
       "expires_at": "2026-11-15T00:57:51.150122Z",
       "record": null,
@@ -33745,6 +34307,12 @@
       },
       "retrieved_at": "2026-12-11T00:48:42.293341Z",
       "status": "found"
+    },
+    "openalex:doi:10.1088/1742-6596/3373/1/012002/pdf": {
+      "expires_at": "2027-01-18T00:37:11.304837Z",
+      "record": null,
+      "retrieved_at": "2026-12-19T00:37:11.304837Z",
+      "status": "not_found"
     },
     "openalex:doi:10.1088/2040-8986/aeccf8/meta": {
       "expires_at": "2027-01-14T00:48:49.670658Z",
@@ -46132,6 +46700,32 @@
       "retrieved_at": "2026-12-14T00:53:48.130919Z",
       "status": "found"
     },
+    "openalex:doi:10.5281/zenodo.25319992": {
+      "expires_at": "2027-01-18T00:37:17.477282Z",
+      "record": {
+        "abstract": "This record provides the conceptual preprint and reproducible Python simulation suite for a passive, spatially incoherent optical preprocessor based on c-cut monocrystalline sapphire (α-Al₂O₃) designed for operation across 20–600 °C under elevated ionizing radiation and electromagnetic interference (EMI). Architecture OverviewTo avoid the differential phase sensitivity of coherent diffractive neural networks (D2NNs) under thermal gradients, the proposed architecture implements incoherent non-negative matrix summation using an evacuated two-element sapphire Fourier combiner illuminated by a broadband, low-coherence 1064 nm Yb-ASE source (Δλ = 10 nm, Δν = 2.648 THz, truncated-Gaussian B_eff = 2.553 THz). The passive optical core consists of:• Element 1: A 1 mm c-cut sapphire wafer carrying an 8-level blazed diffractive optical element (DOE, θ₁ = 3.5°) with a 16×16 channel grid (1×1 mm pitch on a 16×16 mm active zone), where each pixel is area-partitioned into four 500×500 μm quadrants (discrete weights 0, 25%, 50%, 75%, 100%).• Element 2: A spherical plano-convex c-cut sapphire Fourier lens (f = 80 mm, R_curv = 60.36 mm, DOE-to-lens gap g₀ = 4.0 mm) housed in an evacuated black α-Al₂O₃ ceramic barrel.• Output Stage (Scenario A): Four Ø600 μm (NA = 0.22) output sapphire fibers placed in the upper focal half-plane, feeding a remote cold analog differential comparator via 10 nm cold bandpass filters. Key Parametric Findings• Optical Budget & Noise: Restricting monolithic moth-eye AR (R = 1.0%) strictly to smooth surfaces yields 71.68% (−1.45 dB) combiner transmission and a ≤ 0.26% 2-bounce reflection bound. Against 7.06 nW narrowband blackbody background at 600 °C, a 1.0 W ASE source delivers 8.82–11.59 mW at the winning port (optical SBR = 61.0–62.2 dB; one-sided electrical photodiode SNR = 81.1–84.2 dB in 10 kHz).• 3D Ray Tracing & Order Separation: Full 3D vector Snell skew-ray tracing over 20–600 °C (±1.0 ppm/K ceramic CTE mismatch, 1059–1069 nm edges, 15 μm assembly tolerance) bounds ray offsets to ≤ 144.3 μm inside the 300 μm core radius (max RMS = 75.53 μm, arrival angle ≤ 11.44°), with analytically normalized 2D Fraunhofer capture of 85.9–89.4% and ≈3.28 mm (3.275 mm) minimum center clearance to checked parasitic orders.• Classification & Tradeoffs: Across a 5-device fixed-mismatch ensemble (20% dropout, 10% clutter, 1% asymmetric stray bias into C1, ±5% port gain, ±2% passive weight drift), synthetic 4-class accuracy reaches 99.16 ± 0.47% (92.8% of frames ≥ 1.0 dB margin; 75.12% worst-case under 7×7 correlated soot occlusion). Compared to a direct fiber bundle at 256 channels, the combiner reduces photoreceivers by 64× and hermetic feedthroughs by 51.4×, with a full 2D recurring boundary cost break-even band of 6.5–34.0 channels (excluding NRE). Package Contents• DAISY_Sapphire_Fourier_Combiner_Preprint.pdf — Full conceptual preprint (11 pages) with embedded 300 DPI figures and tables.• Reproducible ZIP package — Contains the preprint PDF, README.md, four self-contained Python scripts (scripts/01_energy_budget.py through scripts/04_tradeoff_boundary.py; NumPy + Matplotlib only), and pre-generated 300 DPI figures (results/fig1–fig4). Scope Note: This work is a conceptual design and parametric feasibility analysis; vector RCWA synthesis, 3D thermomechanical FEA, and 600 °C experimental qualification remain next-stage engineering tasks. Contact & Permissions: DAISY Research Group — daisylabofficial@pm.me",
+        "arxiv_id": null,
+        "authors": [
+          {
+            "name": "Roman Goncharenko",
+            "orcid": "https://orcid.org/0009-0004-9795-2960"
+          }
+        ],
+        "cited_by_count": 0,
+        "doi": "10.5281/zenodo.25319992",
+        "landing_page": "https://doi.org/10.5281/zenodo.25319992",
+        "open_access_url": "https://doi.org/10.5281/zenodo.25319992",
+        "openalex_id": "https://openalex.org/W7252690985",
+        "provider": "openalex",
+        "provider_id": "https://openalex.org/W7252690985",
+        "publication_date": "2026-12-17",
+        "title": "Passive Incoherent Monocrystalline Sapphire Fourier Combiner (1064 nm ASE) for Optical Preprocessing in Extreme Environments: Conceptual Architecture and Parametric Feasibility Analysis",
+        "venue": "Zenodo (CERN European Organization for Nuclear Research)",
+        "year": 2026
+      },
+      "retrieved_at": "2026-12-19T00:37:17.477282Z",
+      "status": "found"
+    },
     "openalex:doi:10.54941/ahfe1008074": {
       "expires_at": "2027-01-08T00:41:59.924401Z",
       "record": {
@@ -47709,6 +48303,12 @@
       "retrieved_at": "2026-12-06T00:44:11.300240Z",
       "status": "not_found"
     },
+    "openalex:title:0a8929cf0b597fee39991d0e958f97055cf46ac50f6a8e006463b9f6edb0533a": {
+      "expires_at": "2026-12-26T00:37:27.951473Z",
+      "record": null,
+      "retrieved_at": "2026-12-19T00:37:27.951473Z",
+      "status": "not_found"
+    },
     "openalex:title:0ab41159a763e6e4171865e08921cc0bd46b130b6df390497eeecd9f22ef539f": {
       "expires_at": "2026-12-22T00:48:52.106617Z",
       "record": {
@@ -47984,6 +48584,60 @@
       "record": null,
       "retrieved_at": "2026-12-04T01:12:19.065022Z",
       "status": "not_found"
+    },
+    "openalex:title:189ac10c371bdc8fc2182ade069453e158b19776cf236334c85eba2b9f9b0468": {
+      "expires_at": "2026-12-26T00:37:04.153036Z",
+      "record": {
+        "abstract": "Vision sensors for edge intelligence require fast, energy-efficient processing, yet electronic feature extraction consumes substantial computational resources. Optical front-end processing can offload this computation from downstream digital processors, but existing implementations rely on task-specific optimization and bulky optical components, which limit versatility and system integration. Here, we propose a versatile meta-optical vision sensor (MOVS) that uses a single ultracompact passive metasurface to perform parallel optical convolution. MOVS integrates predesigned multichannel kernels encoded with vortex phases and directional phase steps into the metasurface through spatial multiplexing. The metasurface enables single-shot extraction of edge, contour, and orientation features before photodetection, serving as a task-agnostic feature extractor without requiring redesign for diverse vision tasks. With a lightweight, programmable digital backend, we demonstrate high-accuracy target classification and video action recognition, together with noise-robust imaging. MOVS reduces inference latency and energy consumption on a central processing unit (CPU) by more than $1{,}200\\times$ relative to fully electronic implementations of the same pipelines. Our results provide a pathway toward high-performance vision sensing for autonomous driving, wearable devices, and robotics.",
+        "arxiv_id": "https://arxiv.org/abs/2612.22124",
+        "authors": [
+          {
+            "name": "Danlin Xu",
+            "orcid": null
+          },
+          {
+            "name": "Yuchen Ma",
+            "orcid": null
+          },
+          {
+            "name": "Haoyu Yue",
+            "orcid": null
+          },
+          {
+            "name": "Wenyang Hu",
+            "orcid": "https://orcid.org/0000-0003-2059-1453"
+          },
+          {
+            "name": "Guangzhou Geng",
+            "orcid": null
+          },
+          {
+            "name": "Baogang Quan",
+            "orcid": "https://orcid.org/0000-0003-0836-5189"
+          },
+          {
+            "name": "Yunhui Gao",
+            "orcid": "https://orcid.org/0000-0002-2491-5673"
+          },
+          {
+            "name": "Liangcai Cao",
+            "orcid": null
+          }
+        ],
+        "cited_by_count": 0,
+        "doi": "10.48550/arxiv.2612.22124",
+        "landing_page": "https://arxiv.org/abs/2612.22124",
+        "open_access_url": "https://arxiv.org/abs/2612.22124",
+        "openalex_id": "https://openalex.org/W7252442093",
+        "provider": "openalex",
+        "provider_id": "https://openalex.org/W7252442093",
+        "publication_date": "2026-12-14",
+        "title": "A versatile meta-optical vision sensor for efficient perception",
+        "venue": "arXiv",
+        "year": 2026
+      },
+      "retrieved_at": "2026-12-19T00:37:04.153036Z",
+      "status": "found"
     },
     "openalex:title:191215f2e5b226bc45eb8e92b38dad56f76360ff1352fdbc96b7ab8c5dac130b": {
       "expires_at": "2026-10-10T01:04:39.319738Z",
@@ -48357,6 +49011,32 @@
         "year": 2026
       },
       "retrieved_at": "2026-10-18T01:04:55.442479Z",
+      "status": "found"
+    },
+    "openalex:title:2006b33412dd0dc3e5bf98f9c360a0ace066b9fe98995c07230b0a7b1c38e914": {
+      "expires_at": "2026-12-26T00:37:24.136504Z",
+      "record": {
+        "abstract": "Weight-Space Programming (WSP) adapts neural weights without backpropagation via scripts authored by large language models (LLMs), often causing multi-turn debugging and zero-score failures. How much of WSP requires an LLM, and how much reduces to closed-form linear algebra? We formalize Forward Weight-Space Programming (FWSP), expressing diverse neural editing problems as retention-protected analytic weight-space optimization compiled directly into permanent, hook-free checkpoints; FWSP runs standalone on forward-observable edits and serves as a compilation backend for LLM planners. Under unmodified evaluators across five November 2026 benchmarks, standalone FWSP leads OpenWSP behavioral editing (86.49, 0/14 failures vs. AlphaEdit 77.20 and GPT-6.1 Sol 77.93), outperforms Claude Opus 5.5 on WeightBench loop termination (0.373 vs. 0.284), and improves over WeightCode, TIME, and WeightLoop; exposed as tools, FWSP lifts live agents (Kimi-K3.1 from 10.33 to 65.66, DeepSeek-V4.1-Flash from 0.37 to 39.56). Across seven modalities and 35 models, ablations against AlphaEdit, LEACE, and sequential RegMean plus forward predictors (87.5% solver-routing and protection-gating accuracy) map where analytic editing succeeds and where gradients remain required.",
+        "arxiv_id": "https://arxiv.org/abs/2611.34612",
+        "authors": [
+          {
+            "name": "Lin Yao",
+            "orcid": null
+          }
+        ],
+        "cited_by_count": 2,
+        "doi": "10.48550/arxiv.2611.34612",
+        "landing_page": "https://arxiv.org/abs/2611.34612",
+        "open_access_url": "https://arxiv.org/abs/2611.34612",
+        "openalex_id": "https://openalex.org/W7240075380",
+        "provider": "openalex",
+        "provider_id": "https://openalex.org/W7240075380",
+        "publication_date": "2026-11-25",
+        "title": "Do We Really Need an LLM for Weight-Space Programming? A Unified Forward-Only Optimization Framework and Its Capability Boundaries",
+        "venue": "arXiv",
+        "year": 2026
+      },
+      "retrieved_at": "2026-12-19T00:37:24.136504Z",
       "status": "found"
     },
     "openalex:title:204f7f763ddd9b0ee0bfdf004597a2550f5e0e7c63ab7bef2e97e860f795b4b1": {
@@ -49841,6 +50521,64 @@
       "retrieved_at": "2026-10-16T00:57:51.690692Z",
       "status": "found"
     },
+    "openalex:title:4273015f23e8460adbf05dbc77c559057da11a5c660286658db99cc8888eee0f": {
+      "expires_at": "2026-12-26T00:37:11.164762Z",
+      "record": {
+        "abstract": "Monolithic integration remains challenging for optical neural networks, as input encoding, programmable phase control, and nonlinear activation typically rely on distinct device technologies. Here we demonstrate monolithic graphene-silicon photonics integrating electro-absorption modulators, Mach-Zehnder phase shifters, and nonlinear microrings. The modulator exhibits a modulation depth of 8 dB, an electro-optic bandwidth of 33 GHz, and an open eye diagram at 50 Gbit/s, with a capacitive switching energy of 86 fJ/bit. The 50-micrometer-long phase shifter achieves an extrapolated half-wave voltage-length product of 0.352 V cm. The microring enables reconfigurable nonlinear activation, providing at least nine reconstructed activation responses through gate-voltage and wavelength tuning. Neural-network experiments achieve 84.16% peak CIFAR-10 test accuracy and a mean average precision of 0.552 on the Common Objects in Context val2017 subset. We further project a throughput of 409.6 TOPS for a 64 x 64 implementation of the architecture. These results establish a foundation for scalable, energy-efficient optical neural networks through monolithic graphene-silicon photonics.",
+        "arxiv_id": "https://arxiv.org/abs/2612.20005",
+        "authors": [
+          {
+            "name": "Ting Wang",
+            "orcid": null
+          },
+          {
+            "name": "Zhengyi Cao",
+            "orcid": null
+          },
+          {
+            "name": "Zhenyu Zhao",
+            "orcid": "https://orcid.org/0000-0002-6958-9525"
+          },
+          {
+            "name": "Haiqi Guan",
+            "orcid": null
+          },
+          {
+            "name": "Wei Cheng",
+            "orcid": null
+          },
+          {
+            "name": "Jiagui Wu",
+            "orcid": "https://orcid.org/0000-0003-2743-5162"
+          },
+          {
+            "name": "Yun Wu",
+            "orcid": null
+          },
+          {
+            "name": "Zengguang Cheng",
+            "orcid": "https://orcid.org/0000-0002-2204-3429"
+          },
+          {
+            "name": "Junjia Wang",
+            "orcid": "https://orcid.org/0000-0003-0872-4794"
+          }
+        ],
+        "cited_by_count": 0,
+        "doi": "10.48550/arxiv.2612.20005",
+        "landing_page": "https://arxiv.org/abs/2612.20005",
+        "open_access_url": "https://arxiv.org/abs/2612.20005",
+        "openalex_id": "https://openalex.org/W7252308128",
+        "provider": "openalex",
+        "provider_id": "https://openalex.org/W7252308128",
+        "publication_date": "2026-12-12",
+        "title": "Monolithic graphene-silicon photonics for optical neural networks",
+        "venue": "arXiv",
+        "year": 2026
+      },
+      "retrieved_at": "2026-12-19T00:37:11.164762Z",
+      "status": "found"
+    },
     "openalex:title:429cf900145140d3770ae629c4b5d1ffee3d87d4cbc53247a7e13a950e55ed76": {
       "expires_at": "2026-10-30T01:02:33.157131Z",
       "record": {
@@ -51059,6 +51797,40 @@
       "retrieved_at": "2026-09-04T01:00:19.227276Z",
       "status": "not_found"
     },
+    "openalex:title:625ab5920703ef80b54a0caf6c09b638139a5b009f563e5e4f22349931bc133e": {
+      "expires_at": "2026-12-26T00:37:15.148218Z",
+      "record": {
+        "abstract": "This research presents a time-domain analysis of a vehicle suspension system to determine its globally optimal structure. The quarter car suspension system is represented by a two-degree-of-freedom (2-DOF) linear mathematical model, supposing rigid body lumped masses for the sprung and unsprung components, linear spring and damper features. The main problem addressed is that united comfort-road handling objective function is non-smooth and arithmetically inconsistent due to switching dynamics which poses a massive challenge for standard gradient-based optimization, causing traditional gradient-based algorithms to fail. To overcome this, a gradient-free Global Search optimization framework is implemented. The optimization variables include both sprung stiffness and damping coefficients behaviour are analysed across different levels of control authority. The algorithm evaluates a single objective function to minimize a weighted combination of sprung mass acceleration (ride comfort) and tire deflection (road handling). This optimization is bounded by the suspension working space limits like the suspension deflection between the sprung mass (the vehicle body) and unsprung mass (the wheel assembly) to prevent bottoming out. Previous studies suggest handling non-smoothness by expanding finite difference step sizes, while Global Search approach (a gradient-free method) escaping local minima without altering gradient steps.",
+        "arxiv_id": null,
+        "authors": [
+          {
+            "name": "Muna Khalil Shehan",
+            "orcid": null
+          },
+          {
+            "name": "Haydar M. Razoqe",
+            "orcid": null
+          },
+          {
+            "name": "Abdulsatar Kh. Shihan Al-Jumaili",
+            "orcid": null
+          }
+        ],
+        "cited_by_count": 0,
+        "doi": "10.1088/1742-6596/3373/1/012002",
+        "landing_page": "https://doi.org/10.1088/1742-6596/3373/1/012002",
+        "open_access_url": "https://doi.org/10.1088/1742-6596/3373/1/012002",
+        "openalex_id": "https://openalex.org/W7251768904",
+        "provider": "openalex",
+        "provider_id": "https://openalex.org/W7251768904",
+        "publication_date": "2026-12-01",
+        "title": "Optimal Design of an Active Suspension System Using Global Search Optimization",
+        "venue": "Journal of Physics Conference Series",
+        "year": 2026
+      },
+      "retrieved_at": "2026-12-19T00:37:15.148218Z",
+      "status": "found"
+    },
     "openalex:title:62cead5d64694deb1e6b51dfe4a48042b73a6d7a7e22db6c1912f441d25b8225": {
       "expires_at": "2026-09-08T01:13:18.205309Z",
       "record": {
@@ -51139,6 +51911,68 @@
         "year": 2026
       },
       "retrieved_at": "2026-12-06T00:44:21.201624Z",
+      "status": "found"
+    },
+    "openalex:title:652770b7fd905356382cdfecf864da2b3506b5018ad3faacdbd522b9315fee0e": {
+      "expires_at": "2026-12-26T00:37:26.058326Z",
+      "record": {
+        "abstract": "The performance of an optical neural network (ONN) is set not only by its trained parameters but also by its physical configuration-the number, size, and arrangement of its optical elements. Because the capacity of a configuration becomes known only after costly full-wave training, configurations are still chosen largely by trial and error. Here, we present Information-geometric Design Exploration and Assessment (IDEA), a framework that uses the Fisher information of the ONN output distribution to guide design both before and after training. Before training, the effective dimension of the Fisher spectrum quantifies how many distinguishable output responses a configuration supports, so that candidate configurations can be ranked without being trained. After training, pixel-level Fisher scores locate redundant elements that can be physically removed without retraining. In metasurface-based scattering ONNs, effective dimension anticipates how trained accuracy depends on pixel size and parameter count, including the onset of diminishing returns, at less than 5% of the runtime of one training epoch. At a 30% pruning ratio, Fisher-guided pruning retains 90% Iris classification accuracy, compared with 55% for random pruning. Fabricated silicon photonic classifiers, including pruned devices, validate both stages experimentally. IDEA thus shifts ONN design from train-and-compare toward assess-then-train.",
+        "arxiv_id": "https://arxiv.org/abs/2612.23576",
+        "authors": [
+          {
+            "name": "Jingkai Song",
+            "orcid": null
+          },
+          {
+            "name": "Yichi Zhang",
+            "orcid": null
+          },
+          {
+            "name": "Qisheng Yang",
+            "orcid": null
+          },
+          {
+            "name": "Guochang Lin",
+            "orcid": null
+          },
+          {
+            "name": "Xiaoxuan Wu",
+            "orcid": null
+          },
+          {
+            "name": "Mingyuan Li",
+            "orcid": "https://orcid.org/0000-0002-9397-751X"
+          },
+          {
+            "name": "Qianqian Zhang",
+            "orcid": null
+          },
+          {
+            "name": "Yang Xu",
+            "orcid": null
+          },
+          {
+            "name": "Yi Yang",
+            "orcid": null
+          },
+          {
+            "name": "Tian-Ling Ren",
+            "orcid": null
+          }
+        ],
+        "cited_by_count": 0,
+        "doi": "10.48550/arxiv.2612.23576",
+        "landing_page": "https://arxiv.org/abs/2612.23576",
+        "open_access_url": "https://arxiv.org/abs/2612.23576",
+        "openalex_id": "https://openalex.org/W7252495867",
+        "provider": "openalex",
+        "provider_id": "https://openalex.org/W7252495867",
+        "publication_date": "2026-12-15",
+        "title": "Information geometry for training-free screening and retraining-free pruning of optical neural networks",
+        "venue": "arXiv",
+        "year": 2026
+      },
+      "retrieved_at": "2026-12-19T00:37:26.058326Z",
       "status": "found"
     },
     "openalex:title:65682cd3f8f8d72a258c27fe5b06c5cd8785ca5eff0893e8417209e5d07066bc": {
@@ -51394,6 +52228,44 @@
       "record": null,
       "retrieved_at": "2026-12-04T01:12:22.326377Z",
       "status": "not_found"
+    },
+    "openalex:title:6ac2a093e51414b9ae49018667c5d72618ed9fbd44536c0a3996f20129cad465": {
+      "expires_at": "2026-12-26T00:37:17.296017Z",
+      "record": {
+        "abstract": "Many natural materials resist the nucleation and growth of cracks and keep carrying load once cracks have formed. Designing engineered structures that do the same is a perilous game, because their fracture response is sensitive to small changes in geometry and material. Unfortunately, the adjoint gradients that guide computational design are blind to competing crack patterns, so improving a design to resist one pattern can cause another to emerge. Nor do they account for the work gained by delaying the sudden force drops that cracks cause. We introduce Memory-Aware Gradient Enhancement (MAGE), which addresses both without additional simulations or surrogate objectives. MAGE remembers the gradients of recently simulated crack patterns, so that a design update does not trade one pattern for another, and adds to the gradient an estimate of the work gained by delaying each force drop. Across three benchmarks, MAGE designs improve the worst-case work of fracture by 31 to 72% over designs optimized with adjoint gradients alone, under up to one hundred random strength fields on body-fitted meshes. All three delay force drops, by postponing the first crack, arresting a crack in a void or carrying load through a second path. In one benchmark, the MAGE design delays its first crack until the material strength is reached at five sites rather than one, and the strength fields then select among the resulting crack patterns.",
+        "arxiv_id": "https://arxiv.org/abs/2612.19607",
+        "authors": [
+          {
+            "name": "Igor Kuszczak",
+            "orcid": "https://orcid.org/0009-0006-6802-2988"
+          },
+          {
+            "name": "Gaweł Kuś",
+            "orcid": "https://orcid.org/0009-0000-1486-6399"
+          },
+          {
+            "name": "Federico Bosi",
+            "orcid": "https://orcid.org/0000-0002-3638-5307"
+          },
+          {
+            "name": "Miguel Aníbal Bessa",
+            "orcid": "https://orcid.org/0000-0002-6216-0355"
+          }
+        ],
+        "cited_by_count": 0,
+        "doi": "10.48550/arxiv.2612.19607",
+        "landing_page": "https://arxiv.org/abs/2612.19607",
+        "open_access_url": "https://arxiv.org/abs/2612.19607",
+        "openalex_id": "https://openalex.org/W7252307435",
+        "provider": "openalex",
+        "provider_id": "https://openalex.org/W7252307435",
+        "publication_date": "2026-12-12",
+        "title": "Memory-aware gradient enhancement for fracture-resistant topology optimization",
+        "venue": "arXiv",
+        "year": 2026
+      },
+      "retrieved_at": "2026-12-19T00:37:17.296017Z",
+      "status": "found"
     },
     "openalex:title:6b0115533826a064ee0bb7aa6182c508efe8a7595937efe4b349e391caa7cfe7": {
       "expires_at": "2026-08-25T04:25:14.917858Z",
@@ -52289,6 +53161,56 @@
       "retrieved_at": "2026-12-15T00:48:54.759330Z",
       "status": "found"
     },
+    "openalex:title:8646d6fc1af03108591808f433a7f7e735f334fd0aeb838636e3622051741d94": {
+      "expires_at": "2026-12-26T00:37:20.320124Z",
+      "record": {
+        "abstract": "High-fidelity qubit control requires optimizing control pulses in a high-dimensional waveform space. Conventional methods, such as a gradient-free dressed chopped random basis (dCRAB) method, restrict waveforms to a linear combination of a limited set of basis functions, limiting expressivity and requiring many costly evaluations. We propose a deep generative optimization protocol using a variational autoencoder (VAE) that compresses 500-dimensional pulse waveforms into an 8-dimensional latent vector. The trained VAE decoder serves as an expressive waveform generator, enabling direct optimization in the low-dimensional latent space without relying on any predefined basis. Because the number of optimization variables is reduced, a direct-search optimizer can find high-fidelity pulses with fewer cost-function evaluations than conventional methods. Applied to a spin qubit under Ornstein--Uhlenbeck noise, our method reduces the average infidelity from 1.2% (best dCRAB waveform) to 0.9% at a noise correlation time of 100 us, a 25% reduction. Consistent improvement is observed across correlation times from 100 us to 0.01 us. Our approach is platform-agnostic and readily extensible to other qubit platforms, providing a scalable path to high-performance quantum control.",
+        "arxiv_id": "https://arxiv.org/abs/2612.17961",
+        "authors": [
+          {
+            "name": "Shunsuke Daimon",
+            "orcid": "https://orcid.org/0000-0001-6942-4571"
+          },
+          {
+            "name": "Genko T. Genov",
+            "orcid": "https://orcid.org/0000-0002-4538-6686"
+          },
+          {
+            "name": "Ressa S. Said",
+            "orcid": "https://orcid.org/0000-0003-4510-6397"
+          },
+          {
+            "name": "Yu‐ichiro Matsushita",
+            "orcid": "https://orcid.org/0000-0002-9254-5918"
+          },
+          {
+            "name": "Fedor Jelezko",
+            "orcid": "https://orcid.org/0000-0001-5759-3917"
+          },
+          {
+            "name": "Takeshi Ohshima",
+            "orcid": null
+          },
+          {
+            "name": "Takayuki Iwasaki",
+            "orcid": null
+          }
+        ],
+        "cited_by_count": 0,
+        "doi": "10.48550/arxiv.2612.17961",
+        "landing_page": "https://arxiv.org/abs/2612.17961",
+        "open_access_url": "https://arxiv.org/abs/2612.17961",
+        "openalex_id": "https://openalex.org/W7251523322",
+        "provider": "openalex",
+        "provider_id": "https://openalex.org/W7251523322",
+        "publication_date": "2026-12-11",
+        "title": "Deep Generative Optimization for Quantum Control",
+        "venue": "arXiv",
+        "year": 2026
+      },
+      "retrieved_at": "2026-12-19T00:37:20.320124Z",
+      "status": "found"
+    },
     "openalex:title:868b33466991620b31a192ee87b8df510a3ef61fed6e187284bb2224d98cfda0": {
       "expires_at": "2026-08-17T00:36:45.916459Z",
       "record": null,
@@ -52851,6 +53773,40 @@
         "year": 2026
       },
       "retrieved_at": "2026-09-07T01:06:41.588948Z",
+      "status": "found"
+    },
+    "openalex:title:942b24a4dc673d49bba53e6e7c34e0b30cf741dfc29e8e0f8de6fb70c81aa96e": {
+      "expires_at": "2026-12-26T00:36:59.341198Z",
+      "record": {
+        "abstract": "Scaling of computational capability without replicating the core processing hardware is one of the key challenges in machine-learning accelerators. Photonic processors can exploit several degrees of freedom for parallel computation, often by assigning streams to separately addressable channels. Supporting more streams can then require additional hardware for channel generation, routing, or detection. The proposed spatial multiplexing strategy encodes several independent inference streams in distinct regions of the transverse plane of the optical beam and jointly mixes them through multiple scattering. The resulting high-dimensional speckle-intensity pattern is used to update a shared recurrent state through digital feedback. Task-specific linear readouts are then used to make predictions from the shared recurrent photonic representation. Proof-of-principle experiments demonstrate concurrent inference on up to 32 image streams, including a mixed workload spanning four image-classification datasets. Increasing the number of sampled features in the shared state substantially mitigates the decline in balanced accuracy as the number of concurrent streams increases. Thus, sharing a single optical transformation across concurrent inference workloads offers a route to higher computational density without replicating the optical processing core. Finally, the presented architecture paves the way for multifunctional photonic processors that can take on new tasks by training new readouts on a single common optical core.",
+        "arxiv_id": "https://arxiv.org/abs/2612.24788",
+        "authors": [
+          {
+            "name": "Muhammad Waqar Iqbal",
+            "orcid": "https://orcid.org/0000-0002-5034-2741"
+          },
+          {
+            "name": "Nicolas Marsal",
+            "orcid": "https://orcid.org/0000-0002-9309-811X"
+          },
+          {
+            "name": "Damien Rontani",
+            "orcid": "https://orcid.org/0000-0002-8549-4040"
+          }
+        ],
+        "cited_by_count": 0,
+        "doi": "10.48550/arxiv.2612.24788",
+        "landing_page": "https://arxiv.org/abs/2612.24788",
+        "open_access_url": "https://arxiv.org/abs/2612.24788",
+        "openalex_id": "https://openalex.org/W7252563506",
+        "provider": "openalex",
+        "provider_id": "https://openalex.org/W7252563506",
+        "publication_date": "2026-12-15",
+        "title": "Spatial Multiplexing for Scalable Parallel Inference on a Shared Photonic Processor",
+        "venue": "arXiv",
+        "year": 2026
+      },
+      "retrieved_at": "2026-12-19T00:36:59.341198Z",
       "status": "found"
     },
     "openalex:title:9457f9a62a9cc67ae43a3406a08c7fea78015add55f2786d1e5d1d276b30a0c4": {
@@ -54570,6 +55526,44 @@
       "record": null,
       "retrieved_at": "2026-12-02T00:55:19.216025Z",
       "status": "not_found"
+    },
+    "openalex:title:b67f0c1526806d73db1d060e1d26b41b6c8b38854fee67b06c28c245529e4f39": {
+      "expires_at": "2026-12-26T00:37:08.889498Z",
+      "record": {
+        "abstract": "Planning floating offshore wind farms requires jointly optimizing annual energy production, balance of system (BoS) cost, and damage equivalent load (DEL) under mooring and site constraints. However, existing wake solvers are CPU-bound without differentiable floating coupling, discrete cable routing blocks gradients, and evolutionary algorithms converge slowly in high dimensions. This study develops a GPU-accelerated differentiable floating wake library (\\texttt{WakeX}) and a reinforcement learning-guided hybrid multi-objective optimizer (RL-WakeX). \\texttt{WakeX} unifies steady analytical and dynamic wake models with quasi-static surge, sway, and pitch equilibrium across 5, 15, and 22~MW turbines. RL-WakeX adaptively coordinates evolutionary search, clearance repair, and projected Adam refinement using exact GPU minimum spanning tree routing, a smooth cable model, and a monotonic Palmgren--Miner DEL model. \\texttt{WakeX} matches FLORIS and PyWake at a $95.7\\times$ CPU speedup over FLORIS, delivers $35.1\\times$ forward and $33.9\\times$ gradient GPU speedup at 100 turbines (RTX~5090D), and outperforms IEA Wind Task~37 baselines. Across 16 to 100 IEA~15~MW turbines (0.24 to 1.5~GW) and a nonconvex 36-direction site, RL-WakeX raises 3D hypervolume by $23.4\\%$ to $40.9\\%$ over NSGA-II (100 turbines in $67.8~\\mathrm{s}$) and yields $2.5\\times$ to $5.4\\times$ denser, $50\\%$ to $74\\%$ more uniform fronts than Multi-Start Adam. Upscaling from 15 to 22~MW cuts BoS cost by $28.5\\%$ and DEL by $4.0\\%$ at comparable levelized cost of energy. This framework enables minute-scale deep-water siting, wake-model uncertainty screening, and future layout and control co-design.",
+        "arxiv_id": "https://arxiv.org/abs/2612.22140",
+        "authors": [
+          {
+            "name": "Guodan Dong",
+            "orcid": "https://orcid.org/0000-0001-8488-8294"
+          },
+          {
+            "name": "Jianhua Qin",
+            "orcid": null
+          },
+          {
+            "name": "Xu Chang",
+            "orcid": null
+          },
+          {
+            "name": "Wenzhong Shen",
+            "orcid": null
+          }
+        ],
+        "cited_by_count": 0,
+        "doi": "10.48550/arxiv.2612.22140",
+        "landing_page": "https://arxiv.org/abs/2612.22140",
+        "open_access_url": "https://arxiv.org/abs/2612.22140",
+        "openalex_id": "https://openalex.org/W7252455386",
+        "provider": "openalex",
+        "provider_id": "https://openalex.org/W7252455386",
+        "publication_date": "2026-12-14",
+        "title": "GPU-Accelerated Differentiable Wake Modeling and Reinforcement Learning-Guided Multi-Objective Layout Optimization for Floating Offshore Wind Farms",
+        "venue": "arXiv",
+        "year": 2026
+      },
+      "retrieved_at": "2026-12-19T00:37:08.889498Z",
+      "status": "found"
     },
     "openalex:title:b6bc135d4b05678fe79ea75798a3299c14588cf0abc03f086b53d0a38f0ad0d6": {
       "expires_at": "2026-10-28T01:00:31.496198Z",
@@ -56970,6 +57964,44 @@
       "record": null,
       "retrieved_at": "2026-09-30T01:10:12.168810Z",
       "status": "not_found"
+    },
+    "openalex:title:f1b581e452142aa6a4ba683fc78a4e1dfe8c29e231a8ae1a44fb5d42dfdc9f41": {
+      "expires_at": "2026-12-26T00:37:01.809553Z",
+      "record": {
+        "abstract": "Identifying microscopic Hamiltonians that realize a desired quantum phase is an inverse problem that becomes costly as the number of tunable parameters grows. We introduce a strategy for inverse designing chiral topological phases by targeting features of their low-lying entanglement spectrum via gradient-free optimization. We illustrate this approach for integer and fractional Chern insulators in an extended Haldane model, employing infinite density-matrix renormalization group calculations. Our work broadens quantum inverse design by turning ground-state entanglement into an objective for phase search.",
+        "arxiv_id": "https://arxiv.org/abs/2612.22653",
+        "authors": [
+          {
+            "name": "Gad-David Weiss",
+            "orcid": null
+          },
+          {
+            "name": "André Grossi Fonseca",
+            "orcid": null
+          },
+          {
+            "name": "Taige Wang",
+            "orcid": null
+          },
+          {
+            "name": "Marin Soljacic",
+            "orcid": "https://orcid.org/0000-0002-7184-5831"
+          }
+        ],
+        "cited_by_count": 0,
+        "doi": "10.48550/arxiv.2612.22653",
+        "landing_page": "https://arxiv.org/abs/2612.22653",
+        "open_access_url": "https://arxiv.org/abs/2612.22653",
+        "openalex_id": "https://openalex.org/W7252417579",
+        "provider": "openalex",
+        "provider_id": "https://openalex.org/W7252417579",
+        "publication_date": "2026-12-14",
+        "title": "Entanglement-based inverse design of chiral topological phases",
+        "venue": "arXiv",
+        "year": 2026
+      },
+      "retrieved_at": "2026-12-19T00:37:01.809553Z",
+      "status": "found"
     },
     "openalex:title:f36bf0c82752b671158d2dd987786859fb4c828a1343979578795fc6c2857607": {
       "expires_at": "2026-12-06T00:45:18.479026Z",

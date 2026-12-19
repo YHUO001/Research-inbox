@@ -1,10 +1,26 @@
 # Research Inbox 长期知识库索引
 
-- 论文数：`179`
-- 更新时间：`2026-12-18T00:39:38.648308Z`
+- 论文数：`182`
+- 更新时间：`2026-12-19T00:38:41.960413Z`
 - 正文原文：`不保存`
 
 ## optical-neural-networks
+
+### Multi‐Pattern and Multi‐Target Diffractive Neural Network Using a Single‐Layer Terahertz Metasurface
+
+- DOI/链接：[10.1002/lpor.72337](https://doi.org/10.1002/lpor.72337)
+- 期刊/年份：Laser &amp; Photonics Reviews，2026
+- 摘要日期：`2026-12-19`
+- 候选 ID：`71c444db8819a27bc334d765`
+- 标签：application:多模式识别, application:多目标分类, application:车辆目标识别, architecture:unclear, hardware_validation:physical_experiment, project:optical-neural-networks
+
+### Information geometry for training-free screening and retraining-free pruning of optical neural networks
+
+- DOI/链接：[10.48550/arxiv.2612.23576](https://doi.org/10.48550/arxiv.2612.23576)
+- 期刊/年份：arXiv，2026
+- 摘要日期：`2026-12-19`
+- 候选 ID：`bf5b1630d990d695350cfb0a`
+- 标签：application:iris 分类, application:mnist 分类, application:硅光子分类器实验验证, architecture:unclear, hardware_validation:mixed, project:optical-neural-networks
 
 ### Off-axis vortex beam recognition based  on an improved optoelectronic hybrid diffractive  neural network under slant-path stratified oceanic turbulence
 
@@ -979,6 +995,14 @@ Perception
 - 标签：application:分布式声学传感（das）, application:图像分类（cifar-10、fashion-mnist、mnist）, application:语音识别（fsdd）, architecture:integrated, hardware_validation:mixed, project:optical-neural-networks
 
 ## unclassified
+
+### Memristive luminescence for all-optical machine vision
+
+- DOI/链接：[10.1038/s41467-026-80117-3](https://doi.org/10.1038/s41467-026-80117-3)
+- 期刊/年份：Nature Communications，2026
+- 摘要日期：`2026-12-19`
+- 候选 ID：`3eb5f5bfcc7d6dfc1e898cd7`
+- 标签：application:人体动作识别, application:全光噪声抑制, application:运动感知, application:速度估计, architecture:unclear, hardware_validation:physical_experiment
 
 ### Bayesian bilevel operator learning with low-rank adaptation for efficient uncertainty quantification of PDE inverse problems
 

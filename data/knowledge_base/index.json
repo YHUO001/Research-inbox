@@ -431,6 +431,13 @@
       "summary_record_sha256": "ab29798fa447ecf34f74719628fce92c6fd22d6933b56726610f0ca68ac18828",
       "title": "Scalable Plasmonic\nMetasurface-Enabled Physics-Guided\nSelf-Supervised Cellular Imaging"
     },
+    "3eb5f5bfcc7d6dfc1e898cd7": {
+      "digest_date": "2026-12-19",
+      "doi": "10.1038/s41467-026-80117-3",
+      "matched_projects": [],
+      "summary_record_sha256": "42e75693363ec0cd5fc9f13b5d986f6c6482f44ea76ac782575be9ebcf78ddf5",
+      "title": "Memristive luminescence for all-optical machine vision"
+    },
     "447bcc656bdfd73659483dbf": {
       "digest_date": "2026-11-07",
       "doi": "10.48550/arxiv.2611.01373",
@@ -709,6 +716,15 @@
       ],
       "summary_record_sha256": "c90ae79c1223d49c2215f607375316b2d3aad914d3319a004ae4697c687c0cc7",
       "title": "Hardware-Aware Mixed-Precision Quantization and Memory-Efficient Zeroth-Order Fine-Tuning for In-vehicle Deployment of LLM"
+    },
+    "71c444db8819a27bc334d765": {
+      "digest_date": "2026-12-19",
+      "doi": "10.1002/lpor.72337",
+      "matched_projects": [
+        "optical-neural-networks"
+      ],
+      "summary_record_sha256": "3da2424535c0ca30a7fdde6feb611882c49c52f14316251bfec8ddd777b8d8ce",
+      "title": "Multi‐Pattern and Multi‐Target Diffractive Neural Network Using a Single‐Layer Terahertz Metasurface"
     },
     "7229499f7f76fe2e28f08e50": {
       "digest_date": "2026-10-22",
@@ -1178,6 +1194,15 @@
       ],
       "summary_record_sha256": "2ed0f78d118dc93ba8516c146498066c2dd7a91329a6688406985ffce89379a4",
       "title": "Mechanically programmable bidirectional spectral operators in rotating diffractive neural networks"
+    },
+    "bf5b1630d990d695350cfb0a": {
+      "digest_date": "2026-12-19",
+      "doi": "10.48550/arxiv.2612.23576",
+      "matched_projects": [
+        "optical-neural-networks"
+      ],
+      "summary_record_sha256": "01f40f0737def0e62868e813f65ca41d85825bd03b5aa81444c8759f80edb161",
+      "title": "Information geometry for training-free screening and retraining-free pruning of optical neural networks"
     },
     "c01ea24e589c31ebd4af01d6": {
       "digest_date": "2026-09-25",
@@ -1963,6 +1988,11 @@
     "2026-12-18": [
       "aadd892958fee543cb7fbfe6",
       "d70f6a28e912cadfdfecbae8"
+    ],
+    "2026-12-19": [
+      "3eb5f5bfcc7d6dfc1e898cd7",
+      "71c444db8819a27bc334d765",
+      "bf5b1630d990d695350cfb0a"
     ]
   },
   "by_doi": {
@@ -1976,6 +2006,7 @@
     "10.1002/lpor.72206": "b0e6482dfe5e39ae511f80e4",
     "10.1002/lpor.72286": "f2cd711300f77a6dfcbc3f64",
     "10.1002/lpor.72290": "a8e0009f7e1a37a95d04c8dc",
+    "10.1002/lpor.72337": "71c444db8819a27bc334d765",
     "10.1002/nap2.70302": "93f3ffb1741a00e1480b8ab2",
     "10.1002/nap2.70315": "879145cdb2d594dd2d392a9e",
     "10.1002/nap2.70342": "6584a28300e4e24252061ccc",
@@ -2002,6 +2033,7 @@
     "10.1038/s41467-026-77376-5": "d2a55bdec24bc3bc4b04467b",
     "10.1038/s41467-026-77397-0": "8ed2e70c4b7d42f84e3676a7",
     "10.1038/s41467-026-77768-7": "1bef6ee27ae84b878da0c512",
+    "10.1038/s41467-026-80117-3": "3eb5f5bfcc7d6dfc1e898cd7",
     "10.1038/s41467-026-80140-4": "96e5b59bbbffb1d6e83d5a52",
     "10.1038/s41467-026-80330-0": "5f789bc8e18c70857032864d",
     "10.1038/s41467-026-80377-z": "5a394fde83e132aa35b9f155",
@@ -2119,6 +2151,7 @@
     "10.48550/arxiv.2612.07429": "b799676ba5c366cd9c9de1d0",
     "10.48550/arxiv.2612.11110": "e1803a55a3f55d543508d362",
     "10.48550/arxiv.2612.15221": "b4ebde254358e0c3c7b98b55",
+    "10.48550/arxiv.2612.23576": "bf5b1630d990d695350cfb0a",
     "10.48550/arxiv.2612.24408": "d70f6a28e912cadfdfecbae8",
     "10.5281/zenodo.22849810": "4b1739e45289d2156d3b1ed3",
     "10.5281/zenodo.23337932": "c9dee369fd4e64c2389af927",
@@ -2200,6 +2233,7 @@
       "6584a28300e4e24252061ccc",
       "6dc0459f08567bbd051cc579",
       "6fb09da00d0f94c49f1e76ff",
+      "71c444db8819a27bc334d765",
       "728fddf7e60ee612a731e36e",
       "745eaaa479eb5c623d3a15f5",
       "790fd87bc9a673947dfbaac6",
@@ -2239,6 +2273,7 @@
       "b8423ccc73119513c6a02810",
       "bbddd5d9bcdaf1d11e199f5b",
       "be4f32539948d47eadbd18c0",
+      "bf5b1630d990d695350cfb0a",
       "c01ea24e589c31ebd4af01d6",
       "c1e890d592087a69465d1299",
       "c3474ba19a69c715eb87d391",
@@ -2365,6 +2400,9 @@
     "application:image edge extraction": [
       "a15033db64285e5d4c8a46c9"
     ],
+    "application:iris 分类": [
+      "bf5b1630d990d695350cfb0a"
+    ],
     "application:iris数据集分类": [
       "fb9e976eb7e8f5a651e59b29"
     ],
@@ -2379,6 +2417,9 @@
     ],
     "application:mnist 六类数字属性查询联合分类": [
       "20f009663f332c42eac6aa26"
+    ],
+    "application:mnist 分类": [
+      "bf5b1630d990d695350cfb0a"
     ],
     "application:mnist 手写数字分类": [
       "134c24a53433b0f0c1cd9241",
@@ -2450,6 +2491,9 @@
     ],
     "application:交通标志的4位编码分类": [
       "5228362e834f7a6b9567811b"
+    ],
+    "application:人体动作识别": [
+      "3eb5f5bfcc7d6dfc1e898cd7"
     ],
     "application:人类动作识别": [
       "0a7a6a25b0c077322aee6b4e"
@@ -2534,6 +2578,9 @@
     ],
     "application:光通信信道均衡": [
       "3520b216d2d106e9b55c56bc"
+    ],
+    "application:全光噪声抑制": [
+      "3eb5f5bfcc7d6dfc1e898cd7"
     ],
     "application:全光机器视觉与智能光子计算": [
       "9039d2d888f22d7a64bcfc06"
@@ -2702,8 +2749,14 @@
     "application:多模光纤模式解复用": [
       "a6c0cee36e01933034e775f2"
     ],
+    "application:多模式识别": [
+      "71c444db8819a27bc334d765"
+    ],
     "application:多用户干扰抑制": [
       "557b41cb542bf10e84da81f2"
+    ],
+    "application:多目标分类": [
+      "71c444db8819a27bc334d765"
     ],
     "application:多角度空间分类": [
       "879145cdb2d594dd2d392a9e"
@@ -2900,6 +2953,9 @@
     "application:矩阵-矩阵乘法加速": [
       "61dad77fe7c2ef7687ce5b21"
     ],
+    "application:硅光子分类器实验验证": [
+      "bf5b1630d990d695350cfb0a"
+    ],
     "application:神经形态光计算": [
       "099f50640efd207890cbb62b"
     ],
@@ -2996,6 +3052,9 @@
     "application:车辆和飞机运动数据集分类（模拟）": [
       "04bdf084776bcfe0d6f912cb"
     ],
+    "application:车辆目标识别": [
+      "71c444db8819a27bc334d765"
+    ],
     "application:轨道角动量贝尔态识别": [
       "9351be654a20f4a2f7121847"
     ],
@@ -3007,6 +3066,9 @@
     ],
     "application:边缘检测": [
       "5779863299dcab370c05c0ca"
+    ],
+    "application:运动感知": [
+      "3eb5f5bfcc7d6dfc1e898cd7"
     ],
     "application:近场聚焦": [
       "f2cd711300f77a6dfcbc3f64"
@@ -3028,6 +3090,9 @@
     ],
     "application:通信容量扩展与复用": [
       "916e8199aaabe1372544d280"
+    ],
+    "application:速度估计": [
+      "3eb5f5bfcc7d6dfc1e898cd7"
     ],
     "application:遥感": [
       "0cbf41592278a3ad1b89e219"
@@ -3142,6 +3207,7 @@
       "3520b216d2d106e9b55c56bc",
       "35ff63ef9d3333099ee28868",
       "39df3bfb1d1f1919bbf17668",
+      "3eb5f5bfcc7d6dfc1e898cd7",
       "44fa3bd6f72c84820ce42dab",
       "4ac97d5e03fb7df3ed448fc2",
       "4b1739e45289d2156d3b1ed3",
@@ -3158,6 +3224,7 @@
       "6530e39ebd92d53dfd9ce63c",
       "6584a28300e4e24252061ccc",
       "6fb09da00d0f94c49f1e76ff",
+      "71c444db8819a27bc334d765",
       "745eaaa479eb5c623d3a15f5",
       "790fd87bc9a673947dfbaac6",
       "79855d774b83ef6c7c8a8a47",
@@ -3187,6 +3254,7 @@
       "b0e6482dfe5e39ae511f80e4",
       "bbddd5d9bcdaf1d11e199f5b",
       "be4f32539948d47eadbd18c0",
+      "bf5b1630d990d695350cfb0a",
       "c01ea24e589c31ebd4af01d6",
       "c1e890d592087a69465d1299",
       "c3474ba19a69c715eb87d391",
@@ -3222,6 +3290,7 @@
       "9322fad036b3d7fc8e3dd47b",
       "95fe7b58392c34e07c8b2616",
       "be4f32539948d47eadbd18c0",
+      "bf5b1630d990d695350cfb0a",
       "c82f6c2f7b8ae52a84e4eb29",
       "e1803a55a3f55d543508d362",
       "f2cd711300f77a6dfcbc3f64"
@@ -3242,6 +3311,7 @@
       "35ff63ef9d3333099ee28868",
       "39df3bfb1d1f1919bbf17668",
       "3df5eb2b8ecdfcb7e0c8c498",
+      "3eb5f5bfcc7d6dfc1e898cd7",
       "4cf08afde3b5592300752bae",
       "5017adbd33e6ddd5c320a4c4",
       "5228362e834f7a6b9567811b",
@@ -3251,6 +3321,7 @@
       "5ec8e35ad02131d8ed156970",
       "6530e39ebd92d53dfd9ce63c",
       "6fb09da00d0f94c49f1e76ff",
+      "71c444db8819a27bc334d765",
       "745eaaa479eb5c623d3a15f5",
       "7edb19b24759fe609707ba01",
       "96e5b59bbbffb1d6e83d5a52",
@@ -3378,6 +3449,7 @@
       "6584a28300e4e24252061ccc",
       "6dc0459f08567bbd051cc579",
       "6fb09da00d0f94c49f1e76ff",
+      "71c444db8819a27bc334d765",
       "728fddf7e60ee612a731e36e",
       "745eaaa479eb5c623d3a15f5",
       "790fd87bc9a673947dfbaac6",
@@ -3417,6 +3489,7 @@
       "b8423ccc73119513c6a02810",
       "bbddd5d9bcdaf1d11e199f5b",
       "be4f32539948d47eadbd18c0",
+      "bf5b1630d990d695350cfb0a",
       "c01ea24e589c31ebd4af01d6",
       "c1e890d592087a69465d1299",
       "c3474ba19a69c715eb87d391",
@@ -3877,6 +3950,7 @@
     "Laser &amp; Photonics Reviews": [
       "15e7193239d6058f661ff180",
       "2c2645700d900a5b3f00a38c",
+      "71c444db8819a27bc334d765",
       "a8e0009f7e1a37a95d04c8dc",
       "b0e6482dfe5e39ae511f80e4",
       "f2cd711300f77a6dfcbc3f64"
@@ -3906,6 +3980,7 @@
     ],
     "Nature Communications": [
       "1bef6ee27ae84b878da0c512",
+      "3eb5f5bfcc7d6dfc1e898cd7",
       "5a394fde83e132aa35b9f155",
       "5f789bc8e18c70857032864d",
       "7edb19b24759fe609707ba01",
@@ -4025,6 +4100,7 @@
       "afee785f2cd126a0f7b3c12d",
       "b4ebde254358e0c3c7b98b55",
       "b799676ba5c366cd9c9de1d0",
+      "bf5b1630d990d695350cfb0a",
       "cc966b67931977a5d14f4380",
       "d70f6a28e912cadfdfecbae8",
       "de6176193f686bf8757f9d69",
@@ -4127,6 +4203,7 @@
       "39df3bfb1d1f1919bbf17668",
       "3c46ab2b3d315aef47db028e",
       "3df5eb2b8ecdfcb7e0c8c498",
+      "3eb5f5bfcc7d6dfc1e898cd7",
       "447bcc656bdfd73659483dbf",
       "44fa3bd6f72c84820ce42dab",
       "4ac97d5e03fb7df3ed448fc2",
@@ -4158,6 +4235,7 @@
       "6dc0459f08567bbd051cc579",
       "6fb09da00d0f94c49f1e76ff",
       "70212be2c4a63d741872ace0",
+      "71c444db8819a27bc334d765",
       "7229499f7f76fe2e28f08e50",
       "728fddf7e60ee612a731e36e",
       "745eaaa479eb5c623d3a15f5",
@@ -4207,6 +4285,7 @@
       "b91ab4fbb6d16173353fae91",
       "bbddd5d9bcdaf1d11e199f5b",
       "be4f32539948d47eadbd18c0",
+      "bf5b1630d990d695350cfb0a",
       "c1e890d592087a69465d1299",
       "c3474ba19a69c715eb87d391",
       "c55f09d580d098a54f7078e7",
@@ -4264,7 +4343,7 @@
       "c01ea24e589c31ebd4af01d6"
     ]
   },
-  "paper_count": 179,
+  "paper_count": 182,
   "schema_version": 1,
-  "updated_at": "2026-12-18T00:39:38.648308Z"
+  "updated_at": "2026-12-19T00:38:41.960413Z"
 }
