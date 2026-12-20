@@ -12525,6 +12525,12 @@
       "retrieved_at": "2026-12-18T00:38:36.466982Z",
       "status": "not_found"
     },
+    "crossref:doi:10.48550/arxiv.2612.28713": {
+      "expires_at": "2027-01-19T00:39:00.665433Z",
+      "record": null,
+      "retrieved_at": "2026-12-20T00:39:00.665433Z",
+      "status": "not_found"
+    },
     "crossref:doi:10.5281/zenodo.21885998": {
       "expires_at": "2026-09-17T04:25:17.174341Z",
       "record": null,
@@ -45702,6 +45708,56 @@
         "year": 2026
       },
       "retrieved_at": "2026-12-18T00:38:36.640199Z",
+      "status": "found"
+    },
+    "openalex:doi:10.48550/arxiv.2612.28713": {
+      "expires_at": "2027-01-19T00:39:00.898666Z",
+      "record": {
+        "abstract": "Differentially private zeroth-order optimization (DPZO) has emerged as a promising approach to fine-tuning large language models (LLMs), which replaces the exact first-order gradients relying on back-propagation with its random zeroth-order approximations, thereby substantially reducing memory consumption. However, DPZO suffers from utility degradation due to the inaccurate gradients from ZO estimation and accumulated noise from DP. In this paper, we propose DP-ZAO, a differentially private zeroth-order adaptive optimization method aimed at improving the precision of estimated gradients. Our proposed DP-ZAO is built upon three main components, i.e., variance-reduced layer-wise gradient estimation, private multi-directional aggregation and lazy refined adaptive moment updates. We theoretically prove that DP-ZAO can achieve a tighter upper bound than the prior DPZO methods and better model utility under the same privacy constraints. Experiments across multiple model families and tasks show that DP-ZAO significantly outperforms state-of-the-art (SOTA) baselines with larger gains under stringent privacy budgets.",
+        "arxiv_id": "https://arxiv.org/abs/2612.28713",
+        "authors": [
+          {
+            "name": "Yujie Ying",
+            "orcid": "https://orcid.org/0009-0001-4313-301X"
+          },
+          {
+            "name": "Feiran You",
+            "orcid": "https://orcid.org/0000-0003-4353-3168"
+          },
+          {
+            "name": "Kang Wei",
+            "orcid": null
+          },
+          {
+            "name": "Yiyang Ni",
+            "orcid": "https://orcid.org/0000-0001-5893-6854"
+          },
+          {
+            "name": "Hongyang Du",
+            "orcid": null
+          },
+          {
+            "name": "Jun Li",
+            "orcid": null
+          },
+          {
+            "name": "Shi Jin",
+            "orcid": null
+          }
+        ],
+        "cited_by_count": 0,
+        "doi": "10.48550/arxiv.2612.28713",
+        "landing_page": "https://doi.org/10.48550/arxiv.2612.28713",
+        "open_access_url": "https://doi.org/10.48550/arxiv.2612.28713",
+        "openalex_id": "https://openalex.org/W7252941636",
+        "provider": "openalex",
+        "provider_id": "https://openalex.org/W7252941636",
+        "publication_date": "2026-12-17",
+        "title": "DP-ZAO: Differentially Private Zeroth-Order Adaptive Optimization for Fine-Tuning LLMs",
+        "venue": "arXiv",
+        "year": 2026
+      },
+      "retrieved_at": "2026-12-20T00:39:00.898666Z",
       "status": "found"
     },
     "openalex:doi:10.5194/egusphere-2026-6549": {

@@ -1,25 +1,22 @@
 {
-  "abstract_fallback_candidate_ids": [
-    "3eb5f5bfcc7d6dfc1e898cd7",
-    "71c444db8819a27bc334d765"
-  ],
-  "abstract_fallback_count": 2,
+  "abstract_fallback_candidate_ids": [],
+  "abstract_fallback_count": 0,
   "architecture_evidence": {
-    "3eb5f5bfcc7d6dfc1e898cd7": {
+    "054f39d09d3c0b217c02680f": {
+      "changed": false,
+      "free_space_evidence": [],
+      "integrated_evidence": [],
+      "previous_type": null,
+      "resolved_type": "unclear"
+    },
+    "2a8a9204020d608a1fbf6d00": {
       "changed": false,
       "free_space_evidence": [],
       "integrated_evidence": [],
       "previous_type": "unclear",
       "resolved_type": "unclear"
     },
-    "71c444db8819a27bc334d765": {
-      "changed": false,
-      "free_space_evidence": [],
-      "integrated_evidence": [],
-      "previous_type": "unclear",
-      "resolved_type": "unclear"
-    },
-    "bf5b1630d990d695350cfb0a": {
+    "465d7dfca5095f81207ce610": {
       "changed": false,
       "free_space_evidence": [],
       "integrated_evidence": [],
@@ -29,73 +26,94 @@
   },
   "architecture_repairs": 0,
   "automatic_history_pending": false,
-  "automatic_queue_candidate_count": 5,
-  "completed_at": "2026-12-19T00:38:41.960413Z",
+  "automatic_queue_candidate_count": 3,
+  "completed_at": "2026-12-20T00:40:01.663758Z",
   "completed_candidate_filtered_count": 0,
   "completed_candidate_ids": [
-    "3eb5f5bfcc7d6dfc1e898cd7",
-    "71c444db8819a27bc334d765",
-    "bf5b1630d990d695350cfb0a"
+    "054f39d09d3c0b217c02680f",
+    "2a8a9204020d608a1fbf6d00",
+    "465d7dfca5095f81207ce610"
   ],
   "completion_mode": "automatic_daily_batch_after_local_validation",
   "daily_digest_pending": true,
-  "digest_date": "2026-12-19",
-  "digest_json_file": "runtime-state/data/digests/2026-12-19.generated.json",
-  "digest_markdown_file": "runtime-state/data/digests/2026-12-19.generated.md",
+  "digest_date": "2026-12-20",
+  "digest_json_file": "runtime-state/data/digests/2026-12-20.generated.json",
+  "digest_markdown_file": "runtime-state/data/digests/2026-12-20.generated.md",
   "email_enabled": false,
-  "estimated_cost_cny": 0.076946,
+  "estimated_cost_cny": 0.072795,
   "execution_mode": "automatic_daily_batch",
   "failure_count": 0,
   "failures": [],
   "full_text_method_contexts": {
-    "3eb5f5bfcc7d6dfc1e898cd7": {
-      "abstract_available": true,
-      "attempt_count": 3,
-      "candidate_id": "3eb5f5bfcc7d6dfc1e898cd7",
-      "character_count": 0,
-      "content_sha256": null,
-      "elapsed_seconds": 2.164,
-      "error": "Springer Open Access returned no method-oriented JATS content; fell back to abstract; full-text retrieval failed after 3 attempts; fell back to abstract",
-      "fallback_decision": "generate_from_abstract",
-      "media_type": "application/xml+jats",
-      "section_headings": [],
-      "source_url": "https://api.springernature.com/openaccess/jats?q=doi%3A10.1038%2Fs41467-026-80117-3&p=1",
-      "status": "not_available",
-      "text_persisted": false
-    },
-    "71c444db8819a27bc334d765": {
-      "abstract_available": true,
-      "attempt_count": 3,
-      "candidate_id": "71c444db8819a27bc334d765",
-      "character_count": 0,
-      "content_sha256": null,
-      "elapsed_seconds": 0.329,
-      "error": "https://doi.org/10.1002/lpor.72337: HTTPError: HTTP Error 403: Forbidden; full-text retrieval failed after 3 attempts; fell back to abstract",
-      "fallback_decision": "generate_from_abstract",
-      "media_type": null,
-      "section_headings": [],
-      "source_url": "https://doi.org/10.1002/lpor.72337",
-      "status": "not_available",
-      "text_persisted": false
-    },
-    "bf5b1630d990d695350cfb0a": {
+    "054f39d09d3c0b217c02680f": {
       "abstract_available": true,
       "attempt_count": 1,
-      "candidate_id": "bf5b1630d990d695350cfb0a",
+      "candidate_id": "054f39d09d3c0b217c02680f",
+      "character_count": 6523,
+      "content_sha256": "6e4a2c7622448838d95121529dba5caa8043311a1ff44501e31b9c5d9eca9e09",
+      "elapsed_seconds": 0.197,
+      "error": null,
+      "fallback_decision": "use_full_text",
+      "media_type": "text/html",
+      "section_headings": [
+        "Methodology"
+      ],
+      "source_url": "https://arxiv.org/html/2612.28713",
+      "status": "used",
+      "text_persisted": false
+    },
+    "2a8a9204020d608a1fbf6d00": {
+      "abstract_available": true,
+      "attempt_count": 1,
+      "candidate_id": "2a8a9204020d608a1fbf6d00",
+      "character_count": 10492,
+      "content_sha256": "77ad8ccbef2abd34797e3f0ae690e3b73c57ca049189bca82872c86cc5356985",
+      "elapsed_seconds": 0.161,
+      "error": null,
+      "fallback_decision": "use_full_text",
+      "media_type": "text/html",
+      "section_headings": [
+        "Methods",
+        "Experimental implementation of the spatially multiplexed photonic processor",
+        "Task-specific readout training from the shared photonic representation"
+      ],
+      "source_url": "https://arxiv.org/html/2612.24788",
+      "status": "used",
+      "text_persisted": false
+    },
+    "465d7dfca5095f81207ce610": {
+      "abstract_available": true,
+      "attempt_count": 1,
+      "candidate_id": "465d7dfca5095f81207ce610",
       "character_count": 12000,
-      "content_sha256": "ba1ce8e8d22c5613aa531cfcf027270b4ea68ec1e93171557b065a58aef9b689",
-      "elapsed_seconds": 1.031,
+      "content_sha256": "a681bb08a7fba2678a287fd823a5fe31e01f42fc4498ad67e6fb68ed19035dab",
+      "elapsed_seconds": 1.101,
       "error": null,
       "fallback_decision": "use_full_text",
       "media_type": "application/pdf",
       "section_headings": [
-        "training",
-        "method",
-        "methods",
-        "fabrication",
-        "design principle"
+        "409.6 TOPS for a 64 × 64 implementation of the architecture. These results establish a",
+        "forward-only training extend learning to photonic hardware16-18, while multilayer photonic",
+        "requires different active materials and dedicated fabrication steps. These considerations",
+        "activation function was applied at all selected sites and held fixed throughout training",
+        "Methods). Test accuracies at epoch 50 for the unconstrained configurations are also listed in",
+        "network were retained (see Methods). These results support the applicability of the proposed",
+        "graphene-silicon photonic neural network architecture to diverse computational tasks and",
+        "Representative COCO128 trainingsamples. d. YOLOv5m detectionperformance on1,000COCO val2017",
+        "R, recall. e. CIFAR-10 confusion matrices at peak test accuracy. f. Classification network architecture",
+        "photonic-circuit implementation, including phase-controlled linear transformations, interstage",
+        "Methods",
+        "Device fabrication",
+        "device fabrication and structural characterization are provided in Supplementary Note 1 and",
+        "Neural network training and evaluation",
+        "SupplementaryTable 3. Detailed network configurations and training settings are provided in",
+        "across the resamples. Details of the network modifications, detection controls, training",
+        "led the neural-network training. W. C. and J. Wu contributed to the study conception and",
+        "Thecustom scriptsforactivationfitting,neural-network training,andevaluationare available",
+        "fromthecorrespondingauthorsuponreasonablerequest.Theobject-detectionimplementation",
+        "18 Xue,Z.etal.Fullyforwardmodetrainingforopticalneuralnetworks.Nature 632,"
       ],
-      "source_url": "https://arxiv.org/pdf/2612.23576",
+      "source_url": "https://arxiv.org/pdf/2612.20005",
       "status": "used",
       "text_persisted": false
     }
@@ -124,184 +142,218 @@
   "output_language": "zh-CN",
   "prepared_request_count": 3,
   "provider": "deepseek",
-  "queue_sha256": "1f7743ec0b885d785e195b83c7b884d8e4564f89aaf614aff4012171ea1c29bd",
+  "queue_sha256": "5a5c9614c7095abb55135a7fbdc9b5bb80ab8d0278eb3451100be94f62330fa6",
   "request_count": 3,
-  "request_file": "runtime-state/data/summary_requests/2026-12-19.jsonl",
-  "request_sha256": "857de9b3977e29ded3527189dd169cfb737ed54d0576e9119f707bf760ea7a9b",
+  "request_file": "runtime-state/data/summary_requests/2026-12-20.jsonl",
+  "request_sha256": "5b7bd5bbc4f654defa39f66f589370878a4ee572edab56f3c06e8452cb7b9027",
   "review_required": false,
   "schema_version": 1,
-  "selection_manifest_sha256": "e29f8be828e22a3a4f550933215a6dca816049467624eb34dbf4773580426c25",
+  "selection_manifest_sha256": "2a72abc7edf9bb179a6f11f2bed5deedba4518c64f2e4ee078c8826367b697f2",
   "skipped_no_abstract_candidate_ids": [],
   "skipped_no_abstract_count": 0,
-  "source_queue_candidate_count": 5,
+  "source_queue_candidate_count": 3,
   "stage_timings": {
-    "full_text_preparation_seconds": 3.532,
+    "full_text_preparation_seconds": 1.466,
     "model_api_calls": [
       {
         "attempt": 1,
-        "candidate_id": "3eb5f5bfcc7d6dfc1e898cd7",
-        "elapsed_seconds": 10.776,
+        "candidate_id": "2a8a9204020d608a1fbf6d00",
+        "elapsed_seconds": 19.396,
         "status": "response_received",
         "usage": {
-          "completion_tokens": 1156,
-          "prompt_cache_hit_tokens": 0,
-          "prompt_cache_miss_tokens": 3421,
-          "prompt_tokens": 3421,
-          "total_tokens": 4577
-        }
-      },
-      {
-        "attempt": 2,
-        "candidate_id": "3eb5f5bfcc7d6dfc1e898cd7",
-        "elapsed_seconds": 12.128,
-        "status": "response_received",
-        "usage": {
-          "completion_tokens": 1321,
-          "prompt_cache_hit_tokens": 3328,
-          "prompt_cache_miss_tokens": 150,
-          "prompt_tokens": 3478,
-          "total_tokens": 4799
+          "completion_tokens": 2068,
+          "prompt_cache_hit_tokens": 1920,
+          "prompt_cache_miss_tokens": 3863,
+          "prompt_tokens": 5783,
+          "total_tokens": 7851
         }
       },
       {
         "attempt": 1,
-        "candidate_id": "bf5b1630d990d695350cfb0a",
-        "elapsed_seconds": 19.738,
+        "candidate_id": "465d7dfca5095f81207ce610",
+        "elapsed_seconds": 20.91,
         "status": "response_received",
         "usage": {
-          "completion_tokens": 2283,
-          "prompt_cache_hit_tokens": 0,
-          "prompt_cache_miss_tokens": 5716,
-          "prompt_tokens": 5716,
-          "total_tokens": 7999
+          "completion_tokens": 2545,
+          "prompt_cache_hit_tokens": 1920,
+          "prompt_cache_miss_tokens": 4453,
+          "prompt_tokens": 6373,
+          "total_tokens": 8918
         }
       },
       {
         "attempt": 1,
-        "candidate_id": "71c444db8819a27bc334d765",
-        "elapsed_seconds": 11.405,
+        "candidate_id": "054f39d09d3c0b217c02680f",
+        "elapsed_seconds": 14.811,
         "status": "response_received",
         "usage": {
-          "completion_tokens": 1280,
-          "prompt_cache_hit_tokens": 2048,
-          "prompt_cache_miss_tokens": 1562,
-          "prompt_tokens": 3610,
-          "total_tokens": 4890
-        }
-      },
-      {
-        "attempt": 2,
-        "candidate_id": "71c444db8819a27bc334d765",
-        "elapsed_seconds": 10.912,
-        "status": "response_received",
-        "usage": {
-          "completion_tokens": 1279,
-          "prompt_cache_hit_tokens": 3584,
-          "prompt_cache_miss_tokens": 87,
-          "prompt_tokens": 3671,
-          "total_tokens": 4950
+          "completion_tokens": 1891,
+          "prompt_cache_hit_tokens": 1920,
+          "prompt_cache_miss_tokens": 2893,
+          "prompt_tokens": 4813,
+          "total_tokens": 6704
         }
       }
     ],
-    "model_generation_and_validation_seconds": 64.99
+    "model_generation_and_validation_seconds": 55.138
   },
   "status": "completed_automatic",
   "summary_count": 3,
-  "summary_file": "runtime-state/data/summaries/2026-12-19.jsonl",
+  "summary_file": "runtime-state/data/summaries/2026-12-20.jsonl",
   "summary_generation_version": 8,
   "summary_history_updated": true,
   "summary_slot_count": 3,
   "thinking_enabled": false,
   "transport_repairs": {
     "architecture_evidence": {
-      "3eb5f5bfcc7d6dfc1e898cd7": {
+      "054f39d09d3c0b217c02680f": {
+        "free_space_evidence": [],
+        "integrated_evidence": [],
+        "model_value": null,
+        "repaired": false,
+        "resolved_type": "unclear"
+      },
+      "2a8a9204020d608a1fbf6d00": {
         "free_space_evidence": [],
         "integrated_evidence": [],
         "model_value": "free_space",
         "repaired": true,
         "resolved_type": "unclear"
       },
-      "71c444db8819a27bc334d765": {
+      "465d7dfca5095f81207ce610": {
         "free_space_evidence": [],
         "integrated_evidence": [],
-        "model_value": "free_space",
-        "repaired": true,
-        "resolved_type": "unclear"
-      },
-      "bf5b1630d990d695350cfb0a": {
-        "free_space_evidence": [],
-        "integrated_evidence": [],
-        "model_value": "hybrid",
+        "model_value": "integrated",
         "repaired": true,
         "resolved_type": "unclear"
       }
     },
-    "architecture_repairs": 5,
+    "architecture_repairs": 2,
     "candidate_id_repair_responses": 0,
     "full_text_method_contexts": {
-      "3eb5f5bfcc7d6dfc1e898cd7": {
-        "abstract_available": true,
-        "attempt_count": 3,
-        "candidate_id": "3eb5f5bfcc7d6dfc1e898cd7",
-        "character_count": 0,
-        "content_sha256": null,
-        "elapsed_seconds": 2.164,
-        "error": "Springer Open Access returned no method-oriented JATS content; fell back to abstract; full-text retrieval failed after 3 attempts; fell back to abstract",
-        "fallback_decision": "generate_from_abstract",
-        "media_type": "application/xml+jats",
-        "section_headings": [],
-        "source_url": "https://api.springernature.com/openaccess/jats?q=doi%3A10.1038%2Fs41467-026-80117-3&p=1",
-        "status": "not_available",
-        "text_persisted": false
-      },
-      "71c444db8819a27bc334d765": {
-        "abstract_available": true,
-        "attempt_count": 3,
-        "candidate_id": "71c444db8819a27bc334d765",
-        "character_count": 0,
-        "content_sha256": null,
-        "elapsed_seconds": 0.329,
-        "error": "https://doi.org/10.1002/lpor.72337: HTTPError: HTTP Error 403: Forbidden; full-text retrieval failed after 3 attempts; fell back to abstract",
-        "fallback_decision": "generate_from_abstract",
-        "media_type": null,
-        "section_headings": [],
-        "source_url": "https://doi.org/10.1002/lpor.72337",
-        "status": "not_available",
-        "text_persisted": false
-      },
-      "bf5b1630d990d695350cfb0a": {
+      "054f39d09d3c0b217c02680f": {
         "abstract_available": true,
         "attempt_count": 1,
-        "candidate_id": "bf5b1630d990d695350cfb0a",
+        "candidate_id": "054f39d09d3c0b217c02680f",
+        "character_count": 6523,
+        "content_sha256": "6e4a2c7622448838d95121529dba5caa8043311a1ff44501e31b9c5d9eca9e09",
+        "elapsed_seconds": 0.197,
+        "error": null,
+        "fallback_decision": "use_full_text",
+        "media_type": "text/html",
+        "section_headings": [
+          "Methodology"
+        ],
+        "source_url": "https://arxiv.org/html/2612.28713",
+        "status": "used",
+        "text_persisted": false
+      },
+      "2a8a9204020d608a1fbf6d00": {
+        "abstract_available": true,
+        "attempt_count": 1,
+        "candidate_id": "2a8a9204020d608a1fbf6d00",
+        "character_count": 10492,
+        "content_sha256": "77ad8ccbef2abd34797e3f0ae690e3b73c57ca049189bca82872c86cc5356985",
+        "elapsed_seconds": 0.161,
+        "error": null,
+        "fallback_decision": "use_full_text",
+        "media_type": "text/html",
+        "section_headings": [
+          "Methods",
+          "Experimental implementation of the spatially multiplexed photonic processor",
+          "Task-specific readout training from the shared photonic representation"
+        ],
+        "source_url": "https://arxiv.org/html/2612.24788",
+        "status": "used",
+        "text_persisted": false
+      },
+      "465d7dfca5095f81207ce610": {
+        "abstract_available": true,
+        "attempt_count": 1,
+        "candidate_id": "465d7dfca5095f81207ce610",
         "character_count": 12000,
-        "content_sha256": "ba1ce8e8d22c5613aa531cfcf027270b4ea68ec1e93171557b065a58aef9b689",
-        "elapsed_seconds": 1.031,
+        "content_sha256": "a681bb08a7fba2678a287fd823a5fe31e01f42fc4498ad67e6fb68ed19035dab",
+        "elapsed_seconds": 1.101,
         "error": null,
         "fallback_decision": "use_full_text",
         "media_type": "application/pdf",
         "section_headings": [
-          "training",
-          "method",
-          "methods",
-          "fabrication",
-          "design principle"
+          "409.6 TOPS for a 64 × 64 implementation of the architecture. These results establish a",
+          "forward-only training extend learning to photonic hardware16-18, while multilayer photonic",
+          "requires different active materials and dedicated fabrication steps. These considerations",
+          "activation function was applied at all selected sites and held fixed throughout training",
+          "Methods). Test accuracies at epoch 50 for the unconstrained configurations are also listed in",
+          "network were retained (see Methods). These results support the applicability of the proposed",
+          "graphene-silicon photonic neural network architecture to diverse computational tasks and",
+          "Representative COCO128 trainingsamples. d. YOLOv5m detectionperformance on1,000COCO val2017",
+          "R, recall. e. CIFAR-10 confusion matrices at peak test accuracy. f. Classification network architecture",
+          "photonic-circuit implementation, including phase-controlled linear transformations, interstage",
+          "Methods",
+          "Device fabrication",
+          "device fabrication and structural characterization are provided in Supplementary Note 1 and",
+          "Neural network training and evaluation",
+          "SupplementaryTable 3. Detailed network configurations and training settings are provided in",
+          "across the resamples. Details of the network modifications, detection controls, training",
+          "led the neural-network training. W. C. and J. Wu contributed to the study conception and",
+          "Thecustom scriptsforactivationfitting,neural-network training,andevaluationare available",
+          "fromthecorrespondingauthorsuponreasonablerequest.Theobject-detectionimplementation",
+          "18 Xue,Z.etal.Fullyforwardmodetrainingforopticalneuralnetworks.Nature 632,"
         ],
-        "source_url": "https://arxiv.org/pdf/2612.23576",
+        "source_url": "https://arxiv.org/pdf/2612.20005",
         "status": "used",
         "text_persisted": false
       }
     },
-    "generation_metadata_repair_responses": 4,
-    "numeric_grounding_repair_responses": 0,
-    "numeric_grounding_repairs": {},
-    "tops_alias_expansions": 40,
-    "unit_format_normalization_responses": 0
+    "generation_metadata_repair_responses": 1,
+    "numeric_grounding_repair_responses": 1,
+    "numeric_grounding_repairs": {
+      "465d7dfca5095f81207ce610": [
+        {
+          "action": "redacted_unsupported_sentence",
+          "original_excerpt": "在N=4时线性核心为1.6 TOPS，N=24时为57.6 TOPS，并进一步投影64×64配置可达409.6 TOPS。",
+          "path": "method_implementation[4]",
+          "replacement": "相关定量细节未在标题、摘要或公开正文方法上下文中提供。",
+          "tokens": [
+            "57.6"
+          ]
+        },
+        {
+          "action": "redacted_unsupported_sentence",
+          "original_excerpt": "7 V和3 V配置分别为82.29%和81.23%。",
+          "path": "method_implementation[5]",
+          "replacement": "相关定量细节未在标题、摘要或公开正文方法上下文中提供。",
+          "tokens": [
+            "81.23"
+          ]
+        },
+        {
+          "action": "redacted_unsupported_sentence",
+          "original_excerpt": "四通道线性核心提供1.6 TOPS，在N=24时投影为57.6 TOPS。",
+          "path": "reported_results[6].claim",
+          "replacement": "相关定量结果未在标题、摘要或公开正文方法上下文中提供。",
+          "tokens": [
+            "57.6"
+          ]
+        },
+        {
+          "action": "redacted_unsupported_sentence",
+          "original_excerpt": "ReLU参考的CIFAR-10峰值测试准确率为84.56%，7 V和3 V微环配置分别为82.29%和81.23%。",
+          "path": "reported_results[7].claim",
+          "replacement": "相关定量结果未在标题、摘要或公开正文方法上下文中提供。",
+          "tokens": [
+            "81.23"
+          ]
+        }
+      ]
+    },
+    "tops_alias_expansions": 109,
+    "unit_format_normalization_responses": 1
   },
   "usage": {
-    "completion_tokens": 7319,
-    "prompt_cache_hit_tokens": 8960,
-    "prompt_cache_miss_tokens": 10936,
-    "prompt_tokens": 19896,
-    "total_tokens": 27215
+    "completion_tokens": 6504,
+    "prompt_cache_hit_tokens": 5760,
+    "prompt_cache_miss_tokens": 11209,
+    "prompt_tokens": 16969,
+    "total_tokens": 23473
   }
 }

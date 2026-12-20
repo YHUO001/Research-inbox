@@ -1,10 +1,26 @@
 # Research Inbox 长期知识库索引
 
-- 论文数：`182`
-- 更新时间：`2026-12-19T00:38:41.960413Z`
+- 论文数：`185`
+- 更新时间：`2026-12-20T00:40:01.663758Z`
 - 正文原文：`不保存`
 
 ## optical-neural-networks
+
+### Spatial Multiplexing for Scalable Parallel Inference on a Shared Photonic Processor
+
+- DOI/链接：[10.48550/arxiv.2612.24788](https://doi.org/10.48550/arxiv.2612.24788)
+- 期刊/年份：arXiv，2026
+- 摘要日期：`2026-12-20`
+- 候选 ID：`2a8a9204020d608a1fbf6d00`
+- 标签：application:图像分类：mnist、fashion-mnist、k-mnist、sign language mnist（asl）, application:混合工作负载下的并发图像流推理, architecture:unclear, hardware_validation:physical_experiment, project:optical-neural-networks
+
+### Monolithic graphene-silicon photonics for optical neural networks
+
+- DOI/链接：[10.48550/arxiv.2612.20005](https://doi.org/10.48550/arxiv.2612.20005)
+- 期刊/年份：arXiv，2026
+- 摘要日期：`2026-12-20`
+- 候选 ID：`465d7dfca5095f81207ce610`
+- 标签：application:cifar-10图像分类, application:coco目标检测, architecture:unclear, hardware_validation:mixed, project:optical-neural-networks
 
 ### Multi‐Pattern and Multi‐Target Diffractive Neural Network Using a Single‐Layer Terahertz Metasurface
 
@@ -1013,6 +1029,14 @@ Perception
 - 标签：未提供
 
 ## zeroth-order-optimization
+
+### DP-ZAO: Differentially Private Zeroth-Order Adaptive Optimization for Fine-Tuning LLMs
+
+- DOI/链接：[10.48550/arxiv.2612.28713](https://doi.org/10.48550/arxiv.2612.28713)
+- 期刊/年份：arXiv，2026
+- 摘要日期：`2026-12-20`
+- 候选 ID：`054f39d09d3c0b217c02680f`
+- 标签：project:zeroth-order-optimization, zo:forward_only, zo:low_rank_or_subspace, zo:query_reuse, zo:structured_perturbation
 
 ### Critical Batch Size and the Single-Sample Rule for Zeroth-Order SGD under Interpolation
 

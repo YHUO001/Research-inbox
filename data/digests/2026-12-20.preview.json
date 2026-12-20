@@ -1,0 +1,53 @@
+{
+  "built_at": "2026-12-20T00:39:02.717099Z",
+  "digest_date": "2026-12-20",
+  "digest_version": 1,
+  "pending_summary_count": 3,
+  "safety": {
+    "email_enabled": false,
+    "full_text_used": false,
+    "llm_enabled": false,
+    "summary_history_updated": false
+  },
+  "schema_version": 1,
+  "sections": {
+    "must_read": [
+      {
+        "candidate_id": "2a8a9204020d608a1fbf6d00",
+        "landing_page": "https://arxiv.org/abs/2612.24788",
+        "mandatory": false,
+        "score": 0.81,
+        "source_type": "google_scholar_email",
+        "status": "pending_model_summary",
+        "title": "Spatial Multiplexing for Scalable Parallel Inference on a Shared Photonic Processor",
+        "venue": "arXiv",
+        "year": 2026
+      },
+      {
+        "candidate_id": "465d7dfca5095f81207ce610",
+        "landing_page": "https://arxiv.org/abs/2612.20005",
+        "mandatory": false,
+        "score": 0.78,
+        "source_type": "google_scholar_email",
+        "status": "pending_model_summary",
+        "title": "Monolithic graphene-silicon photonics for optical neural networks",
+        "venue": "arXiv",
+        "year": 2026
+      },
+      {
+        "candidate_id": "054f39d09d3c0b217c02680f",
+        "landing_page": "https://doi.org/10.48550/arxiv.2612.28713",
+        "mandatory": false,
+        "score": 0.76,
+        "source_type": "openalex",
+        "status": "pending_model_summary",
+        "title": "DP-ZAO: Differentially Private Zeroth-Order Adaptive Optimization for Fine-Tuning LLMs",
+        "venue": "arXiv",
+        "year": 2026
+      }
+    ],
+    "next_candidates": []
+  },
+  "status": "preview_pending_model",
+  "summary_count": 0
+}
