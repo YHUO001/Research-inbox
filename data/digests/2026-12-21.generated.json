@@ -1,0 +1,98 @@
+{
+  "completion": {
+    "architecture_repairs": 0,
+    "completed_at": "2026-12-21T00:47:35.893743Z",
+    "mode": "automatic_daily_batch_after_local_validation"
+  },
+  "delivery": {
+    "mode": "separate_daily_digest_workflow",
+    "status": "pending"
+  },
+  "digest_date": "2026-12-21",
+  "digest_version": 2,
+  "model": "deepseek-v4-pro",
+  "output_language": "zh-CN",
+  "provider": "deepseek",
+  "safety": {
+    "email_enabled": false,
+    "full_text_persisted": false,
+    "full_text_used": false,
+    "information_basis": "title_metadata_and_abstract_only",
+    "numeric_grounding_scope": "title_and_abstract_only",
+    "review_required": false,
+    "summary_history_updated": true
+  },
+  "schema_version": 2,
+  "status": "completed_automatic",
+  "summaries": [
+    {
+      "candidate_id": "6f351037ac7334982773e9fa",
+      "core_problem": "论文要解决在资源受限的超低功耗MCU级设备上进行设备端适应训练时，传统反向传播因激活、梯度和优化器状态导致内存开销远高于推理，难以部署的问题；零阶训练虽可消除反向传播，但缺少面向低功耗平台的验证和自动化编译部署框架。",
+      "distinction_from_prior_work": "与现有零阶训练工作相比，本文首次提供了开源端到端框架，能够将PyTorch模型增强扰动与权重更新算子后自动编译部署到多核RISC-V MCU上；同时设计了基于并行轻量噪声生成和低秩结构的高效扰动方案，以减少零阶特定操作带来的额外延迟。",
+      "limitations_and_open_questions": [
+        "摘要中未提供除计算机视觉、语音和生物医学基准之外的更多应用领域验证。",
+        "摘要中未报告适应后的最终任务精度，以及在不同领域偏移程度下的精度退化情况。",
+        "摘要中未提供扰动方案和低秩结构的具体参数设置、秩大小和噪声分布细节。",
+        "摘要中未报告超低功耗MCU上的实际能耗测量或功耗数据。",
+        "摘要中未提供所支持模型架构和算子覆盖范围的详细清单。"
+      ],
+      "main_contributions": [
+        "提出了首个面向超低功耗MCU级设备的开源端到端零阶训练自动部署框架。",
+        "设计了基于并行轻量噪声生成和低秩结构的高效扰动方案，相比基线实现实现最高15.4倍加速。",
+        "在GAP9超低功耗多核RISC-V MCU上演示了零阶适应，涵盖计算机视觉、语音和生物医学任务。",
+        "证明了全模型零阶训练在接近推理的内存约束下可行，与反向传播相比内存最高降低4.1倍，8位整数量化下降低9.6倍。"
+      ],
+      "method_and_architecture": "框架增强PyTorch模型，加入扰动和权重更新算子，并编译到多核RISC-V MCU执行；扰动方案采用并行轻量噪声生成和低秩结构以降低额外延迟，零阶训练通过扰动前向评估近似梯度，消除反向传播和对应内存开销。",
+      "method_implementation": [
+        "首先将PyTorch模型作为输入，自动增强扰动和权重更新算子，然后编译为可在多核RISC-V MCU上执行的代码。框架使用开源工具链完成从模型定义到设备部署的流程。",
+        "在设备上执行零阶训练时，对模型参数施加扰动，进行多次前向传播以近似梯度；扰动生成采用并行化轻量噪声方案，并利用低秩结构减少计算量。权重更新根据近似梯度在片上完成。训练在接近推理的内存约束下进行，支持全精度和8位整数量化。"
+      ],
+      "method_principle": "零阶训练通过扰动前向评估近似梯度，完全消除反向传播所需的激活、梯度和优化器状态存储，因此内存需求接近推理。框架将这一思想自动化部署到MCU：自动插入扰动与更新算子，使得任意的PyTorch模型可以转换为设备端可训练版本。高效扰动方案利用并行轻量噪声生成和低秩结构，大幅减少零阶特定操作带来的延迟，使得训练在超低功耗设备上实际可行。整体系统在保持内存效率的同时，通过算子级优化实现可接受的训练速度。",
+      "optical_neural_network_analysis": null,
+      "output_language": "zh-CN",
+      "reported_results": [
+        {
+          "basis": "abstract",
+          "claim": "框架支持在GAP9超低功耗多核RISC-V MCU上进行零阶适应，涵盖计算机视觉、语音和生物医学任务。",
+          "reported_by_authors": true
+        },
+        {
+          "basis": "abstract",
+          "claim": "与基线实现相比，高效扰动方案实现最高15.4倍加速。",
+          "reported_by_authors": true
+        },
+        {
+          "basis": "abstract",
+          "claim": "在接近推理的内存约束下进行全模型零阶训练，全精度内存最高降低4.1倍，8位整数量化下降低9.6倍。",
+          "reported_by_authors": true
+        }
+      ],
+      "research_value": "该工作为超低功耗边缘设备上的零阶训练提供了首个开源端到端部署框架，降低了在资源受限MCU上进行设备端适应的工程门槛；并且通过实验证明零阶训练在多种任务上可以在接近推理的内存开销下完成，有利于隐私保护与数据本地化的边缘AI应用。",
+      "schema_version": 2,
+      "summary_version": 2,
+      "verification": {
+        "full_text_method_context_used": false,
+        "full_text_method_source_url": null,
+        "information_basis": "title_metadata_and_abstract_only",
+        "missing_information": [
+          "未提供零阶优化中每次迭代的扰动数量、噪声分布类型和低秩子空间维度等具体超参数。",
+          "未提供训练时的学习率、优化器类型、迭代次数和收敛策略。",
+          "未提供GAP9设备上的实际功耗、能耗或训练总时间测量。",
+          "未提供适应后模型在下游任务上的精度结果。",
+          "未提供框架支持的PyTorch算子覆盖范围和模型类型限制。",
+          "公开全文已尝试获取 3 次但仍未取得；本条为摘要级短讯，仅依据题目、元数据和当前可用摘要或摘要片段生成。"
+        ],
+        "unsupported_numbers_detected": false
+      },
+      "zeroth_order_analysis": {
+        "forward_only": "零阶训练通过扰动前向评估近似梯度，避免反向传播，符合仅前向执行的特点。",
+        "low_rank_or_subspace": "摘要中明确提到利用低秩结构设计高效扰动方案，但未提供具体低秩子空间构建方式。",
+        "per_step_vs_total_clarity": "摘要未明确区分总查询次数与每步查询次数；仅提到利用低秩结构和并行噪声生成加速扰动，未给出具体查询复杂度。",
+        "query_reuse": "未提供查询复用机制的描述。",
+        "structured_perturbation": "摘要提到并行轻量噪声生成，表明扰动经过结构化设计以减少开销，但具体扰动结构未提供。",
+        "total_query_reduction_claim": "no"
+      }
+    }
+  ],
+  "summary_count": 1
+}

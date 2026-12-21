@@ -1,7 +1,7 @@
 # Research Inbox 长期知识库索引
 
-- 论文数：`185`
-- 更新时间：`2026-12-20T00:40:01.663758Z`
+- 论文数：`186`
+- 更新时间：`2026-12-21T00:47:35.893743Z`
 - 正文原文：`不保存`
 
 ## optical-neural-networks
@@ -1029,6 +1029,14 @@ Perception
 - 标签：未提供
 
 ## zeroth-order-optimization
+
+### An End-to-End Zeroth-Order Edge Training Framework for Ultralow Power RISC-V MCUs
+
+- DOI/链接：[10.1109/tcad.2026.3725539](https://doi.org/10.1109/tcad.2026.3725539)
+- 期刊/年份：IEEE Transactions on Computer-Aided Design of Integrated Circuits and Systems，2026
+- 摘要日期：`2026-12-21`
+- 候选 ID：`6f351037ac7334982773e9fa`
+- 标签：project:zeroth-order-optimization, zo:forward_only, zo:low_rank_or_subspace, zo:query_reuse, zo:structured_perturbation
 
 ### DP-ZAO: Differentially Private Zeroth-Order Adaptive Optimization for Fine-Tuning LLMs
 

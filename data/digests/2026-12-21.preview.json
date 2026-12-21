@@ -1,0 +1,31 @@
+{
+  "built_at": "2026-12-21T00:47:18.687658Z",
+  "digest_date": "2026-12-21",
+  "digest_version": 1,
+  "pending_summary_count": 1,
+  "safety": {
+    "email_enabled": false,
+    "full_text_used": false,
+    "llm_enabled": false,
+    "summary_history_updated": false
+  },
+  "schema_version": 1,
+  "sections": {
+    "must_read": [
+      {
+        "candidate_id": "6f351037ac7334982773e9fa",
+        "landing_page": "https://doi.org/10.1109/tcad.2026.3725539",
+        "mandatory": false,
+        "score": 0.79,
+        "source_type": "google_scholar_email",
+        "status": "pending_model_summary",
+        "title": "An End-to-End Zeroth-Order Edge Training Framework for Ultralow Power RISC-V MCUs",
+        "venue": "IEEE Transactions on Computer-Aided Design of Integrated Circuits and Systems",
+        "year": 2026
+      }
+    ],
+    "next_candidates": []
+  },
+  "status": "preview_pending_model",
+  "summary_count": 0
+}

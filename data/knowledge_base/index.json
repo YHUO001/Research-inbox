@@ -726,6 +726,15 @@
       "summary_record_sha256": "6b2e95d2c1b977f396071496e5cc92f21d4911dbe47d3373dac6ddc08c1ed284",
       "title": "Hardware-calibrated optical spiking neural network based on a programmable MZI mesh weight engine"
     },
+    "6f351037ac7334982773e9fa": {
+      "digest_date": "2026-12-21",
+      "doi": "10.1109/tcad.2026.3725539",
+      "matched_projects": [
+        "zeroth-order-optimization"
+      ],
+      "summary_record_sha256": "ef035d9aec983971db0146fd87a08caeb5ebb7024cd060911adb0b8df2c56bfe",
+      "title": "An End-to-End Zeroth-Order Edge Training Framework for Ultralow Power RISC-V MCUs"
+    },
     "6fb09da00d0f94c49f1e76ff": {
       "digest_date": "2026-11-12",
       "doi": "10.5281/zenodo.24102619",
@@ -2025,6 +2034,9 @@
       "054f39d09d3c0b217c02680f",
       "2a8a9204020d608a1fbf6d00",
       "465d7dfca5095f81207ce610"
+    ],
+    "2026-12-21": [
+      "6f351037ac7334982773e9fa"
     ]
   },
   "by_doi": {
@@ -2088,6 +2100,7 @@
     "10.1109/jstqe.2026.3758220": "134c24a53433b0f0c1cd9241",
     "10.1109/pgc72042.2026.11780498": "3520b216d2d106e9b55c56bc",
     "10.1109/tac.2026.3750789": "d022b854580fba55dade4302",
+    "10.1109/tcad.2026.3725539": "6f351037ac7334982773e9fa",
     "10.1109/tcad.2026.3738037": "70212be2c4a63d741872ace0",
     "10.1117/1.ap.8.5.054001": "916e8199aaabe1372544d280",
     "10.1117/1.ap.8.5.056010": "0a7a6a25b0c077322aee6b4e",
@@ -2361,6 +2374,7 @@
       "66a3dfd38d666af70d0ac4a7",
       "66c84fb1444bbf71b05ac0d7",
       "6da55cf29e6e5024311c8a8a",
+      "6f351037ac7334982773e9fa",
       "70212be2c4a63d741872ace0",
       "7229499f7f76fe2e28f08e50",
       "7719ae17086cb97168bebbc5",
@@ -3594,6 +3608,7 @@
       "66a3dfd38d666af70d0ac4a7",
       "66c84fb1444bbf71b05ac0d7",
       "6da55cf29e6e5024311c8a8a",
+      "6f351037ac7334982773e9fa",
       "70212be2c4a63d741872ace0",
       "7229499f7f76fe2e28f08e50",
       "7719ae17086cb97168bebbc5",
@@ -3656,6 +3671,7 @@
       "66a3dfd38d666af70d0ac4a7",
       "66c84fb1444bbf71b05ac0d7",
       "6da55cf29e6e5024311c8a8a",
+      "6f351037ac7334982773e9fa",
       "7229499f7f76fe2e28f08e50",
       "7719ae17086cb97168bebbc5",
       "7a45515c829cdcf2bd96f41f",
@@ -3715,6 +3731,7 @@
       "66a3dfd38d666af70d0ac4a7",
       "66c84fb1444bbf71b05ac0d7",
       "6da55cf29e6e5024311c8a8a",
+      "6f351037ac7334982773e9fa",
       "7229499f7f76fe2e28f08e50",
       "7719ae17086cb97168bebbc5",
       "7a45515c829cdcf2bd96f41f",
@@ -3772,6 +3789,7 @@
       "66a3dfd38d666af70d0ac4a7",
       "66c84fb1444bbf71b05ac0d7",
       "6da55cf29e6e5024311c8a8a",
+      "6f351037ac7334982773e9fa",
       "7229499f7f76fe2e28f08e50",
       "7a45515c829cdcf2bd96f41f",
       "7a7954d98c27d7ab9f7f730a",
@@ -3828,6 +3846,7 @@
       "66a3dfd38d666af70d0ac4a7",
       "66c84fb1444bbf71b05ac0d7",
       "6da55cf29e6e5024311c8a8a",
+      "6f351037ac7334982773e9fa",
       "7229499f7f76fe2e28f08e50",
       "7719ae17086cb97168bebbc5",
       "7a45515c829cdcf2bd96f41f",
@@ -3982,6 +4001,7 @@
       "d022b854580fba55dade4302"
     ],
     "IEEE Transactions on Computer-Aided Design of Integrated Circuits and Systems": [
+      "6f351037ac7334982773e9fa",
       "70212be2c4a63d741872ace0"
     ],
     "International Conference on Intelligent Computing and Human-Computer Interaction (ICHCI)": [
@@ -4298,6 +4318,7 @@
       "66c84fb1444bbf71b05ac0d7",
       "6da55cf29e6e5024311c8a8a",
       "6dc0459f08567bbd051cc579",
+      "6f351037ac7334982773e9fa",
       "6fb09da00d0f94c49f1e76ff",
       "70212be2c4a63d741872ace0",
       "71c444db8819a27bc334d765",
@@ -4408,7 +4429,7 @@
       "c01ea24e589c31ebd4af01d6"
     ]
   },
-  "paper_count": 185,
+  "paper_count": 186,
   "schema_version": 1,
-  "updated_at": "2026-12-20T00:40:01.663758Z"
+  "updated_at": "2026-12-21T00:47:35.893743Z"
 }
