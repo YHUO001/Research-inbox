@@ -2386,6 +2386,64 @@
       "retrieved_at": "2026-10-23T01:02:38.358598Z",
       "status": "found"
     },
+    "crossref:doi:10.1002/nap2.70402": {
+      "expires_at": "2027-01-21T00:38:43.628142Z",
+      "record": {
+        "abstract": "ABSTRACT Invisibility cloaking is a disruptive emerging technology, but its full potential can only be reached if it can be applied, over broad bandwidths and in air, to three‐dimensional (3D) objects much larger than the wavelength of the incident radiation–a so‐far elusive objective, at least for static (passive) cloaks. We theoretically and computationally report on a scheme exploiting ‘intelligent’, spatiotemporally reconfigurable metasurfaces (‘cognitive cloaks’) that are not constrained by the limitations of their static counterparts, and that allow for broadband cloaking of electrically large objects. Sparse sentinel receivers (probing/detection nodes) feed a calibrated fast‐light module with a large advance‐time–bandwidth product (ABP), located in a guided sensing branch away from the main propagation path, and a noise‐aware linear inverse predictor; the main pulse itself never traverses the fast‐light medium. The inference rests on three assumptions only: a calibrated fast‐light transfer operator, a finite physical class of incident waveforms, and a measured noise model. Small‐amplitude precursors (forerunners) of a broadband main pulse, traveling causally at or below the speed of light in vacuum, then ‘prepare’ a closed Huygens surface of electric and magnetic currents before the main pulse arrives–even in the presence of noise, latency and other deleterious effects. Using ab initio finite‐difference time‐domain (FDTD) solutions of Maxwell's equations, we demonstrate broadband cloaking in air of objects 100 and 500 wavelengths across. An ideal surface cancels the scattered energy to the numerical round‐off level, and a surface driven by the precursor‐predicted waveform, with realistic element‐level errors, suppresses it by 26.9 dB, a value set by the waveform‐prediction error. We further show that the scheme applies to dielectric, lossy, non‐convex and multi‐body objects, that the active surface is energy‐neutral for lossless objects, and we derive quantitative hardware thresholds that open a route to near‐term experiments.",
+        "arxiv_id": null,
+        "authors": [
+          {
+            "name": "M. Bazini",
+            "orcid": "https://orcid.org/0009-0000-4352-9500"
+          },
+          {
+            "name": "T. P. Stefański",
+            "orcid": "https://orcid.org/0000-0002-3952-5731"
+          },
+          {
+            "name": "E. Loulas",
+            "orcid": null
+          },
+          {
+            "name": "M. Marvasti",
+            "orcid": "https://orcid.org/0000-0001-5909-197X"
+          },
+          {
+            "name": "K. G. Baskourelos",
+            "orcid": "https://orcid.org/0000-0003-4456-6199"
+          },
+          {
+            "name": "M. Barlou",
+            "orcid": null
+          },
+          {
+            "name": "H. Boutayeb",
+            "orcid": null
+          },
+          {
+            "name": "J. Xu",
+            "orcid": "https://orcid.org/0000-0002-9960-1994"
+          },
+          {
+            "name": "K. L. Tsakmakidis",
+            "orcid": "https://orcid.org/0000-0003-2141-1338"
+          }
+        ],
+        "cited_by_count": 0,
+        "doi": "10.1002/nap2.70402",
+        "landing_page": "https://doi.org/10.1002/nap2.70402",
+        "open_access_url": null,
+        "openalex_id": null,
+        "provider": "crossref",
+        "provider_id": "10.1002/nap2.70402",
+        "publication_date": "2026-12-28",
+        "title": "Broadband Invisibility of Electrically Large Objects With Cognitive Cloaks",
+        "venue": "Nanophotonics",
+        "year": 2026
+      },
+      "retrieved_at": "2026-12-22T00:38:43.628142Z",
+      "status": "found"
+    },
     "crossref:doi:10.1002/psp4.70343": {
       "expires_at": "2026-10-27T01:11:27.792422Z",
       "record": {
@@ -3008,6 +3066,48 @@
         "year": 2026
       },
       "retrieved_at": "2026-11-10T00:39:58.853089Z",
+      "status": "found"
+    },
+    "crossref:doi:10.1007/s00162-026-00808-x": {
+      "expires_at": "2027-01-21T00:38:45.790569Z",
+      "record": {
+        "abstract": null,
+        "arxiv_id": null,
+        "authors": [
+          {
+            "name": "Riwan Hammachi",
+            "orcid": null
+          },
+          {
+            "name": "José Cardesa",
+            "orcid": null
+          },
+          {
+            "name": "Estelle Piot",
+            "orcid": null
+          },
+          {
+            "name": "Jean-Philippe Brazier",
+            "orcid": null
+          },
+          {
+            "name": "Marc Montagnac",
+            "orcid": null
+          }
+        ],
+        "cited_by_count": 0,
+        "doi": "10.1007/s00162-026-00808-x",
+        "landing_page": "https://doi.org/10.1007/s00162-026-00808-x",
+        "open_access_url": null,
+        "openalex_id": null,
+        "provider": "crossref",
+        "provider_id": "10.1007/s00162-026-00808-x",
+        "publication_date": "2027-03",
+        "title": "Gradient-free optimization-driven reverse design of ultrasonically absorptive coatings for hypersonic boundary layer stabilization",
+        "venue": "Theoretical and Computational Fluid Dynamics",
+        "year": 2027
+      },
+      "retrieved_at": "2026-12-22T00:38:45.790569Z",
       "status": "found"
     },
     "crossref:doi:10.1007/s00340-026-08717-x": {
@@ -17150,6 +17250,48 @@
       "retrieved_at": "2026-09-07T01:06:46.498809Z",
       "status": "not_found"
     },
+    "crossref:title:572cc7b7edeee9450463911fbe02847e56aa99a189e97cc109a9860f8d4a5464": {
+      "expires_at": "2026-12-29T00:38:43.445528Z",
+      "record": {
+        "abstract": null,
+        "arxiv_id": null,
+        "authors": [
+          {
+            "name": "Han-Yu Liang",
+            "orcid": null
+          },
+          {
+            "name": "Po-Hao Hsu",
+            "orcid": null
+          },
+          {
+            "name": "Shao-Hsuan Wu",
+            "orcid": null
+          },
+          {
+            "name": "Seyed Mostafa Latifi",
+            "orcid": null
+          },
+          {
+            "name": "Shang-Hua Yang",
+            "orcid": null
+          }
+        ],
+        "cited_by_count": 0,
+        "doi": "10.1109/irmmw-thz61726.2026.11825067",
+        "landing_page": "https://doi.org/10.1109/irmmw-thz61726.2026.11825067",
+        "open_access_url": null,
+        "openalex_id": null,
+        "provider": "crossref",
+        "provider_id": "10.1109/irmmw-thz61726.2026.11825067",
+        "publication_date": "2026-10",
+        "title": "Real-time Terahertz Amplitude and Phase Retrieval Optical-Digital Neural Networks",
+        "venue": "2026 51st International Conference on Infrared, Millimeter, and Terahertz Waves (IRMMW-THz)",
+        "year": 2026
+      },
+      "retrieved_at": "2026-12-22T00:38:43.445528Z",
+      "status": "found"
+    },
     "crossref:title:575dc661ee2b0fe90558d627942ead807af2750ee33c56586586da7ed4a314d4": {
       "expires_at": "2026-10-25T01:05:06.924536Z",
       "record": null,
@@ -17786,6 +17928,12 @@
       "expires_at": "2026-09-08T01:13:17.558795Z",
       "record": null,
       "retrieved_at": "2026-09-01T01:13:17.558795Z",
+      "status": "not_found"
+    },
+    "crossref:title:62dbcdcc40c036b8e4ba0dfa830134ad8d68601399d12be3bd99adc154f0627a": {
+      "expires_at": "2026-12-29T00:38:40.978767Z",
+      "record": null,
+      "retrieved_at": "2026-12-22T00:38:40.978767Z",
       "status": "not_found"
     },
     "crossref:title:62f0df149dc04c4d3583e6f1a6acfce76a1da76f7a83c21c49d0b20af53819fe": {
@@ -19024,6 +19172,12 @@
       "retrieved_at": "2026-10-25T01:05:08.456572Z",
       "status": "not_found"
     },
+    "crossref:title:7fbceb9e4940aa5800008cf7b68f29eb9437c19935cab4e2382cf71607cc0cc4": {
+      "expires_at": "2026-12-29T00:38:45.565213Z",
+      "record": null,
+      "retrieved_at": "2026-12-22T00:38:45.565213Z",
+      "status": "not_found"
+    },
     "crossref:title:80359ee21bfbc95eeccd05a5e9edba365a161deeeb01f8772baf018348abe140": {
       "expires_at": "2026-09-07T01:07:12.908935Z",
       "record": null,
@@ -19841,6 +19995,88 @@
       "record": null,
       "retrieved_at": "2026-08-31T01:07:11.608339Z",
       "status": "not_found"
+    },
+    "crossref:title:963cd0bb0f83065a10a01ac305a2e0e1ddc08d0d10a9013b35a01a364e43fcbe": {
+      "expires_at": "2026-12-29T00:38:50.131916Z",
+      "record": {
+        "abstract": null,
+        "arxiv_id": null,
+        "authors": [
+          {
+            "name": "Lu Zhang",
+            "orcid": null
+          },
+          {
+            "name": "Tianqi Cheng",
+            "orcid": null
+          },
+          {
+            "name": "Lin Ma",
+            "orcid": "https://orcid.org/0000-0001-8382-7940"
+          },
+          {
+            "name": "Lin Sun",
+            "orcid": "https://orcid.org/0000-0002-5725-180X"
+          },
+          {
+            "name": "Lin Jiang",
+            "orcid": "https://orcid.org/0000-0001-8282-1176"
+          },
+          {
+            "name": "Lianshan Yan",
+            "orcid": "https://orcid.org/0000-0002-3633-7161"
+          },
+          {
+            "name": "Zhipeng Bai",
+            "orcid": null
+          },
+          {
+            "name": "Weidong Shao",
+            "orcid": "https://orcid.org/0000-0003-1093-9006"
+          },
+          {
+            "name": "Zhiyong Zhao",
+            "orcid": "https://orcid.org/0000-0001-5541-9173"
+          },
+          {
+            "name": "Ming Tang",
+            "orcid": "https://orcid.org/0000-0001-8669-4186"
+          },
+          {
+            "name": "Zuyuan He",
+            "orcid": "https://orcid.org/0000-0002-7499-834X"
+          },
+          {
+            "name": "Bin Chen",
+            "orcid": "https://orcid.org/0000-0003-3503-2291"
+          },
+          {
+            "name": "Rendong Xu",
+            "orcid": null
+          },
+          {
+            "name": "Dianyuan Fan",
+            "orcid": null
+          },
+          {
+            "name": "Gangxiang Shen",
+            "orcid": "https://orcid.org/0000-0002-7342-6980"
+          }
+        ],
+        "cited_by_count": 0,
+        "doi": "10.1109/jlt.2026.3765013",
+        "landing_page": "https://doi.org/10.1109/jlt.2026.3765013",
+        "open_access_url": null,
+        "openalex_id": null,
+        "provider": "crossref",
+        "provider_id": "10.1109/jlt.2026.3765013",
+        "publication_date": "2026",
+        "title": "Demonstration of Simultaneous Communication and Photonic Computing Over Multicore Fiber Links",
+        "venue": "Journal of Lightwave Technology",
+        "year": 2026
+      },
+      "retrieved_at": "2026-12-22T00:38:50.131916Z",
+      "status": "found"
     },
     "crossref:title:964912541b64902991d31f966a772d5930660866124ea18589019e658011d4e4": {
       "expires_at": "2026-12-13T00:44:17.287583Z",
@@ -21528,6 +21764,12 @@
       "retrieved_at": "2026-11-06T00:41:05.258839Z",
       "status": "not_found"
     },
+    "crossref:title:be7a71c7c3096963f9d041317c68e9333d04e59246dafe086b3f4bfa5dc877d1": {
+      "expires_at": "2026-12-29T00:38:52.130920Z",
+      "record": null,
+      "retrieved_at": "2026-12-22T00:38:52.130920Z",
+      "status": "not_found"
+    },
     "crossref:title:be860c96415d73cb9f5a30d4a66847c69de8bd3275c84aa0e684245d477756b2": {
       "expires_at": "2026-09-30T01:01:07.199020Z",
       "record": null,
@@ -22239,6 +22481,36 @@
       "record": null,
       "retrieved_at": "2026-11-27T00:43:03.975807Z",
       "status": "not_found"
+    },
+    "crossref:title:cb422dc39701dea8e695e9134c38f0aa9ae8ce3cc65740922ea69ef1dab36d79": {
+      "expires_at": "2026-12-29T00:38:47.865666Z",
+      "record": {
+        "abstract": null,
+        "arxiv_id": null,
+        "authors": [
+          {
+            "name": "Ishak Tegguiche",
+            "orcid": null
+          },
+          {
+            "name": "Hichem Talbi",
+            "orcid": null
+          }
+        ],
+        "cited_by_count": 0,
+        "doi": "10.1109/icnas72860.2026.11820293",
+        "landing_page": "https://doi.org/10.1109/icnas72860.2026.11820293",
+        "open_access_url": null,
+        "openalex_id": null,
+        "provider": "crossref",
+        "provider_id": "10.1109/icnas72860.2026.11820293",
+        "publication_date": "2026-11",
+        "title": "Optimizing QAOA: An Empirical Study of Circuit Depth, Classical Optimizers, and Parameter Initialization Strategies for the Max-Cut Problem",
+        "venue": "2026 International Conference on Networking and Advanced Systems (ICNAS)",
+        "year": 2026
+      },
+      "retrieved_at": "2026-12-22T00:38:47.865666Z",
+      "status": "found"
     },
     "crossref:title:cb653e6b154d2113886c90e071760dc4a8fb67fee0e0afa78f418c381e6f8209": {
       "expires_at": "2026-11-04T00:48:20.036844Z",
@@ -27392,6 +27664,64 @@
       "retrieved_at": "2026-11-03T00:40:42.334728Z",
       "status": "found"
     },
+    "openalex:doi:10.1002/nap2.70402": {
+      "expires_at": "2027-01-21T00:38:43.791870Z",
+      "record": {
+        "abstract": "Invisibility cloaking is a disruptive emerging technology, but its full potential can only be reached if it can be applied, over broad bandwidths and in air, to three-dimensional (3D) objects much larger than the wavelength of the incident radiation-a so-far elusive objective, at least for static (passive) cloaks. We theoretically and computationally report on a scheme exploiting 'intelligent', spatiotemporally reconfigurable metasurfaces ('cognitive cloaks') that are not constrained by the limitations of their static counterparts, and that allow for broadband cloaking of electrically large objects. Sparse sentinel receivers (probing/detection nodes) feed a calibrated fast-light module with a large advance-time-bandwidth product (ABP), located in a guided sensing branch away from the main propagation path, and a noise-aware linear inverse predictor; the main pulse itself never traverses the fast-light medium. The inference rests on three assumptions only: a calibrated fast-light transfer operator, a finite physical class of incident waveforms, and a measured noise model. Small-amplitude precursors (forerunners) of a broadband main pulse, traveling causally at or below the speed of light in vacuum, then 'prepare' a closed Huygens surface of electric and magnetic currents before the main pulse arrives-even in the presence of noise, latency and other deleterious effects. Using ab initio finite-difference time-domain (FDTD) solutions of Maxwell's equations, we demonstrate broadband cloaking in air of objects 100 and 500 wavelengths across. An ideal surface cancels the scattered energy to the numerical round-off level, and a surface driven by the precursor-predicted waveform, with realistic element-level errors, suppresses it by 26.9 dB, a value set by the waveform-prediction error. We further show that the scheme applies to dielectric, lossy, non-convex and multi-body objects, that the active surface is energy-neutral for lossless objects, and we derive quantitative hardware thresholds that open a route to near-term experiments.",
+        "arxiv_id": null,
+        "authors": [
+          {
+            "name": "Maria Bazini",
+            "orcid": "https://orcid.org/0009-0000-4352-9500"
+          },
+          {
+            "name": "Tomasz P. Stefański",
+            "orcid": "https://orcid.org/0000-0002-3952-5731"
+          },
+          {
+            "name": "E. Loulas",
+            "orcid": null
+          },
+          {
+            "name": "Mohammad Hassan Marvasti",
+            "orcid": "https://orcid.org/0000-0001-5909-197X"
+          },
+          {
+            "name": "Konstantinos Baskourelos",
+            "orcid": "https://orcid.org/0000-0003-4456-6199"
+          },
+          {
+            "name": "M. Barlou",
+            "orcid": null
+          },
+          {
+            "name": "H. Boutayeb",
+            "orcid": null
+          },
+          {
+            "name": "Jie Xu",
+            "orcid": "https://orcid.org/0000-0002-9960-1994"
+          },
+          {
+            "name": "Kosmas L. Tsakmakidis",
+            "orcid": "https://orcid.org/0000-0003-2141-1338"
+          }
+        ],
+        "cited_by_count": 0,
+        "doi": "10.1002/nap2.70402",
+        "landing_page": "https://doi.org/10.1002/nap2.70402",
+        "open_access_url": "https://doi.org/10.1002/nap2.70402",
+        "openalex_id": "https://openalex.org/W7253048260",
+        "provider": "openalex",
+        "provider_id": "https://openalex.org/W7253048260",
+        "publication_date": "2026-12-19",
+        "title": "Broadband Invisibility of Electrically Large Objects With Cognitive Cloaks",
+        "venue": "Nanophotonics",
+        "year": 2026
+      },
+      "retrieved_at": "2026-12-22T00:38:43.791870Z",
+      "status": "found"
+    },
     "openalex:doi:10.1002/psp4.70343": {
       "expires_at": "2026-10-27T01:11:28.105479Z",
       "record": {
@@ -28056,6 +28386,48 @@
         "year": 2026
       },
       "retrieved_at": "2026-11-10T00:39:59.083977Z",
+      "status": "found"
+    },
+    "openalex:doi:10.1007/s00162-026-00808-x": {
+      "expires_at": "2027-01-21T00:38:45.874296Z",
+      "record": {
+        "abstract": null,
+        "arxiv_id": null,
+        "authors": [
+          {
+            "name": "Riwan Hammachi",
+            "orcid": null
+          },
+          {
+            "name": "José Cardesa",
+            "orcid": null
+          },
+          {
+            "name": "Estelle Piot",
+            "orcid": "https://orcid.org/0000-0002-7190-2824"
+          },
+          {
+            "name": "Jean-Philippe Brazier",
+            "orcid": "https://orcid.org/0000-0002-5128-7713"
+          },
+          {
+            "name": "Marc Montagnac",
+            "orcid": "https://orcid.org/0000-0002-4833-5577"
+          }
+        ],
+        "cited_by_count": 0,
+        "doi": "10.1007/s00162-026-00808-x",
+        "landing_page": "https://doi.org/10.1007/s00162-026-00808-x",
+        "open_access_url": null,
+        "openalex_id": "https://openalex.org/W7252861391",
+        "provider": "openalex",
+        "provider_id": "https://openalex.org/W7252861391",
+        "publication_date": "2026-12-18",
+        "title": "Gradient-free optimization-driven reverse design of ultrasonically absorptive coatings for hypersonic boundary layer stabilization",
+        "venue": "Theoretical and Computational Fluid Dynamics",
+        "year": 2026
+      },
+      "retrieved_at": "2026-12-22T00:38:45.874296Z",
       "status": "found"
     },
     "openalex:doi:10.1007/s00340-026-08717-x": {
@@ -35810,6 +36182,36 @@
       "retrieved_at": "2026-08-18T04:25:08.707373Z",
       "status": "found"
     },
+    "openalex:doi:10.1109/icnas72860.2026.11820293": {
+      "expires_at": "2027-01-21T00:38:47.943658Z",
+      "record": {
+        "abstract": "The Quantum Approximate Optimization Algorithm (QAOA) is one of the most promising variational algorithms for combinatorial optimization on Noisy Intermediate-Scale Quantum (NISQ) devices, yet its performance depends critically on three practical choices: circuit depth$p$, the classical optimizer used to tune the variational parameters$(\\gamma, \\beta)$, and the parameter initialization strategy. This paper presents a systematic empirical study of these three factors for the Maximum Cut (Max-Cut) problem on three graph families-3-Regular, Erdős-Rényi, and Barabási-Albert-of sizes$n \\in\\{8,10,12\\}$. We show that increasing$p$from 1 to 4 consistently improves the approximation ratio under gradient-free optimization (COBYLA), reaching up to 0.974 on 3-Regular graphs, while the gradient-based AdaGrad optimizer degrades at$p=4$on the largest instances, a signature of the barren-plateau phenomenon. A comparison of six classical optimizers at$p=2$shows that all deterministic methods (L-BFGS-B, COBYLA, AdaGrad) reach identical solution quality, with L-BFGS-B up to 20× faster than AdaGrad. Among four initialization strategies, Fixed and Warm-Start initializations consistently outperform Random and Trotterized-Quantum-Annealing (TQA) initialization. Finally, a complete visualization of the$p=1$optimization landscape reveals 10 local minima organized in three quality tiers, and the number of local minima grows nearly five-fold to at least 49 at$p=2$, which explains the empirical trends observed for depth, optimizer choice, and initialization. Based on these findings we derive practical guidelines for deploying QAOA on near-term devices.",
+        "arxiv_id": null,
+        "authors": [
+          {
+            "name": "Ishak Tegguiche",
+            "orcid": null
+          },
+          {
+            "name": "Hichem Talbi",
+            "orcid": "https://orcid.org/0000-0001-7320-5312"
+          }
+        ],
+        "cited_by_count": 0,
+        "doi": "10.1109/icnas72860.2026.11820293",
+        "landing_page": "https://doi.org/10.1109/icnas72860.2026.11820293",
+        "open_access_url": null,
+        "openalex_id": "https://openalex.org/W7252581883",
+        "provider": "openalex",
+        "provider_id": "https://openalex.org/W7252581883",
+        "publication_date": "2026-11-01",
+        "title": "Optimizing QAOA: An Empirical Study of Circuit Depth, Classical Optimizers, and Parameter Initialization Strategies for the Max-Cut Problem",
+        "venue": "International Conference on Networking and Advanced Systems (ICNAS)",
+        "year": 2026
+      },
+      "retrieved_at": "2026-12-22T00:38:47.943658Z",
+      "status": "found"
+    },
     "openalex:doi:10.1109/icocn70692.2026.11656197": {
       "expires_at": "2026-09-25T00:32:40.960855Z",
       "record": {
@@ -35968,6 +36370,48 @@
         "year": 2026
       },
       "retrieved_at": "2026-11-05T00:41:14.803789Z",
+      "status": "found"
+    },
+    "openalex:doi:10.1109/irmmw-thz61726.2026.11825067": {
+      "expires_at": "2027-01-21T00:38:43.542116Z",
+      "record": {
+        "abstract": "Terahertz (THz) imaging offers a non-ionizing approach for probing non-metallic and non-polar materials, but its performance is often constrained by limited sensor resolution and diffraction effects. In this work, we present a computational imaging framework that integrates an optical neural network (ONN) with a digital neural network (DNN) for real-time recovery of complex THz fields. The ONN maps the incident optical field into a compact intensity distribution, where both phase and amplitude information are implicitly encoded into an intensity-based latent space compatible with low-resolution sensors. The DNN is then used to reconstruct the corresponding amplitude and phase from this compressed representation. This hybrid optical–digital approach reduces the burden on hardware while maintaining high reconstruction quality.",
+        "arxiv_id": null,
+        "authors": [
+          {
+            "name": "Han-Yu Liang",
+            "orcid": null
+          },
+          {
+            "name": "Po-Hao Hsu",
+            "orcid": null
+          },
+          {
+            "name": "Shao‐Hsuan Wu",
+            "orcid": "https://orcid.org/0009-0009-7751-7546"
+          },
+          {
+            "name": "Seyed Mostafa Latifi",
+            "orcid": "https://orcid.org/0000-0002-3273-7707"
+          },
+          {
+            "name": "Shang-Hua Yang",
+            "orcid": null
+          }
+        ],
+        "cited_by_count": 0,
+        "doi": "10.1109/irmmw-thz61726.2026.11825067",
+        "landing_page": "https://doi.org/10.1109/irmmw-thz61726.2026.11825067",
+        "open_access_url": null,
+        "openalex_id": "https://openalex.org/W7252675808",
+        "provider": "openalex",
+        "provider_id": "https://openalex.org/W7252675808",
+        "publication_date": "2026-10-01",
+        "title": "Real-time Terahertz Amplitude and Phase Retrieval Optical-Digital Neural Networks",
+        "venue": "International Conference on Infrared, Millimeter, and Terahertz Waves (IRMMW-THz)",
+        "year": 2026
+      },
+      "retrieved_at": "2026-12-22T00:38:43.542116Z",
       "status": "found"
     },
     "openalex:doi:10.1109/iros61738.2026.11776675": {
@@ -36618,6 +37062,88 @@
         "year": 2026
       },
       "retrieved_at": "2026-12-12T00:48:48.393933Z",
+      "status": "found"
+    },
+    "openalex:doi:10.1109/jlt.2026.3765013": {
+      "expires_at": "2027-01-21T00:38:50.198832Z",
+      "record": {
+        "abstract": null,
+        "arxiv_id": null,
+        "authors": [
+          {
+            "name": "Lu Zhang",
+            "orcid": "https://orcid.org/0000-0001-9567-155X"
+          },
+          {
+            "name": "Tianqi Cheng",
+            "orcid": "https://orcid.org/0000-0003-1451-5729"
+          },
+          {
+            "name": "Lin Ma",
+            "orcid": "https://orcid.org/0000-0001-8382-7940"
+          },
+          {
+            "name": "Lin Sun",
+            "orcid": "https://orcid.org/0000-0002-5725-180X"
+          },
+          {
+            "name": "Lin Jiang",
+            "orcid": "https://orcid.org/0000-0001-8282-1176"
+          },
+          {
+            "name": "Lianshan Yan",
+            "orcid": "https://orcid.org/0000-0002-3633-7161"
+          },
+          {
+            "name": "Zhipeng Bai",
+            "orcid": null
+          },
+          {
+            "name": "Weidong Shao",
+            "orcid": "https://orcid.org/0000-0003-1093-9006"
+          },
+          {
+            "name": "Zhiyong Zhao",
+            "orcid": "https://orcid.org/0000-0001-5541-9173"
+          },
+          {
+            "name": "Ming Tang",
+            "orcid": "https://orcid.org/0000-0001-8669-4186"
+          },
+          {
+            "name": "Zuyuan He",
+            "orcid": "https://orcid.org/0000-0002-7499-834X"
+          },
+          {
+            "name": "Bin Chen",
+            "orcid": "https://orcid.org/0000-0003-3503-2291"
+          },
+          {
+            "name": "Rendong Xu",
+            "orcid": null
+          },
+          {
+            "name": "Dianyuan Fan",
+            "orcid": null
+          },
+          {
+            "name": "Gangxiang Shen",
+            "orcid": "https://orcid.org/0000-0002-7342-6980"
+          }
+        ],
+        "cited_by_count": 0,
+        "doi": "10.1109/jlt.2026.3765013",
+        "landing_page": "https://doi.org/10.1109/jlt.2026.3765013",
+        "open_access_url": null,
+        "openalex_id": "https://openalex.org/W7252820944",
+        "provider": "openalex",
+        "provider_id": "https://openalex.org/W7252820944",
+        "publication_date": "2026-01-01",
+        "title": "Demonstration of Simultaneous Communication and Photonic Computing Over Multicore Fiber Links",
+        "venue": "Journal of Lightwave Technology",
+        "year": 2026
+      },
+      "retrieved_at": "2026-12-22T00:38:50.198832Z",
       "status": "found"
     },
     "openalex:doi:10.1109/jphot.2026.3721155": {
@@ -52519,6 +53045,52 @@
       "retrieved_at": "2026-09-01T01:13:18.205309Z",
       "status": "found"
     },
+    "openalex:title:62dbcdcc40c036b8e4ba0dfa830134ad8d68601399d12be3bd99adc154f0627a": {
+      "expires_at": "2026-12-29T00:38:41.330703Z",
+      "record": {
+        "abstract": "Simulating nuclear structure on current quantum hardware requires shallow circuits and careful treatment of noise. We perform nuclear shell model simulations for nuclei with only protons or neutrons in the valence space using a pair encoding, which halves the number of qubits needed and greatly simplifies the representation of two-nucleon interactions. We use the ADAPT variational quantum eigensolver algorithm and run our simulations at the IonQ Forte trapped-ion and the Qmio superconducting processors. For the latter, we implement readout-error and basis averaging error mitigation techniques. We prepare the ground state with the greedy gradient-free approach, and measure the energy with a single computational-basis measurement plus a sign measurement in a rotated basis. In both platforms, our results for the ground-state energy of 6Be show a relative error of less than 0.5% with respect to the exact result. For 8He and 18O we reach relative errors of 5.6% and 3.3%, respectively. Overall, we find that hardware noise, rather than shot noise, limits the accuracy. The main errors we experience modify the orbitals occupied by the nucleon pairs, do not conserve nucleon number, and flip the sign of some energy contributions.",
+        "arxiv_id": "https://arxiv.org/abs/2612.27411",
+        "authors": [
+          {
+            "name": "Arnau Morón",
+            "orcid": null
+          },
+          {
+            "name": "Emanuele Costa",
+            "orcid": null
+          },
+          {
+            "name": "Joan Ainaud-Fondevila",
+            "orcid": null
+          },
+          {
+            "name": "Kerman Gallego-Lizarribar",
+            "orcid": "https://orcid.org/0009-0002-1853-4660"
+          },
+          {
+            "name": "J. Menéndez",
+            "orcid": "https://orcid.org/0000-0002-1355-4147"
+          },
+          {
+            "name": "Arnau Rios",
+            "orcid": "https://orcid.org/0000-0002-8759-3202"
+          }
+        ],
+        "cited_by_count": 0,
+        "doi": "10.48550/arxiv.2612.27411",
+        "landing_page": "https://arxiv.org/abs/2612.27411",
+        "open_access_url": "https://arxiv.org/abs/2612.27411",
+        "openalex_id": "https://openalex.org/W7252858667",
+        "provider": "openalex",
+        "provider_id": "https://openalex.org/W7252858667",
+        "publication_date": "2026-12-16",
+        "title": "Simulation of $^6$Be, $^8$He and $^{18}$O in Noisy Digital Quantum Hardware",
+        "venue": "arXiv",
+        "year": 2026
+      },
+      "retrieved_at": "2026-12-22T00:38:41.330703Z",
+      "status": "found"
+    },
     "openalex:title:62f0df149dc04c4d3583e6f1a6acfce76a1da76f7a83c21c49d0b20af53819fe": {
       "expires_at": "2026-11-12T00:41:20.011841Z",
       "record": null,
@@ -53515,6 +54087,52 @@
         "year": 2026
       },
       "retrieved_at": "2026-10-25T01:05:09.068530Z",
+      "status": "found"
+    },
+    "openalex:title:7fbceb9e4940aa5800008cf7b68f29eb9437c19935cab4e2382cf71607cc0cc4": {
+      "expires_at": "2026-12-29T00:38:45.718396Z",
+      "record": {
+        "abstract": "WiFi deployment planning traditionally requires technicians to evaluate candidate access point (AP) placements using prior layout information. Recent wireless digital twins enable site-specific propagation modeling and deployment optimization, but often depend on specialized sensing hardware or involve lengthy computation. We present WiScout, an on-site radio-visual digital twinning system built around the monocular camera, inertial measurement unit, and commodity WiFi interface of a base-model smartphone. During a guided walkthrough, WiScout progressively reconstructs a metric-scale dense visual twin and plans successive trajectory segments according to visual and radio informativeness. Using the recovered geometry, it learns a relightable and AP-differentiable radio twin that faithfully predicts received signal strength indicator (RSSI) values under unseen AP placements without retraining and enables efficient gradient-based deployment optimization. We evaluate WiScout through software-in-the-loop execution in three real-world indoor scenes. It achieves mean trajectory and Chamfer distance errors of 0.19 m and 0.24 m, respectively, and outperforms state-of-the-art baselines on unseen-AP RSSI prediction in every scene, with a median error of 3.99 dB across scenes. In the Doorway scenario, the complete workflow produces a deployment plan that achieves nearly 100% coverage in about 12 min.",
+        "arxiv_id": "https://arxiv.org/abs/2612.28046",
+        "authors": [
+          {
+            "name": "Haifeng Jia",
+            "orcid": "https://orcid.org/0009-0001-7215-9075"
+          },
+          {
+            "name": "丁杏沅",
+            "orcid": "https://orcid.org/0009-0009-7964-6659"
+          },
+          {
+            "name": "Ruxin Wang",
+            "orcid": "https://orcid.org/0000-0003-4772-3284"
+          },
+          {
+            "name": "Minyang Qu",
+            "orcid": "https://orcid.org/0000-0001-8118-6406"
+          },
+          {
+            "name": "Yibo Pi",
+            "orcid": "https://orcid.org/0000-0003-1287-3311"
+          },
+          {
+            "name": "Cailian Chen",
+            "orcid": null
+          }
+        ],
+        "cited_by_count": 0,
+        "doi": "10.48550/arxiv.2612.28046",
+        "landing_page": "https://arxiv.org/abs/2612.28046",
+        "open_access_url": "https://arxiv.org/abs/2612.28046",
+        "openalex_id": "https://openalex.org/W7252897951",
+        "provider": "openalex",
+        "provider_id": "https://openalex.org/W7252897951",
+        "publication_date": "2026-12-17",
+        "title": "WiScout: A Radio-Visual Digital Twin for On-Site WiFi Deployment Planning",
+        "venue": "arXiv",
+        "year": 2026
+      },
+      "retrieved_at": "2026-12-22T00:38:45.718396Z",
       "status": "found"
     },
     "openalex:title:80359ee21bfbc95eeccd05a5e9edba365a161deeeb01f8772baf018348abe140": {
@@ -56696,6 +57314,12 @@
       },
       "retrieved_at": "2026-11-06T00:41:05.700015Z",
       "status": "found"
+    },
+    "openalex:title:be7a71c7c3096963f9d041317c68e9333d04e59246dafe086b3f4bfa5dc877d1": {
+      "expires_at": "2026-12-29T00:38:52.432279Z",
+      "record": null,
+      "retrieved_at": "2026-12-22T00:38:52.432279Z",
+      "status": "not_found"
     },
     "openalex:title:be860c96415d73cb9f5a30d4a66847c69de8bd3275c84aa0e684245d477756b2": {
       "expires_at": "2026-09-30T01:01:08.074760Z",
