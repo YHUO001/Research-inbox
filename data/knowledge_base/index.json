@@ -582,6 +582,15 @@
       "summary_record_sha256": "d9b44bb0aa6a0a2ec11e7ce7043e629783ffa6c5b300d199b342fe341d2025f7",
       "title": "Programmable diffractive neural networks enabled by microfluidic refractive-index encoding"
     },
+    "58d8a303363495016b0fdf0c": {
+      "digest_date": "2026-12-23",
+      "doi": null,
+      "matched_projects": [
+        "zeroth-order-optimization"
+      ],
+      "summary_record_sha256": "3957b5f7e810bc8dee0df5631f48bea6cafe1d728521cacd1b86f0bae8a64b29",
+      "title": "A One-Point Direct-Search Method for Online Nonconvex Optimization with Zeroth-Order Feedback"
+    },
     "58d8c9b41ad1aabc1edc9450": {
       "digest_date": "2026-11-29",
       "doi": "10.48550/arxiv.2611.34313",
@@ -2037,6 +2046,9 @@
     ],
     "2026-12-21": [
       "6f351037ac7334982773e9fa"
+    ],
+    "2026-12-23": [
+      "58d8a303363495016b0fdf0c"
     ]
   },
   "by_doi": {
@@ -2367,6 +2379,7 @@
       "3c46ab2b3d315aef47db028e",
       "447bcc656bdfd73659483dbf",
       "4e1b2c8ed30de03dbe6a31eb",
+      "58d8a303363495016b0fdf0c",
       "5a8286fab9ab8fe52bf114fa",
       "5ce553b88d26d1296b379174",
       "5e49047e7ce2004f7954debb",
@@ -3601,6 +3614,7 @@
       "3c46ab2b3d315aef47db028e",
       "447bcc656bdfd73659483dbf",
       "4e1b2c8ed30de03dbe6a31eb",
+      "58d8a303363495016b0fdf0c",
       "5a8286fab9ab8fe52bf114fa",
       "5ce553b88d26d1296b379174",
       "5e49047e7ce2004f7954debb",
@@ -3664,6 +3678,7 @@
       "3632fc0a1f9d56351c9ae7c8",
       "3c46ab2b3d315aef47db028e",
       "4e1b2c8ed30de03dbe6a31eb",
+      "58d8a303363495016b0fdf0c",
       "5a8286fab9ab8fe52bf114fa",
       "5ce553b88d26d1296b379174",
       "5e49047e7ce2004f7954debb",
@@ -3724,6 +3739,7 @@
       "3632fc0a1f9d56351c9ae7c8",
       "3c46ab2b3d315aef47db028e",
       "4e1b2c8ed30de03dbe6a31eb",
+      "58d8a303363495016b0fdf0c",
       "5a8286fab9ab8fe52bf114fa",
       "5ce553b88d26d1296b379174",
       "5e49047e7ce2004f7954debb",
@@ -3782,6 +3798,7 @@
       "3632fc0a1f9d56351c9ae7c8",
       "3c46ab2b3d315aef47db028e",
       "4e1b2c8ed30de03dbe6a31eb",
+      "58d8a303363495016b0fdf0c",
       "5a8286fab9ab8fe52bf114fa",
       "5ce553b88d26d1296b379174",
       "5e49047e7ce2004f7954debb",
@@ -3839,6 +3856,7 @@
       "3632fc0a1f9d56351c9ae7c8",
       "3c46ab2b3d315aef47db028e",
       "4e1b2c8ed30de03dbe6a31eb",
+      "58d8a303363495016b0fdf0c",
       "5a8286fab9ab8fe52bf114fa",
       "5ce553b88d26d1296b379174",
       "5e49047e7ce2004f7954debb",
@@ -4178,6 +4196,7 @@
       "2b7ef6139e7a54382d357653",
       "3234a7289be914db692eb23b",
       "465d7dfca5095f81207ce610",
+      "58d8a303363495016b0fdf0c",
       "58d8c9b41ad1aabc1edc9450",
       "afee785f2cd126a0f7b3c12d",
       "b4ebde254358e0c3c7b98b55",
@@ -4302,6 +4321,7 @@
       "557b41cb542bf10e84da81f2",
       "56dc775d182273c3cd77748e",
       "5779863299dcab370c05c0ca",
+      "58d8a303363495016b0fdf0c",
       "58d8c9b41ad1aabc1edc9450",
       "5a394fde83e132aa35b9f155",
       "5a8286fab9ab8fe52bf114fa",
@@ -4429,7 +4449,7 @@
       "c01ea24e589c31ebd4af01d6"
     ]
   },
-  "paper_count": 186,
+  "paper_count": 187,
   "schema_version": 1,
-  "updated_at": "2026-12-21T00:47:35.893743Z"
+  "updated_at": "2026-12-23T00:40:35.230514Z"
 }

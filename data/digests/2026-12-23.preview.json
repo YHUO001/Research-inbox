@@ -1,0 +1,31 @@
+{
+  "built_at": "2026-12-23T00:40:14.335955Z",
+  "digest_date": "2026-12-23",
+  "digest_version": 1,
+  "pending_summary_count": 1,
+  "safety": {
+    "email_enabled": false,
+    "full_text_used": false,
+    "llm_enabled": false,
+    "summary_history_updated": false
+  },
+  "schema_version": 1,
+  "sections": {
+    "must_read": [
+      {
+        "candidate_id": "58d8a303363495016b0fdf0c",
+        "landing_page": "https://arxiv.org/abs/2612.32196",
+        "mandatory": false,
+        "score": 0.73,
+        "source_type": "openalex",
+        "status": "pending_model_summary",
+        "title": "A One-Point Direct-Search Method for Online Nonconvex Optimization with Zeroth-Order Feedback",
+        "venue": "arXiv",
+        "year": 2026
+      }
+    ],
+    "next_candidates": []
+  },
+  "status": "preview_pending_model",
+  "summary_count": 0
+}

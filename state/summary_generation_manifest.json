@@ -1,34 +1,170 @@
 {
-  "actual_summary_count": 0,
-  "author_metadata_enriched_count": 0,
-  "author_metadata_fallback_count": 0,
-  "author_metadata_mode": "selected_openalex_work_metadata_with_safe_fallback",
-  "automatic_queue_candidate_count": 0,
-  "built_at": "2026-12-22T00:38:55.289897Z",
+  "abstract_fallback_candidate_ids": [],
+  "abstract_fallback_count": 0,
+  "architecture_evidence": {
+    "58d8a303363495016b0fdf0c": {
+      "changed": false,
+      "free_space_evidence": [],
+      "integrated_evidence": [],
+      "previous_type": null,
+      "resolved_type": "unclear"
+    }
+  },
+  "architecture_repairs": 0,
+  "automatic_history_pending": false,
+  "automatic_queue_candidate_count": 1,
+  "completed_at": "2026-12-23T00:40:35.230514Z",
   "completed_candidate_filtered_count": 0,
-  "daily_digest_pending": false,
-  "digest_date": "2026-12-22",
-  "digest_json_file": "runtime-state/data/digests/2026-12-22.preview.json",
-  "digest_markdown_file": "runtime-state/data/digests/2026-12-22.preview.md",
+  "completed_candidate_ids": [
+    "58d8a303363495016b0fdf0c"
+  ],
+  "completion_mode": "automatic_daily_batch_after_local_validation",
+  "daily_digest_pending": true,
+  "digest_date": "2026-12-23",
+  "digest_json_file": "runtime-state/data/digests/2026-12-23.generated.json",
+  "digest_markdown_file": "runtime-state/data/digests/2026-12-23.generated.md",
   "email_enabled": false,
+  "estimated_cost_cny": 0.016584,
   "execution_mode": "automatic_daily_batch",
-  "full_text_used": false,
+  "failure_count": 0,
+  "failures": [],
+  "full_text_method_contexts": {
+    "58d8a303363495016b0fdf0c": {
+      "abstract_available": true,
+      "attempt_count": 1,
+      "candidate_id": "58d8a303363495016b0fdf0c",
+      "character_count": 4153,
+      "content_sha256": "d320bea5a6dd7921c22bd53347d380cfc186269c7609007cb35dfbc0e57021ec",
+      "elapsed_seconds": 0.093,
+      "error": null,
+      "fallback_decision": "use_full_text",
+      "media_type": "text/html",
+      "section_headings": [
+        "Title: A One-Point Direct-Search Method for Online Nonconvex Optimization with Zeroth-Order Feedback",
+        "A One-Point Direct-Search Method for Online Nonconvex Optimization with Zeroth-Order Feedback",
+        "View a PDF of the paper titled A One-Point Direct-Search Method for Online Nonconvex Optimization with Zeroth-Order Feedback, by Gaspar Robert and Gianluca Bianchin"
+      ],
+      "source_url": "https://arxiv.org/abs/2612.32196",
+      "status": "used",
+      "text_persisted": false
+    }
+  },
+  "full_text_persisted": false,
+  "full_text_used": true,
   "history_path": "runtime-state/state/summary_history.json",
-  "knowledge_base_pending": false,
-  "llm_enabled": true,
+  "information_basis": "title_metadata_abstract_and_optional_open_full_text_methods",
+  "knowledge_base_pending": true,
+  "model": "deepseek-v4-pro",
+  "newly_completed_candidate_count": 1,
+  "numeric_grounding_scope": "title_abstract_and_open_full_text_loose",
+  "numeric_matching": {
+    "absolute_tolerance": 0.02,
+    "approximation_markers_ignored": true,
+    "evidence_sources": [
+      "title",
+      "abstract",
+      "temporary_open_full_text_methods"
+    ],
+    "full_text_unsupported_sentence_action": "deterministic_redaction",
+    "relative_tolerance": 0.02,
+    "unit_format_ignored": true,
+    "unsupported_claim_policy": "full_evidence_deterministic_redaction_then_reject"
+  },
   "output_language": "zh-CN",
-  "provider": "not_configured",
-  "queue_candidate_count": 0,
-  "queue_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
-  "request_count": 0,
-  "request_file": "runtime-state/data/summary_requests/2026-12-22.jsonl",
-  "request_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "prepared_request_count": 1,
+  "provider": "deepseek",
+  "queue_sha256": "281b34a33d5af4b64adfa4c41e3eb678fe97bfa35356e8dcc9342dc947b29c6b",
+  "request_count": 1,
+  "request_file": "runtime-state/data/summary_requests/2026-12-23.jsonl",
+  "request_sha256": "3f7dddeb061d4c40fbbe63a4e3d6d76ba2c56a445fcc0e7a8c91a13ab1e5dfe8",
   "review_required": false,
   "schema_version": 1,
-  "selection_manifest_sha256": "ff8d2e35c0d70ed83e737d7a925a83981660cbe78ce58a94c5d07e53f327f314",
-  "source_queue_candidate_count": 0,
-  "status": "no_candidates",
+  "selection_manifest_sha256": "a1cff2db7475470254bef47c7e502dd62fdfc8000725c23819993d5de6b92572",
+  "skipped_no_abstract_candidate_ids": [],
+  "skipped_no_abstract_count": 0,
+  "source_queue_candidate_count": 1,
+  "stage_timings": {
+    "full_text_preparation_seconds": 0.096,
+    "model_api_calls": [
+      {
+        "attempt": 1,
+        "candidate_id": "58d8a303363495016b0fdf0c",
+        "elapsed_seconds": 18.628,
+        "status": "response_received",
+        "usage": {
+          "completion_tokens": 1596,
+          "prompt_cache_hit_tokens": 1920,
+          "prompt_cache_miss_tokens": 2320,
+          "prompt_tokens": 4240,
+          "total_tokens": 5836
+        }
+      }
+    ],
+    "model_generation_and_validation_seconds": 18.638
+  },
+  "status": "completed_automatic",
+  "summary_count": 1,
+  "summary_file": "runtime-state/data/summaries/2026-12-23.jsonl",
   "summary_generation_version": 8,
-  "summary_history_updated": false,
-  "summary_slot_count": 0
+  "summary_history_updated": true,
+  "summary_slot_count": 1,
+  "thinking_enabled": false,
+  "transport_repairs": {
+    "architecture_evidence": {
+      "58d8a303363495016b0fdf0c": {
+        "free_space_evidence": [],
+        "integrated_evidence": [],
+        "model_value": null,
+        "repaired": false,
+        "resolved_type": "unclear"
+      }
+    },
+    "architecture_repairs": 0,
+    "candidate_id_repair_responses": 0,
+    "full_text_method_contexts": {
+      "58d8a303363495016b0fdf0c": {
+        "abstract_available": true,
+        "attempt_count": 1,
+        "candidate_id": "58d8a303363495016b0fdf0c",
+        "character_count": 4153,
+        "content_sha256": "d320bea5a6dd7921c22bd53347d380cfc186269c7609007cb35dfbc0e57021ec",
+        "elapsed_seconds": 0.093,
+        "error": null,
+        "fallback_decision": "use_full_text",
+        "media_type": "text/html",
+        "section_headings": [
+          "Title: A One-Point Direct-Search Method for Online Nonconvex Optimization with Zeroth-Order Feedback",
+          "A One-Point Direct-Search Method for Online Nonconvex Optimization with Zeroth-Order Feedback",
+          "View a PDF of the paper titled A One-Point Direct-Search Method for Online Nonconvex Optimization with Zeroth-Order Feedback, by Gaspar Robert and Gianluca Bianchin"
+        ],
+        "source_url": "https://arxiv.org/abs/2612.32196",
+        "status": "used",
+        "text_persisted": false
+      }
+    },
+    "generation_metadata_repair_responses": 1,
+    "numeric_grounding_repair_responses": 1,
+    "numeric_grounding_repairs": {
+      "58d8a303363495016b0fdf0c": [
+        {
+          "action": "redacted_unsupported_sentence",
+          "original_excerpt": "从单点设计可推断每步查询数为1，总查询复杂度与时间长度和精度要求相关，具体数值未提供。",
+          "path": "zeroth_order_analysis.per_step_vs_total_clarity",
+          "replacement": "相关定量细节未在标题、摘要或公开正文方法上下文中提供。",
+          "tokens": [
+            "1"
+          ]
+        }
+      ]
+    },
+    "tops_alias_expansions": 13,
+    "unit_format_normalization_responses": 0
+  },
+  "usage": {
+    "completion_tokens": 1596,
+    "prompt_cache_hit_tokens": 1920,
+    "prompt_cache_miss_tokens": 2320,
+    "prompt_tokens": 4240,
+    "total_tokens": 5836
+  }
 }

@@ -1,7 +1,7 @@
 # Research Inbox 长期知识库索引
 
-- 论文数：`186`
-- 更新时间：`2026-12-21T00:47:35.893743Z`
+- 论文数：`187`
+- 更新时间：`2026-12-23T00:40:35.230514Z`
 - 正文原文：`不保存`
 
 ## optical-neural-networks
@@ -1029,6 +1029,14 @@ Perception
 - 标签：未提供
 
 ## zeroth-order-optimization
+
+### A One-Point Direct-Search Method for Online Nonconvex Optimization with Zeroth-Order Feedback
+
+- DOI/链接：https://arxiv.org/abs/2612.32196
+- 期刊/年份：arXiv，2026
+- 摘要日期：`2026-12-23`
+- 候选 ID：`58d8a303363495016b0fdf0c`
+- 标签：project:zeroth-order-optimization, zo:forward_only, zo:low_rank_or_subspace, zo:query_reuse, zo:structured_perturbation
 
 ### An End-to-End Zeroth-Order Edge Training Framework for Ultralow Power RISC-V MCUs
 
