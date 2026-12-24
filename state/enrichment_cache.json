@@ -13916,6 +13916,60 @@
       "retrieved_at": "2026-10-03T01:04:42.077088Z",
       "status": "not_found"
     },
+    "crossref:title:0d95e9b1e593f7694af26860633e6eed0f4bbcfbdea5cd5e876117b064d48b46": {
+      "expires_at": "2026-12-31T00:39:12.623018Z",
+      "record": {
+        "abstract": "This paper addresses the design, kinematic synthesis, and nonlinear dynamic modeling of a compact mechanical impact actuator intended for clearing adhered and viscous bulk materials from the end-effectors of industrial Cartesian manipulators and transfer chutes. As an actuator, the proposed engineering solution utilizes a planar four-bar linkage engineered to approach its kinematic change-point (singularity) configuration, delivering high-acceleration, short-duration cyclic impacts to a waveguide immediately prior to dead center (at a crank angle of 6.00 rad, i.e., 16.2° before collinear alignment). The dimensional synthesis of the linkage is formulated as a multidimensional global optimization problem subject to Grashof and near-singularity geometric constraints. To prevent local accuracy drops inherent to standard least-squares formulations while maintaining a bounded structural residual across the motion cycle, the Mean Absolute Error (MAE) metric is minimized, providing high robustness against local kinematic anomalies and allowing the synthesis algorithm to focus on accurately reproducing the prescribed trajectory. First, the global extremum neighborhood is isolated via the statistical Ψ-transformation method; subsequently, local coordinate refinement is performed using the gradient-free Hooke–Jeeves direct search method. By scaling the optimal dimensionless parameters to integer millimeter dimensions while strictly preserving the Grashof collinear change-point condition—where the sum of the driving crank and coupler lengths equals the sum of the fixed frame and rocker lengths—a steel prototype of the impact actuator was designed and fabricated. Furthermore, a single-degree-of-freedom nonlinear dynamic model was developed in Maple, incorporating variable reduced inertia, gravitational and smoothed Coulomb friction torques, and a continuous Gaussian energy dissipation function in the collision zone. Replacing discrete restitution boundary conditions with a smooth Gaussian contact torque eliminated numerical stiffness and integration chatter near the kinematic singularity. Experimental validation on a tensometric test rig confirmed stable cyclic operation at 5 Hz with a peak damped waveguide force of 1.8 N, demonstrating a discrepancy below 2% between simulated and measured peak amplitudes.",
+        "arxiv_id": null,
+        "authors": [
+          {
+            "name": "Askar Seidakhmet",
+            "orcid": null
+          },
+          {
+            "name": "Daulet Akhmedov",
+            "orcid": null
+          },
+          {
+            "name": "Assylbek Jomartov",
+            "orcid": "https://orcid.org/0000-0002-7262-5267"
+          },
+          {
+            "name": "Emil Abdraimov",
+            "orcid": "https://orcid.org/0000-0002-0818-0160"
+          },
+          {
+            "name": "Nurgali Kumarbek",
+            "orcid": "https://orcid.org/0009-0007-6058-6778"
+          },
+          {
+            "name": "Aziz Kamal",
+            "orcid": "https://orcid.org/0000-0002-4454-8233"
+          },
+          {
+            "name": "Jacek Cieślik",
+            "orcid": "https://orcid.org/0000-0002-0203-5149"
+          },
+          {
+            "name": "Baurzhan Bekmukhamedov",
+            "orcid": "https://orcid.org/0009-0008-3893-047X"
+          }
+        ],
+        "cited_by_count": 0,
+        "doi": "10.3390/act15120643",
+        "landing_page": "https://doi.org/10.3390/act15120643",
+        "open_access_url": null,
+        "openalex_id": null,
+        "provider": "crossref",
+        "provider_id": "10.3390/act15120643",
+        "publication_date": "2026-12-02",
+        "title": "Optimal Kinematic Synthesis and Nonlinear Dynamic Modeling of a Singularity-Based Four-Bar Linkage Impact Actuator",
+        "venue": "Actuators",
+        "year": 2026
+      },
+      "retrieved_at": "2026-12-24T00:39:12.623018Z",
+      "status": "found"
+    },
     "crossref:title:0da27fe91e39161f6dc5d0b562fd2e1aced1c8c82e9a8946914d0ac494067db9": {
       "expires_at": "2026-11-27T00:40:35.926675Z",
       "record": {
@@ -24866,6 +24920,40 @@
       "retrieved_at": "2026-11-22T00:44:41.165003Z",
       "status": "not_found"
     },
+    "crossref:title:f6ba9426a8d9054f8ff81e412f6b3850a2b3493656567b38d9ea10899f72247c": {
+      "expires_at": "2026-12-31T00:39:09.051360Z",
+      "record": {
+        "abstract": null,
+        "arxiv_id": null,
+        "authors": [
+          {
+            "name": "Alaa M. Abdulhussein",
+            "orcid": "https://orcid.org/0000-0002-0258-5263"
+          },
+          {
+            "name": "Ayser A. Hemed",
+            "orcid": null
+          },
+          {
+            "name": "Azhr Raheem",
+            "orcid": null
+          }
+        ],
+        "cited_by_count": 0,
+        "doi": "10.1016/j.optcom.2026.134095",
+        "landing_page": "https://doi.org/10.1016/j.optcom.2026.134095",
+        "open_access_url": null,
+        "openalex_id": null,
+        "provider": "crossref",
+        "provider_id": "10.1016/j.optcom.2026.134095",
+        "publication_date": "2027-03",
+        "title": "Experimental study of chaotic synchronization and message recovery in a multilayer optical neural network",
+        "venue": "Optics Communications",
+        "year": 2027
+      },
+      "retrieved_at": "2026-12-24T00:39:09.051360Z",
+      "status": "found"
+    },
     "crossref:title:f71476d29fd468d2b975defa6703caa6aee3b19d351d9640c67f4c59cd67e187": {
       "expires_at": "2026-10-10T01:04:47.620744Z",
       "record": null,
@@ -30964,6 +31052,40 @@
         "year": 2026
       },
       "retrieved_at": "2026-11-25T00:43:31.034686Z",
+      "status": "found"
+    },
+    "openalex:doi:10.1016/j.optcom.2026.134095": {
+      "expires_at": "2027-01-23T00:39:09.228770Z",
+      "record": {
+        "abstract": null,
+        "arxiv_id": null,
+        "authors": [
+          {
+            "name": "Alaa M. Abdulhussein",
+            "orcid": "https://orcid.org/0000-0002-0258-5263"
+          },
+          {
+            "name": "Ayser A. Hemed",
+            "orcid": "https://orcid.org/0000-0003-0319-1650"
+          },
+          {
+            "name": "Azhr Raheem",
+            "orcid": "https://orcid.org/0000-0002-1000-9952"
+          }
+        ],
+        "cited_by_count": 0,
+        "doi": "10.1016/j.optcom.2026.134095",
+        "landing_page": "https://doi.org/10.1016/j.optcom.2026.134095",
+        "open_access_url": null,
+        "openalex_id": "https://openalex.org/W7253051171",
+        "provider": "openalex",
+        "provider_id": "https://openalex.org/W7253051171",
+        "publication_date": "2026-12-19",
+        "title": "Experimental study of chaotic synchronization and message recovery in a multilayer optical neural network",
+        "venue": "Optics Communications",
+        "year": 2026
+      },
+      "retrieved_at": "2026-12-24T00:39:09.228770Z",
       "status": "found"
     },
     "openalex:doi:10.1016/j.optlaseng.2026.110178": {
@@ -44892,6 +45014,60 @@
         "year": 2026
       },
       "retrieved_at": "2026-09-27T01:11:36.618194Z",
+      "status": "found"
+    },
+    "openalex:doi:10.3390/act15120643": {
+      "expires_at": "2027-01-23T00:39:12.833441Z",
+      "record": {
+        "abstract": "This paper addresses the design, kinematic synthesis, and nonlinear dynamic modeling of a compact mechanical impact actuator intended for clearing adhered and viscous bulk materials from the end-effectors of industrial Cartesian manipulators and transfer chutes. As an actuator, the proposed engineering solution utilizes a planar four-bar linkage engineered to approach its kinematic change-point (singularity) configuration, delivering high-acceleration, short-duration cyclic impacts to a waveguide immediately prior to dead center (at a crank angle of 6.00 rad, i.e., 16.2° before collinear alignment). The dimensional synthesis of the linkage is formulated as a multidimensional global optimization problem subject to Grashof and near-singularity geometric constraints. To prevent local accuracy drops inherent to standard least-squares formulations while maintaining a bounded structural residual across the motion cycle, the Mean Absolute Error (MAE) metric is minimized, providing high robustness against local kinematic anomalies and allowing the synthesis algorithm to focus on accurately reproducing the prescribed trajectory. First, the global extremum neighborhood is isolated via the statistical Ψ-transformation method; subsequently, local coordinate refinement is performed using the gradient-free Hooke–Jeeves direct search method. By scaling the optimal dimensionless parameters to integer millimeter dimensions while strictly preserving the Grashof collinear change-point condition—where the sum of the driving crank and coupler lengths equals the sum of the fixed frame and rocker lengths—a steel prototype of the impact actuator was designed and fabricated. Furthermore, a single-degree-of-freedom nonlinear dynamic model was developed in Maple, incorporating variable reduced inertia, gravitational and smoothed Coulomb friction torques, and a continuous Gaussian energy dissipation function in the collision zone. Replacing discrete restitution boundary conditions with a smooth Gaussian contact torque eliminated numerical stiffness and integration chatter near the kinematic singularity. Experimental validation on a tensometric test rig confirmed stable cyclic operation at 5 Hz with a peak damped waveguide force of 1.8 N, demonstrating a discrepancy below 2% between simulated and measured peak amplitudes.",
+        "arxiv_id": null,
+        "authors": [
+          {
+            "name": "Askar Seidakhmet",
+            "orcid": "https://orcid.org/0000-0002-1174-1547"
+          },
+          {
+            "name": "Daulet Sh. Akhmedov",
+            "orcid": "https://orcid.org/0009-0006-4024-8109"
+          },
+          {
+            "name": "Assylbek Jomartov",
+            "orcid": "https://orcid.org/0000-0002-7262-5267"
+          },
+          {
+            "name": "E. S. Abdraimov",
+            "orcid": "https://orcid.org/0000-0002-0818-0160"
+          },
+          {
+            "name": "Nurgali Kumarbek",
+            "orcid": "https://orcid.org/0009-0007-6058-6778"
+          },
+          {
+            "name": "Aziz Kamal",
+            "orcid": "https://orcid.org/0000-0002-4454-8233"
+          },
+          {
+            "name": "Jacek Cieślik",
+            "orcid": "https://orcid.org/0000-0002-0203-5149"
+          },
+          {
+            "name": "Baurzhan Bekmukhamedov",
+            "orcid": "https://orcid.org/0009-0008-3893-047X"
+          }
+        ],
+        "cited_by_count": 0,
+        "doi": "10.3390/act15120643",
+        "landing_page": "https://doi.org/10.3390/act15120643",
+        "open_access_url": "https://doi.org/10.3390/act15120643",
+        "openalex_id": "https://openalex.org/W7242137999",
+        "provider": "openalex",
+        "provider_id": "https://openalex.org/W7242137999",
+        "publication_date": "2026-12-02",
+        "title": "Optimal Kinematic Synthesis and Nonlinear Dynamic Modeling of a Singularity-Based Four-Bar Linkage Impact Actuator",
+        "venue": "Actuators",
+        "year": 2026
+      },
+      "retrieved_at": "2026-12-24T00:39:12.833441Z",
       "status": "found"
     },
     "openalex:doi:10.3390/aerospace13090835": {
