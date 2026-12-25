@@ -1,10 +1,26 @@
 # Research Inbox 长期知识库索引
 
-- 论文数：`187`
-- 更新时间：`2026-12-23T00:40:35.230514Z`
+- 论文数：`189`
+- 更新时间：`2026-12-25T00:41:31.233570Z`
 - 正文原文：`不保存`
 
 ## optical-neural-networks
+
+### Inverse design of optical neural networks with gate-based quantum computers
+
+- DOI/链接：[10.48550/arxiv.2612.31518](https://doi.org/10.48550/arxiv.2612.31518)
+- 期刊/年份：arXiv，2026
+- 摘要日期：`2026-12-25`
+- 候选 ID：`0d7142fe909dcd436a4a376a`
+- 标签：application:光学神经网络逆向设计, application:结构光分类, architecture:unclear, hardware_validation:simulation_only, project:optical-neural-networks
+
+### Image classification via diffractive optical neural networks based on two-dimensional material nonlinearity
+
+- DOI/链接：[10.1117/12.3137785](https://doi.org/10.1117/12.3137785)
+- 期刊/年份：Eighth International Conference on Optoelectronic Science and Materials (ICOSM 2026)，2026
+- 摘要日期：`2026-12-25`
+- 候选 ID：`31053685ca8e393f6297bce5`
+- 标签：application:合成孔径雷达目标分类（mstar）, application:手写数字图像分类（mnist）, architecture:unclear, hardware_validation:simulation_only, project:optical-neural-networks
 
 ### Spatial Multiplexing for Scalable Parallel Inference on a Shared Photonic Processor
 

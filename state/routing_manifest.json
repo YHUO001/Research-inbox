@@ -1,22 +1,22 @@
 {
-  "candidate_count": 1039,
-  "classified_at": "2026-12-24T00:38:58.780263Z",
+  "candidate_count": 1054,
+  "classified_at": "2026-12-25T00:39:48.028847Z",
   "classifier_version": 2,
   "project_counts": {
-    "optical-neural-networks": 370,
-    "zeroth-order-optimization": 141
+    "optical-neural-networks": 373,
+    "zeroth-order-optimization": 143
   },
   "route_counts": {
-    "archive": 482,
+    "archive": 491,
     "mandatory_summary_queue": 7,
-    "manual_review_queue": 55,
+    "manual_review_queue": 56,
     "metadata_enrichment_queue": 40,
-    "standard_scoring_queue": 455
+    "standard_scoring_queue": 460
   },
   "schema_version": 1,
   "source_counts": {
-    "google_scholar_email": 799,
-    "openalex": 240
+    "google_scholar_email": 813,
+    "openalex": 241
   },
-  "source_registry_sha256": "5e5e883b5efe1eba1e59bafea3eda79c94a8f22f25c3f1f1d6cc50c054bfe82c"
+  "source_registry_sha256": "b9c8cb65b8ce560486569b7558a3bb7a6ca2b798771f8bd51ab6c157c6e6ba2e"
 }

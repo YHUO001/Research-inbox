@@ -1,0 +1,42 @@
+{
+  "built_at": "2026-12-25T00:40:54.100513Z",
+  "digest_date": "2026-12-25",
+  "digest_version": 1,
+  "pending_summary_count": 2,
+  "safety": {
+    "email_enabled": false,
+    "full_text_used": false,
+    "llm_enabled": false,
+    "summary_history_updated": false
+  },
+  "schema_version": 1,
+  "sections": {
+    "must_read": [
+      {
+        "candidate_id": "0d7142fe909dcd436a4a376a",
+        "landing_page": "https://arxiv.org/abs/2612.31518",
+        "mandatory": false,
+        "score": 0.91,
+        "source_type": "google_scholar_email",
+        "status": "pending_model_summary",
+        "title": "Inverse design of optical neural networks with gate-based quantum computers",
+        "venue": "arXiv",
+        "year": 2026
+      },
+      {
+        "candidate_id": "31053685ca8e393f6297bce5",
+        "landing_page": "https://doi.org/10.1117/12.3137785",
+        "mandatory": false,
+        "score": 0.83,
+        "source_type": "google_scholar_email",
+        "status": "pending_model_summary",
+        "title": "Image classification via diffractive optical neural networks based on two-dimensional material nonlinearity",
+        "venue": "Eighth International Conference on Optoelectronic Science and Materials (ICOSM 2026)",
+        "year": 2026
+      }
+    ],
+    "next_candidates": []
+  },
+  "status": "preview_pending_model",
+  "summary_count": 0
+}

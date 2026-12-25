@@ -126,6 +126,15 @@
       "summary_record_sha256": "7565af07406ca8a70e106d5fa3f669856b36b8f951fb33fb1c00becbfb4b9dbf",
       "title": "Stabilizing Zeroth-Order Fine-Tuning of Mixture-of-Experts via One-Sided Estimation and Expert Replay"
     },
+    "0d7142fe909dcd436a4a376a": {
+      "digest_date": "2026-12-25",
+      "doi": "10.48550/arxiv.2612.31518",
+      "matched_projects": [
+        "optical-neural-networks"
+      ],
+      "summary_record_sha256": "a8beb384691ae732a4b13a781ef1d2dcc0f8db47940983262e6e06688f631a37",
+      "title": "Inverse design of optical neural networks with gate-based quantum computers"
+    },
     "0e5c75b6132afcfb1f7afb17": {
       "digest_date": "2026-08-09",
       "doi": "10.1145/3837864",
@@ -349,6 +358,15 @@
       ],
       "summary_record_sha256": "d5c687b47aea4f27d0c98bf932dd266e5a941b9ab7c8b404f464c290f35658d6",
       "title": "ZOMP: Zeroth-Order Multi-Modal Prompt Tuning for Vision-Language Models"
+    },
+    "31053685ca8e393f6297bce5": {
+      "digest_date": "2026-12-25",
+      "doi": "10.1117/12.3137785",
+      "matched_projects": [
+        "optical-neural-networks"
+      ],
+      "summary_record_sha256": "ea5a5b97b40ed96db5f7e65513f6c15142eb44b49b64ecce4851800f88aa2ae2",
+      "title": "Image classification via diffractive optical neural networks based on two-dimensional material nonlinearity"
     },
     "3234a7289be914db692eb23b": {
       "digest_date": "2026-12-11",
@@ -2049,6 +2067,10 @@
     ],
     "2026-12-23": [
       "58d8a303363495016b0fdf0c"
+    ],
+    "2026-12-25": [
+      "0d7142fe909dcd436a4a376a",
+      "31053685ca8e393f6297bce5"
     ]
   },
   "by_doi": {
@@ -2130,6 +2152,7 @@
     "10.1117/12.3120348": "05b0854197c0614a3d8a4703",
     "10.1117/12.3121864": "b8423ccc73119513c6a02810",
     "10.1117/12.3122162": "fb9e976eb7e8f5a651e59b29",
+    "10.1117/12.3137785": "31053685ca8e393f6297bce5",
     "10.1126/sciadv.aee9649": "44fa3bd6f72c84820ce42dab",
     "10.1126/sciadv.aef8657": "c7b91f881a121b7e1651e2f2",
     "10.1126/sciadv.aeg8394": "557b41cb542bf10e84da81f2",
@@ -2213,6 +2236,7 @@
     "10.48550/arxiv.2612.24408": "d70f6a28e912cadfdfecbae8",
     "10.48550/arxiv.2612.24788": "2a8a9204020d608a1fbf6d00",
     "10.48550/arxiv.2612.28713": "054f39d09d3c0b217c02680f",
+    "10.48550/arxiv.2612.31518": "0d7142fe909dcd436a4a376a",
     "10.5281/zenodo.22849810": "4b1739e45289d2156d3b1ed3",
     "10.5281/zenodo.23337932": "c9dee369fd4e64c2389af927",
     "10.5281/zenodo.23422324": "1bbef7ba5398ff216f60580f",
@@ -2248,6 +2272,7 @@
       "0a7a6a25b0c077322aee6b4e",
       "0aaf9a70d0dd89f86bd1e549",
       "0cbf41592278a3ad1b89e219",
+      "0d7142fe909dcd436a4a376a",
       "0e5c75b6132afcfb1f7afb17",
       "0ea189a90da076d72e313576",
       "0f1a5e84ef96f969a3a8a8c8",
@@ -2264,6 +2289,7 @@
       "2b5f9302fe96c2793d48540e",
       "2c2645700d900a5b3f00a38c",
       "2eb28d7201afb356d747693a",
+      "31053685ca8e393f6297bce5",
       "3234a7289be914db692eb23b",
       "328b1572ba0e31f8f8a6dac1",
       "3520b216d2d106e9b55c56bc",
@@ -2636,6 +2662,9 @@
     "application:光学神经网络推理": [
       "09e1a0ed403ef22abbd9b189"
     ],
+    "application:光学神经网络逆向设计": [
+      "0d7142fe909dcd436a4a376a"
+    ],
     "application:光学语义表征学习": [
       "a0c6cc02321fd65d282431c7"
     ],
@@ -2733,6 +2762,9 @@
     ],
     "application:可重构非线性信号处理": [
       "5ec8e35ad02131d8ed156970"
+    ],
+    "application:合成孔径雷达目标分类（mstar）": [
+      "31053685ca8e393f6297bce5"
     ],
     "application:噪声鲁棒光学推理": [
       "ff3bd3c093ca85c51723cea8"
@@ -2880,6 +2912,9 @@
       "7edb19b24759fe609707ba01",
       "a7f4407333af25ddc7630e14",
       "a8e0009f7e1a37a95d04c8dc"
+    ],
+    "application:手写数字图像分类（mnist）": [
+      "31053685ca8e393f6297bce5"
     ],
     "application:手写数字识别（mnist）": [
       "4cf08afde3b5592300752bae"
@@ -3066,6 +3101,9 @@
     ],
     "application:细胞骨架结构成像（致密标记）": [
       "3df5eb2b8ecdfcb7e0c8c498"
+    ],
+    "application:结构光分类": [
+      "0d7142fe909dcd436a4a376a"
     ],
     "application:股票价格预测（rnn）": [
       "0154538e33538267b74f67cc"
@@ -3266,6 +3304,7 @@
       "0a7a6a25b0c077322aee6b4e",
       "0aaf9a70d0dd89f86bd1e549",
       "0cbf41592278a3ad1b89e219",
+      "0d7142fe909dcd436a4a376a",
       "0ea189a90da076d72e313576",
       "1229908a36775c08f23d92f8",
       "15e7193239d6058f661ff180",
@@ -3278,6 +3317,7 @@
       "2b5f9302fe96c2793d48540e",
       "2c2645700d900a5b3f00a38c",
       "2eb28d7201afb356d747693a",
+      "31053685ca8e393f6297bce5",
       "3234a7289be914db692eb23b",
       "328b1572ba0e31f8f8a6dac1",
       "3520b216d2d106e9b55c56bc",
@@ -3426,10 +3466,12 @@
       "03aabdb282e176e5097616a7",
       "099f50640efd207890cbb62b",
       "0cbf41592278a3ad1b89e219",
+      "0d7142fe909dcd436a4a376a",
       "0e5c75b6132afcfb1f7afb17",
       "1229908a36775c08f23d92f8",
       "134c24a53433b0f0c1cd9241",
       "1f41dcdb57c197e06c6dddcb",
+      "31053685ca8e393f6297bce5",
       "3520b216d2d106e9b55c56bc",
       "380b726618cccff0a9e5514f",
       "541094f286db8902f2fe6077",
@@ -3483,6 +3525,7 @@
       "0a7a6a25b0c077322aee6b4e",
       "0aaf9a70d0dd89f86bd1e549",
       "0cbf41592278a3ad1b89e219",
+      "0d7142fe909dcd436a4a376a",
       "0e5c75b6132afcfb1f7afb17",
       "0ea189a90da076d72e313576",
       "0f1a5e84ef96f969a3a8a8c8",
@@ -3499,6 +3542,7 @@
       "2b5f9302fe96c2793d48540e",
       "2c2645700d900a5b3f00a38c",
       "2eb28d7201afb356d747693a",
+      "31053685ca8e393f6297bce5",
       "3234a7289be914db692eb23b",
       "328b1572ba0e31f8f8a6dac1",
       "3520b216d2d106e9b55c56bc",
@@ -4000,6 +4044,9 @@
       "c55f09d580d098a54f7078e7",
       "ecaf6dd689741a7c3c9a1daf"
     ],
+    "Eighth International Conference on Optoelectronic Science and Materials (ICOSM 2026)": [
+      "31053685ca8e393f6297bce5"
+    ],
     "Emerging Topics in Artificial Intelligence (ETAI) 2026": [
       "099f50640efd207890cbb62b",
       "a6c0cee36e01933034e775f2",
@@ -4192,6 +4239,7 @@
       "0154538e33538267b74f67cc",
       "054f39d09d3c0b217c02680f",
       "0d1e773eb34b848f0d940339",
+      "0d7142fe909dcd436a4a376a",
       "2a8a9204020d608a1fbf6d00",
       "2b7ef6139e7a54382d357653",
       "3234a7289be914db692eb23b",
@@ -4272,6 +4320,7 @@
       "0aaf9a70d0dd89f86bd1e549",
       "0cbf41592278a3ad1b89e219",
       "0d1e773eb34b848f0d940339",
+      "0d7142fe909dcd436a4a376a",
       "0e5c75b6132afcfb1f7afb17",
       "0ea189a90da076d72e313576",
       "0f1a5e84ef96f969a3a8a8c8",
@@ -4296,6 +4345,7 @@
       "2c2645700d900a5b3f00a38c",
       "2eb28d7201afb356d747693a",
       "2f9953028e4e0e3b934222c8",
+      "31053685ca8e393f6297bce5",
       "3234a7289be914db692eb23b",
       "328b1572ba0e31f8f8a6dac1",
       "3520b216d2d106e9b55c56bc",
@@ -4449,7 +4499,7 @@
       "c01ea24e589c31ebd4af01d6"
     ]
   },
-  "paper_count": 187,
+  "paper_count": 189,
   "schema_version": 1,
-  "updated_at": "2026-12-23T00:40:35.230514Z"
+  "updated_at": "2026-12-25T00:41:31.233570Z"
 }

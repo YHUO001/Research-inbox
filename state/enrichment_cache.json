@@ -8989,6 +8989,36 @@
       "retrieved_at": "2026-08-18T04:25:29.386593Z",
       "status": "found"
     },
+    "crossref:doi:10.1117/12.3137785": {
+      "expires_at": "2027-01-24T00:40:06.965416Z",
+      "record": {
+        "abstract": "Linear diffractive optical neural networks (DONNs) suffer from limited representation capability, restricting their practical deployment for high‑frame‑rate, low‑power image classification. To address this issue, we incorporate both the Kerr nonlinearity and saturable absorption of transition metal dichalcogenides (TMDCs) at the diffractive layers of the DONN architecture, which jointly provide intensity‑dependent phase and amplitude modulation through a complex nonlinear transmission function. Numerical simulations are performed on the MNIST handwritten‑digit and MSTAR synthetic aperture radar (SAR) military‑target datasets. Compared with linear DONNs, which achieve 95.85% and 82.46% on MNIST and MSTAR, respectively, our two‑diffractive‑layer nonlinear DONN obtains test‑set classification accuracies of 99.03% and 95.97%, representing improvements of 3.18 and 13.51 percentage points respectively. The proposed method achieves accuracy comparable to electronic neural networks while preserving the inherent light‑speed computation advantage, showing promising potential for all‑optical image‑classification tasks.",
+        "arxiv_id": null,
+        "authors": [
+          {
+            "name": "Jiashuo Wang",
+            "orcid": null
+          },
+          {
+            "name": "Zhihong Zhu",
+            "orcid": null
+          }
+        ],
+        "cited_by_count": 0,
+        "doi": "10.1117/12.3137785",
+        "landing_page": "https://doi.org/10.1117/12.3137785",
+        "open_access_url": null,
+        "openalex_id": null,
+        "provider": "crossref",
+        "provider_id": "10.1117/12.3137785",
+        "publication_date": "2026-12-18",
+        "title": "Image classification via diffractive optical neural networks based on two-dimensional material nonlinearity",
+        "venue": "Eighth International Conference on Optoelectronic Science and Materials (ICOSM 2026)",
+        "year": 2026
+      },
+      "retrieved_at": "2026-12-25T00:40:06.965416Z",
+      "status": "found"
+    },
     "crossref:doi:10.1126/sciadv.aeb3077": {
       "expires_at": "2026-10-19T01:00:52.556548Z",
       "record": {
@@ -10699,6 +10729,36 @@
       "retrieved_at": "2026-10-29T00:48:01.211759Z",
       "status": "found"
     },
+    "crossref:doi:10.1201/9781003766292-4": {
+      "expires_at": "2027-01-24T00:39:55.311105Z",
+      "record": {
+        "abstract": null,
+        "arxiv_id": null,
+        "authors": [
+          {
+            "name": "S Muthakshi",
+            "orcid": null
+          },
+          {
+            "name": "Jawad Khan",
+            "orcid": null
+          }
+        ],
+        "cited_by_count": 0,
+        "doi": "10.1201/9781003766292-4",
+        "landing_page": "https://doi.org/10.1201/9781003766292-4",
+        "open_access_url": null,
+        "openalex_id": null,
+        "provider": "crossref",
+        "provider_id": "10.1201/9781003766292-4",
+        "publication_date": "2026-12-15",
+        "title": "Designing Quantum Neural Networks for Deep Learning",
+        "venue": "Quantum Computing for Data Scientists",
+        "year": 2026
+      },
+      "retrieved_at": "2026-12-25T00:39:55.311105Z",
+      "status": "found"
+    },
     "crossref:doi:10.1364/ao.613715": {
       "expires_at": "2026-12-25T00:43:27.279594Z",
       "record": {
@@ -11485,6 +11545,72 @@
       "retrieved_at": "2026-08-20T00:32:31.197134Z",
       "status": "found"
     },
+    "crossref:doi:10.1364/prj.609012": {
+      "expires_at": "2027-01-24T00:40:01.100524Z",
+      "record": {
+        "abstract": "Optical computing offers a promising route toward high-throughput and energy-efficient artificial intelligence, yet generating expressive nonlinear features without high-intensity material nonlinearities remains challenging. Here, we introduce a microvoid multimode fiber optical neural network (MVF-ONN) that engineers multimode transport inside the fiber to enhance nonlinear feature generation at photodetection. Distributed microcavities induce cascaded coupling among guided and leaky/cladding modes, producing a strongly mixed linear transmission operator with increased modal participation and interference diversity. Upon square-law intensity detection, this engineered transport gives rise to a richer set of pairwise cross-interaction features, improving nonlinear representation accessible to a lightweight digital readout. Numerical and experimental comparisons with a conventional multimode fiber confirm the contribution of the internal microstructures, while feature statistics and classification performance exhibit a characteristic saturation with the increasing microcavity number. Operating with low-power continuous-wave illumination in a centimeter-scale fiber, the MVF-ONN achieves competitive performance across image and audio classification, regression, graph analysis, and video recognition. These results establish internal microstructural engineering of multimode transport as a compact physical degree of freedom for optical neural computing, providing a route to tailor linear optical projections so that the universal nonlinearity of intensity detection can be more effectively exploited.",
+        "arxiv_id": null,
+        "authors": [
+          {
+            "name": "Kun Jin",
+            "orcid": "https://orcid.org/0009-0000-5562-4986"
+          },
+          {
+            "name": "Yi Zhou",
+            "orcid": null
+          },
+          {
+            "name": "Junrui Liang",
+            "orcid": null
+          },
+          {
+            "name": "Meicheng Fu",
+            "orcid": "https://orcid.org/0000-0002-3101-3088"
+          },
+          {
+            "name": "Jun Li",
+            "orcid": "https://orcid.org/0009-0007-7344-6993"
+          },
+          {
+            "name": "Yi Zhang",
+            "orcid": null
+          },
+          {
+            "name": "Bo Ren",
+            "orcid": null
+          },
+          {
+            "name": "Can Li",
+            "orcid": "https://orcid.org/0000-0002-0148-8533"
+          },
+          {
+            "name": "Jinyong Leng",
+            "orcid": null
+          },
+          {
+            "name": "Xiujian Li",
+            "orcid": null
+          },
+          {
+            "name": "Pu Zhou",
+            "orcid": null
+          }
+        ],
+        "cited_by_count": 0,
+        "doi": "10.1364/prj.609012",
+        "landing_page": "https://doi.org/10.1364/prj.609012",
+        "open_access_url": null,
+        "openalex_id": null,
+        "provider": "crossref",
+        "provider_id": "10.1364/prj.609012",
+        "publication_date": "2027-01-01",
+        "title": "Microstructure-engineered multimode transport for nonlinear feature mapping in optical neural computing",
+        "venue": "Photonics Research",
+        "year": 2027
+      },
+      "retrieved_at": "2026-12-25T00:40:01.100524Z",
+      "status": "found"
+    },
     "crossref:doi:10.1371/journal.pone.0362324": {
       "expires_at": "2026-12-21T00:41:17.290705Z",
       "record": {
@@ -11584,6 +11710,12 @@
       },
       "retrieved_at": "2026-11-25T00:43:34.946784Z",
       "status": "found"
+    },
+    "crossref:doi:10.1515/joc-2026-0552/html": {
+      "expires_at": "2027-01-24T00:40:14.470422Z",
+      "record": null,
+      "retrieved_at": "2026-12-25T00:40:14.470422Z",
+      "status": "not_found"
     },
     "crossref:doi:10.15918/j.jbit1004-0579.2025.092": {
       "expires_at": "2026-10-12T00:59:37.327057Z",
@@ -12661,6 +12793,12 @@
       "expires_at": "2027-01-19T00:39:00.665433Z",
       "record": null,
       "retrieved_at": "2026-12-20T00:39:00.665433Z",
+      "status": "not_found"
+    },
+    "crossref:doi:10.48550/arxiv.2612.37382": {
+      "expires_at": "2027-01-24T00:39:55.839786Z",
+      "record": null,
+      "retrieved_at": "2026-12-25T00:39:55.839786Z",
       "status": "not_found"
     },
     "crossref:doi:10.5281/zenodo.21885998": {
@@ -18204,6 +18342,12 @@
       "retrieved_at": "2026-12-05T00:41:35.267440Z",
       "status": "not_found"
     },
+    "crossref:title:67e5d0388e1bcadd57e7d79a45267668f291429b13f88c8f638f411dd58a9097": {
+      "expires_at": "2027-01-01T00:40:41.760648Z",
+      "record": null,
+      "retrieved_at": "2026-12-25T00:40:41.760648Z",
+      "status": "not_found"
+    },
     "crossref:title:689f875278286857c4a854769db5dc9bdd74d6426ad615808a6e1ed2356694fa": {
       "expires_at": "2026-11-04T00:48:20.930984Z",
       "record": {
@@ -19036,6 +19180,40 @@
       "retrieved_at": "2026-08-09T00:36:08.311312Z",
       "status": "found"
     },
+    "crossref:title:7a27e03747daee328ca29b78580e365142cff5a133817329e76e03d5bf6bfe9f": {
+      "expires_at": "2027-01-01T00:40:06.528816Z",
+      "record": {
+        "abstract": null,
+        "arxiv_id": null,
+        "authors": [
+          {
+            "name": "Yuhao Ren",
+            "orcid": null
+          },
+          {
+            "name": "Zhen Liu",
+            "orcid": null
+          },
+          {
+            "name": "Muchun Liu",
+            "orcid": null
+          }
+        ],
+        "cited_by_count": 0,
+        "doi": "10.1016/j.jsv.2026.120328",
+        "landing_page": "https://doi.org/10.1016/j.jsv.2026.120328",
+        "open_access_url": null,
+        "openalex_id": null,
+        "provider": "crossref",
+        "provider_id": "10.1016/j.jsv.2026.120328",
+        "publication_date": "2027-03",
+        "title": "Differentiable modeling enables joint optimization of loudspeaker layout and control filters in spatial active noise cancellation",
+        "venue": "Journal of Sound and Vibration",
+        "year": 2027
+      },
+      "retrieved_at": "2026-12-25T00:40:06.528816Z",
+      "status": "found"
+    },
     "crossref:title:7a428928498139c08359aee0a1d1ac89c2aa155800e2ffc2e14a9c22394d6f23": {
       "expires_at": "2026-11-27T00:40:29.933761Z",
       "record": null,
@@ -19176,6 +19354,12 @@
       "retrieved_at": "2026-11-14T00:39:45.932891Z",
       "status": "found"
     },
+    "crossref:title:7ce9c1af52b6d88f25c20b9619f001227d4a63762ee4fdaa21738e448622435c": {
+      "expires_at": "2027-01-01T00:40:45.678891Z",
+      "record": null,
+      "retrieved_at": "2026-12-25T00:40:45.678891Z",
+      "status": "not_found"
+    },
     "crossref:title:7d4ac24d04e0b22cfb9f98a3ec9da4cb37fc213c8632c2867a02ef3fcc5841e3": {
       "expires_at": "2026-09-02T00:32:41.276094Z",
       "record": {
@@ -19312,6 +19496,12 @@
       "expires_at": "2026-09-22T01:03:20.845181Z",
       "record": null,
       "retrieved_at": "2026-09-15T01:03:20.845181Z",
+      "status": "not_found"
+    },
+    "crossref:title:83be3f22285a5c2e34df3dd9f7840a83b34121c6d42ae274d8dd1e949bf53729": {
+      "expires_at": "2027-01-01T00:40:51.487828Z",
+      "record": null,
+      "retrieved_at": "2026-12-25T00:40:51.487828Z",
       "status": "not_found"
     },
     "crossref:title:84104393d5057135ee5eb4e8071a2bac8f1da3be42c63b6cd0f584eb1b17220a": {
@@ -19712,6 +19902,12 @@
       "expires_at": "2026-10-11T01:36:07.504474Z",
       "record": null,
       "retrieved_at": "2026-10-04T01:36:07.504474Z",
+      "status": "not_found"
+    },
+    "crossref:title:8bd951b530389086dc9a26c99ac74156bc40f3812c3233e905b62a03a64d999f": {
+      "expires_at": "2027-01-01T00:40:35.267348Z",
+      "record": null,
+      "retrieved_at": "2026-12-25T00:40:35.267348Z",
       "status": "not_found"
     },
     "crossref:title:8c9f5127e092378395aacb8ca0ad0dab1487027d93ccd934ce520cfb1d400f30": {
@@ -20228,6 +20424,56 @@
       "retrieved_at": "2026-08-04T09:38:43.571237Z",
       "status": "found"
     },
+    "crossref:title:9718cb141382c1a56d7e6976b1b0b42d72a429df7a735db18a1c238f3af81658": {
+      "expires_at": "2027-01-01T00:40:17.945337Z",
+      "record": {
+        "abstract": "Abstract Optical mode division multiplexing (MDM) has received large attention as an important facilitator of overcoming spectral limitations within single-mode fiber communication networks for enabling multimode transmission. For practical implementation of the new system within an optical communication environment, however, high intermodal coupling and strong nonlinearity impose critical limitations on signals due to severe intersymbol interference (ISI) transmission. The proposed algorithm incorporates an efficient Levenberg–Marquardt algorithm for training within the system based on a minimized objective function of error within the system. The proposed algorithm possesses improved BER performance within extensive simulations of an 80 Gbps transmission system within 5 km of graded-index multimode fibers. The approach shows distinctly improved system performances within simulations on an 80 Gbps transmission system on 5 km of graded-index multimode fibers supporting improved system performances including lower system error and distinctly improved system BER. The proposed approach based on supervised neural processing provides improved system robustness within complex system transmission due to environmental factors within system nonlinearity. The analysis confirms that within an enabling framework of an important advance in new system design based on neural processing within practical implementation within an optical communication system environment, a high-performance system framework within efficient system implementation can now be realized.",
+        "arxiv_id": null,
+        "authors": [
+          {
+            "name": "Alaan Ghazi",
+            "orcid": "https://orcid.org/0000-0002-1265-0428"
+          },
+          {
+            "name": "Angela Amphawan",
+            "orcid": "https://orcid.org/0000-0003-2838-8679"
+          },
+          {
+            "name": "Zaid A. Aljawary",
+            "orcid": "https://orcid.org/0000-0003-0705-4303"
+          },
+          {
+            "name": "Hayder T. Assafli",
+            "orcid": "https://orcid.org/0000-0001-9391-2639"
+          },
+          {
+            "name": "Huda Hamza Abdulkhudhur",
+            "orcid": "https://orcid.org/0009-0002-6533-9577"
+          },
+          {
+            "name": "Sirwan Kareem Jalal",
+            "orcid": "https://orcid.org/0000-0003-0502-7109"
+          },
+          {
+            "name": "Aras Aldawoodi",
+            "orcid": "https://orcid.org/0000-0001-6629-6455"
+          }
+        ],
+        "cited_by_count": 0,
+        "doi": "10.1515/joc-2026-0552",
+        "landing_page": "https://doi.org/10.1515/joc-2026-0552",
+        "open_access_url": null,
+        "openalex_id": null,
+        "provider": "crossref",
+        "provider_id": "10.1515/joc-2026-0552",
+        "publication_date": "2026-12-22",
+        "title": "Nonlinear channel equalization based on advanced supervised back propagation neural network for optical-mode division multiplexing over multimode fibers",
+        "venue": "Journal of Optical Communications",
+        "year": 2026
+      },
+      "retrieved_at": "2026-12-25T00:40:17.945337Z",
+      "status": "found"
+    },
     "crossref:title:97accf0e71451350d4e7f9f9acd43ba7a9fb6f5d6ae3158d0268f874beeb30be": {
       "expires_at": "2026-09-08T01:13:18.842340Z",
       "record": null,
@@ -20346,6 +20592,12 @@
       "expires_at": "2026-10-30T01:02:40.563852Z",
       "record": null,
       "retrieved_at": "2026-10-23T01:02:40.563852Z",
+      "status": "not_found"
+    },
+    "crossref:title:9aaf2c1aa9daf8b88987c458bebaa669f19495d036b6cc3cb6181e5fbe002650": {
+      "expires_at": "2027-01-01T00:40:00.302042Z",
+      "record": null,
+      "retrieved_at": "2026-12-25T00:40:00.302042Z",
       "status": "not_found"
     },
     "crossref:title:9b05cae0842de5dbbdd25043100a3f9f8a0a80639f54e70aa1b5e2e84f12bbf1": {
@@ -21512,6 +21764,12 @@
       "expires_at": "2026-12-01T00:38:54.408217Z",
       "record": null,
       "retrieved_at": "2026-11-24T00:38:54.408217Z",
+      "status": "not_found"
+    },
+    "crossref:title:b39718e1cb81f1f934a7b2033ea0d94a6502551d261c0b1b2009230d17dde3fa": {
+      "expires_at": "2027-01-01T00:40:11.467421Z",
+      "record": null,
+      "retrieved_at": "2026-12-25T00:40:11.467421Z",
       "status": "not_found"
     },
     "crossref:title:b3b88f9c892ed15b2b70eaeb8821bfe2a30a71446e241fe1f018cb9f7c23975d": {
@@ -24412,6 +24670,12 @@
       "retrieved_at": "2026-09-13T01:07:36.658080Z",
       "status": "found"
     },
+    "crossref:title:ecef9e4d37b8119c8b3f5e81c710669a145f39a3451b5083fb7f7e1c2ea57313": {
+      "expires_at": "2027-01-01T00:40:26.081829Z",
+      "record": null,
+      "retrieved_at": "2026-12-25T00:40:26.081829Z",
+      "status": "not_found"
+    },
     "crossref:title:ed6793fbe078db127bb431cb9ee38b8f2fbc7cd16ad5be4db72add181822886e": {
       "expires_at": "2026-11-02T01:04:35.892252Z",
       "record": null,
@@ -24601,6 +24865,44 @@
       "record": null,
       "retrieved_at": "2026-09-30T01:10:11.539886Z",
       "status": "not_found"
+    },
+    "crossref:title:f153c5fdfa80dc9fe66dab0aa9500826d523ea932ed41e26361e51c774cb3d26": {
+      "expires_at": "2027-01-01T00:40:14.023709Z",
+      "record": {
+        "abstract": null,
+        "arxiv_id": null,
+        "authors": [
+          {
+            "name": "Youqing Hua",
+            "orcid": "https://orcid.org/0009-0002-0830-1273"
+          },
+          {
+            "name": "Guangchen Wang",
+            "orcid": "https://orcid.org/0000-0002-7767-2476"
+          },
+          {
+            "name": "Wei Ren",
+            "orcid": "https://orcid.org/0000-0002-2818-9752"
+          },
+          {
+            "name": "Shuai Liu",
+            "orcid": "https://orcid.org/0000-0002-9412-1430"
+          }
+        ],
+        "cited_by_count": 0,
+        "doi": "10.1109/tac.2026.3765915",
+        "landing_page": "https://doi.org/10.1109/tac.2026.3765915",
+        "open_access_url": null,
+        "openalex_id": null,
+        "provider": "crossref",
+        "provider_id": "10.1109/tac.2026.3765915",
+        "publication_date": "2026",
+        "title": "Online Distributed Composite Optimization Under Lossy Bandit Feedback With Unknown Observation Reliability",
+        "venue": "IEEE Transactions on Automatic Control",
+        "year": 2026
+      },
+      "retrieved_at": "2026-12-25T00:40:14.023709Z",
+      "status": "found"
     },
     "crossref:title:f15d59340bbda89405748ce2451912d22838847b109d0d4f5c49484c093539bc": {
       "expires_at": "2026-12-08T00:59:32.610342Z",
@@ -25262,6 +25564,12 @@
       "expires_at": "2026-11-21T00:39:38.281003Z",
       "record": null,
       "retrieved_at": "2026-11-14T00:39:38.281003Z",
+      "status": "not_found"
+    },
+    "crossref:title:fff72c36a08fbb546e292d8577872c2742b07fef8e87ece02df4b3bb0a1c6a67": {
+      "expires_at": "2027-01-01T00:40:31.586284Z",
+      "record": null,
+      "retrieved_at": "2026-12-25T00:40:31.586284Z",
       "status": "not_found"
     },
     "openalex:doi:10.1002/9781394339983.ch02": {
@@ -30792,6 +31100,40 @@
         "year": 2026
       },
       "retrieved_at": "2026-10-09T01:12:26.436715Z",
+      "status": "found"
+    },
+    "openalex:doi:10.1016/j.jsv.2026.120328": {
+      "expires_at": "2027-01-24T00:40:06.749773Z",
+      "record": {
+        "abstract": null,
+        "arxiv_id": null,
+        "authors": [
+          {
+            "name": "Yuhao Ren",
+            "orcid": "https://orcid.org/0009-0002-1264-6581"
+          },
+          {
+            "name": "Zhen “Leo” Liu",
+            "orcid": "https://orcid.org/0000-0001-8013-3804"
+          },
+          {
+            "name": "Muchun Liu",
+            "orcid": null
+          }
+        ],
+        "cited_by_count": 0,
+        "doi": "10.1016/j.jsv.2026.120328",
+        "landing_page": "https://doi.org/10.1016/j.jsv.2026.120328",
+        "open_access_url": null,
+        "openalex_id": "https://openalex.org/W7253848717",
+        "provider": "openalex",
+        "provider_id": "https://openalex.org/W7253848717",
+        "publication_date": "2026-12-21",
+        "title": "Differentiable modeling enables joint optimization of loudspeaker layout and control filters in spatial active noise cancellation",
+        "venue": "Journal of Sound and Vibration",
+        "year": 2026
+      },
+      "retrieved_at": "2026-12-25T00:40:06.749773Z",
       "status": "found"
     },
     "openalex:doi:10.1016/j.nxener.2026.100879": {
@@ -37768,6 +38110,44 @@
       "retrieved_at": "2026-11-10T00:40:06.482260Z",
       "status": "found"
     },
+    "openalex:doi:10.1109/tac.2026.3765915": {
+      "expires_at": "2027-01-24T00:40:14.248410Z",
+      "record": {
+        "abstract": "This paper studies online distributed composite optimization under lossy bandit feedback with unknown observation reliability, where queried function evaluations may be stochastically lost before a zeroth-order gradient estimate can be formed. The resulting incomplete observations introduce reliability-dependent bias and second-moment effects that cannot be directly corrected when the heterogeneous observation probabilities are unknown. For one-point feedback, we develop a robust zeroth-order estimator using online reliability correction and vanishing truncation, and establish dynamic regret bounds that retain the standard $\\mathcal {O}(T^{3/4})$ horizon order when the observation probabilities are bounded away from zero. For two-point feedback, independently lost evaluations may prevent the standard paired estimator from being formed. We therefore construct a hybrid estimator that uses complete and partial reception events. The resulting analysis quantifies the additional second-moment contribution induced by partial reception and shows that the benchmark $\\mathcal {O}(\\sqrt{T})$ horizon order of reliable two-point feedback can be recovered in the high-reliability regime. Numerical experiments validate the theoretical findings.",
+        "arxiv_id": null,
+        "authors": [
+          {
+            "name": "Youqing Hua",
+            "orcid": "https://orcid.org/0009-0002-0830-1273"
+          },
+          {
+            "name": "Guangchen Wang",
+            "orcid": "https://orcid.org/0000-0002-7767-2476"
+          },
+          {
+            "name": "Wei Ren",
+            "orcid": "https://orcid.org/0000-0002-2818-9752"
+          },
+          {
+            "name": "Shuai Liu",
+            "orcid": "https://orcid.org/0000-0002-9412-1430"
+          }
+        ],
+        "cited_by_count": 0,
+        "doi": "10.1109/tac.2026.3765915",
+        "landing_page": "https://doi.org/10.1109/tac.2026.3765915",
+        "open_access_url": null,
+        "openalex_id": "https://openalex.org/W7253899035",
+        "provider": "openalex",
+        "provider_id": "https://openalex.org/W7253899035",
+        "publication_date": "2026-01-01",
+        "title": "Online Distributed Composite Optimization Under Lossy Bandit Feedback With Unknown Observation Reliability",
+        "venue": "IEEE Transactions on Automatic Control",
+        "year": 2026
+      },
+      "retrieved_at": "2026-12-25T00:40:14.248410Z",
+      "status": "found"
+    },
     "openalex:doi:10.1109/tase.2026.3722641": {
       "expires_at": "2026-09-17T04:25:17.108010Z",
       "record": {
@@ -39810,6 +40190,36 @@
       "retrieved_at": "2026-08-18T04:25:29.716556Z",
       "status": "found"
     },
+    "openalex:doi:10.1117/12.3137785": {
+      "expires_at": "2027-01-24T00:40:07.438636Z",
+      "record": {
+        "abstract": "Linear diffractive optical neural networks (DONNs) suffer from limited representation capability, restricting their practical deployment for high‑frame‑rate, low‑power image classification. To address this issue, we incorporate both the Kerr nonlinearity and saturable absorption of transition metal dichalcogenides (TMDCs) at the diffractive layers of the DONN architecture, which jointly provide intensity‑dependent phase and amplitude modulation through a complex nonlinear transmission function. Numerical simulations are performed on the MNIST handwritten‑digit and MSTAR synthetic aperture radar (SAR) military‑target datasets. Compared with linear DONNs, which achieve 95.85% and 82.46% on MNIST and MSTAR, respectively, our two‑diffractive‑layer nonlinear DONN obtains test‑set classification accuracies of 99.03% and 95.97%, representing improvements of 3.18 and 13.51 percentage points respectively. The proposed method achieves accuracy comparable to electronic neural networks while preserving the inherent light‑speed computation advantage, showing promising potential for all‑optical image‑classification tasks.",
+        "arxiv_id": null,
+        "authors": [
+          {
+            "name": "Jiashuo Wang",
+            "orcid": null
+          },
+          {
+            "name": "Zhihong Zhu",
+            "orcid": "https://orcid.org/0000-0003-3199-9323"
+          }
+        ],
+        "cited_by_count": 0,
+        "doi": "10.1117/12.3137785",
+        "landing_page": "https://doi.org/10.1117/12.3137785",
+        "open_access_url": null,
+        "openalex_id": "https://openalex.org/W7252841260",
+        "provider": "openalex",
+        "provider_id": "https://openalex.org/W7252841260",
+        "publication_date": "2026-12-18",
+        "title": "Image classification via diffractive optical neural networks based on two-dimensional material nonlinearity",
+        "venue": "International Conference on Optoelectronic Science and Materials (ICOSM)",
+        "year": 2026
+      },
+      "retrieved_at": "2026-12-25T00:40:07.438636Z",
+      "status": "found"
+    },
     "openalex:doi:10.1126/sciadv.aeb3077": {
       "expires_at": "2026-10-19T01:00:52.897047Z",
       "record": {
@@ -41518,6 +41928,36 @@
         "year": 2026
       },
       "retrieved_at": "2026-10-29T00:48:01.647437Z",
+      "status": "found"
+    },
+    "openalex:doi:10.1201/9781003766292-4": {
+      "expires_at": "2027-01-24T00:39:55.621012Z",
+      "record": {
+        "abstract": "Quantum neural networks are a combination of the principles of quantum computing with the architectures of deep learning, which may provide a computational benefit in pattern recognition and classification problems in the noisy intermediate-scale quantum era. The chapter discusses the design, implementation and optimization of quantum neural networks in applications to deep learning with special focus on variational quantum circuit design and quantum-classical hybrid designs. We provide the in-depth discussion of two major architecture paradigms: variational quantum circuit-based quantum neural networks, a use of parameterized quantum gates and entangling operations, and hybrid quantum support vector machine-based neural network schemes, which make use of quantum kernel methods. The chapter methodologically discusses important design-related issues such as parameter encoding schemes, ansatz choice schemes, measuring protocols, and noise-sensitive optimization schemes which are specific to the current quantum hardware limits. By comparing the recent applications to classical benchmark datasets, we can show that quantum neural networks have competitive classification rates and have rapid convergence properties on certain problem sets as compared to their classical counterparts. The integration methods with classical deep learning pipelines, such as convolutional neural networks and autoencoders are considered as well as the methods of evaluating gradients that are tailored to quantum circuits. Four case studies on image classification and image optimization problems demonstrate how the deployment can be practically handled, and the explanation of scalability issues, the effects of decoherence, and plateau barrenness issues put the state of near-term research and long-term future implications of quantum-enhanced machine learning systems into perspective.",
+        "arxiv_id": null,
+        "authors": [
+          {
+            "name": "S Muthakshi",
+            "orcid": null
+          },
+          {
+            "name": "Jawad Khan",
+            "orcid": null
+          }
+        ],
+        "cited_by_count": 0,
+        "doi": "10.1201/9781003766292-4",
+        "landing_page": "https://doi.org/10.1201/9781003766292-4",
+        "open_access_url": null,
+        "openalex_id": "https://openalex.org/W7252476826",
+        "provider": "openalex",
+        "provider_id": "https://openalex.org/W7252476826",
+        "publication_date": "2026-12-15",
+        "title": "Designing Quantum Neural Networks for Deep Learning",
+        "venue": "CRC Press eBooks",
+        "year": 2026
+      },
+      "retrieved_at": "2026-12-25T00:39:55.621012Z",
       "status": "found"
     },
     "openalex:doi:10.1364/ao.597691": {
@@ -43290,6 +43730,72 @@
       "retrieved_at": "2026-09-21T01:07:33.178617Z",
       "status": "found"
     },
+    "openalex:doi:10.1364/prj.609012": {
+      "expires_at": "2027-01-24T00:40:01.325238Z",
+      "record": {
+        "abstract": "Optical computing offers a promising route toward high-throughput and energy-efficient artificial intelligence, yet generating expressive nonlinear features without high-intensity material nonlinearities remains challenging. Here, we introduce a microvoid multimode fiber optical neural network (MVF-ONN) that engineers multimode transport inside the fiber to enhance nonlinear feature generation at photodetection. Distributed microcavities induce cascaded coupling among guided and leaky/cladding modes, producing a strongly mixed linear transmission operator with increased modal participation and interference diversity. Upon square-law intensity detection, this engineered transport gives rise to a richer set of pairwise cross-interaction features, improving nonlinear representation accessible to a lightweight digital readout. Numerical and experimental comparisons with a conventional multimode fiber confirm the contribution of the internal microstructures, while feature statistics and classification performance exhibit a characteristic saturation with the increasing microcavity number. Operating with low-power continuous-wave illumination in a centimeter-scale fiber, the MVF-ONN achieves competitive performance across image and audio classification, regression, graph analysis, and video recognition. These results establish internal microstructural engineering of multimode transport as a compact physical degree of freedom for optical neural computing, providing a route to tailor linear optical projections so that the universal nonlinearity of intensity detection can be more effectively exploited.",
+        "arxiv_id": null,
+        "authors": [
+          {
+            "name": "Kun Jin",
+            "orcid": null
+          },
+          {
+            "name": "Yi Zhou",
+            "orcid": null
+          },
+          {
+            "name": "Junrui Liang",
+            "orcid": "https://orcid.org/0009-0003-1511-9653"
+          },
+          {
+            "name": "Meicheng Fu",
+            "orcid": "https://orcid.org/0000-0002-3101-3088"
+          },
+          {
+            "name": "Jun Li",
+            "orcid": null
+          },
+          {
+            "name": "Yi Zhang",
+            "orcid": null
+          },
+          {
+            "name": "Bo Ren",
+            "orcid": "https://orcid.org/0000-0002-2703-1910"
+          },
+          {
+            "name": "Can Li",
+            "orcid": null
+          },
+          {
+            "name": "冷进勇",
+            "orcid": null
+          },
+          {
+            "name": "Xiujian Li",
+            "orcid": null
+          },
+          {
+            "name": "Pu Zhou",
+            "orcid": "https://orcid.org/0000-0003-2382-5489"
+          }
+        ],
+        "cited_by_count": 0,
+        "doi": "10.1364/prj.609012",
+        "landing_page": "https://doi.org/10.1364/prj.609012",
+        "open_access_url": null,
+        "openalex_id": "https://openalex.org/W7223693089",
+        "provider": "openalex",
+        "provider_id": "https://openalex.org/W7223693089",
+        "publication_date": "2026-12-23",
+        "title": "Microstructure-engineered multimode transport for nonlinear feature mapping in optical neural computing",
+        "venue": "Photonics Research",
+        "year": 2026
+      },
+      "retrieved_at": "2026-12-25T00:40:01.325238Z",
+      "status": "found"
+    },
     "openalex:doi:10.1371/journal.pone.0362324": {
       "expires_at": "2026-12-21T00:41:17.443472Z",
       "record": {
@@ -43455,6 +43961,12 @@
       },
       "retrieved_at": "2026-11-25T00:43:35.301163Z",
       "status": "found"
+    },
+    "openalex:doi:10.1515/joc-2026-0552/html": {
+      "expires_at": "2027-01-24T00:40:14.724967Z",
+      "record": null,
+      "retrieved_at": "2026-12-25T00:40:14.724967Z",
+      "status": "not_found"
     },
     "openalex:doi:10.1587/nolta.2026nhp0007": {
       "expires_at": "2026-11-30T00:40:10.018977Z",
@@ -46936,6 +47448,44 @@
         "year": 2026
       },
       "retrieved_at": "2026-12-20T00:39:00.898666Z",
+      "status": "found"
+    },
+    "openalex:doi:10.48550/arxiv.2612.37382": {
+      "expires_at": "2027-01-24T00:39:56.062906Z",
+      "record": {
+        "abstract": "This letter presents an algorithm for dual-stage hard disk drive (HDD) controller refinement using a data-driven, model-free zeroth-order framework. Specifically, the closed-loop sensitivity is iterated upon to approach and meet prescribed performance requirements through modification of the controller modes. Robust stability to actuator uncertainty is primarily enforced by a novel phase constraint on the factorized controller-plant system, while staying within feasible HDD actuator limits. This refinement framework is tested using a benchmark dual-stage HDD data set in four distinct control refinement scenarios, where each test is performed 100 times in parallel to address the framework's stochasticity. Over all scenarios, an average of 13.75% of these parallel trials achieved target convergence prior to reaching the prescribed terminal computation limits, which is indicative of the algorithm's ability to locate feasible refined controller design candidates. The results demonstrate that all successfully refined controllers meet their prescribed modified sensitivities, respectfully, and that the algorithm can adequately reallocate control effort with tuning as needed.",
+        "arxiv_id": "https://arxiv.org/abs/2612.37382",
+        "authors": [
+          {
+            "name": "Erik A. Lehner",
+            "orcid": null
+          },
+          {
+            "name": "Ryan James Caverly",
+            "orcid": "https://orcid.org/0000-0001-7315-7322"
+          },
+          {
+            "name": "Bin Huang",
+            "orcid": null
+          },
+          {
+            "name": "Raye A. Sosseh",
+            "orcid": null
+          }
+        ],
+        "cited_by_count": 0,
+        "doi": "10.48550/arxiv.2612.37382",
+        "landing_page": "https://arxiv.org/abs/2612.37382",
+        "open_access_url": "https://arxiv.org/abs/2612.37382",
+        "openalex_id": "https://openalex.org/W7254165866",
+        "provider": "openalex",
+        "provider_id": "https://openalex.org/W7254165866",
+        "publication_date": "2026-12-22",
+        "title": "Data-Driven Model-Free Robust Performance Refinement of Dual-Stage Hard Disk Drive Controllers",
+        "venue": "arXiv",
+        "year": 2026
+      },
+      "retrieved_at": "2026-12-25T00:39:56.062906Z",
       "status": "found"
     },
     "openalex:doi:10.5194/egusphere-2026-6549": {
@@ -53677,6 +54227,32 @@
       "retrieved_at": "2026-12-05T00:41:35.688595Z",
       "status": "found"
     },
+    "openalex:title:67e5d0388e1bcadd57e7d79a45267668f291429b13f88c8f638f411dd58a9097": {
+      "expires_at": "2027-01-01T00:40:42.168263Z",
+      "record": {
+        "abstract": "The growing complexity of automotive control systems has motivated the exploration of methods that reduce the dependence on expert-driven and model-based design. This dissertation investigates Reinforcement Learning (RL) as an alternative to model-based powertrain control. Previous RL-based approaches rarely progressed through multiple virtualization stages or competed with advanced baselines, limiting real-world applicability. Therefore, this work establishes a development pipeline for RL-driven control functions, where training occurs primarily in virtual environments, reducing the need for extensive real hardware testing while ensuring seamless integration with real systems. The pipeline is implemented within an X-in-the-Loop (XiL) framework encompassing Model-in-the-Loop (MiL), Hardware-in-the-Loop (HiL) with real actuators and an Engine Control Unit (ECU), and in-vehicle deployment. Using this framework, RL policies are trained and validated in progressively more realistic and complex environments. This iterative approach ensures that each policy is evaluated in simulation prior to integration with hardware and vehicle testing. The broader applicability of the methodology is demonstrated in several complex, non-linear scenarios aimed at reducing emissions, including Exhaust Gas Recirculation (EGR) and turbocharger control. The research includes sensitivity analyses and various modeling approaches to evaluate algorithms, policy architectures, and hyperparameters, testing the robustness of policies across diverse scenarios and vehicle variants. Solutions are proposed to address overfitting and increase robustness in diverse environments. A multi-objective reward function is designed to balance emission reduction, performance, and stability. Transfer Learning (TL) is used to accelerate training and policy transition to real-world conditions such as sensor noise, computational limitations, and modeling discrepancies in system dynamics. The deployment and further training of the RL policies in the vehicle yielded promising results in terms of performance and policy adaptability. This process revealed improvement paths through on-road learning to better handle environmental variability and system delays. Compared to single-platform training, TL and multi-step training are shown to improve policy adaptability and efficiency across multiple deployment environments. In summary, the developed pipeline combines the reliability of XiL simulations with the versatility of RL, supporting conventional control while mitigating the data requirements of RL. These contributions align with the industry's drive toward automation and sustainability.",
+        "arxiv_id": null,
+        "authors": [
+          {
+            "name": "Mario Picerno",
+            "orcid": "https://orcid.org/0000-0002-8835-3040"
+          }
+        ],
+        "cited_by_count": 0,
+        "doi": "10.18154/rwth-2026-10655",
+        "landing_page": "https://publications.rwth-aachen.de/search?p=id:%22RWTH-2026-10655%22",
+        "open_access_url": "https://publications.rwth-aachen.de/search?p=id:%22RWTH-2026-10655%22",
+        "openalex_id": "https://openalex.org/W7248784593",
+        "provider": "openalex",
+        "provider_id": "https://openalex.org/W7248784593",
+        "publication_date": "2026-01-01",
+        "title": "Reinforcement and transfer learning for powertrain control from simulations to real-world implementation",
+        "venue": "RWTH Publications (RWTH Aachen)",
+        "year": 2026
+      },
+      "retrieved_at": "2026-12-25T00:40:42.168263Z",
+      "status": "found"
+    },
     "openalex:title:68c7f373df5dda2ec156480414652821d724642dc444651f33df7b44061a9455": {
       "expires_at": "2026-08-27T00:32:30.372870Z",
       "record": {
@@ -54267,6 +54843,72 @@
       "retrieved_at": "2026-11-14T00:39:39.703907Z",
       "status": "found"
     },
+    "openalex:title:7ce9c1af52b6d88f25c20b9619f001227d4a63762ee4fdaa21738e448622435c": {
+      "expires_at": "2027-01-01T00:40:46.678928Z",
+      "record": {
+        "abstract": "The premise of Joint Embedding Predictive Architecture World Models (JEPA WMs) is to enable planning by predicting dynamics in latent space. Yet JEPA WMs are never trained for planning itself, so prior works focusing on downstream performance rely on hand-engineered modifications deemed useful for control, such as using expert demonstrations, auxiliary loss terms, or more sophisticated planners. In contrast, we present a recipe to directly train WMs for planning: first, learn environmental dynamics from offline data via a standard JEPA objective; then, post-train for downstream performance using zeroth-order optimization. On new, challenging control tasks, post-training raises the average success rate across four simulated environments from 67\\% to 88\\% under the reference planning budget, and from 28\\% to 55\\% under \\(30\\times\\) more restricted planning. In both settings, post-trained WMs outperform many methods that rely on hand-engineered heuristics: a Bitter Lesson for training world models for control.",
+        "arxiv_id": "https://arxiv.org/abs/2612.29520",
+        "authors": [
+          {
+            "name": "Francesco Capuano",
+            "orcid": null
+          },
+          {
+            "name": "Tanish Baranwal",
+            "orcid": null
+          },
+          {
+            "name": "James Harvey",
+            "orcid": null
+          },
+          {
+            "name": "Alex Goldie",
+            "orcid": null
+          },
+          {
+            "name": "Uljad Berdica",
+            "orcid": "https://orcid.org/0000-0001-7404-9817"
+          },
+          {
+            "name": "Lucas Maes",
+            "orcid": null
+          },
+          {
+            "name": "Bidipta Sarkar",
+            "orcid": "https://orcid.org/0000-0002-0584-3504"
+          },
+          {
+            "name": "Mattie Fellows",
+            "orcid": null
+          },
+          {
+            "name": "Ingmar Posner",
+            "orcid": "https://orcid.org/0000-0001-6270-700X"
+          },
+          {
+            "name": "João F. Henriques",
+            "orcid": "https://orcid.org/0000-0002-2478-2102"
+          },
+          {
+            "name": "Jakob Nicolaus Foerster",
+            "orcid": "https://orcid.org/0000-0001-9688-2498"
+          }
+        ],
+        "cited_by_count": 0,
+        "doi": "10.48550/arxiv.2612.29520",
+        "landing_page": "https://arxiv.org/abs/2612.29520",
+        "open_access_url": "https://arxiv.org/abs/2612.29520",
+        "openalex_id": "https://openalex.org/W7253787260",
+        "provider": "openalex",
+        "provider_id": "https://openalex.org/W7253787260",
+        "publication_date": "2026-12-17",
+        "title": "Post-training World Models for Control",
+        "venue": "arXiv",
+        "year": 2026
+      },
+      "retrieved_at": "2026-12-25T00:40:46.678928Z",
+      "status": "found"
+    },
     "openalex:title:7d6cb9b4d395b4a4a783b153ff09925de006d897efafc8be293f03e4c950d6af": {
       "expires_at": "2026-09-14T01:06:50.214132Z",
       "record": null,
@@ -54503,6 +55145,36 @@
         "year": 2026
       },
       "retrieved_at": "2026-09-15T01:03:21.836745Z",
+      "status": "found"
+    },
+    "openalex:title:83be3f22285a5c2e34df3dd9f7840a83b34121c6d42ae274d8dd1e949bf53729": {
+      "expires_at": "2027-01-01T00:40:52.000132Z",
+      "record": {
+        "abstract": "Physics-constrained generative modeling aims to generate realistic physical fields that are both distributionally accurate and physically consistent, with applications to inverse problems, conditional generation, and scientific simulation. Yet these two requirements can impose competing objectives: existing methods typically balance generative and physical losses during training or correct samples at inference, leading to trade-offs among fidelity, consistency, and computational cost. We introduce Physics-Aligned Finite Maps (PAFM), which instead factorizes target construction into distributional progression in free coordinates and physics-based completion. At every step, the sample is advanced toward the data distribution in free physical coordinates, while known physics completes this state into a feasible full field. The two objectives are therefore compatible at each teacher next-state, which serves as both the endpoint of the current transition and the starting point of the next. Physics-constrained generation is thus recast as a sequence of finite next-state predictions with sample-wise compatible teacher targets. We instantiate the prior-to-data sequence with a coarse-to-fine heat bridge, and further distill offline physical completion into a lightweight transition recovery network to suppress rollout drift without physical solves between learned transitions. Across three benchmarks, PAFM achieves low physical residuals, competitive distributional fidelity, and millisecond-scale inference, providing an effective framework for physics-constrained scientific generation.",
+        "arxiv_id": "https://arxiv.org/abs/2612.29840",
+        "authors": [
+          {
+            "name": "Yibo Lyu",
+            "orcid": null
+          },
+          {
+            "name": "Kun Zhan",
+            "orcid": null
+          }
+        ],
+        "cited_by_count": 0,
+        "doi": "10.48550/arxiv.2612.29840",
+        "landing_page": "https://arxiv.org/abs/2612.29840",
+        "open_access_url": "https://arxiv.org/abs/2612.29840",
+        "openalex_id": "https://openalex.org/W7253787009",
+        "provider": "openalex",
+        "provider_id": "https://openalex.org/W7253787009",
+        "publication_date": "2026-12-18",
+        "title": "Physics-aligned finite maps: Recasting physics-constrained generation as next-state prediction",
+        "venue": "arXiv",
+        "year": 2026
+      },
+      "retrieved_at": "2026-12-25T00:40:52.000132Z",
       "status": "found"
     },
     "openalex:title:84104393d5057135ee5eb4e8071a2bac8f1da3be42c63b6cd0f584eb1b17220a": {
@@ -55013,6 +55685,12 @@
       "expires_at": "2026-10-11T01:36:08.123992Z",
       "record": null,
       "retrieved_at": "2026-10-04T01:36:08.123992Z",
+      "status": "not_found"
+    },
+    "openalex:title:8bd951b530389086dc9a26c99ac74156bc40f3812c3233e905b62a03a64d999f": {
+      "expires_at": "2027-01-01T00:40:35.821178Z",
+      "record": null,
+      "retrieved_at": "2026-12-25T00:40:35.821178Z",
       "status": "not_found"
     },
     "openalex:title:8dba512a1da624b05fd609ac1edd509981b0324b98cd1702b5f4728d36f12610": {
@@ -55559,6 +56237,56 @@
       "retrieved_at": "2026-08-20T00:32:26.657565Z",
       "status": "not_found"
     },
+    "openalex:title:9718cb141382c1a56d7e6976b1b0b42d72a429df7a735db18a1c238f3af81658": {
+      "expires_at": "2027-01-01T00:40:18.588715Z",
+      "record": {
+        "abstract": "Optical mode division multiplexing (MDM) has received large attention as an important facilitator of overcoming spectral limitations within single-mode fiber communication networks for enabling multimode transmission. For practical implementation of the new system within an optical communication environment, however, high intermodal coupling and strong nonlinearity impose critical limitations on signals due to severe intersymbol interference (ISI) transmission. The proposed algorithm incorporates an efficient Levenberg–Marquardt algorithm for training within the system based on a minimized objective function of error within the system. The proposed algorithm possesses improved BER performance within extensive simulations of an 80 Gbps transmission system within 5 km of graded-index multimode fibers. The approach shows distinctly improved system performances within simulations on an 80 Gbps transmission system on 5 km of graded-index multimode fibers supporting improved system performances including lower system error and distinctly improved system BER. The proposed approach based on supervised neural processing provides improved system robustness within complex system transmission due to environmental factors within system nonlinearity. The analysis confirms that within an enabling framework of an important advance in new system design based on neural processing within practical implementation within an optical communication system environment, a high-performance system framework within efficient system implementation can now be realized.",
+        "arxiv_id": null,
+        "authors": [
+          {
+            "name": "Alaan Ghazi",
+            "orcid": "https://orcid.org/0000-0002-1265-0428"
+          },
+          {
+            "name": "Angela Amphawan",
+            "orcid": "https://orcid.org/0000-0003-2838-8679"
+          },
+          {
+            "name": "Zaid A. Aljawary",
+            "orcid": "https://orcid.org/0000-0003-0705-4303"
+          },
+          {
+            "name": "Hayder T. Assafli",
+            "orcid": "https://orcid.org/0000-0001-9391-2639"
+          },
+          {
+            "name": "Huda Hamza Abdulkhudhur",
+            "orcid": "https://orcid.org/0009-0002-6533-9577"
+          },
+          {
+            "name": "Sirwan Kareem Jalal",
+            "orcid": "https://orcid.org/0000-0003-0502-7109"
+          },
+          {
+            "name": "Aras Al-dawoodi",
+            "orcid": "https://orcid.org/0000-0001-6629-6455"
+          }
+        ],
+        "cited_by_count": 0,
+        "doi": "10.1515/joc-2026-0552",
+        "landing_page": "https://doi.org/10.1515/joc-2026-0552",
+        "open_access_url": null,
+        "openalex_id": "https://openalex.org/W7253854020",
+        "provider": "openalex",
+        "provider_id": "https://openalex.org/W7253854020",
+        "publication_date": "2026-12-22",
+        "title": "Nonlinear channel equalization based on advanced supervised back propagation neural network for optical-mode division multiplexing over multimode fibers",
+        "venue": "Journal of Optical Communications",
+        "year": 2026
+      },
+      "retrieved_at": "2026-12-25T00:40:18.588715Z",
+      "status": "found"
+    },
     "openalex:title:97accf0e71451350d4e7f9f9acd43ba7a9fb6f5d6ae3158d0268f874beeb30be": {
       "expires_at": "2026-09-08T01:13:19.360131Z",
       "record": null,
@@ -55710,6 +56438,60 @@
       "record": null,
       "retrieved_at": "2026-10-23T01:02:41.104274Z",
       "status": "not_found"
+    },
+    "openalex:title:9aaf2c1aa9daf8b88987c458bebaa669f19495d036b6cc3cb6181e5fbe002650": {
+      "expires_at": "2027-01-01T00:40:00.797057Z",
+      "record": {
+        "abstract": "Designing optical neural networks requires computationally intensive optimisation, while exploring alternative architectures can demand costly experimental modifications. Here, we introduce a modular, programmable quantum circuit platform for the inverse design of optical neural networks, enabling both the emulation of existing architectures and the discovery of new ones. By mapping optical Fourier transforms and phase modulation onto quantum Fourier transforms and trainable phase gates, we emulate a one-dimensional photonic integrated neural network and demonstrate structured-light classification across orthogonal and non-orthogonal mode sets, achieving accuracies of up to 100% in noiseless simulations. Exploiting the modularity of quantum circuits, we augment the architecture with ancillary qubits, entangling gates and SWAP operations, showing that entangling operations accelerate training convergence and improve accuracy within noisy simulations. Crucially, we translate the augmented architecture back into the optical domain and demonstrate that the resulting optical network retains the convergence benefits. Our work establishes quantum circuit simulation as a versatile platform for photonic inverse design, enabling quantum-inspired architectural innovations to be translated into optical systems for communication, computation and sensing.",
+        "arxiv_id": "https://arxiv.org/abs/2612.31518",
+        "authors": [
+          {
+            "name": "Nikita Azevedo",
+            "orcid": null
+          },
+          {
+            "name": "Adwait Gaikwad",
+            "orcid": "https://orcid.org/0000-0002-1675-0450"
+          },
+          {
+            "name": "Mwezi Koni",
+            "orcid": "https://orcid.org/0000-0003-2501-3599"
+          },
+          {
+            "name": "Emmanuel Azubuike",
+            "orcid": null
+          },
+          {
+            "name": "Josh Snyman",
+            "orcid": null
+          },
+          {
+            "name": "Pedro Ornelas",
+            "orcid": "https://orcid.org/0000-0001-5663-0675"
+          },
+          {
+            "name": "Ilya Sinayskiy",
+            "orcid": "https://orcid.org/0000-0002-3040-0051"
+          },
+          {
+            "name": "Isaac M. Nape",
+            "orcid": "https://orcid.org/0000-0001-9517-6612"
+          }
+        ],
+        "cited_by_count": 0,
+        "doi": "10.48550/arxiv.2612.31518",
+        "landing_page": "https://arxiv.org/abs/2612.31518",
+        "open_access_url": "https://arxiv.org/abs/2612.31518",
+        "openalex_id": "https://openalex.org/W7253927427",
+        "provider": "openalex",
+        "provider_id": "https://openalex.org/W7253927427",
+        "publication_date": "2026-12-18",
+        "title": "Inverse design of optical neural networks with gate-based quantum computers",
+        "venue": "arXiv",
+        "year": 2026
+      },
+      "retrieved_at": "2026-12-25T00:40:00.797057Z",
+      "status": "found"
     },
     "openalex:title:9b05cae0842de5dbbdd25043100a3f9f8a0a80639f54e70aa1b5e2e84f12bbf1": {
       "expires_at": "2026-11-24T00:42:31.885766Z",
@@ -57013,6 +57795,44 @@
         "year": 2026
       },
       "retrieved_at": "2026-11-24T00:38:54.947743Z",
+      "status": "found"
+    },
+    "openalex:title:b39718e1cb81f1f934a7b2033ea0d94a6502551d261c0b1b2009230d17dde3fa": {
+      "expires_at": "2027-01-01T00:40:11.926043Z",
+      "record": {
+        "abstract": "Federated fine-tuning of large models on edge devices is severely constrained by client memory, computation, and communication bandwidth. While parameter-efficient fine-tuning (PEFT) reduces the trainable footprint, it still requires memory-intensive backpropagation through a frozen backbone. Zeroth-order (ZO) methods eliminate this backward pass, but applying uniform perturbations across heterogeneous trainable modules contributes to severe accuracy degradation on many-class, non-IID data. To overcome such limitations, we present FedAHZO, a communication-computation co-design framework that assigns update fidelity according to module roles. FedAHZO computes exact analytical head gradients to bypass costly head perturbations, applies uncertainty-guided ZO estimation to PEFT parameters, and employs shared client momentum to stabilize heterogeneous training. Furthermore, its round structure enables client-level parallel execution without altering federated semantics. Evaluations show that while existing forward-gradient baselines collapse below 24% accuracy on many-class tasks, FedAHZO averages 88.1% on CIFAR-100 and 84.6% on TinyImageNet across three seeds. Furthermore, FedAHZO requires 3.3-3.7 times fewer sample-forward equivalents and delivers stable 1.63-1.68 times parallel speedups on dual GPUs. FedAHZO thus establishes an accurate, resource-efficient paradigm for federated fine-tuning without backbone backpropagation.",
+        "arxiv_id": "https://arxiv.org/abs/2612.32838",
+        "authors": [
+          {
+            "name": "Fan He",
+            "orcid": null
+          },
+          {
+            "name": "Min Liu",
+            "orcid": null
+          },
+          {
+            "name": "Hao Lan",
+            "orcid": null
+          },
+          {
+            "name": "Jiwu Shu",
+            "orcid": "https://orcid.org/0000-0002-7362-2789"
+          }
+        ],
+        "cited_by_count": 0,
+        "doi": "10.48550/arxiv.2612.32838",
+        "landing_page": "https://arxiv.org/abs/2612.32838",
+        "open_access_url": "https://arxiv.org/abs/2612.32838",
+        "openalex_id": "https://openalex.org/W7253966669",
+        "provider": "openalex",
+        "provider_id": "https://openalex.org/W7253966669",
+        "publication_date": "2026-12-20",
+        "title": "FedAHZO: Module-Aware Federated Fine-Tuning without Backbone Backpropagation",
+        "venue": "arXiv",
+        "year": 2026
+      },
+      "retrieved_at": "2026-12-25T00:40:11.926043Z",
       "status": "found"
     },
     "openalex:title:b3b88f9c892ed15b2b70eaeb8821bfe2a30a71446e241fe1f018cb9f7c23975d": {
@@ -59311,6 +60131,44 @@
       "retrieved_at": "2026-11-12T00:42:20.892639Z",
       "status": "not_found"
     },
+    "openalex:title:ecef9e4d37b8119c8b3f5e81c710669a145f39a3451b5083fb7f7e1c2ea57313": {
+      "expires_at": "2027-01-01T00:40:26.663763Z",
+      "record": {
+        "abstract": "Accurately constructing phase diagrams for multi-component polymer systems is a critical yet computationally challenging task. The primary bottleneck arises from repeated, expensive evaluations of free energies through self-consistent field theory (SCFT), especially when complex ordered phases and multi-phase coexistence are involved. Herein, we present an active learning framework that accelerates phase equilibrium calculations by reducing the number of expensive SCFT evaluations required to locate coexistence compositions. The framework treats a canonical-ensemble SCFT calculation as a black-box thermodynamic oracle that returns both the free energy and effective chemical potentials. These labels are used to construct gradient-enhanced surrogate free-energy surfaces, on which phase-equilibrium solvers predict coexistence points and acquisition strategies select the next compositions to evaluate. This closed-loop learn--solve--query strategy provides a practical route for resolving complex polymer phase diagrams with substantially fewer oracle calls.",
+        "arxiv_id": "https://arxiv.org/abs/2612.34966",
+        "authors": [
+          {
+            "name": "Jun-Yang Liu",
+            "orcid": null
+          },
+          {
+            "name": "Wei-Ling Huang",
+            "orcid": null
+          },
+          {
+            "name": "Xu-Chen Gan",
+            "orcid": null
+          },
+          {
+            "name": "Yi-Xin Liu",
+            "orcid": null
+          }
+        ],
+        "cited_by_count": 0,
+        "doi": "10.48550/arxiv.2612.34966",
+        "landing_page": "https://arxiv.org/abs/2612.34966",
+        "open_access_url": "https://arxiv.org/abs/2612.34966",
+        "openalex_id": "https://openalex.org/W7253996079",
+        "provider": "openalex",
+        "provider_id": "https://openalex.org/W7253996079",
+        "publication_date": "2026-12-21",
+        "title": "Accelerating Phase Equilibrium Calculations for Multi-Component Polymer Systems with Gradient-Enhanced Active Learning",
+        "venue": "arXiv",
+        "year": 2026
+      },
+      "retrieved_at": "2026-12-25T00:40:26.663763Z",
+      "status": "found"
+    },
     "openalex:title:ed6793fbe078db127bb431cb9ee38b8f2fbc7cd16ad5be4db72add181822886e": {
       "expires_at": "2026-11-02T01:04:36.473497Z",
       "record": null,
@@ -60182,6 +61040,12 @@
       },
       "retrieved_at": "2026-11-14T00:39:38.825648Z",
       "status": "found"
+    },
+    "openalex:title:fff72c36a08fbb546e292d8577872c2742b07fef8e87ece02df4b3bb0a1c6a67": {
+      "expires_at": "2027-01-01T00:40:32.433873Z",
+      "record": null,
+      "retrieved_at": "2026-12-25T00:40:32.433873Z",
+      "status": "not_found"
     }
   },
   "schema_version": 1
