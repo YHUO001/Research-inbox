@@ -1,5 +1,5 @@
 {
-  "last_successful_delivery_at": "2026-12-25T00:41:32.427984Z",
+  "last_successful_delivery_at": "2026-12-26T00:39:49.396147Z",
   "schema_version": 1,
   "sent_digests": {
     "2026-08-07": {
@@ -1704,6 +1704,19 @@
       "sent_at": "2026-12-25T00:41:32.427984Z",
       "status": "sent",
       "summary_count": 2
+    },
+    "2026-12-26": {
+      "archive_body_file": "data/digest_archive/2026/2026-12-26.email.md",
+      "archive_metadata_file": "data/digest_archive/2026/2026-12-26.delivery.json",
+      "archive_status": "archived",
+      "content_status": "empty_daily_digest",
+      "digest_sha256": "a407b9ec35ccd20fc6cf17b994df557587737a59a91d63eb34d56b9e03ce810a",
+      "gmail_message_id_sha256": "5770d32c9bc7a96841081b1bfff15ca4c1e0259b736332c5e25858b9c22227dd",
+      "message_id_header": "<research-inbox-20261226-05bbb7a725825d85@research-inbox.local>",
+      "recipient_sha256": "05bbb7a725825d85078914a36b7fbb15a2c4781c25a2eb2832958cb229c38c4d",
+      "sent_at": "2026-12-26T00:39:49.396147Z",
+      "status": "sent",
+      "summary_count": 0
     }
   }
 }

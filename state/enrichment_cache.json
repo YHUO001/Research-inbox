@@ -4188,6 +4188,12 @@
       "retrieved_at": "2026-09-28T01:11:36.814223Z",
       "status": "found"
     },
+    "crossref:doi:10.1007/s42452-026-10169-z": {
+      "expires_at": "2027-01-25T00:39:08.813497Z",
+      "record": null,
+      "retrieved_at": "2026-12-26T00:39:08.813497Z",
+      "status": "not_found"
+    },
     "crossref:doi:10.1007/s44443-026-00957-3": {
       "expires_at": "2026-09-30T01:07:07.392381Z",
       "record": {
@@ -13792,6 +13798,12 @@
       "retrieved_at": "2026-09-13T01:07:25.764659Z",
       "status": "not_found"
     },
+    "crossref:title:088697fd4af782bb713e0d2bfd44f16a590612fb8de40bc37c822cec75905742": {
+      "expires_at": "2027-01-02T00:39:32.649741Z",
+      "record": null,
+      "retrieved_at": "2026-12-26T00:39:32.649741Z",
+      "status": "not_found"
+    },
     "crossref:title:08c0173bda700d4e98b2baa5207016b790ed289f4ac1f49698868b68e73f30de": {
       "expires_at": "2026-12-21T00:53:46.659584Z",
       "record": {
@@ -14416,6 +14428,12 @@
       "expires_at": "2026-09-12T00:59:51.415911Z",
       "record": null,
       "retrieved_at": "2026-09-05T00:59:51.415911Z",
+      "status": "not_found"
+    },
+    "crossref:title:144f7b286368709010d5c47ee57dee65a8de84a130e40615f0ec8af8fdad85d7": {
+      "expires_at": "2027-01-02T00:39:19.906412Z",
+      "record": null,
+      "retrieved_at": "2026-12-26T00:39:19.906412Z",
       "status": "not_found"
     },
     "crossref:title:1489e70387a036b1e80958c46673cee873cec79bef3ba6a11cee31c0fa9d2cc2": {
@@ -15828,6 +15846,44 @@
       "retrieved_at": "2026-12-02T00:55:19.666635Z",
       "status": "found"
     },
+    "crossref:title:2cdfd75152c27c1066127253155b1a383902e5a8bf44d26d73b68212c525389f": {
+      "expires_at": "2027-01-02T00:39:36.452145Z",
+      "record": {
+        "abstract": null,
+        "arxiv_id": null,
+        "authors": [
+          {
+            "name": "Elizaveta Tarasova",
+            "orcid": "https://orcid.org/0000-0002-0542-983X"
+          },
+          {
+            "name": "Ivan Akinfiev",
+            "orcid": "https://orcid.org/0009-0002-7139-2147"
+          },
+          {
+            "name": "Pavel Averin",
+            "orcid": null
+          },
+          {
+            "name": "Oleg Granichin",
+            "orcid": "https://orcid.org/0000-0002-3631-7347"
+          }
+        ],
+        "cited_by_count": 0,
+        "doi": "10.1109/access.2026.3766494",
+        "landing_page": "https://doi.org/10.1109/access.2026.3766494",
+        "open_access_url": null,
+        "openalex_id": null,
+        "provider": "crossref",
+        "provider_id": "10.1109/access.2026.3766494",
+        "publication_date": "2026",
+        "title": "WIND: The Stochastic Optimization Benchmark",
+        "venue": "IEEE Access",
+        "year": 2026
+      },
+      "retrieved_at": "2026-12-26T00:39:36.452145Z",
+      "status": "found"
+    },
     "crossref:title:2d3733d73ffec26fa1472c4bd32aed85259ddc1f1ce276d6e37f3cb99d3b4510": {
       "expires_at": "2026-11-14T00:39:22.670226Z",
       "record": null,
@@ -16804,6 +16860,48 @@
         "year": 2026
       },
       "retrieved_at": "2026-08-26T00:32:36.596066Z",
+      "status": "found"
+    },
+    "crossref:title:43fa8a56b55edc7e206e6ecf500ebfb43c028df3eb9d8f5070f0bb8e0e596c19": {
+      "expires_at": "2027-01-02T00:39:40.133343Z",
+      "record": {
+        "abstract": null,
+        "arxiv_id": null,
+        "authors": [
+          {
+            "name": "Jahid Chowdhury Choton",
+            "orcid": null
+          },
+          {
+            "name": "James Chapman",
+            "orcid": null
+          },
+          {
+            "name": "Venkat Margapuri",
+            "orcid": null
+          },
+          {
+            "name": "John Woods",
+            "orcid": null
+          },
+          {
+            "name": "William Hsu",
+            "orcid": null
+          }
+        ],
+        "cited_by_count": 0,
+        "doi": "10.1109/ictai70596.2026.00174",
+        "landing_page": "https://doi.org/10.1109/ictai70596.2026.00174",
+        "open_access_url": null,
+        "openalex_id": null,
+        "provider": "crossref",
+        "provider_id": "10.1109/ictai70596.2026.00174",
+        "publication_date": "2026-11",
+        "title": "Learning to Navigate in Stochastic and Uncertain Environments",
+        "venue": "2026 IEEE 38th International Conference on Tools with Artificial Intelligence (ICTAI)",
+        "year": 2026
+      },
+      "retrieved_at": "2026-12-26T00:39:40.133343Z",
       "status": "found"
     },
     "crossref:title:4446845a3536cf09f374b0319594fb1afb99947ae722f227caa83765eb9257a2": {
@@ -18594,6 +18692,12 @@
       "retrieved_at": "2026-11-15T00:44:15.402742Z",
       "status": "found"
     },
+    "crossref:title:6c2e32e3124e2edae0b49caf61c6af9a76ec77e86e6f6193d705cd6aa2fffa87": {
+      "expires_at": "2027-01-02T00:39:45.901702Z",
+      "record": null,
+      "retrieved_at": "2026-12-26T00:39:45.901702Z",
+      "status": "not_found"
+    },
     "crossref:title:6c3ce8df9a71a6267107f84899ddd34bd8b0930d58bea2d35008ad2700d3aeda": {
       "expires_at": "2026-08-30T00:32:28.480267Z",
       "record": null,
@@ -19414,6 +19518,12 @@
       "expires_at": "2026-10-11T01:36:04.621295Z",
       "record": null,
       "retrieved_at": "2026-10-04T01:36:04.621295Z",
+      "status": "not_found"
+    },
+    "crossref:title:7e8c87a5478f22aa432e8bd4d51139c01e6322adbeb2a822ac7b427cefa64587": {
+      "expires_at": "2027-01-02T00:39:28.154501Z",
+      "record": null,
+      "retrieved_at": "2026-12-26T00:39:28.154501Z",
       "status": "not_found"
     },
     "crossref:title:7eca55b93972319f092c82c0cc0adfe8401f080e5893dcdcf8f25192427bcdf0": {
@@ -21407,6 +21517,36 @@
       "record": null,
       "retrieved_at": "2026-11-07T00:39:21.206841Z",
       "status": "not_found"
+    },
+    "crossref:title:ab1133580b7037bfedb7df5089f058ea308b7ce995d03b75182a199b810b26cb": {
+      "expires_at": "2027-01-02T00:39:14.953433Z",
+      "record": {
+        "abstract": null,
+        "arxiv_id": null,
+        "authors": [
+          {
+            "name": "Parinita Nema",
+            "orcid": null
+          },
+          {
+            "name": "Vinod K. Kurmi",
+            "orcid": null
+          }
+        ],
+        "cited_by_count": 0,
+        "doi": "10.5244/c.40.95",
+        "landing_page": "https://doi.org/10.5244/c.40.95",
+        "open_access_url": null,
+        "openalex_id": null,
+        "provider": "crossref",
+        "provider_id": "10.5244/c.40.95",
+        "publication_date": "2026",
+        "title": "Gradient-Free Orthogonal Feature Organization for Online Task-Free Class-Incremental Learning",
+        "venue": "Proceedings of the British Machine Vision Conference 2026",
+        "year": 2026
+      },
+      "retrieved_at": "2026-12-26T00:39:14.953433Z",
+      "status": "found"
     },
     "crossref:title:ab3a3ada6a8b95a8415694a598a4758d053bff71504e5e23cd3f6c7b51758823": {
       "expires_at": "2026-12-13T00:44:11.649664Z",
@@ -23434,6 +23574,40 @@
       "retrieved_at": "2026-09-18T01:02:35.012052Z",
       "status": "not_found"
     },
+    "crossref:title:d98ff1580f451193319cd9fd7b88eb7b98a5f6908075e759e31e444eb82df31b": {
+      "expires_at": "2027-01-02T00:39:42.947593Z",
+      "record": {
+        "abstract": null,
+        "arxiv_id": null,
+        "authors": [
+          {
+            "name": "Sina Ghofrani Majelan",
+            "orcid": null
+          },
+          {
+            "name": "M. Omair Ahmad",
+            "orcid": null
+          },
+          {
+            "name": "M.N.S. Swamy",
+            "orcid": null
+          }
+        ],
+        "cited_by_count": 0,
+        "doi": "10.5244/c.40.177",
+        "landing_page": "https://doi.org/10.5244/c.40.177",
+        "open_access_url": null,
+        "openalex_id": null,
+        "provider": "crossref",
+        "provider_id": "10.5244/c.40.177",
+        "publication_date": "2026",
+        "title": "RL-TTT: Reinforcement Learning-Based Token Selection for 3D Test-Time Training",
+        "venue": "Proceedings of the British Machine Vision Conference 2026",
+        "year": 2026
+      },
+      "retrieved_at": "2026-12-26T00:39:42.947593Z",
+      "status": "found"
+    },
     "crossref:title:d9a6383e45c7d453e511ed651e08ca0c2a86e59e46a7567513f644fa6e42fb4a": {
       "expires_at": "2026-11-17T00:40:07.354950Z",
       "record": null,
@@ -25316,6 +25490,12 @@
       "expires_at": "2026-09-12T00:59:44.558159Z",
       "record": null,
       "retrieved_at": "2026-09-05T00:59:44.558159Z",
+      "status": "not_found"
+    },
+    "crossref:title:f809b3618abc1cbe204fa4c3584a6fe074fa13f894a3d5824c36d2400f89abc2": {
+      "expires_at": "2027-01-02T00:39:11.708009Z",
+      "record": null,
+      "retrieved_at": "2026-12-26T00:39:11.708009Z",
       "status": "not_found"
     },
     "crossref:title:f836d744c76cbb243964b574b5f484d0085db7956128aa2d48e058340296b367": {
@@ -29971,6 +30151,12 @@
       },
       "retrieved_at": "2026-09-28T01:11:37.137663Z",
       "status": "found"
+    },
+    "openalex:doi:10.1007/s42452-026-10169-z": {
+      "expires_at": "2027-01-25T00:39:09.038771Z",
+      "record": null,
+      "retrieved_at": "2026-12-26T00:39:09.038771Z",
+      "status": "not_found"
     },
     "openalex:doi:10.1007/s44443-026-00957-3": {
       "expires_at": "2026-09-30T01:07:07.841607Z",
@@ -36210,6 +36396,44 @@
       "retrieved_at": "2026-12-06T00:44:25.998217Z",
       "status": "found"
     },
+    "openalex:doi:10.1109/access.2026.3766494": {
+      "expires_at": "2027-01-25T00:39:36.655956Z",
+      "record": {
+        "abstract": "Modern optimization systems operate under changing objectives, data distributions, constraints, and observation conditions, as in online learning, adaptive resource allocation, feedback control, and black-box optimization. Prototyping in these settings often requires custom simulation, oracle, constraint-handling, and evaluation code. We introduce WIND (Wide-ranging Investigation of Nonstationary Dynamics), a benchmark and modular framework for controlled, reproducible non-stationary optimization experiments. A WIND instance separates decision geometry, latent dynamics, loss, observation perturbations, oracle feedback, and evaluation metrics. Its protocol supports first-order, zeroth-order, hybrid, scheduled, and offline feedback, distinguishes frozen from streaming multi-query evaluation, and records environment steps, value queries, and gradient queries separately. A canonical suite fixes 32 tasks, development and evaluation seeds, query budgets, and reporting rules, with reference results for 22 source-specified algorithm variants. Through Gymnasium, the same task components support reinforcement learning (RL) from partial or value-only feedback. Privileged evaluation records remain inaccessible through the supported interfaces until the complete evaluation series finishes. Reusable components let algorithms and policies share task definitions, constraints, and budgets. Six complementary studies examine analytical calibration, memory–adaptation effects, zeroth-order query timing and dimensional scaling, geometry-aware tracking, and policy transfer. They show how motion, information timing, and dimension affect algorithm comparisons and how tracking accuracy differs from feasibility. Replicated Q-learning and Proximal Policy Optimization (PPO) experiments show improved PPO transfer with pretraining, without a consistent advantage of curriculum over stationary-only pretraining. WIND thus connects reproducible reference comparisons with controlled investigations of the assumptions underlying non-stationary optimization.",
+        "arxiv_id": null,
+        "authors": [
+          {
+            "name": "Elizaveta Tarasova",
+            "orcid": "https://orcid.org/0000-0002-0542-983X"
+          },
+          {
+            "name": "Ivan A. Akinifev",
+            "orcid": "https://orcid.org/0009-0002-7139-2147"
+          },
+          {
+            "name": "Pavel Averin",
+            "orcid": null
+          },
+          {
+            "name": "Oleg Nikolaevich Granichin",
+            "orcid": "https://orcid.org/0000-0002-3631-7347"
+          }
+        ],
+        "cited_by_count": 0,
+        "doi": "10.1109/access.2026.3766494",
+        "landing_page": "https://doi.org/10.1109/access.2026.3766494",
+        "open_access_url": "https://doi.org/10.1109/access.2026.3766494",
+        "openalex_id": "https://openalex.org/W7253972216",
+        "provider": "openalex",
+        "provider_id": "https://openalex.org/W7253972216",
+        "publication_date": "2026-01-01",
+        "title": "WIND: The Stochastic Optimization Benchmark",
+        "venue": "IEEE Access",
+        "year": 2026
+      },
+      "retrieved_at": "2026-12-26T00:39:36.655956Z",
+      "status": "found"
+    },
     "openalex:doi:10.1109/acfpe71811.2026.11810336": {
       "expires_at": "2027-01-13T00:53:50.655072Z",
       "record": {
@@ -36818,6 +37042,48 @@
         "year": 2026
       },
       "retrieved_at": "2026-10-12T01:18:08.588268Z",
+      "status": "found"
+    },
+    "openalex:doi:10.1109/ictai70596.2026.00174": {
+      "expires_at": "2027-01-25T00:39:40.342708Z",
+      "record": {
+        "abstract": "Autonomous multi-robot systems operating under real-world conditions must be robust to wind disturbances, actuator noise, and sensor imperfections, yet existing multi-robot navigation benchmarks typically assume deterministic dynamics and fixed robot platforms. We present a formally specified, dynamics-agnostic framework for learning-based multi-robot navigation under stochastic wind, actuation noise, and observation uncertainty. We define the navigation task as a constrained stochastic optimization problem over target coverage and model it as a Partially Observable Markov Decision Process (POMDP). We prove that the optimal policy of the underlying MDP solves the optimization problem- yielding a theoretical guarantee that is absent in existing works. We instantiate the framework with two physically distinct platforms sharing the same task structure and similar uncertainty modes-UAVs for selective spraying in agricultural fields, and autonomous tractors for plowing weeds and trees. We benchmark on-policy, off-policy, and gradient-free deep RL algorithms with systematic ablations over reward function, observation space, and uncertainty sources. We evaluate transfer robustness in two different 3-D simulators under position noise, wind-estimation latency, and communication dropout; providing a baseline for future sim-to-real transfer research.",
+        "arxiv_id": null,
+        "authors": [
+          {
+            "name": "Jahid Chowdhury Choton",
+            "orcid": "https://orcid.org/0009-0001-0193-8864"
+          },
+          {
+            "name": "James Chapman",
+            "orcid": null
+          },
+          {
+            "name": "Venkat Margapuri",
+            "orcid": "https://orcid.org/0000-0003-1147-0027"
+          },
+          {
+            "name": "John Woods",
+            "orcid": null
+          },
+          {
+            "name": "William H. Hsu",
+            "orcid": "https://orcid.org/0000-0002-2950-6246"
+          }
+        ],
+        "cited_by_count": 0,
+        "doi": "10.1109/ictai70596.2026.00174",
+        "landing_page": "https://doi.org/10.1109/ictai70596.2026.00174",
+        "open_access_url": null,
+        "openalex_id": "https://openalex.org/W7253960942",
+        "provider": "openalex",
+        "provider_id": "https://openalex.org/W7253960942",
+        "publication_date": "2026-11-01",
+        "title": "Learning to Navigate in Stochastic and Uncertain Environments",
+        "venue": "IEEE International Conference on Tools with Artificial Intelligence (ICTAI)",
+        "year": 2026
+      },
+      "retrieved_at": "2026-12-26T00:39:40.342708Z",
       "status": "found"
     },
     "openalex:doi:10.1109/ipat72217.2026.11749198": {
@@ -47534,6 +47800,70 @@
       "retrieved_at": "2026-12-01T00:59:36.345526Z",
       "status": "found"
     },
+    "openalex:doi:10.5244/c.40.177": {
+      "expires_at": "2027-01-25T00:39:43.120635Z",
+      "record": {
+        "abstract": null,
+        "arxiv_id": null,
+        "authors": [
+          {
+            "name": "Sina Ghofrani Majelan",
+            "orcid": null
+          },
+          {
+            "name": "M. Omair Ahmad",
+            "orcid": null
+          },
+          {
+            "name": "M. N. S. Swamy",
+            "orcid": null
+          }
+        ],
+        "cited_by_count": 0,
+        "doi": "10.5244/c.40.177",
+        "landing_page": "https://doi.org/10.5244/c.40.177",
+        "open_access_url": "https://doi.org/10.5244/c.40.177",
+        "openalex_id": "https://openalex.org/W7239749359",
+        "provider": "openalex",
+        "provider_id": "https://openalex.org/W7239749359",
+        "publication_date": "2026-01-01",
+        "title": "RL-TTT: Reinforcement Learning-Based Token Selection for 3D Test-Time Training",
+        "venue": "British Machine Vision Conference (BMVC)",
+        "year": 2026
+      },
+      "retrieved_at": "2026-12-26T00:39:43.120635Z",
+      "status": "found"
+    },
+    "openalex:doi:10.5244/c.40.95": {
+      "expires_at": "2027-01-25T00:39:15.173170Z",
+      "record": {
+        "abstract": null,
+        "arxiv_id": null,
+        "authors": [
+          {
+            "name": "Parinita Nema",
+            "orcid": "https://orcid.org/0009-0001-3483-7955"
+          },
+          {
+            "name": "Vinod K Kurmi",
+            "orcid": "https://orcid.org/0000-0003-0332-5647"
+          }
+        ],
+        "cited_by_count": 0,
+        "doi": "10.5244/c.40.95",
+        "landing_page": "https://doi.org/10.5244/c.40.95",
+        "open_access_url": "https://doi.org/10.5244/c.40.95",
+        "openalex_id": "https://openalex.org/W7239812709",
+        "provider": "openalex",
+        "provider_id": "https://openalex.org/W7239812709",
+        "publication_date": "2026-01-01",
+        "title": "Gradient-Free Orthogonal Feature Organization for Online Task-Free Class-Incremental Learning",
+        "venue": "British Machine Vision Conference (BMVC)",
+        "year": 2026
+      },
+      "retrieved_at": "2026-12-26T00:39:15.173170Z",
+      "status": "found"
+    },
     "openalex:doi:10.5281/zenodo.21885998": {
       "expires_at": "2026-09-17T04:25:17.487937Z",
       "record": {
@@ -50137,6 +50467,48 @@
       "retrieved_at": "2026-09-13T01:07:26.646522Z",
       "status": "not_found"
     },
+    "openalex:title:088697fd4af782bb713e0d2bfd44f16a590612fb8de40bc37c822cec75905742": {
+      "expires_at": "2027-01-02T00:39:33.090511Z",
+      "record": {
+        "abstract": "Diffractive optical processors can approximate nonlinear functions without nonlinear optical materials, but their expressive power is constrained by available computational degrees of freedom. Here, we introduce phase-keyed temporal processing to expand the expressive power of optical processors for universal function approximation. Nonlinear input-output mappings arise from phase encoding at the input, while light propagation remains linear. Input-independent phase keys enable distinct spatially varying point-spread function (PSF) sets, with each PSF set assigned to a time slot, while varying the encoded Fourier harmonics expands the computational frequency support of the optical processor. Integrating output intensities across time slots yields richer nonlinear function representations. We experimentally implement 4,096 distinct nonlinear functions in parallel, with additional time slots reducing the function approximation error. Extending the framework to hybrid optical-neural video processing, we achieve 97.65% deepfake detection accuracy across 15 parallel video channels blindly tested with 21,000 video classifications using seven time slots. These results establish temporal phase-keying as a design route to enhancing nonlinear computation with optical processors, while trading spatial encoding requirements for temporal latency.",
+        "arxiv_id": "https://arxiv.org/abs/2612.36455",
+        "authors": [
+          {
+            "name": "Nicholas Ganino",
+            "orcid": null
+          },
+          {
+            "name": "Parnian Ghapandar Kashani",
+            "orcid": null
+          },
+          {
+            "name": "Ary V. R. Portes",
+            "orcid": null
+          },
+          {
+            "name": "Shiqi Chen",
+            "orcid": null
+          },
+          {
+            "name": "Aydogan Özcan",
+            "orcid": "https://orcid.org/0000-0002-0717-683X"
+          }
+        ],
+        "cited_by_count": 0,
+        "doi": "10.48550/arxiv.2612.36455",
+        "landing_page": "https://arxiv.org/abs/2612.36455",
+        "open_access_url": "https://arxiv.org/abs/2612.36455",
+        "openalex_id": "https://openalex.org/W7254015540",
+        "provider": "openalex",
+        "provider_id": "https://openalex.org/W7254015540",
+        "publication_date": "2026-12-22",
+        "title": "Expanding the Expressive Power of Optical Computing For Universal Function Approximation Through Phase-keyed Temporal Processing",
+        "venue": "arXiv",
+        "year": 2026
+      },
+      "retrieved_at": "2026-12-26T00:39:33.090511Z",
+      "status": "found"
+    },
     "openalex:title:093e928486a8f564394dcd3af8b6d09643d27343924e2c4095885621ca5e8b6c": {
       "expires_at": "2026-12-13T00:44:11.300240Z",
       "record": null,
@@ -50393,6 +50765,12 @@
       "expires_at": "2026-09-12T00:59:51.907015Z",
       "record": null,
       "retrieved_at": "2026-09-05T00:59:51.907015Z",
+      "status": "not_found"
+    },
+    "openalex:title:144f7b286368709010d5c47ee57dee65a8de84a130e40615f0ec8af8fdad85d7": {
+      "expires_at": "2027-01-02T00:39:20.224929Z",
+      "record": null,
+      "retrieved_at": "2026-12-26T00:39:20.224929Z",
       "status": "not_found"
     },
     "openalex:title:1489e70387a036b1e80958c46673cee873cec79bef3ba6a11cee31c0fa9d2cc2": {
@@ -54419,6 +54797,12 @@
       "retrieved_at": "2026-08-18T04:25:14.917858Z",
       "status": "found"
     },
+    "openalex:title:6c2e32e3124e2edae0b49caf61c6af9a76ec77e86e6f6193d705cd6aa2fffa87": {
+      "expires_at": "2027-01-02T00:39:46.257190Z",
+      "record": null,
+      "retrieved_at": "2026-12-26T00:39:46.257190Z",
+      "status": "not_found"
+    },
     "openalex:title:6c3ce8df9a71a6267107f84899ddd34bd8b0930d58bea2d35008ad2700d3aeda": {
       "expires_at": "2026-08-30T00:32:29.001299Z",
       "record": null,
@@ -54953,6 +55337,40 @@
         "year": 2026
       },
       "retrieved_at": "2026-10-04T01:36:05.073071Z",
+      "status": "found"
+    },
+    "openalex:title:7e8c87a5478f22aa432e8bd4d51139c01e6322adbeb2a822ac7b427cefa64587": {
+      "expires_at": "2027-01-02T00:39:28.632880Z",
+      "record": {
+        "abstract": "We propose a new approach to the joint calibration of S\\&P~500 and VIX options based on time-inhomogeneous mixtures of Lévy increments. The log-price is modeled as an additive process whose increments, defined on the S\\&P~500 and VIX maturity dates, are mixtures of infinitely divisible random variables. The framework is general, and we show results for mixtures of normal inverse Gaussian (NIG) and Carr--Geman--Madan--Yor (CGMY) random variables. Both S\\&P~500 and VIX options are priced in closed form, so the model calibrates very quickly. On market data, the additive NIG and CGMY mixtures fit both smiles better than comparable benchmarks (Heston, Bates and the quintic Ornstein--Uhlenbeck model) and are also faster: compared with the quintic model, they reduce the overall calibration error by 25--50\\% and the VIX error by about 60\\%, while calibrating more than ten times faster. The model performs well even when the mixture acts on a single parameter, and the calibrated law of the mixed parameter remains stable across consecutive trading days.",
+        "arxiv_id": "https://arxiv.org/abs/2612.37581",
+        "authors": [
+          {
+            "name": "Michele Azzone",
+            "orcid": "https://orcid.org/0000-0002-0517-796X"
+          },
+          {
+            "name": "Jean-Baptiste Moulierac",
+            "orcid": null
+          },
+          {
+            "name": "Gabriele Sbaiz",
+            "orcid": "https://orcid.org/0000-0003-3500-6843"
+          }
+        ],
+        "cited_by_count": 0,
+        "doi": "10.48550/arxiv.2612.37581",
+        "landing_page": "https://arxiv.org/abs/2612.37581",
+        "open_access_url": "https://arxiv.org/abs/2612.37581",
+        "openalex_id": "https://openalex.org/W7254144731",
+        "provider": "openalex",
+        "provider_id": "https://openalex.org/W7254144731",
+        "publication_date": "2026-12-22",
+        "title": "Additive Mixtures for Fast S&P 500/VIX Joint Calibration",
+        "venue": "arXiv",
+        "year": 2026
+      },
+      "retrieved_at": "2026-12-26T00:39:28.632880Z",
       "status": "found"
     },
     "openalex:title:7eca55b93972319f092c82c0cc0adfe8401f080e5893dcdcf8f25192427bcdf0": {
@@ -60736,6 +61154,12 @@
       },
       "retrieved_at": "2026-09-05T00:59:45.269851Z",
       "status": "found"
+    },
+    "openalex:title:f809b3618abc1cbe204fa4c3584a6fe074fa13f894a3d5824c36d2400f89abc2": {
+      "expires_at": "2027-01-02T00:39:12.063016Z",
+      "record": null,
+      "retrieved_at": "2026-12-26T00:39:12.063016Z",
+      "status": "not_found"
     },
     "openalex:title:f836d744c76cbb243964b574b5f484d0085db7956128aa2d48e058340296b367": {
       "expires_at": "2026-08-11T09:38:45.339839Z",
