@@ -1,11 +1,15 @@
 {
-  "accepted_candidate_ids": [],
-  "accepted_count": 0,
-  "built_at": "2026-12-26T00:39:03.580677Z",
+  "accepted_candidate_ids": [
+    "b47bb22634ea09094e90e258",
+    "c7528dc2efb72b73403d020c",
+    "fdb9307c7c4e038f8e3575a1"
+  ],
+  "accepted_count": 3,
+  "built_at": "2026-12-27T00:41:22.755319Z",
   "discovery_version": 1,
   "duplicate_count": 0,
   "duplicate_reasons": {},
-  "filtered_count": 88,
+  "filtered_count": 81,
   "invalid_count": 0,
   "query_error_count": 0,
   "query_summaries": [
@@ -20,10 +24,10 @@
       "raw_results": 10
     },
     {
-      "accepted": 0,
+      "accepted": 2,
       "duplicates": 0,
       "error": null,
-      "filtered": 10,
+      "filtered": 8,
       "invalid": 0,
       "project_id": "optical-neural-networks",
       "query_id": "photonic-neural-network",
@@ -50,10 +54,10 @@
       "raw_results": 10
     },
     {
-      "accepted": 0,
+      "accepted": 1,
       "duplicates": 0,
       "error": null,
-      "filtered": 10,
+      "filtered": 9,
       "invalid": 0,
       "project_id": "optical-neural-networks",
       "query_id": "optical-nonlinear-activation",
@@ -93,18 +97,18 @@
       "accepted": 0,
       "duplicates": 0,
       "error": null,
-      "filtered": 8,
+      "filtered": 4,
       "invalid": 0,
       "project_id": "zeroth-order-optimization",
       "query_id": "zeroth-order-optical",
-      "raw_results": 8
+      "raw_results": 4
     }
   ],
-  "raw_result_count": 88,
-  "registry_candidate_count": 1123,
-  "registry_sha256": "d7fe870c0e077eeec4f0e132e8ca98383385b822873fda319e28cb1b6bc95406",
+  "raw_result_count": 84,
+  "registry_candidate_count": 1129,
+  "registry_sha256": "2c817d0653fdcc0affc596534d8d65ed424ef2475ab39a438e6c071ef04dc9aa",
   "schema_version": 1,
   "status": "completed",
-  "window_end": "2026-12-26",
-  "window_start": "2026-12-22"
+  "window_end": "2026-12-27",
+  "window_start": "2026-12-23"
 }

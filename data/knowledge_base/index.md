@@ -1,10 +1,18 @@
 # Research Inbox 长期知识库索引
 
-- 论文数：`189`
-- 更新时间：`2026-12-25T00:41:31.233570Z`
+- 论文数：`190`
+- 更新时间：`2026-12-27T00:42:09.404970Z`
 - 正文原文：`不保存`
 
 ## optical-neural-networks
+
+### Optical Bloch surface waves as a basis for planar diffractive neural networks
+
+- DOI/链接：[10.67704/oep.2026.260019](https://doi.org/10.67704/oep.2026.260019)
+- 期刊/年份：Opto-Electronics Plus，2026
+- 摘要日期：`2026-12-27`
+- 候选 ID：`3bfe410b14c7e351c407afb1`
+- 标签：application:光学逻辑门（not 门）原理验证, application:面向实时高速光信号处理, architecture:unclear, hardware_validation:simulation_only, project:optical-neural-networks
 
 ### Inverse design of optical neural networks with gate-based quantum computers
 

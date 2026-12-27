@@ -449,6 +449,15 @@
       "summary_record_sha256": "5df6d96acb5cf7a0d7e720a1ffc68f8d6f193b71cb6c3a8e79a75bec0bf008c8",
       "title": "Cross-platform frequency-domain physical neural networks with identical models and parameters"
     },
+    "3bfe410b14c7e351c407afb1": {
+      "digest_date": "2026-12-27",
+      "doi": "10.67704/oep.2026.260019",
+      "matched_projects": [
+        "optical-neural-networks"
+      ],
+      "summary_record_sha256": "2c7743d02e9408dd7ee4539a9bb5f928be5a56efc424371f85ee2c77c61822af",
+      "title": "Optical Bloch surface waves as a basis for planar diffractive neural networks"
+    },
     "3c46ab2b3d315aef47db028e": {
       "digest_date": "2026-09-11",
       "doi": "10.48550/arxiv.2609.07666",
@@ -2071,6 +2080,9 @@
     "2026-12-25": [
       "0d7142fe909dcd436a4a376a",
       "31053685ca8e393f6297bce5"
+    ],
+    "2026-12-27": [
+      "3bfe410b14c7e351c407afb1"
     ]
   },
   "by_doi": {
@@ -2256,6 +2268,7 @@
     "10.60893/figshare.app.c.8829850": "6530e39ebd92d53dfd9ce63c",
     "10.62311/nesx/rp2ag-30082026": "7bc9d4230ed283852c3248a7",
     "10.66238/alg.intell.v2i3.65": "c7396bc9544823f78ce63ce1",
+    "10.67704/oep.2026.260019": "3bfe410b14c7e351c407afb1",
     "10.7498/aps.76.20261148": "c01ea24e589c31ebd4af01d6",
     "10.7498/aps.76.20261352": "20f009663f332c42eac6aa26"
   },
@@ -2298,6 +2311,7 @@
       "37a9533a60e5cdd68ef3c483",
       "380b726618cccff0a9e5514f",
       "39df3bfb1d1f1919bbf17668",
+      "3bfe410b14c7e351c407afb1",
       "3df5eb2b8ecdfcb7e0c8c498",
       "44fa3bd6f72c84820ce42dab",
       "465d7dfca5095f81207ce610",
@@ -2667,6 +2681,9 @@
     ],
     "application:光学语义表征学习": [
       "a0c6cc02321fd65d282431c7"
+    ],
+    "application:光学逻辑门（not 门）原理验证": [
+      "3bfe410b14c7e351c407afb1"
     ],
     "application:光纤布拉格光栅测温": [
       "96e5b59bbbffb1d6e83d5a52"
@@ -3231,6 +3248,9 @@
     "application:非线性分类": [
       "d33b2e7c6586f37945facb32"
     ],
+    "application:面向实时高速光信号处理": [
+      "3bfe410b14c7e351c407afb1"
+    ],
     "application:面部识别训练过程模拟": [
       "a7f4407333af25ddc7630e14"
     ],
@@ -3323,6 +3343,7 @@
       "3520b216d2d106e9b55c56bc",
       "35ff63ef9d3333099ee28868",
       "39df3bfb1d1f1919bbf17668",
+      "3bfe410b14c7e351c407afb1",
       "3eb5f5bfcc7d6dfc1e898cd7",
       "44fa3bd6f72c84820ce42dab",
       "465d7dfca5095f81207ce610",
@@ -3474,6 +3495,7 @@
       "31053685ca8e393f6297bce5",
       "3520b216d2d106e9b55c56bc",
       "380b726618cccff0a9e5514f",
+      "3bfe410b14c7e351c407afb1",
       "541094f286db8902f2fe6077",
       "58d8c9b41ad1aabc1edc9450",
       "61dad77fe7c2ef7687ce5b21",
@@ -3551,6 +3573,7 @@
       "37a9533a60e5cdd68ef3c483",
       "380b726618cccff0a9e5514f",
       "39df3bfb1d1f1919bbf17668",
+      "3bfe410b14c7e351c407afb1",
       "3df5eb2b8ecdfcb7e0c8c498",
       "44fa3bd6f72c84820ce42dab",
       "465d7dfca5095f81207ce610",
@@ -4167,6 +4190,9 @@
       "35ca2b5d96e48aa3071b5073",
       "790fd87bc9a673947dfbaac6"
     ],
+    "Opto-Electronics Plus": [
+      "3bfe410b14c7e351c407afb1"
+    ],
     "Photonics": [
       "d8f90ebccf2a02a1e6dbf6d7"
     ],
@@ -4354,6 +4380,7 @@
       "37a9533a60e5cdd68ef3c483",
       "380b726618cccff0a9e5514f",
       "39df3bfb1d1f1919bbf17668",
+      "3bfe410b14c7e351c407afb1",
       "3c46ab2b3d315aef47db028e",
       "3df5eb2b8ecdfcb7e0c8c498",
       "3eb5f5bfcc7d6dfc1e898cd7",
@@ -4499,7 +4526,7 @@
       "c01ea24e589c31ebd4af01d6"
     ]
   },
-  "paper_count": 189,
+  "paper_count": 190,
   "schema_version": 1,
-  "updated_at": "2026-12-25T00:41:31.233570Z"
+  "updated_at": "2026-12-27T00:42:09.404970Z"
 }
