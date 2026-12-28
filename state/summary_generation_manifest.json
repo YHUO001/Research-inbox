@@ -1,59 +1,47 @@
 {
-  "abstract_fallback_candidate_ids": [
-    "3bfe410b14c7e351c407afb1"
-  ],
-  "abstract_fallback_count": 1,
-  "architecture_evidence": {
-    "3bfe410b14c7e351c407afb1": {
-      "changed": false,
-      "free_space_evidence": [],
-      "integrated_evidence": [],
-      "previous_type": "unclear",
-      "resolved_type": "unclear"
-    }
-  },
-  "architecture_repairs": 0,
+  "abstract_fallback_candidate_ids": [],
+  "abstract_fallback_count": 0,
   "automatic_history_pending": false,
   "automatic_queue_candidate_count": 1,
-  "completed_at": "2026-12-27T00:42:09.404970Z",
   "completed_candidate_filtered_count": 0,
-  "completed_candidate_ids": [
-    "3bfe410b14c7e351c407afb1"
-  ],
-  "completion_mode": "automatic_daily_batch_after_local_validation",
-  "daily_digest_pending": true,
-  "digest_date": "2026-12-27",
-  "digest_json_file": "runtime-state/data/digests/2026-12-27.generated.json",
-  "digest_markdown_file": "runtime-state/data/digests/2026-12-27.generated.md",
+  "daily_digest_pending": false,
+  "digest_date": "2026-12-28",
   "email_enabled": false,
-  "estimated_cost_cny": 0.0195294,
+  "estimated_cost_cny": 0.036143,
   "execution_mode": "automatic_daily_batch",
-  "failure_count": 0,
-  "failures": [],
+  "failure_count": 1,
+  "failures": [
+    {
+      "candidate_id": "7d6c2ac8efae0386244f3401",
+      "reason": "summary 7d6c2ac8efae0386244f3401 failed schema validation: Additional properties are not allowed ('main_contributions_extra' was unexpected)"
+    }
+  ],
   "full_text_method_contexts": {
-    "3bfe410b14c7e351c407afb1": {
+    "7d6c2ac8efae0386244f3401": {
       "abstract_available": true,
-      "attempt_count": 3,
-      "candidate_id": "3bfe410b14c7e351c407afb1",
-      "character_count": 0,
-      "content_sha256": null,
-      "elapsed_seconds": 4.968,
-      "error": "https://doi.org/10.67704/oep.2026.260019: HTTPError: HTTP Error 418: ; full-text retrieval failed after 3 attempts; fell back to abstract",
-      "fallback_decision": "generate_from_abstract",
-      "media_type": null,
-      "section_headings": [],
-      "source_url": "https://doi.org/10.67704/oep.2026.260019",
-      "status": "not_available",
+      "attempt_count": 1,
+      "candidate_id": "7d6c2ac8efae0386244f3401",
+      "character_count": 6761,
+      "content_sha256": "3158b322ff9fa19f29de6bba1c81517dcabffe4dbae32fe903959c6c7132439e",
+      "elapsed_seconds": 0.485,
+      "error": null,
+      "fallback_decision": "use_full_text",
+      "media_type": "text/html",
+      "section_headings": [
+        "III Method for networks with pure dephasing",
+        "Appendix E Training"
+      ],
+      "source_url": "https://arxiv.org/html/2612.39931",
+      "status": "used",
       "text_persisted": false
     }
   },
   "full_text_persisted": false,
-  "full_text_used": false,
+  "full_text_used": true,
   "history_path": "runtime-state/state/summary_history.json",
-  "information_basis": "title_metadata_and_abstract_only",
-  "knowledge_base_pending": true,
+  "information_basis": "title_metadata_abstract_and_optional_open_full_text_methods",
+  "knowledge_base_pending": false,
   "model": "deepseek-v4-pro",
-  "newly_completed_candidate_count": 1,
   "numeric_grounding_scope": "title_abstract_and_open_full_text_loose",
   "numeric_matching": {
     "absolute_tolerance": 0.02,
@@ -71,58 +59,57 @@
   "output_language": "zh-CN",
   "prepared_request_count": 1,
   "provider": "deepseek",
-  "queue_sha256": "4769bf174057d96dda154392fd08b6ee98ebbabd1cb1d72802dd5e686593c555",
+  "queue_sha256": "743693dc0b7b77cd3353ef0a562e7824dc9d405f2cbe67bfe95e6a857faad5ff",
   "request_count": 1,
-  "request_file": "runtime-state/data/summary_requests/2026-12-27.jsonl",
-  "request_sha256": "1fe73be5e3fc4b30eb394d51a29df3b63042934a915a7b04848800fce4488245",
+  "request_file": "runtime-state/data/summary_requests/2026-12-28.jsonl",
+  "request_sha256": "fa863b09e158ffbd3ce997788600322f01388711ce2cb37f20e05b94f56faf9a",
   "review_required": false,
   "schema_version": 1,
-  "selection_manifest_sha256": "1f3261379ed1d93aa364c1d51ea55a7612ac0947e598ab7447d591dc788b2b87",
+  "selection_manifest_sha256": "1135946414e5f51b3e014a6c14b70b2474ff99e2b537309f7aa55325ef2a5657",
   "skipped_no_abstract_candidate_ids": [],
   "skipped_no_abstract_count": 0,
   "source_queue_candidate_count": 1,
   "stage_timings": {
-    "full_text_preparation_seconds": 4.971,
+    "full_text_preparation_seconds": 0.489,
     "model_api_calls": [
       {
         "attempt": 1,
-        "candidate_id": "3bfe410b14c7e351c407afb1",
-        "elapsed_seconds": 12.443,
+        "candidate_id": "7d6c2ac8efae0386244f3401",
+        "elapsed_seconds": 20.335,
         "status": "response_received",
         "usage": {
-          "completion_tokens": 1305,
-          "prompt_cache_hit_tokens": 2048,
-          "prompt_cache_miss_tokens": 1408,
-          "prompt_tokens": 3456,
-          "total_tokens": 4761
+          "completion_tokens": 1827,
+          "prompt_cache_hit_tokens": 1920,
+          "prompt_cache_miss_tokens": 3264,
+          "prompt_tokens": 5184,
+          "total_tokens": 7011
         }
       },
       {
         "attempt": 2,
-        "candidate_id": "3bfe410b14c7e351c407afb1",
-        "elapsed_seconds": 10.647,
+        "candidate_id": "7d6c2ac8efae0386244f3401",
+        "elapsed_seconds": 25.612,
         "status": "response_received",
         "usage": {
-          "completion_tokens": 1132,
-          "prompt_cache_hit_tokens": 3328,
-          "prompt_cache_miss_tokens": 183,
-          "prompt_tokens": 3511,
-          "total_tokens": 4643
+          "completion_tokens": 2462,
+          "prompt_cache_hit_tokens": 5120,
+          "prompt_cache_miss_tokens": 147,
+          "prompt_tokens": 5267,
+          "total_tokens": 7729
         }
       }
     ],
-    "model_generation_and_validation_seconds": 23.1
+    "model_generation_and_validation_seconds": 45.958
   },
-  "status": "completed_automatic",
-  "summary_count": 1,
-  "summary_file": "runtime-state/data/summaries/2026-12-27.jsonl",
+  "status": "failed_validation",
+  "summary_count": 0,
   "summary_generation_version": 8,
-  "summary_history_updated": true,
+  "summary_history_updated": false,
   "summary_slot_count": 1,
   "thinking_enabled": false,
   "transport_repairs": {
     "architecture_evidence": {
-      "3bfe410b14c7e351c407afb1": {
+      "7d6c2ac8efae0386244f3401": {
         "free_space_evidence": [],
         "integrated_evidence": [],
         "model_value": "integrated",
@@ -133,46 +120,36 @@
     "architecture_repairs": 2,
     "candidate_id_repair_responses": 0,
     "full_text_method_contexts": {
-      "3bfe410b14c7e351c407afb1": {
+      "7d6c2ac8efae0386244f3401": {
         "abstract_available": true,
-        "attempt_count": 3,
-        "candidate_id": "3bfe410b14c7e351c407afb1",
-        "character_count": 0,
-        "content_sha256": null,
-        "elapsed_seconds": 4.968,
-        "error": "https://doi.org/10.67704/oep.2026.260019: HTTPError: HTTP Error 418: ; full-text retrieval failed after 3 attempts; fell back to abstract",
-        "fallback_decision": "generate_from_abstract",
-        "media_type": null,
-        "section_headings": [],
-        "source_url": "https://doi.org/10.67704/oep.2026.260019",
-        "status": "not_available",
+        "attempt_count": 1,
+        "candidate_id": "7d6c2ac8efae0386244f3401",
+        "character_count": 6761,
+        "content_sha256": "3158b322ff9fa19f29de6bba1c81517dcabffe4dbae32fe903959c6c7132439e",
+        "elapsed_seconds": 0.485,
+        "error": null,
+        "fallback_decision": "use_full_text",
+        "media_type": "text/html",
+        "section_headings": [
+          "III Method for networks with pure dephasing",
+          "Appendix E Training"
+        ],
+        "source_url": "https://arxiv.org/html/2612.39931",
+        "status": "used",
         "text_persisted": false
       }
     },
     "generation_metadata_repair_responses": 2,
-    "numeric_grounding_repair_responses": 1,
-    "numeric_grounding_repairs": {
-      "3bfe410b14c7e351c407afb1": [
-        {
-          "action": "redacted_unsupported_sentence",
-          "original_excerpt": "作为原理验证，构建光学非逻辑门：定义输入端布洛赫表面波的激发条件，将输出端特定区域的强度高于阈值判为逻辑1，低于阈值判为逻辑0，从而得到非逻辑运算映射。",
-          "path": "method_implementation[2]",
-          "replacement": "相关定量细节未在标题或摘要中提供。",
-          "tokens": [
-            "0",
-            "1"
-          ]
-        }
-      ]
-    },
-    "tops_alias_expansions": 0,
-    "unit_format_normalization_responses": 0
+    "numeric_grounding_repair_responses": 0,
+    "numeric_grounding_repairs": {},
+    "tops_alias_expansions": 27,
+    "unit_format_normalization_responses": 2
   },
   "usage": {
-    "completion_tokens": 2437,
-    "prompt_cache_hit_tokens": 5376,
-    "prompt_cache_miss_tokens": 1591,
-    "prompt_tokens": 6967,
-    "total_tokens": 9404
+    "completion_tokens": 4289,
+    "prompt_cache_hit_tokens": 7040,
+    "prompt_cache_miss_tokens": 3411,
+    "prompt_tokens": 10451,
+    "total_tokens": 14740
   }
 }

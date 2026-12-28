@@ -1,0 +1,31 @@
+{
+  "built_at": "2026-12-28T00:42:53.443640Z",
+  "digest_date": "2026-12-28",
+  "digest_version": 1,
+  "pending_summary_count": 1,
+  "safety": {
+    "email_enabled": false,
+    "full_text_used": false,
+    "llm_enabled": false,
+    "summary_history_updated": false
+  },
+  "schema_version": 1,
+  "sections": {
+    "must_read": [
+      {
+        "candidate_id": "7d6c2ac8efae0386244f3401",
+        "landing_page": "https://arxiv.org/abs/2612.39931",
+        "mandatory": false,
+        "score": 0.78,
+        "source_type": "google_scholar_email",
+        "status": "pending_model_summary",
+        "title": "How much pure dephasing can a quantum photonic neural network tolerate?",
+        "venue": "arXiv",
+        "year": 2026
+      }
+    ],
+    "next_candidates": []
+  },
+  "status": "preview_pending_model",
+  "summary_count": 0
+}
