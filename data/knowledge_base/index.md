@@ -1,10 +1,18 @@
 # Research Inbox 长期知识库索引
 
-- 论文数：`190`
-- 更新时间：`2026-12-27T00:42:09.404970Z`
+- 论文数：`191`
+- 更新时间：`2026-12-28T12:50:52.079720Z`
 - 正文原文：`不保存`
 
 ## optical-neural-networks
+
+### How much pure dephasing can a quantum photonic neural network tolerate?
+
+- DOI/链接：[10.48550/arxiv.2612.39931](https://doi.org/10.48550/arxiv.2612.39931)
+- 期刊/年份：arXiv，2026
+- 摘要日期：`2026-12-28`
+- 候选 ID：`7d6c2ac8efae0386244f3401`
+- 标签：application:bell 态分析器（bsa）, application:受控 z（cz）量子门, architecture:unclear, hardware_validation:simulation_only, project:optical-neural-networks
 
 ### Optical Bloch surface waves as a basis for planar diffractive neural networks
 

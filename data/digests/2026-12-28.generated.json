@@ -1,0 +1,119 @@
+{
+  "completion": {
+    "architecture_repairs": 0,
+    "completed_at": "2026-12-28T12:50:52.079720Z",
+    "mode": "automatic_daily_batch_after_local_validation"
+  },
+  "delivery": {
+    "mode": "separate_daily_digest_workflow",
+    "status": "pending"
+  },
+  "digest_date": "2026-12-28",
+  "digest_version": 2,
+  "model": "deepseek-v4-pro",
+  "output_language": "zh-CN",
+  "provider": "deepseek",
+  "safety": {
+    "email_enabled": false,
+    "full_text_persisted": false,
+    "full_text_used": true,
+    "information_basis": "title_metadata_abstract_and_optional_open_full_text_methods",
+    "numeric_grounding_scope": "title_and_abstract_only",
+    "review_required": false,
+    "summary_history_updated": true
+  },
+  "schema_version": 2,
+  "status": "completed_automatic",
+  "summaries": [
+    {
+      "candidate_id": "7d6c2ac8efae0386244f3401",
+      "core_problem": "论文研究量子光子神经网络（QPNN）在固态量子发射体存在纯退相干时，训练能否补偿纯退相干导致的性能损失，并确定网络可容忍的纯退相干速率上限。",
+      "distinction_from_prior_work": "此前网络级模型均未包含发射体纯退相干，且未研究训练能否补偿其影响。本文首次在网络级处理中包含纯退相干，揭示训练无法补偿这一损失。",
+      "limitations_and_open_questions": [
+        "一阶非相干处理仅在非相干事件概率 W≤0.2 时可靠，超出该范围需要更高阶修正。",
+        "优化并非穷举，训练得到的保真度是可达性能的下界，可能存在更优的网格或脉冲参数。",
+        "纯退相干阈值依赖任务和网络配置，文中主要分析了 CZ 门和 Bell 态分析器，其他任务需另行研究。",
+        "训练无法补偿纯退相干，仅能通过 Purcell 增强和减少发射体穿越次数等工程手段解决。",
+        "所用模型假设完美的波导耦合，实际器件中的额外损耗会进一步降低性能。"
+      ],
+      "main_contributions": [
+        "建立了包含发射体纯退相干的 QPNN 网络级处理方法：相干部分精确到所有阶，非相干部分精确到一阶。",
+        "通过矩阵乘积态全阶计算验证了一阶近似的准确性。",
+        "证明纯退相干导致的性能损失无法通过训练、时间门控或增加网络深度来恢复。",
+        "给出了一个统一的预算律：保真度随非相干事件概率线性下降，概率由 γϕ/γ 决定。",
+        "相关定量细节未在标题、摘要或公开正文方法上下文中提供。"
+      ],
+      "method_and_architecture": "论文开发了波导中手性耦合两能级发射体构成的 QPNN 网络级模型，采用量子跳跃展开处理纯退相干，并结合矩阵乘积态进行验证。训练时对线性网格进行数值优化，评估 CZ 门和 Bell 态分析器等任务的保真度。",
+      "method_implementation": [
+        "系统建模为波导中手性耦合的两能级发射体阵列，中间夹有可训练的线性网格（幺正矩阵）。输入为双光子态，通常为乘积态 f⊗f。每个发射体构成一个非线性节点，线性网格负责模式重分配。纯退相干通过 Lindblad 项 γϕσ+σ− 引入。对于相干部分，利用单光子映射 T 和双光子束缚态项 B，可将网络输出表示为至多 2^L 个固定时间函数的叠加（L 为非线性层数），从而将网络简化为这些函数的 Gram 矩阵。",
+        "非相干部分采用量子跳跃展开：将纯退相干项拆解为跳跃算符 √γϕ σ+σ− 的作用。输出态按跳跃记录 r 分支，无跳跃分支即相干部分；到一阶，每个分支携带一个在发射体 k 和时间 s 发生的跳跃。不同跳跃记录的分支不相干，每个分支可独立通过剩余网络精确传播。该一阶处理在非相干事件概率 W≤0.2 时可靠。文章还引入了经典路由近似作为对比，但指出其在浅层低估损失、在深层高估损失。",
+        "训练过程固定发射体和脉冲参数，数值优化线性网格的幺正矩阵以最大化品质因数（CZ 门用保真度 F，BSA 用 Fη）。网格表示为 U=e^{iH}，H 为厄米矩阵，4×4 网格有 16 个实参数，6×6 网格有 36 个。损失函数为 1−F 或 1−Fη，并可在施加最小成功概率时加入二次惩罚项 50 max(0,0.5−P)^2。优化采用 L-BFGS 拟牛顿法和自动微分梯度。",
+        "每次训练从六个随机幺正和物理动机的种子开始，如 CZ 门的被动双发射体门，或深网络时嵌入恒等网格的最优浅层网络。脉冲宽度和失谐量在网格上扫描而非连续训练。BSA 的结果分配离散，要么预先固定，要么自洽更新（交替网格训练和将每个结果重新分配给最常报告的 Bell 态）。训练保真度为下界。",
+        "对于单层网络，可直接利用解析保真度作为损失，因为时间函数与网格无关，保真度是网格元素的简单代数函数，计算和求导成本低。重训练增益至多 0.003。对于多层网络，分支函数数量随层数和跳跃时间增长，因此使用较便宜的近似训练，然后显式评估受训网络。",
+        "验证方面，方法复现了最小单层网络的精确全阶恒等式，截断误差符合预期 W^2/2，非相干光子与目标态的重叠值在 1% 内与 Fock 态主方程一致。独立的矩阵乘积态全阶计算（不使用跳跃展开或时间通道缩减）复现了通过第二发射体层的一阶跳跃分支。"
+      ],
+      "method_principle": "纯退相干在量子发射体中表现为相位随机化，但它并不直接破坏非线性相位，而是通过产生非相干散射事件将量子态投影到混合态。在光子网络中，这些非相干光子仍留在电路中，与信号同时到达但不携带非线性干涉信息，从而降低输出态对目标态的保真度。论文的关键洞察是：训练只能优化线性网格对相干分量的变换，而无法消除或逆转由纯退相干引起的非相干分支，因为这些分支的概率仅由 γϕ/γ 决定，与网格参数无关。因此，网络性能的下降遵循一个简单的预算律：保真度朝着任务相关的回退值线性下降，下降比例等于非相干事件概率。这一机制解释了为何训练、时间门控或加深网络均无效，并突出了通过 Purcell 增强提高辐射衰减率以降低 γϕ/γ 比值的工程必要性。",
+      "optical_neural_network_analysis": {
+        "application_tasks": [
+          "受控 Z（CZ）量子门",
+          "Bell 态分析器（BSA）"
+        ],
+        "architecture_type": "unclear",
+        "calibration_requirements": "未提供",
+        "hardware_validation": "simulation_only",
+        "optical_nonlinearity": "非线性来源于波导中手性耦合的两能级量子发射体，它们充当非线性节点。纯退相干通过 Lindblad 项 γϕσ+σ− 引入，其效应是产生非相干散射事件，但不改变非线性相位。",
+        "training_method": "训练过程固定发射体和脉冲参数，数值优化线性网格的幺正矩阵以最大化品质因数（CZ 门用保真度 F，BSA 用 Fη）。网格表示为 U=e^{iH}，H 为厄米矩阵，4×4 网格有 16 个实参数，6×6 网格有 36 个。损失函数为 1−F 或 1−Fη，并可在施加最小成功概率时加入二次惩罚项 50 max(0,0.5−P)^2。优化采用 L-BFGS 拟牛顿法和自动微分梯度。每次训练从六个随机幺正和物理动机的种子开始，脉冲宽度和失谐量在网格上扫描。"
+      },
+      "output_language": "zh-CN",
+      "reported_results": [
+        {
+          "basis": "abstract",
+          "claim": "基于发射体的量子门在纯退相干速率仅为 γϕ≈0.017γ 时就失去对线性光学的优势，即使用完美波导耦合。",
+          "reported_by_authors": true
+        },
+        {
+          "basis": "abstract",
+          "claim": "训练、时间门控和网络深度均无法恢复纯退相干造成的损失。",
+          "reported_by_authors": true
+        },
+        {
+          "basis": "abstract",
+          "claim": "最强的工程替代方案（单发射体重复散射加时间陷阱）在 γϕ≈0.005γ 时失去优势。",
+          "reported_by_authors": true
+        },
+        {
+          "basis": "abstract",
+          "claim": "保真度下降遵循预算律，下降与非相干事件概率成正比，概率由 γϕ/γ 决定。",
+          "reported_by_authors": true
+        },
+        {
+          "basis": "abstract",
+          "claim": "相关定量结果未在标题、摘要或公开正文方法上下文中提供。",
+          "reported_by_authors": true
+        },
+        {
+          "basis": "title_and_metadata",
+          "claim": "一阶处理在非相干事件概率 W≤0.2 时可靠。",
+          "reported_by_authors": true
+        },
+        {
+          "basis": "title_and_metadata",
+          "claim": "对于单层和双层 BSA，高阶修正改变 F 和 Fη 约 0.002，η 约 0.004，直到 γϕ=0.02γ。",
+          "reported_by_authors": true
+        }
+      ],
+      "research_value": "研究揭示了纯退相干对量子光子神经网络的根本性限制，指出训练无法弥补这一问题，为硬件设计提供了明确的指标，推动通过 Purcell 增强等工程手段降低纯退相干影响，对实现确定性光子量子门具有重要意义。",
+      "schema_version": 2,
+      "summary_version": 2,
+      "verification": {
+        "full_text_method_context_used": true,
+        "full_text_method_source_url": "https://arxiv.org/html/2612.39931",
+        "information_basis": "title_metadata_abstract_and_open_full_text_methods",
+        "missing_information": [],
+        "unsupported_numbers_detected": false
+      },
+      "zeroth_order_analysis": null
+    }
+  ],
+  "summary_count": 1
+}

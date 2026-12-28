@@ -888,6 +888,15 @@
       "summary_record_sha256": "46be6ebe47db378bee8526f7d4afa137c5ca3903150be4b1a7de7b0436378e05",
       "title": "Scalable photonic tensor core coupled with direct optimization strategy for optical neural networks"
     },
+    "7d6c2ac8efae0386244f3401": {
+      "digest_date": "2026-12-28",
+      "doi": "10.48550/arxiv.2612.39931",
+      "matched_projects": [
+        "optical-neural-networks"
+      ],
+      "summary_record_sha256": "b8315da3ed52ffc35ab559cbabf26005da8248b272a78898b125fe66d721bed5",
+      "title": "How much pure dephasing can a quantum photonic neural network tolerate?"
+    },
     "7e9d9924bce580000ddda36d": {
       "digest_date": "2026-10-27",
       "doi": "10.5281/zenodo.23632157",
@@ -2083,6 +2092,9 @@
     ],
     "2026-12-27": [
       "3bfe410b14c7e351c407afb1"
+    ],
+    "2026-12-28": [
+      "7d6c2ac8efae0386244f3401"
     ]
   },
   "by_doi": {
@@ -2249,6 +2261,7 @@
     "10.48550/arxiv.2612.24788": "2a8a9204020d608a1fbf6d00",
     "10.48550/arxiv.2612.28713": "054f39d09d3c0b217c02680f",
     "10.48550/arxiv.2612.31518": "0d7142fe909dcd436a4a376a",
+    "10.48550/arxiv.2612.39931": "7d6c2ac8efae0386244f3401",
     "10.5281/zenodo.22849810": "4b1739e45289d2156d3b1ed3",
     "10.5281/zenodo.23337932": "c9dee369fd4e64c2389af927",
     "10.5281/zenodo.23422324": "1bbef7ba5398ff216f60580f",
@@ -2342,6 +2355,7 @@
       "79855d774b83ef6c7c8a8a47",
       "7bc9d4230ed283852c3248a7",
       "7d6c2a059923ebe445a1cdf7",
+      "7d6c2ac8efae0386244f3401",
       "7e9d9924bce580000ddda36d",
       "7edb19b24759fe609707ba01",
       "83a830ace13b5158f346c392",
@@ -2480,6 +2494,9 @@
     ],
     "application:bell 态分析": [
       "a390258440d82a472251969b"
+    ],
+    "application:bell 态分析器（bsa）": [
+      "7d6c2ac8efae0386244f3401"
     ],
     "application:cart–pole 稳定控制": [
       "79855d774b83ef6c7c8a8a47"
@@ -2770,6 +2787,9 @@
     ],
     "application:原位元学习": [
       "4ac97d5e03fb7df3ed448fc2"
+    ],
+    "application:受控 z（cz）量子门": [
+      "7d6c2ac8efae0386244f3401"
     ],
     "application:可见光波段的衍射神经网络任务，例如图像分类、光学信息处理等（由标题和描述推断）。": [
       "d2fce890434b1e8464e61eb0"
@@ -3368,6 +3388,7 @@
       "79855d774b83ef6c7c8a8a47",
       "7bc9d4230ed283852c3248a7",
       "7d6c2a059923ebe445a1cdf7",
+      "7d6c2ac8efae0386244f3401",
       "7edb19b24759fe609707ba01",
       "83a830ace13b5158f346c392",
       "879145cdb2d594dd2d392a9e",
@@ -3501,6 +3522,7 @@
       "61dad77fe7c2ef7687ce5b21",
       "6dc0459f08567bbd051cc579",
       "790fd87bc9a673947dfbaac6",
+      "7d6c2ac8efae0386244f3401",
       "8a0187dc3ef13553d43f5bef",
       "8ce6ad350a786420a01c4dd8",
       "9039d2d888f22d7a64bcfc06",
@@ -3604,6 +3626,7 @@
       "79855d774b83ef6c7c8a8a47",
       "7bc9d4230ed283852c3248a7",
       "7d6c2a059923ebe445a1cdf7",
+      "7d6c2ac8efae0386244f3401",
       "7e9d9924bce580000ddda36d",
       "7edb19b24759fe609707ba01",
       "83a830ace13b5158f346c392",
@@ -4272,6 +4295,7 @@
       "465d7dfca5095f81207ce610",
       "58d8a303363495016b0fdf0c",
       "58d8c9b41ad1aabc1edc9450",
+      "7d6c2ac8efae0386244f3401",
       "afee785f2cd126a0f7b3c12d",
       "b4ebde254358e0c3c7b98b55",
       "b799676ba5c366cd9c9de1d0",
@@ -4428,6 +4452,7 @@
       "7a7954d98c27d7ab9f7f730a",
       "7bc9d4230ed283852c3248a7",
       "7d6c2a059923ebe445a1cdf7",
+      "7d6c2ac8efae0386244f3401",
       "7e9d9924bce580000ddda36d",
       "7edb19b24759fe609707ba01",
       "83a830ace13b5158f346c392",
@@ -4526,7 +4551,7 @@
       "c01ea24e589c31ebd4af01d6"
     ]
   },
-  "paper_count": 190,
+  "paper_count": 191,
   "schema_version": 1,
-  "updated_at": "2026-12-27T00:42:09.404970Z"
+  "updated_at": "2026-12-28T12:50:52.079720Z"
 }

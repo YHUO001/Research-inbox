@@ -1,5 +1,5 @@
 {
-  "last_successful_delivery_at": "2026-12-27T00:42:10.316549Z",
+  "last_successful_delivery_at": "2026-12-28T12:50:53.880700Z",
   "schema_version": 1,
   "sent_digests": {
     "2026-08-07": {
@@ -1728,6 +1728,19 @@
       "message_id_header": "<research-inbox-20261227-05bbb7a725825d85@research-inbox.local>",
       "recipient_sha256": "05bbb7a725825d85078914a36b7fbb15a2c4781c25a2eb2832958cb229c38c4d",
       "sent_at": "2026-12-27T00:42:10.316549Z",
+      "status": "sent",
+      "summary_count": 1
+    },
+    "2026-12-28": {
+      "archive_body_file": "data/digest_archive/2026/2026-12-28.email.md",
+      "archive_metadata_file": "data/digest_archive/2026/2026-12-28.delivery.json",
+      "archive_status": "archived",
+      "content_status": "completed_digest",
+      "digest_sha256": "25feb414f87cb72525802d6d5f782b376c54a53b0d84e382060b8efa7e9948fd",
+      "gmail_message_id_sha256": "1e7f8a125310b0713f8a64a9bf24581d35d37bdac70753ae3ff2b5d46b940af1",
+      "message_id_header": "<research-inbox-20261228-05bbb7a725825d85@research-inbox.local>",
+      "recipient_sha256": "05bbb7a725825d85078914a36b7fbb15a2c4781c25a2eb2832958cb229c38c4d",
+      "sent_at": "2026-12-28T12:50:53.880700Z",
       "status": "sent",
       "summary_count": 1
     }

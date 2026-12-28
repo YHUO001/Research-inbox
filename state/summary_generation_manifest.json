@@ -1,21 +1,33 @@
 {
   "abstract_fallback_candidate_ids": [],
   "abstract_fallback_count": 0,
+  "architecture_evidence": {
+    "7d6c2ac8efae0386244f3401": {
+      "changed": false,
+      "free_space_evidence": [],
+      "integrated_evidence": [],
+      "previous_type": "unclear",
+      "resolved_type": "unclear"
+    }
+  },
+  "architecture_repairs": 0,
   "automatic_history_pending": false,
   "automatic_queue_candidate_count": 1,
+  "completed_at": "2026-12-28T12:50:52.079720Z",
   "completed_candidate_filtered_count": 0,
-  "daily_digest_pending": false,
-  "digest_date": "2026-12-28",
-  "email_enabled": false,
-  "estimated_cost_cny": 0.036143,
-  "execution_mode": "automatic_daily_batch",
-  "failure_count": 1,
-  "failures": [
-    {
-      "candidate_id": "7d6c2ac8efae0386244f3401",
-      "reason": "summary 7d6c2ac8efae0386244f3401 failed schema validation: Additional properties are not allowed ('main_contributions_extra' was unexpected)"
-    }
+  "completed_candidate_ids": [
+    "7d6c2ac8efae0386244f3401"
   ],
+  "completion_mode": "automatic_daily_batch_after_local_validation",
+  "daily_digest_pending": true,
+  "digest_date": "2026-12-28",
+  "digest_json_file": "runtime-state/data/digests/2026-12-28.generated.json",
+  "digest_markdown_file": "runtime-state/data/digests/2026-12-28.generated.md",
+  "email_enabled": false,
+  "estimated_cost_cny": 0.026218,
+  "execution_mode": "automatic_daily_batch",
+  "failure_count": 0,
+  "failures": [],
   "full_text_method_contexts": {
     "7d6c2ac8efae0386244f3401": {
       "abstract_available": true,
@@ -23,7 +35,7 @@
       "candidate_id": "7d6c2ac8efae0386244f3401",
       "character_count": 6761,
       "content_sha256": "3158b322ff9fa19f29de6bba1c81517dcabffe4dbae32fe903959c6c7132439e",
-      "elapsed_seconds": 0.485,
+      "elapsed_seconds": 0.402,
       "error": null,
       "fallback_decision": "use_full_text",
       "media_type": "text/html",
@@ -40,8 +52,9 @@
   "full_text_used": true,
   "history_path": "runtime-state/state/summary_history.json",
   "information_basis": "title_metadata_abstract_and_optional_open_full_text_methods",
-  "knowledge_base_pending": false,
+  "knowledge_base_pending": true,
   "model": "deepseek-v4-pro",
+  "newly_completed_candidate_count": 1,
   "numeric_grounding_scope": "title_abstract_and_open_full_text_loose",
   "numeric_matching": {
     "absolute_tolerance": 0.02,
@@ -62,49 +75,50 @@
   "queue_sha256": "743693dc0b7b77cd3353ef0a562e7824dc9d405f2cbe67bfe95e6a857faad5ff",
   "request_count": 1,
   "request_file": "runtime-state/data/summary_requests/2026-12-28.jsonl",
-  "request_sha256": "fa863b09e158ffbd3ce997788600322f01388711ce2cb37f20e05b94f56faf9a",
+  "request_sha256": "341874c21f5515a07a7bf951e3d9bb94085913b473aebfa6521ab2ebc4247259",
   "review_required": false,
   "schema_version": 1,
-  "selection_manifest_sha256": "1135946414e5f51b3e014a6c14b70b2474ff99e2b537309f7aa55325ef2a5657",
+  "selection_manifest_sha256": "c8b2ead8a7f7150f2ba5f305b2f8a1b53f24b8067b1a2c16632952ca78126b2c",
   "skipped_no_abstract_candidate_ids": [],
   "skipped_no_abstract_count": 0,
   "source_queue_candidate_count": 1,
   "stage_timings": {
-    "full_text_preparation_seconds": 0.489,
+    "full_text_preparation_seconds": 0.406,
     "model_api_calls": [
       {
         "attempt": 1,
         "candidate_id": "7d6c2ac8efae0386244f3401",
-        "elapsed_seconds": 20.335,
+        "elapsed_seconds": 36.825,
         "status": "response_received",
         "usage": {
-          "completion_tokens": 1827,
-          "prompt_cache_hit_tokens": 1920,
-          "prompt_cache_miss_tokens": 3264,
+          "completion_tokens": 1779,
+          "prompt_cache_hit_tokens": 5120,
+          "prompt_cache_miss_tokens": 64,
           "prompt_tokens": 5184,
-          "total_tokens": 7011
+          "total_tokens": 6963
         }
       },
       {
         "attempt": 2,
         "candidate_id": "7d6c2ac8efae0386244f3401",
-        "elapsed_seconds": 25.612,
+        "elapsed_seconds": 44.899,
         "status": "response_received",
         "usage": {
-          "completion_tokens": 2462,
+          "completion_tokens": 2463,
           "prompt_cache_hit_tokens": 5120,
-          "prompt_cache_miss_tokens": 147,
-          "prompt_tokens": 5267,
-          "total_tokens": 7729
+          "prompt_cache_miss_tokens": 106,
+          "prompt_tokens": 5226,
+          "total_tokens": 7689
         }
       }
     ],
-    "model_generation_and_validation_seconds": 45.958
+    "model_generation_and_validation_seconds": 81.743
   },
-  "status": "failed_validation",
-  "summary_count": 0,
+  "status": "completed_automatic",
+  "summary_count": 1,
+  "summary_file": "runtime-state/data/summaries/2026-12-28.jsonl",
   "summary_generation_version": 8,
-  "summary_history_updated": false,
+  "summary_history_updated": true,
   "summary_slot_count": 1,
   "thinking_enabled": false,
   "transport_repairs": {
@@ -126,7 +140,7 @@
         "candidate_id": "7d6c2ac8efae0386244f3401",
         "character_count": 6761,
         "content_sha256": "3158b322ff9fa19f29de6bba1c81517dcabffe4dbae32fe903959c6c7132439e",
-        "elapsed_seconds": 0.485,
+        "elapsed_seconds": 0.402,
         "error": null,
         "fallback_decision": "use_full_text",
         "media_type": "text/html",
@@ -139,17 +153,47 @@
         "text_persisted": false
       }
     },
-    "generation_metadata_repair_responses": 2,
-    "numeric_grounding_repair_responses": 0,
-    "numeric_grounding_repairs": {},
+    "generation_metadata_repair_responses": 3,
+    "numeric_grounding_repair_responses": 2,
+    "numeric_grounding_repairs": {
+      "7d6c2ac8efae0386244f3401": [
+        {
+          "action": "redacted_unsupported_sentence",
+          "original_excerpt": "给出硬件指标：CZ 门需要比现有设备大 5 到 30 倍的辐射率。",
+          "path": "main_contributions[3]",
+          "replacement": "相关定量细节未在标题、摘要或公开正文方法上下文中提供。",
+          "tokens": [
+            "30"
+          ]
+        },
+        {
+          "action": "redacted_unsupported_sentence",
+          "original_excerpt": "提出了硬件指标：CZ 门需要比现有器件大 5 到 30 倍的辐射衰减率。",
+          "path": "main_contributions[4]",
+          "replacement": "相关定量细节未在标题、摘要或公开正文方法上下文中提供。",
+          "tokens": [
+            "30"
+          ]
+        },
+        {
+          "action": "redacted_unsupported_sentence",
+          "original_excerpt": "CZ 门需要比现有器件大 5 到 30 倍的辐射衰减率。",
+          "path": "reported_results[4].claim",
+          "replacement": "相关定量结果未在标题、摘要或公开正文方法上下文中提供。",
+          "tokens": [
+            "30"
+          ]
+        }
+      ]
+    },
     "tops_alias_expansions": 27,
-    "unit_format_normalization_responses": 2
+    "unit_format_normalization_responses": 0
   },
   "usage": {
-    "completion_tokens": 4289,
-    "prompt_cache_hit_tokens": 7040,
-    "prompt_cache_miss_tokens": 3411,
-    "prompt_tokens": 10451,
-    "total_tokens": 14740
+    "completion_tokens": 4242,
+    "prompt_cache_hit_tokens": 10240,
+    "prompt_cache_miss_tokens": 170,
+    "prompt_tokens": 10410,
+    "total_tokens": 14652
   }
 }
