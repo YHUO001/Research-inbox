@@ -1,199 +1,34 @@
 {
-  "abstract_fallback_candidate_ids": [],
-  "abstract_fallback_count": 0,
-  "architecture_evidence": {
-    "7d6c2ac8efae0386244f3401": {
-      "changed": false,
-      "free_space_evidence": [],
-      "integrated_evidence": [],
-      "previous_type": "unclear",
-      "resolved_type": "unclear"
-    }
-  },
-  "architecture_repairs": 0,
-  "automatic_history_pending": false,
-  "automatic_queue_candidate_count": 1,
-  "completed_at": "2026-12-28T12:50:52.079720Z",
+  "actual_summary_count": 0,
+  "author_metadata_enriched_count": 0,
+  "author_metadata_fallback_count": 0,
+  "author_metadata_mode": "selected_openalex_work_metadata_with_safe_fallback",
+  "automatic_queue_candidate_count": 0,
+  "built_at": "2026-12-29T00:48:12.593162Z",
   "completed_candidate_filtered_count": 0,
-  "completed_candidate_ids": [
-    "7d6c2ac8efae0386244f3401"
-  ],
-  "completion_mode": "automatic_daily_batch_after_local_validation",
-  "daily_digest_pending": true,
-  "digest_date": "2026-12-28",
-  "digest_json_file": "runtime-state/data/digests/2026-12-28.generated.json",
-  "digest_markdown_file": "runtime-state/data/digests/2026-12-28.generated.md",
+  "daily_digest_pending": false,
+  "digest_date": "2026-12-29",
+  "digest_json_file": "runtime-state/data/digests/2026-12-29.preview.json",
+  "digest_markdown_file": "runtime-state/data/digests/2026-12-29.preview.md",
   "email_enabled": false,
-  "estimated_cost_cny": 0.026218,
   "execution_mode": "automatic_daily_batch",
-  "failure_count": 0,
-  "failures": [],
-  "full_text_method_contexts": {
-    "7d6c2ac8efae0386244f3401": {
-      "abstract_available": true,
-      "attempt_count": 1,
-      "candidate_id": "7d6c2ac8efae0386244f3401",
-      "character_count": 6761,
-      "content_sha256": "3158b322ff9fa19f29de6bba1c81517dcabffe4dbae32fe903959c6c7132439e",
-      "elapsed_seconds": 0.402,
-      "error": null,
-      "fallback_decision": "use_full_text",
-      "media_type": "text/html",
-      "section_headings": [
-        "III Method for networks with pure dephasing",
-        "Appendix E Training"
-      ],
-      "source_url": "https://arxiv.org/html/2612.39931",
-      "status": "used",
-      "text_persisted": false
-    }
-  },
-  "full_text_persisted": false,
-  "full_text_used": true,
+  "full_text_used": false,
   "history_path": "runtime-state/state/summary_history.json",
-  "information_basis": "title_metadata_abstract_and_optional_open_full_text_methods",
-  "knowledge_base_pending": true,
-  "model": "deepseek-v4-pro",
-  "newly_completed_candidate_count": 1,
-  "numeric_grounding_scope": "title_abstract_and_open_full_text_loose",
-  "numeric_matching": {
-    "absolute_tolerance": 0.02,
-    "approximation_markers_ignored": true,
-    "evidence_sources": [
-      "title",
-      "abstract",
-      "temporary_open_full_text_methods"
-    ],
-    "full_text_unsupported_sentence_action": "deterministic_redaction",
-    "relative_tolerance": 0.02,
-    "unit_format_ignored": true,
-    "unsupported_claim_policy": "full_evidence_deterministic_redaction_then_reject"
-  },
+  "knowledge_base_pending": false,
+  "llm_enabled": true,
   "output_language": "zh-CN",
-  "prepared_request_count": 1,
-  "provider": "deepseek",
-  "queue_sha256": "743693dc0b7b77cd3353ef0a562e7824dc9d405f2cbe67bfe95e6a857faad5ff",
-  "request_count": 1,
-  "request_file": "runtime-state/data/summary_requests/2026-12-28.jsonl",
-  "request_sha256": "341874c21f5515a07a7bf951e3d9bb94085913b473aebfa6521ab2ebc4247259",
+  "provider": "not_configured",
+  "queue_candidate_count": 0,
+  "queue_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "request_count": 0,
+  "request_file": "runtime-state/data/summary_requests/2026-12-29.jsonl",
+  "request_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
   "review_required": false,
   "schema_version": 1,
-  "selection_manifest_sha256": "c8b2ead8a7f7150f2ba5f305b2f8a1b53f24b8067b1a2c16632952ca78126b2c",
-  "skipped_no_abstract_candidate_ids": [],
-  "skipped_no_abstract_count": 0,
-  "source_queue_candidate_count": 1,
-  "stage_timings": {
-    "full_text_preparation_seconds": 0.406,
-    "model_api_calls": [
-      {
-        "attempt": 1,
-        "candidate_id": "7d6c2ac8efae0386244f3401",
-        "elapsed_seconds": 36.825,
-        "status": "response_received",
-        "usage": {
-          "completion_tokens": 1779,
-          "prompt_cache_hit_tokens": 5120,
-          "prompt_cache_miss_tokens": 64,
-          "prompt_tokens": 5184,
-          "total_tokens": 6963
-        }
-      },
-      {
-        "attempt": 2,
-        "candidate_id": "7d6c2ac8efae0386244f3401",
-        "elapsed_seconds": 44.899,
-        "status": "response_received",
-        "usage": {
-          "completion_tokens": 2463,
-          "prompt_cache_hit_tokens": 5120,
-          "prompt_cache_miss_tokens": 106,
-          "prompt_tokens": 5226,
-          "total_tokens": 7689
-        }
-      }
-    ],
-    "model_generation_and_validation_seconds": 81.743
-  },
-  "status": "completed_automatic",
-  "summary_count": 1,
-  "summary_file": "runtime-state/data/summaries/2026-12-28.jsonl",
+  "selection_manifest_sha256": "8e2e47bead18f191006025553f6434ee4613c4ff7a6d3d7cb7b900950a1881a1",
+  "source_queue_candidate_count": 0,
+  "status": "no_candidates",
   "summary_generation_version": 8,
-  "summary_history_updated": true,
-  "summary_slot_count": 1,
-  "thinking_enabled": false,
-  "transport_repairs": {
-    "architecture_evidence": {
-      "7d6c2ac8efae0386244f3401": {
-        "free_space_evidence": [],
-        "integrated_evidence": [],
-        "model_value": "integrated",
-        "repaired": true,
-        "resolved_type": "unclear"
-      }
-    },
-    "architecture_repairs": 2,
-    "candidate_id_repair_responses": 0,
-    "full_text_method_contexts": {
-      "7d6c2ac8efae0386244f3401": {
-        "abstract_available": true,
-        "attempt_count": 1,
-        "candidate_id": "7d6c2ac8efae0386244f3401",
-        "character_count": 6761,
-        "content_sha256": "3158b322ff9fa19f29de6bba1c81517dcabffe4dbae32fe903959c6c7132439e",
-        "elapsed_seconds": 0.402,
-        "error": null,
-        "fallback_decision": "use_full_text",
-        "media_type": "text/html",
-        "section_headings": [
-          "III Method for networks with pure dephasing",
-          "Appendix E Training"
-        ],
-        "source_url": "https://arxiv.org/html/2612.39931",
-        "status": "used",
-        "text_persisted": false
-      }
-    },
-    "generation_metadata_repair_responses": 3,
-    "numeric_grounding_repair_responses": 2,
-    "numeric_grounding_repairs": {
-      "7d6c2ac8efae0386244f3401": [
-        {
-          "action": "redacted_unsupported_sentence",
-          "original_excerpt": "给出硬件指标：CZ 门需要比现有设备大 5 到 30 倍的辐射率。",
-          "path": "main_contributions[3]",
-          "replacement": "相关定量细节未在标题、摘要或公开正文方法上下文中提供。",
-          "tokens": [
-            "30"
-          ]
-        },
-        {
-          "action": "redacted_unsupported_sentence",
-          "original_excerpt": "提出了硬件指标：CZ 门需要比现有器件大 5 到 30 倍的辐射衰减率。",
-          "path": "main_contributions[4]",
-          "replacement": "相关定量细节未在标题、摘要或公开正文方法上下文中提供。",
-          "tokens": [
-            "30"
-          ]
-        },
-        {
-          "action": "redacted_unsupported_sentence",
-          "original_excerpt": "CZ 门需要比现有器件大 5 到 30 倍的辐射衰减率。",
-          "path": "reported_results[4].claim",
-          "replacement": "相关定量结果未在标题、摘要或公开正文方法上下文中提供。",
-          "tokens": [
-            "30"
-          ]
-        }
-      ]
-    },
-    "tops_alias_expansions": 27,
-    "unit_format_normalization_responses": 0
-  },
-  "usage": {
-    "completion_tokens": 4242,
-    "prompt_cache_hit_tokens": 10240,
-    "prompt_cache_miss_tokens": 170,
-    "prompt_tokens": 10410,
-    "total_tokens": 14652
-  }
+  "summary_history_updated": false,
+  "summary_slot_count": 0
 }
