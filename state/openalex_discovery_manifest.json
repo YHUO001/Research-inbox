@@ -1,42 +1,42 @@
 {
   "accepted_candidate_ids": [
-    "1496481a4c3f9d8131b74e13",
-    "aba7fcd31908265d17583ae1"
+    "92a2b03a49903b26c20afc51",
+    "a44531155e32d6486139718e"
   ],
   "accepted_count": 2,
-  "built_at": "2026-12-29T00:48:04.188790Z",
+  "built_at": "2026-12-30T00:39:44.712830Z",
   "discovery_version": 1,
-  "duplicate_count": 5,
+  "duplicate_count": 4,
   "duplicate_reasons": {
-    "openalex_work_id": 5
+    "openalex_work_id": 4
   },
-  "filtered_count": 66,
-  "invalid_count": 0,
+  "filtered_count": 61,
+  "invalid_count": 1,
   "query_error_count": 0,
   "query_summaries": [
     {
       "accepted": 0,
       "duplicates": 0,
       "error": null,
-      "filtered": 10,
-      "invalid": 0,
+      "filtered": 9,
+      "invalid": 1,
       "project_id": "optical-neural-networks",
       "query_id": "optical-neural-network",
       "raw_results": 10
     },
     {
       "accepted": 1,
-      "duplicates": 1,
+      "duplicates": 0,
       "error": null,
-      "filtered": 8,
+      "filtered": 9,
       "invalid": 0,
       "project_id": "optical-neural-networks",
       "query_id": "photonic-neural-network",
       "raw_results": 10
     },
     {
-      "accepted": 1,
-      "duplicates": 1,
+      "accepted": 0,
+      "duplicates": 2,
       "error": null,
       "filtered": 8,
       "invalid": 0,
@@ -65,8 +65,8 @@
       "raw_results": 10
     },
     {
-      "accepted": 0,
-      "duplicates": 2,
+      "accepted": 1,
+      "duplicates": 1,
       "error": null,
       "filtered": 8,
       "invalid": 0,
@@ -78,38 +78,38 @@
       "accepted": 0,
       "duplicates": 0,
       "error": null,
-      "filtered": 7,
-      "invalid": 0,
-      "project_id": "zeroth-order-optimization",
-      "query_id": "zeroth-order-neural-network",
-      "raw_results": 7
-    },
-    {
-      "accepted": 0,
-      "duplicates": 0,
-      "error": null,
       "filtered": 4,
       "invalid": 0,
       "project_id": "zeroth-order-optimization",
-      "query_id": "zeroth-order-llm",
+      "query_id": "zeroth-order-neural-network",
       "raw_results": 4
     },
     {
       "accepted": 0,
       "duplicates": 0,
       "error": null,
-      "filtered": 2,
+      "filtered": 3,
+      "invalid": 0,
+      "project_id": "zeroth-order-optimization",
+      "query_id": "zeroth-order-llm",
+      "raw_results": 3
+    },
+    {
+      "accepted": 0,
+      "duplicates": 0,
+      "error": null,
+      "filtered": 1,
       "invalid": 0,
       "project_id": "zeroth-order-optimization",
       "query_id": "zeroth-order-optical",
-      "raw_results": 2
+      "raw_results": 1
     }
   ],
-  "raw_result_count": 73,
-  "registry_candidate_count": 1139,
-  "registry_sha256": "0ca706e512acda880f8852a2af4c8b512fe8a97c26a5d3eacd4a097faa5d3f7d",
+  "raw_result_count": 68,
+  "registry_candidate_count": 1141,
+  "registry_sha256": "bfc4898518453de8604d7878853aedbe097475b6a8963b6e0c0a399dcb9098a2",
   "schema_version": 1,
   "status": "completed",
-  "window_end": "2026-12-29",
-  "window_start": "2026-12-25"
+  "window_end": "2026-12-30",
+  "window_start": "2026-12-26"
 }

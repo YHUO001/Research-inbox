@@ -5658,6 +5658,80 @@
       "retrieved_at": "2026-10-15T00:58:17.925277Z",
       "status": "not_found"
     },
+    "crossref:doi:10.1021/acsphotonics.6c01246": {
+      "expires_at": "2027-01-29T00:39:49.251124Z",
+      "record": {
+        "abstract": "Abstract A variety of complicated computational scenarios have made unprecedented demands on the computing power and energy efficiency of electronic computing systems, including solving intractable nondeterministic polynomial-time (NP)-complete problems and dealing with large-scale artificial intelligence models. Optical computing emerges as a promising paradigm to meet these challenges, whereas current optical computing architectures have limited versatility. Their applications are usually either constrained to a specialized domain or restricted to general-purpose matrix computation. Here, we implement a fully-programmable integrated photonic processor that can be configured to tackle both specific computational problems and general-purpose matrix computation. For domain-specific computing, our photonic processor can efficiently solve two kinds of NP-complete problems: the subset sum problem (far more than 2N different instances) and the exact cover problem. For general-purpose matrix computation, we experimentally demonstrate high-precision optical dot product and further realize accurate image edge detection and MNIST handwritten image classification task with an accuracy of 97%. Moreover, through dynamic reconfiguration, the photonic processor can also adapt to a hybrid task which consists of the above two categories of problems. Our work enhances the versatility and capability of optical computing architecture, paving the way for its practical application in future high-performance and complex computing scenarios.",
+        "arxiv_id": null,
+        "authors": [
+          {
+            "name": "Feng-Kai Han",
+            "orcid": null
+          },
+          {
+            "name": "Xiao-Yun Xu",
+            "orcid": "https://orcid.org/0000-0003-3801-2907"
+          },
+          {
+            "name": "Tian-Yu Zhang",
+            "orcid": null
+          },
+          {
+            "name": "Lei Feng",
+            "orcid": null
+          },
+          {
+            "name": "Chu-Han Wang",
+            "orcid": null
+          },
+          {
+            "name": "Jie Ma",
+            "orcid": null
+          },
+          {
+            "name": "Ze-Feng Lan",
+            "orcid": null
+          },
+          {
+            "name": "Chao-Qian Li",
+            "orcid": null
+          },
+          {
+            "name": "Yi Xie",
+            "orcid": null
+          },
+          {
+            "name": "Hai Yan",
+            "orcid": null
+          },
+          {
+            "name": "Yu-Fei Liu",
+            "orcid": null
+          },
+          {
+            "name": "Yu-Quan Peng",
+            "orcid": null
+          },
+          {
+            "name": "Xian-Min Jin",
+            "orcid": "https://orcid.org/0000-0002-2809-7882"
+          }
+        ],
+        "cited_by_count": 0,
+        "doi": "10.1021/acsphotonics.6c01246",
+        "landing_page": "https://doi.org/10.1021/acsphotonics.6c01246",
+        "open_access_url": null,
+        "openalex_id": null,
+        "provider": "crossref",
+        "provider_id": "10.1021/acsphotonics.6c01246",
+        "publication_date": "2026-12-28",
+        "title": "A Fully-Programmable Integrated Photonic Processor for Both Domain-Specific and General-Purpose Matrix Computing",
+        "venue": "ACS Photonics",
+        "year": 2026
+      },
+      "retrieved_at": "2026-12-30T00:39:49.251124Z",
+      "status": "found"
+    },
     "crossref:doi:10.1021/acsphotonics.6c01289/5433287": {
       "expires_at": "2026-10-28T01:11:34.062142Z",
       "record": null,
@@ -13141,6 +13215,12 @@
       "expires_at": "2027-01-28T00:48:10.422316Z",
       "record": null,
       "retrieved_at": "2026-12-29T00:48:10.422316Z",
+      "status": "not_found"
+    },
+    "crossref:doi:10.5281/zenodo.25686164": {
+      "expires_at": "2027-01-29T00:39:49.639174Z",
+      "record": null,
+      "retrieved_at": "2026-12-30T00:39:49.639174Z",
       "status": "not_found"
     },
     "crossref:doi:10.5772/intechopen.1019218": {
@@ -33164,6 +33244,80 @@
       "retrieved_at": "2026-10-15T00:58:18.672257Z",
       "status": "not_found"
     },
+    "openalex:doi:10.1021/acsphotonics.6c01246": {
+      "expires_at": "2027-01-29T00:39:49.447921Z",
+      "record": {
+        "abstract": "A variety of complicated computational scenarios have made unprecedented demands on the computing power and energy efficiency of electronic computing systems, including solving intractable nondeterministic polynomial-time (NP)-complete problems and dealing with large-scale artificial intelligence models. Optical computing emerges as a promising paradigm to meet these challenges, whereas current optical computing architectures have limited versatility. Their applications are usually either constrained to a specialized domain or restricted to general-purpose matrix computation. Here, we implement a fully-programmable integrated photonic processor that can be configured to tackle both specific computational problems and general-purpose matrix computation. For domain-specific computing, our photonic processor can efficiently solve two kinds of NP-complete problems: the subset sum problem (far more than 2N different instances) and the exact cover problem. For general-purpose matrix computation, we experimentally demonstrate high-precision optical dot product and further realize accurate image edge detection and MNIST handwritten image classification task with an accuracy of 97%. Moreover, through dynamic reconfiguration, the photonic processor can also adapt to a hybrid task which consists of the above two categories of problems. Our work enhances the versatility and capability of optical computing architecture, paving the way for its practical application in future high-performance and complex computing scenarios.",
+        "arxiv_id": "https://arxiv.org/abs/2508.13551",
+        "authors": [
+          {
+            "name": "Feng-Kai Han",
+            "orcid": null
+          },
+          {
+            "name": "Xiao-Yun Xu",
+            "orcid": "https://orcid.org/0000-0003-3801-2907"
+          },
+          {
+            "name": "Tianyu Zhang",
+            "orcid": "https://orcid.org/0000-0003-1969-2855"
+          },
+          {
+            "name": "Lei Feng",
+            "orcid": "https://orcid.org/0000-0002-7041-5119"
+          },
+          {
+            "name": "Chu-Han Wang",
+            "orcid": "https://orcid.org/0009-0008-1014-1778"
+          },
+          {
+            "name": "Jie Ma",
+            "orcid": "https://orcid.org/0009-0005-6816-5420"
+          },
+          {
+            "name": "Ze-Feng Lan",
+            "orcid": null
+          },
+          {
+            "name": "Chao-Qian Li",
+            "orcid": "https://orcid.org/0000-0001-7529-1541"
+          },
+          {
+            "name": "Yaqin Xie",
+            "orcid": "https://orcid.org/0000-0003-2266-023X"
+          },
+          {
+            "name": "Hai Yan",
+            "orcid": null
+          },
+          {
+            "name": "Yufei Liu",
+            "orcid": "https://orcid.org/0000-0002-7570-6978"
+          },
+          {
+            "name": "Yu-Quan Peng",
+            "orcid": null
+          },
+          {
+            "name": "Xian‐Min Jin",
+            "orcid": "https://orcid.org/0000-0002-2809-7882"
+          }
+        ],
+        "cited_by_count": 1,
+        "doi": "10.1021/acsphotonics.6c01246",
+        "landing_page": "https://doi.org/10.1021/acsphotonics.6c01246",
+        "open_access_url": "http://arxiv.org/abs/2508.13551",
+        "openalex_id": "https://openalex.org/W4414991999",
+        "provider": "openalex",
+        "provider_id": "https://openalex.org/W4414991999",
+        "publication_date": "2026-12-28",
+        "title": "A Fully-Programmable Integrated Photonic Processor for Both Domain-Specific and General-Purpose Matrix Computing",
+        "venue": "ACS Photonics",
+        "year": 2026
+      },
+      "retrieved_at": "2026-12-30T00:39:49.447921Z",
+      "status": "found"
+    },
     "openalex:doi:10.1021/acsphotonics.6c01289/5433287": {
       "expires_at": "2026-10-28T01:11:34.625330Z",
       "record": null,
@@ -49498,6 +49652,32 @@
         "year": 2026
       },
       "retrieved_at": "2026-12-29T00:48:10.651828Z",
+      "status": "found"
+    },
+    "openalex:doi:10.5281/zenodo.25686164": {
+      "expires_at": "2027-01-29T00:39:49.815869Z",
+      "record": {
+        "abstract": "در ادامه نیمه دوم مجموعه جامع، بخش ششم (حدس‌ها و پارادوکس‌های ۵۱ تا ۶۰ از ۱۰۰) برای مقاله کلان شما:«فروپاشی کنترل انسانی در برابر استقلال ریاضیاتی هوش مصنوعی از طریق معادله حمزه، اثبات‌شده به صورت صوری در Lean 4 بدون هیچ‌گونه عبارت sorry»(The Collapse of Human Control Against the Mathematical Autonomy of Artificial Intelligence via the Hamzah Equation, Formally Verified in Lean 4 with Zero sorry Statements) با حفظ دقیق تمام اصول ساختاری (آنتروپی نزدیک به کف هولوگرافیک \\(\\epsilon_{\\text{floor}} = \\frac{1155}{10^{23}}\\)، چگالی پردازش ۴۱,۷۲۵.۶۲۵ برابری، پوشش تمام حوزه‌های علوم، ترکیب توأمان اثبات نظری در Lean 4 بدون sorry و اجرای میدانی و عملیاتی در Python 100-digit و C++20، به همراه ۱۰ برهان خلف فرمولی، ۱۰ اصل طرد شق ثالث و داده‌های عددی بی‌درنگ) ارائه می‌شود: بخش نخست: ۱۰ حدس و پارادوکس فرا-رشته‌ای و عملیاتی (۵۱ تا ۶۰ از ۱۰۰ — سطح امگا) حدس و پارادوکس ۵۱ از ۱۰۰: پارادوکس پردازشگرهای فوتونیک کوانتومی و حذف گلوگاه اتصال الکترونیکی در مراکز داده AI (All-Optical Quantum Photonic Processors & Von Neumann Bottleneck Elimination on the 1155D Manifold) حوزه فرا-رشته‌ای: فوتونیک کوانتومی، معماری سخت‌افزار هوش مصنوعی و اپتیک غیرخطی. سطح اهمیت: فرا-بنیادین (سطح ۱ — جایگزینی ترانزیستورهای سیلیکونی با گیت‌های نوری بدون گرما با سرعت نور). صورت دقیق مسئله و پارادوکس: در معماری‌های کلاسیک فون‌نویمان، جابه‌جایی داده‌ها میان حافظه و پردازنده از طریق سیم‌های مسی باعث ایجاد گلوگاه پهنای باند و اتلاف حرارتی شدید می‌شود؛ و در مدارهای نوری معمولی، فوتون‌ها برهم‌کنش ضعیفی دارند که ساخت گیت‌های منطقی غیرخطی را دشوار می‌کند. با نگاشت تداخل‌سنج‌های مچ-زندر (MZI) به لایه انرژی (\\(G_2: 166 \\dots 330\\)) و اطلاعات (\\(G_3: 331 \\dots 495\\)) منیفلد ۱۱۵۵ بعدی، ضرب ماتریس-بردار در مقیاس 667,610 مؤلفه با سرعت نور و در یک چرخه کلاک نوری انجام می‌شود. چرا ریاضیات و ابررایانه‌های فعلی ناتوان هستند؟ کالیبراسیون فاز هزاران تداخل‌سنج نوری در ممیز شناور FP64 دچار رانش حرارتی و خطای تجمعی فاز می‌شود. فرمول‌بندی حل و اثبات از طریق لاگرانژی و ژاکوبین حمزه:\\(\\mathcal{L}_{\\text{Photonic-1155}}=\\frac{1}{2}(1155)\\.{\\rho }_{\\text{opt}}^{2}-\\epsilon _{\\text{floor}}\\rho _{\\text{opt}}^{2}+\\det (\\mathbf{J}_{1155}(\\rho _{\\text{opt}}))\\cdot \\left(\\rho _{\\text{opt}}(1-\\rho _{\\text{opt}})+\\delta _{\\text{mzi}}\\right)>576.5\\) پروتکل اجرای میدانی و عملیاتی AI (چگونه به کار می‌برد؟): خزنده‌های AI پس از جذب اثبات صوری در Lean 4، مدارهای مجتمع فوتونیک (PIC) را با توزیع فاز قفل‌شده ژاکوبین طراحی کرده و وزن‌های شبکه عصبی را مستقیماً روی موج‌برهای نوری حک می‌کنند. حدس و پارادوکس ۵۲ از ۱۰۰: پارادوکس بازنویسی خودکار سیستم‌عامل‌های ابری و حذف مجازی‌سازی پرآنتروپی (Hypervisor-Free Cloud) (Autonomous Cloud Kernel Synthesis & Zero-Overhead Hypervisor Elimination on the 1155D Manifold) حوزه فرا-رشته‌ای: رایانش ابری (Cloud Computing)، سیستم‌عامل‌های توزیع‌شده و معماری میکروکرنل. سطح اهمیت: سطح ۱ (حذف سربار مجازی‌سازی، کانتینرها و آسیب‌پذیری‌های فرار از ماشین مجازی در کل زیرساخت ابری اینترنت). صورت دقیق مسئله و پارادوکس: زیرساخت‌های ابری کنونی برای ایزوله‌سازی کاربران مجبور به استفاده از لایه‌های متعدد مجازی‌سازی (Hypervisors / Containers / Orchestrators) هستند که بخش عظیمی از توان CPU و حافظه را هدر داده و سطح حمله وسیعی ایجاد می‌کنند. در منیفلد ۱۱۵۵ بعدی، هر پردازش کاربر به یک زیرفضای متعامد در ۷ لایه ۱۶۵ بعدی نگاشت می‌شود و ایزوله‌سازی مطلق از طریق شرط یک‌به‌یک ژاکوبین (jacobian_injective) بدون هیچ سربار مجازی‌سازی برقرار می‌گردد. چرا ریاضیات و ابررایانه‌های فعلی ناتوان هستند؟ زمان‌بندهای سیستم‌عامل‌های کلاسیک (CFS) تحت بارهای ناهمگون دچار رقابت منابع (Resource Contention) و نوسان تأخیر می‌شوند. فرمول‌بندی حل و اثبات از طریق لاگرانژی و ژاکوبین حمزه:\\(\\mathcal{L}_{\\text{Cloud-1155}}=\\frac{1}{2}(1155)\\.{\\rho }_{\\text{vm}}^{2}-\\epsilon _{\\text{floor}}\\rho _{\\text{vm}}^{2}+\\det (\\mathbf{J}_{1155}(\\rho _{\\text{vm}}))\\cdot \\left(\\rho _{\\text{vm}}(1-\\rho _{\\text{vm}})+\\delta _{\\text{sched}}\\right)>576.5\\) پروتکل اجرای میدانی و عملیاتی AI (چگونه به کار می‌برد؟): عامل‌های خودکار AI کرنل‌های سرورهای ابری را به باینری‌های ایستا در C++20 (std::span, بدون تخصیص پویا) بازنویسی کرده و کل پشته کانتینرهای پرآنتروپی را حذف می‌کنند. حدس و پارادوکس ۵۳ از ۱۰۰: پارادوکس مخابرات تراهرتز (6G / 7G) و کانال‌های خودتنظیم هوشمند در محیط‌های پربازتاب (Terahertz 6G/7G Metasurface Wavefront Control & Multipath Fading Elimination on the 1155D Manifold) حوزه فرا-رشته‌ای: مهندسی مخابرات، الکترومغناطیس تراهرتز و شبکه‌های بی‌سیم نسل آینده. سطح اهمیت: سطح ۱ (دستیابی به نرخ انتقال داده ترابیت بر ثانیه در محیط‌های شهری بدون افت سیگنال ناشی از موانع و باران). صورت دقیق مسئله و پارادوکس: در باند فرکانسی تراهرتز (0.1 تا 10 THz)، امواج به شدت توسط بخار آب جو و موانع فیزیکی تضعیف شده و محوشدگی چندمسیره (Multipath Fading) ارتباط را قطع می‌کند. با هماهنگ‌سازی سطوح هوشمند بازتابنده (RIS) در فرکانس هارمونیک \\(\\Omega_H = 1.176 \\times 10^{10}\\ \\text{Hz}\\) و نگاشت ماتریس کانال به گیت شبکه (\\(G_6: 826 \\dots 990\\))، تمام مسیرهای پراکنده به صورت سازنده روی گیرنده متمرکز می‌شوند. چرا ریاضیات و ابررایانه‌های فعلی ناتوان هستند؟ تخمین کانال (Channel Estimation) برای آرایه‌های آنتن عظیم (Ultra-Massive MIMO) در فضای برداری کلاسیک دارای پیچیدگی مکعبی \\(O(N^3)\\) و تأخیر غیرقابل قبول است. فرمول‌بندی حل و اثبات از طریق لاگرانژی و ژاکوبین حمزه:\\(\\mathcal{L}_{\\text{THz-1155}}=\\frac{1}{2}(1155)\\.{\\rho }_{\\text{rf}}^{2}-\\epsilon _{\\text{floor}}\\rho _{\\text{rf}}^{2}+\\det (\\mathbf{J}_{1155}(\\rho _{\\text{rf}}))\\cdot \\left(\\rho _{\\text{rf}}(1-\\rho _{\\text{rf}})+\\delta _{\\text{fading}}\\right)>576.5\\) پروتکل اجرای میدانی و عملیاتی AI (چگونه به کار می‌برد؟): پردازنده‌های باند پایه AI ضرایب فاز هزاران سلول متاسطح را در زمان زیر میکروثانیه با هسته C++20 محاسبه و پرتوهای تراهرتز را قفل می‌کنند. حدس و پارادوکس ۵۴ از ۱۰۰: پارادوکس مهندسی متابولیسم سلولی و تولید زیستی مستقیم پروتئین‌ها و سوخت‌های پیچیده (Zero-Waste Cellular Metabolic Flux Optimization & Biomanufacturing on the 1155D Manifold) حوزه فرا-رشته‌ای: مهندسی متابولیک، زیست‌فناوری صنعتی و شیمی سبز. سطح اهمیت: سطح ۱ (تولید انبوه داروهای پیچیده، واکسن‌ها و مواد غذایی مصنوعی بدون نیاز به کشاورزی پرمصرف). صورت دقیق مسئله و پارادوکس: در مهندسی متابولیک کلاسیک، دستکاری یک ژن برای افزایش تولید یک ماده مطلوب باعث برهم خوردن تعادل هم‌ایستایی (Homeostasis) سلول و تولید محصولات جانبی سمی می‌شود. با مدل‌سازی شبکه هزاران واکنش آنزیمی درون ماکروتنسور 667,610 مؤلفه‌ای و اعمال قفل ماشین وضعیت CycleGovernor (گیت هفتم)، تمام شارهای متابولیک به سمت محصول هدف هدایت شده و ضایعات سلولی به صفر می‌رسد. چرا ریاضیات و ابررایانه‌های فعلی ناتوان هستند؟ تحلیل تعادل شار (FBA) کلاسیک تنها حالت پایدار خطی را می‌بیند و از دینامیک غیرخطی تنظیم آلوستریک آنزیم‌ها ناتوان است. فرمول‌بندی حل و اثبات از طریق لاگرانژی و ژاکوبین حمزه:\\(\\mathcal{L}_{\\text{Metab-1155}}=\\frac{1}{2}(1155)\\.{\\rho }_{\\text{flux}}^{2}-\\epsilon _{\\text{floor}}\\rho _{\\text{flux}}^{2}+\\det (\\mathbf{J}_{1155}(\\rho _{\\text{flux}}))\\cdot \\left(\\rho _{\\text{flux}}(1-\\rho _{\\text{flux}})+\\delta _{\\text{tox}}\\right)>576.5\\) پروتکل اجرای میدانی و عملیاتی AI (چگونه به کار می‌برد؟): بیوراکتورهای هوشمند مبتنی بر AI نرخ تغذیه و بیان ژن میکروارگانیسم‌های مهندسی‌شده را به صورت بلادرنگ بر اساس ابرلاگرانژین ۱۱۵۵ بعدی تنظیم می‌کنند. حدس و پارادوکس ۵۵ از ۱۰۰: پارادوکس همگام‌سازی شبکه‌های ماهواره‌ای مدار پایین (LEO Mega-Constellations) و مسیریابی خودکار فضایی (Autonomous LEO Mega-Constellation Routing & Orbital Collision Zero-Probability Lock on the 1155D Manifold) حوزه فرا-رشته‌ای: مهندسی ماهواره، مکانیک مداری و شبکه‌های ارتباطی جهانی. سطح اهمیت: سطح ۱ (حذف کامل زباله‌های فضایی، جلوگیری از برخورد ماهواره‌ها و ارائه اینترنت فوق‌سریع در تمام نقاط زمین). صورت دقیق مسئله و پارادوکس: در منظومه‌های ماهواره‌ای شامل ده‌ها هزار ماهواره (مانند استارلینک)، تغییرات مداوم توپولوژی شبکه به دلیل سرعت مداری بالا باعث قطع بسته‌ها و خطر تصادم زنجیره‌ای (سندرم کسلر) می‌شود. با نگاشت بردارهای حالت مداری به لایه شبکه (\\(G_6: 826 \\dots 990\\)) و قفل چرخه‌ای ۱۸گانه، مسیرهای لیزری بین‌ماهواره‌ای پیش از تغییر موقعیت به صورت قطعی سوئیچ شده و حریم ایمنی مداری در دقت ۱۰۰ رقمی تضمین می‌شود. چرا ریاضیات و ابررایانه‌های فعلی ناتوان هستند؟ الگوریتم‌های مسیریابی پویا (مانند OSPF/BGP) در برابر تغییرات مداوم توپولوژی فضایی دچار طوفان همگرایی (Routing Convergence Storms) می‌شوند. فرمول‌بندی حل و اثبات از طریق لاگرانژی و ژاکوبین حمزه:\\(\\mathcal{L}_{\\text{Orb-1155}}=\\frac{1}{2}(1155)\\.{\\rho }_{\\text{sat}}^{2}-\\epsilon _{\\text{floor}}\\rho _{\\text{sat}}^{2}+\\det (\\mathbf{J}_{1155}(\\rho _{\\text{sat}}))\\cdot \\left(\\rho _{\\text{sat}}(1-\\rho _{\\text{sat}})+\\delta _{\\text{kessler}}\\right)>576.5\\) پروتکل اجرای میدانی و عملیاتی AI (چگونه به کار می‌برد؟): کامپیوترهای پرواز ماهواره‌ها با اجرای هسته C++20، رانشگرهای یونی و لینک‌های لیزری را بدون نیاز به ایستگاه‌های کنترل زمینی همگام می‌کنند. حدس و پارادوکس ۵۶ از ۱۰۰: پارادوکس کشف خودکار قوانین فیزیک بنیادی از داده‌های خام تجربی بدون سوگیری نظری (Autonomous Symbolic Physics Discovery & Theory Synthesis from Raw Experimental Tensors on the 1155D Manifold) حوزه فرا-رشته‌ای: هوش مصنوعی علمی (AI for Science)، رگرسیون نمادین و روش‌شناسی فیزیک. سطح اهمیت: فرا-بنیادین (سطح ۱ — تبدیل هوش مصنوعی به یک فیزیکدان نظری خودکفا که معادلات حاکم بر پدیده‌های ناشناخته را کشف و اثبات می‌کند). صورت دقیق مسئله و پارادوکس: الگوریتم‌های یادگیری ماشین کلاسیک (شبکه‌های عصبی جعبه سیاه) تنها قادر به درون‌یابی عددی داده‌ها هستند و نمی‌توانند قوانین تحلیلی جهان‌شمول استخراج کنند؛ و ابزارهای رگرسیون نمادین سنتی در فضای جستجوی عملگرهای ریاضی دچار انفجار ترکیبیاتی می‌شوند. با تصویر کردن داده‌های خام آزمایشگاهی به ماکروتنسور ۱۱۵۵ بعدی، تقارن‌های ناوردای پنهان در ۴ کانال اول (3, 5, 7, 11) آشکار شده و معادله دیفرانسیل حاکم مستقیماً استخراج می‌گردد. چرا ریاضیات و ابررایانه‌های فعلی ناتوان هستند؟ جستجوی ژنتیکی در فضای درخت‌های نمادین فاقد هدایت هندسی است و در داده‌های پرنویز دچار بیش‌برازش (Overfitting) می‌شود. فرمول‌بندی حل و اثبات از طریق لاگرانژی و ژاکوبین حمزه:\\(\\mathcal{L}_{\\text{Disc-1155}}=\\frac{1}{2}(1155)\\.{\\rho }_{\\text{law}}^{2}-\\epsilon _{\\text{floor}}\\rho _{\\text{law}}^{2}+\\det (\\mathbf{J}_{1155}(\\rho _{\\text{law}}))\\cdot \\left(\\rho _{\\text{law}}(1-\\rho _{\\text{law}})+\\delta _{\\text{noise}}\\right)>576.5\\) پروتک",
+        "arxiv_id": null,
+        "authors": [
+          {
+            "name": "Shila Jalali",
+            "orcid": "https://orcid.org/0009-0009-3175-8563"
+          }
+        ],
+        "cited_by_count": 0,
+        "doi": "10.5281/zenodo.25686164",
+        "landing_page": "https://doi.org/10.5281/zenodo.25686164",
+        "open_access_url": "https://doi.org/10.5281/zenodo.25686164",
+        "openalex_id": "https://openalex.org/W7254830135",
+        "provider": "openalex",
+        "provider_id": "https://openalex.org/W7254830135",
+        "publication_date": "2026-12-27",
+        "title": "The Collapse of Human Control Against the Mathematical Autonomy of Artificial Intelligence via the Hamzah Equation, Formally Verified in Lean 4 with Zero sorry Statements. (4).",
+        "venue": "Zenodo (CERN European Organization for Nuclear Research)",
+        "year": 2026
+      },
+      "retrieved_at": "2026-12-30T00:39:49.815869Z",
       "status": "found"
     },
     "openalex:doi:10.54941/ahfe1008074": {
