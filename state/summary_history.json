@@ -1078,6 +1078,17 @@
       "review_required": false,
       "summary_record_sha256": "cf9df83468f16bfb1a5b809470d43ed9e7d1385a63edf8de9fceb72277572175"
     },
+    "7a8229ccd9eb16c9d9c94ac8": {
+      "completed_at": "2026-12-31T00:38:35.691650Z",
+      "completion_mode": "automatic_daily_batch_after_local_validation",
+      "digest_date": "2026-12-31",
+      "model": "deepseek-v4-pro",
+      "output_language": "zh-CN",
+      "provider": "deepseek",
+      "request_id": "8dd6c482ca71f0c18dee0b8e7adfd35586a00fed14324c46993653889096498d",
+      "review_required": false,
+      "summary_record_sha256": "aa74bebccbb42e76527ec1eca5b3d700cfa448526dad3f9bd1c23d57f2f72cee"
+    },
     "7bc9d4230ed283852c3248a7": {
       "completed_at": "2026-08-30T01:06:42.696505Z",
       "completion_mode": "automatic_daily_batch_after_local_validation",

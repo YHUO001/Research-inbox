@@ -8048,6 +8048,52 @@
       "retrieved_at": "2026-12-04T01:12:13.696193Z",
       "status": "found"
     },
+    "crossref:doi:10.1103/wc67-wdlm": {
+      "expires_at": "2027-01-30T00:37:56.690166Z",
+      "record": {
+        "abstract": "A long-standing problem in quantum optimal control is finding an optimal pulse structure that leads to an efficient exploration of the unitary space with a minimal number of optimization parameters. We propose a solution to this problem by constructing parametrized pulse sequences from random-amplitude pulses grouped in layers with one optimization parameter per layer. We show that, when increasing the number of pulses, the resulting ensemble of random unitaries converges exponentially fast to the uniform Haar-random ensemble, thus providing for an efficient exploration of the unitary space. Grouping the pulses into layers allows for lowering the total number of optimization parameters. We focus on two random-layer (RALLY) methods: In RALLY T , time durations of the layers are optimized while the pulse amplitudes are randomly chosen beforehand; they may even be taken from just a few discrete values. RALLY A optimizes a joint scaling factor of the random pulse amplitudes in each layer. We numerically validate the two methods by applying them to problems of unitary synthesis, ground-state preparation and state transfer in different quantum systems. For all problems considered, both methods approach an information-theoretic lower bound on the number of optimization parameters and outperform other commonly used algorithms. In gradient-free optimization, the RALLY methods are orders of magnitude more accurate with fewer figure-of-merit evaluations. The RALLY methods are promising for advancing quantum machine learning and variational quantum algorithms.",
+        "arxiv_id": null,
+        "authors": [
+          {
+            "name": "Marco Dall’Ara",
+            "orcid": "https://orcid.org/0009-0001-9857-3485"
+          },
+          {
+            "name": "Martin Koppenhöfer",
+            "orcid": "https://orcid.org/0000-0003-0162-3261"
+          },
+          {
+            "name": "Florentin Reiter",
+            "orcid": "https://orcid.org/0000-0002-5217-3064"
+          },
+          {
+            "name": "Thomas Wellens",
+            "orcid": "https://orcid.org/0009-0001-4469-8338"
+          },
+          {
+            "name": "Simone Montangero",
+            "orcid": "https://orcid.org/0000-0002-8882-2169"
+          },
+          {
+            "name": "Walter Hahn",
+            "orcid": "https://orcid.org/0000-0003-4355-2019"
+          }
+        ],
+        "cited_by_count": 0,
+        "doi": "10.1103/wc67-wdlm",
+        "landing_page": "https://doi.org/10.1103/wc67-wdlm",
+        "open_access_url": null,
+        "openalex_id": null,
+        "provider": "crossref",
+        "provider_id": "10.1103/wc67-wdlm",
+        "publication_date": "2026-12-29",
+        "title": "Random Layers for Quantum Optimal Control with Exponential Expressivity",
+        "venue": "PRX Quantum",
+        "year": 2026
+      },
+      "retrieved_at": "2026-12-31T00:37:56.690166Z",
+      "status": "found"
+    },
     "crossref:doi:10.1103/yxj3-ht4k": {
       "expires_at": "2027-01-09T00:49:54.386539Z",
       "record": {
@@ -12419,6 +12465,52 @@
       "retrieved_at": "2026-09-16T01:02:27.673782Z",
       "status": "found"
     },
+    "crossref:doi:10.2514/1.j066277": {
+      "expires_at": "2027-01-30T00:37:59.045317Z",
+      "record": {
+        "abstract": "Adaptive morphing trailing-edge wings cannot precisely control deflection angles under current technological constraints, requiring wing shape optimization to account for the resulting uncertainties. We develop a Hessian-vector products (HVP) formulation for gradient-enhanced generalized polynomial chaos expansion-based robust design optimization that evaluates the mixed-derivative terms required for design gradients without explicitly constructing Hessian matrices or modifying existing primal and discrete-adjoint solvers. The method is applied to the rigid morphing simple transonic wing at an altitude of 11,000 m, with a normally distributed Mach number (mean 0.785 and standard deviation 0.02) and lift coefficients of 0.65 and 0.5779. Aerodynamics are computed using a second-order cell-centered finite-volume Reynolds-averaged Navier–Stokes solver with the Spalart–Allmaras turbulence model. At the beginning of the cruise, morphing reduces drag by approximately four counts relative to the corresponding nonmorphing designs under both deterministic and robust optimization. Under common verification uncertainty quantification (UQ) settings, robust optimization further reduces the drag standard deviation of the morphing design by 38.4%, from 39.58 to 24.39 counts, relative to its deterministic counterpart. For the STW case with 10 UQ samples, the HVP approach requires 10 additional CFD and 10 adjoint solves for gradient evaluation compared with 50 CFD and 50 adjoint solves using finite differences with respect to the five stochastic variables and 2230 CFD and 2230 adjoint solves using finite differences with respect to the 223 design variables.",
+        "arxiv_id": null,
+        "authors": [
+          {
+            "name": "Yayun Shi",
+            "orcid": null
+          },
+          {
+            "name": "Xinze Ji",
+            "orcid": null
+          },
+          {
+            "name": "Tihao Yang",
+            "orcid": null
+          },
+          {
+            "name": "Rui Xia",
+            "orcid": null
+          },
+          {
+            "name": "Pengfei Wu",
+            "orcid": null
+          },
+          {
+            "name": "Yan Liu",
+            "orcid": null
+          }
+        ],
+        "cited_by_count": 0,
+        "doi": "10.2514/1.j066277",
+        "landing_page": "https://doi.org/10.2514/1.j066277",
+        "open_access_url": null,
+        "openalex_id": null,
+        "provider": "crossref",
+        "provider_id": "10.2514/1.j066277",
+        "publication_date": "2026-12-28",
+        "title": "Aerodynamic Robust Design Optimization for Adaptive Morphing Wing Using Hessian-Vector Product",
+        "venue": "AIAA Journal",
+        "year": 2026
+      },
+      "retrieved_at": "2026-12-31T00:37:59.045317Z",
+      "status": "found"
+    },
     "crossref:doi:10.2514/1.t7438": {
       "expires_at": "2026-09-17T04:25:33.986502Z",
       "record": {
@@ -12542,6 +12634,40 @@
       "record": null,
       "retrieved_at": "2026-10-06T01:07:11.526594Z",
       "status": "not_found"
+    },
+    "crossref:doi:10.26636/jtit.2026.4.2911": {
+      "expires_at": "2027-01-30T00:37:56.947032Z",
+      "record": {
+        "abstract": "Free-space optical (FSO) communication suffers from turbulence-induced fading and receiver-side inter-symbol interference (ISI). It is unclear whether learned, fading-aware policies beat simply recalibrated thresholds. This paper compares a fixed-threshold controller, a double deep Q-network agent and a supervised multilayer perceptron distilling closed-form bit error rate (BER) expressions on a 1 km gamma-gamma FSO link with a three-tap ISI model, assuming perfect channel-state knowledge. Each selects among on-off keying, 4- and 8-pulse position modulation and differential phase-shift keying (DPSK) from the signal-to-noise ratio (SNR) and fading gain, with BER estimated by Monte Carlo simulation cross-checked by numerical integration. Under weak turbulence, the learned policies reach a BER of 10⁻³ at an SNR 3.2 dB lower than the baseline (3.9 dB on a fine SNR grid) by switching to DPSK earlier (at 18 dB instead of 22 dB in the reported run). However, independently optimized fixed thresholds and a threshold rule on the instantaneous SNR reach a BER of 10⁻³ at 16.2 - 16.3 dB, matching or beating the learned policies, and the gain vanishes at a BER of 10⁻⁶. Under moderate turbulence, the learned policies reach a BER of 0.019 at 20 dB against 0.028 for the baseline, above the 0.01 FEC reference level. A convolutional-network demodulator is bypassed because learned policies avoid on-off keying. Most of the benefit thus comes from recalibrated thresholds, not learning.",
+        "arxiv_id": null,
+        "authors": [
+          {
+            "name": "Nader Khedhri",
+            "orcid": null
+          },
+          {
+            "name": "Fatma Taieb",
+            "orcid": null
+          },
+          {
+            "name": "Monia Najar",
+            "orcid": null
+          }
+        ],
+        "cited_by_count": 0,
+        "doi": "10.26636/jtit.2026.4.2911",
+        "landing_page": "https://doi.org/10.26636/jtit.2026.4.2911",
+        "open_access_url": null,
+        "openalex_id": null,
+        "provider": "crossref",
+        "provider_id": "10.26636/jtit.2026.4.2911",
+        "publication_date": "2026-12-29",
+        "title": "Adaptive Modulation for Free-space Optical Links in Turbulent Channels with Inter-symbol Interference",
+        "venue": "Journal of Telecommunications and Information Technology",
+        "year": 2026
+      },
+      "retrieved_at": "2026-12-31T00:37:56.947032Z",
+      "status": "found"
     },
     "crossref:doi:10.29026/oes.2026.260038": {
       "expires_at": "2026-10-01T01:13:13.074384Z",
@@ -15508,6 +15634,12 @@
       "expires_at": "2026-10-25T01:04:51.699754Z",
       "record": null,
       "retrieved_at": "2026-10-18T01:04:51.699754Z",
+      "status": "not_found"
+    },
+    "crossref:title:20ae32c2e03cc92c4c58277d3788b836caa3116e5a861d821b2064d5987275ee": {
+      "expires_at": "2027-01-07T00:37:58.716847Z",
+      "record": null,
+      "retrieved_at": "2026-12-31T00:37:58.716847Z",
       "status": "not_found"
     },
     "crossref:title:20cfe67813be963e442465719751d8578d9f569e54fe5b75a1f930d33bbb3097": {
@@ -36652,6 +36784,52 @@
       "retrieved_at": "2026-12-04T01:12:13.906366Z",
       "status": "found"
     },
+    "openalex:doi:10.1103/wc67-wdlm": {
+      "expires_at": "2027-01-30T00:37:56.815363Z",
+      "record": {
+        "abstract": "A long-standing problem in quantum optimal control is finding an optimal pulse structure that leads to an efficient exploration of the unitary space with a minimal number of optimization parameters. We propose a solution to this problem by constructing parametrized pulse sequences from random-amplitude pulses grouped in layers with one optimization parameter per layer. We show that, when increasing the number of pulses, the resulting ensemble of random unitaries converges exponentially fast to the uniform Haar-random ensemble, thus providing for an efficient exploration of the unitary space. Grouping the pulses into layers allows for lowering the total number of optimization parameters. We focus on two random-layer (RALLY) methods: In RALLY T, time durations of the layers are optimized while the pulse amplitudes are randomly chosen beforehand; they may even be taken from just a few discrete values. RALLY A optimizes a joint scaling factor of the random pulse amplitudes in each layer. We numerically validate the two methods by applying them to problems of unitary synthesis, ground-state preparation and state transfer in different quantum systems. For all problems considered, both methods approach an information-theoretic lower bound on the number of optimization parameters and outperform other commonly used algorithms. In gradient-free optimization, the RALLY methods are orders of magnitude more accurate with fewer figure-of-merit evaluations. The RALLY methods are promising for advancing quantum machine learning and variational quantum algorithms.",
+        "arxiv_id": "https://arxiv.org/abs/2603.08948",
+        "authors": [
+          {
+            "name": "Marco Dall'Ara",
+            "orcid": null
+          },
+          {
+            "name": "Martin Koppenhöfer",
+            "orcid": "https://orcid.org/0000-0003-0162-3261"
+          },
+          {
+            "name": "Florentin Reiter",
+            "orcid": "https://orcid.org/0000-0002-5217-3064"
+          },
+          {
+            "name": "Thomas Wellens",
+            "orcid": "https://orcid.org/0009-0001-4469-8338"
+          },
+          {
+            "name": "Simone Montangero",
+            "orcid": "https://orcid.org/0000-0002-8882-2169"
+          },
+          {
+            "name": "Walter Hahn",
+            "orcid": "https://orcid.org/0000-0003-4355-2019"
+          }
+        ],
+        "cited_by_count": 1,
+        "doi": "10.1103/wc67-wdlm",
+        "landing_page": "https://doi.org/10.1103/wc67-wdlm",
+        "open_access_url": "https://doi.org/10.1103/wc67-wdlm",
+        "openalex_id": "https://openalex.org/W7134923510",
+        "provider": "openalex",
+        "provider_id": "https://openalex.org/W7134923510",
+        "publication_date": "2026-12-29",
+        "title": "Random Layers for Quantum Optimal Control with Exponential Expressivity",
+        "venue": "PRX Quantum",
+        "year": 2026
+      },
+      "retrieved_at": "2026-12-31T00:37:56.815363Z",
+      "status": "found"
+    },
     "openalex:doi:10.1103/yxj3-ht4k": {
       "expires_at": "2027-01-09T00:49:54.574166Z",
       "record": {
@@ -46100,6 +46278,52 @@
       "retrieved_at": "2026-09-16T01:02:28.087718Z",
       "status": "found"
     },
+    "openalex:doi:10.2514/1.j066277": {
+      "expires_at": "2027-01-30T00:37:59.273419Z",
+      "record": {
+        "abstract": "Adaptive morphing trailing-edge wings cannot precisely control deflection angles under current technological constraints, requiring wing shape optimization to account for the resulting uncertainties. We develop a Hessian-vector products (HVP) formulation for gradient-enhanced generalized polynomial chaos expansion-based robust design optimization that evaluates the mixed-derivative terms required for design gradients without explicitly constructing Hessian matrices or modifying existing primal and discrete-adjoint solvers. The method is applied to the rigid morphing simple transonic wing at an altitude of 11,000 m, with a normally distributed Mach number (mean 0.785 and standard deviation 0.02) and lift coefficients of 0.65 and 0.5779. Aerodynamics are computed using a second-order cell-centered finite-volume Reynolds-averaged Navier–Stokes solver with the Spalart–Allmaras turbulence model. At the beginning of the cruise, morphing reduces drag by approximately four counts relative to the corresponding nonmorphing designs under both deterministic and robust optimization. Under common verification uncertainty quantification (UQ) settings, robust optimization further reduces the drag standard deviation of the morphing design by 38.4%, from 39.58 to 24.39 counts, relative to its deterministic counterpart. For the STW case with 10 UQ samples, the HVP approach requires 10 additional CFD and 10 adjoint solves for gradient evaluation compared with 50 CFD and 50 adjoint solves using finite differences with respect to the five stochastic variables and 2230 CFD and 2230 adjoint solves using finite differences with respect to the 223 design variables.",
+        "arxiv_id": null,
+        "authors": [
+          {
+            "name": "Yayun Shi",
+            "orcid": null
+          },
+          {
+            "name": "Xinze Ji",
+            "orcid": null
+          },
+          {
+            "name": "Tihao Yang",
+            "orcid": "https://orcid.org/0000-0001-9102-6617"
+          },
+          {
+            "name": "Rui Xia",
+            "orcid": null
+          },
+          {
+            "name": "Pengfei Wu",
+            "orcid": null
+          },
+          {
+            "name": "Yan Liu",
+            "orcid": "https://orcid.org/0000-0002-2471-2112"
+          }
+        ],
+        "cited_by_count": 0,
+        "doi": "10.2514/1.j066277",
+        "landing_page": "https://doi.org/10.2514/1.j066277",
+        "open_access_url": null,
+        "openalex_id": "https://openalex.org/W7254886123",
+        "provider": "openalex",
+        "provider_id": "https://openalex.org/W7254886123",
+        "publication_date": "2026-12-28",
+        "title": "Aerodynamic Robust Design Optimization for Adaptive Morphing Wing Using Hessian-Vector Product",
+        "venue": "AIAA Journal",
+        "year": 2026
+      },
+      "retrieved_at": "2026-12-31T00:37:59.273419Z",
+      "status": "found"
+    },
     "openalex:doi:10.2514/1.t7438": {
       "expires_at": "2026-09-17T04:25:34.320477Z",
       "record": {
@@ -46243,6 +46467,40 @@
       "record": null,
       "retrieved_at": "2026-10-06T01:07:12.074020Z",
       "status": "not_found"
+    },
+    "openalex:doi:10.26636/jtit.2026.4.2911": {
+      "expires_at": "2027-01-30T00:37:57.082259Z",
+      "record": {
+        "abstract": "Free-space optical (FSO) communication suffers from turbulence-induced fading and receiver-side inter-symbol interference (ISI). It is unclear whether learned, fading-aware policies beat simply recalibrated thresholds. This paper compares a fixed-threshold controller, a double deep Q-network agent and a supervised multilayer perceptron distilling closed-form bit error rate (BER) expressions on a 1 km gamma-gamma FSO link with a three-tap ISI model, assuming perfect channel-state knowledge. Each selects among on-off keying, 4- and 8-pulse position modulation and differential phase-shift keying (DPSK) from the signal-to-noise ratio (SNR) and fading gain, with BER estimated by Monte Carlo simulation cross-checked by numerical integration. Under weak turbulence, the learned policies reach a BER of 10⁻³ at an SNR 3.2 dB lower than the baseline (3.9 dB on a fine SNR grid) by switching to DPSK earlier (at 18 dB instead of 22 dB in the reported run). However, independently optimized fixed thresholds and a threshold rule on the instantaneous SNR reach a BER of 10⁻³ at 16.2 - 16.3 dB, matching or beating the learned policies, and the gain vanishes at a BER of 10⁻⁶. Under moderate turbulence, the learned policies reach a BER of 0.019 at 20 dB against 0.028 for the baseline, above the 0.01 FEC reference level. A convolutional-network demodulator is bypassed because learned policies avoid on-off keying. Most of the benefit thus comes from recalibrated thresholds, not learning.",
+        "arxiv_id": null,
+        "authors": [
+          {
+            "name": "Nader Khedhri",
+            "orcid": null
+          },
+          {
+            "name": "Fatma Taieb",
+            "orcid": "https://orcid.org/0009-0001-1969-2217"
+          },
+          {
+            "name": "Monia Najar",
+            "orcid": null
+          }
+        ],
+        "cited_by_count": 0,
+        "doi": "10.26636/jtit.2026.4.2911",
+        "landing_page": "https://doi.org/10.26636/jtit.2026.4.2911",
+        "open_access_url": "https://doi.org/10.26636/jtit.2026.4.2911",
+        "openalex_id": "https://openalex.org/W7255033238",
+        "provider": "openalex",
+        "provider_id": "https://openalex.org/W7255033238",
+        "publication_date": "2026-12-29",
+        "title": "Adaptive Modulation for Free-space Optical Links in Turbulent Channels with Inter-symbol Interference",
+        "venue": "Journal of Telecommunications and Information Technology",
+        "year": 2026
+      },
+      "retrieved_at": "2026-12-31T00:37:57.082259Z",
+      "status": "found"
     },
     "openalex:doi:10.29026/oes.2026.260038": {
       "expires_at": "2026-10-01T01:13:13.394348Z",
@@ -52158,6 +52416,12 @@
       },
       "retrieved_at": "2026-10-18T01:04:52.112428Z",
       "status": "found"
+    },
+    "openalex:title:20ae32c2e03cc92c4c58277d3788b836caa3116e5a861d821b2064d5987275ee": {
+      "expires_at": "2027-01-07T00:37:58.954159Z",
+      "record": null,
+      "retrieved_at": "2026-12-31T00:37:58.954159Z",
+      "status": "not_found"
     },
     "openalex:title:20cfe67813be963e442465719751d8578d9f569e54fe5b75a1f930d33bbb3097": {
       "expires_at": "2026-10-07T01:10:07.270923Z",

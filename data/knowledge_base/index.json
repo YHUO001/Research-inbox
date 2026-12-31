@@ -870,6 +870,15 @@
       "summary_record_sha256": "cf9df83468f16bfb1a5b809470d43ed9e7d1385a63edf8de9fceb72277572175",
       "title": "A Parameter-Free Zeroth-Order Method with Covariance Matrix Adaptation and Effective Dimension"
     },
+    "7a8229ccd9eb16c9d9c94ac8": {
+      "digest_date": "2026-12-31",
+      "doi": "10.1021/acsphotonics.6c01246",
+      "matched_projects": [
+        "optical-neural-networks"
+      ],
+      "summary_record_sha256": "aa74bebccbb42e76527ec1eca5b3d700cfa448526dad3f9bd1c23d57f2f72cee",
+      "title": "A Fully-Programmable Integrated Photonic Processor for Both Domain-Specific and General-Purpose Matrix Computing"
+    },
     "7bc9d4230ed283852c3248a7": {
       "digest_date": "2026-08-30",
       "doi": "10.62311/nesx/rp2ag-30082026",
@@ -2095,6 +2104,9 @@
     ],
     "2026-12-28": [
       "7d6c2ac8efae0386244f3401"
+    ],
+    "2026-12-31": [
+      "7a8229ccd9eb16c9d9c94ac8"
     ]
   },
   "by_doi": {
@@ -2122,6 +2134,7 @@
     "10.1021/acs.nanolett.6c03149": "3df5eb2b8ecdfcb7e0c8c498",
     "10.1021/acsphotonics.6c00831": "2eb28d7201afb356d747693a",
     "10.1021/acsphotonics.6c01155": "d69a4f93ca6340969e1077a8",
+    "10.1021/acsphotonics.6c01246": "7a8229ccd9eb16c9d9c94ac8",
     "10.1021/acsphotonics.6c01531": "5e8f619911f39f5434b3167d",
     "10.1038/s41377-026-02325-2": "1e619f1b739f1893eae64f28",
     "10.1038/s41377-026-02366-7": "04bdf084776bcfe0d6f912cb",
@@ -2353,6 +2366,7 @@
       "745eaaa479eb5c623d3a15f5",
       "790fd87bc9a673947dfbaac6",
       "79855d774b83ef6c7c8a8a47",
+      "7a8229ccd9eb16c9d9c94ac8",
       "7bc9d4230ed283852c3248a7",
       "7d6c2a059923ebe445a1cdf7",
       "7d6c2ac8efae0386244f3401",
@@ -2549,6 +2563,7 @@
     ],
     "application:mnist 手写数字分类": [
       "134c24a53433b0f0c1cd9241",
+      "7a8229ccd9eb16c9d9c94ac8",
       "b832199d8494cc67a559fec5",
       "d8f90ebccf2a02a1e6dbf6d7",
       "ff3bd3c093ca85c51723cea8"
@@ -2689,6 +2704,9 @@
     ],
     "application:光学涡旋模式分选": [
       "7e9d9924bce580000ddda36d"
+    ],
+    "application:光学点积": [
+      "7a8229ccd9eb16c9d9c94ac8"
     ],
     "application:光学神经网络推理": [
       "09e1a0ed403ef22abbd9b189"
@@ -2868,6 +2886,9 @@
     "application:图像识别与模式分类": [
       "04bdf084776bcfe0d6f912cb"
     ],
+    "application:图像边缘检测": [
+      "7a8229ccd9eb16c9d9c94ac8"
+    ],
     "application:图像边缘检测（2×2卷积核）": [
       "0154538e33538267b74f67cc"
     ],
@@ -2919,6 +2940,9 @@
     ],
     "application:太赫兹通信中二维到达方向估计": [
       "879145cdb2d594dd2d392a9e"
+    ],
+    "application:子集和问题求解": [
+      "7a8229ccd9eb16c9d9c94ac8"
     ],
     "application:实时图像边缘检测": [
       "9039d2d888f22d7a64bcfc06"
@@ -3133,6 +3157,9 @@
     "application:算术运算": [
       "a8e0009f7e1a37a95d04c8dc"
     ],
+    "application:精确覆盖问题求解": [
+      "7a8229ccd9eb16c9d9c94ac8"
+    ],
     "application:纵向场工程": [
       "1229908a36775c08f23d92f8"
     ],
@@ -3327,6 +3354,7 @@
       "557b41cb542bf10e84da81f2",
       "5e8f619911f39f5434b3167d",
       "6dc0459f08567bbd051cc579",
+      "7a8229ccd9eb16c9d9c94ac8",
       "973790e22c46d30721660799",
       "b8423ccc73119513c6a02810",
       "c66af551e0b88c81e0533e7c",
@@ -3484,6 +3512,7 @@
       "6fb09da00d0f94c49f1e76ff",
       "71c444db8819a27bc334d765",
       "745eaaa479eb5c623d3a15f5",
+      "7a8229ccd9eb16c9d9c94ac8",
       "7edb19b24759fe609707ba01",
       "96e5b59bbbffb1d6e83d5a52",
       "973790e22c46d30721660799",
@@ -3624,6 +3653,7 @@
       "745eaaa479eb5c623d3a15f5",
       "790fd87bc9a673947dfbaac6",
       "79855d774b83ef6c7c8a8a47",
+      "7a8229ccd9eb16c9d9c94ac8",
       "7bc9d4230ed283852c3248a7",
       "7d6c2a059923ebe445a1cdf7",
       "7d6c2ac8efae0386244f3401",
@@ -4031,6 +4061,7 @@
     "ACS Photonics": [
       "2eb28d7201afb356d747693a",
       "5e8f619911f39f5434b3167d",
+      "7a8229ccd9eb16c9d9c94ac8",
       "d69a4f93ca6340969e1077a8"
     ],
     "AIP Publishing": [
@@ -4450,6 +4481,7 @@
       "79855d774b83ef6c7c8a8a47",
       "7a45515c829cdcf2bd96f41f",
       "7a7954d98c27d7ab9f7f730a",
+      "7a8229ccd9eb16c9d9c94ac8",
       "7bc9d4230ed283852c3248a7",
       "7d6c2a059923ebe445a1cdf7",
       "7d6c2ac8efae0386244f3401",
@@ -4551,7 +4583,7 @@
       "c01ea24e589c31ebd4af01d6"
     ]
   },
-  "paper_count": 191,
+  "paper_count": 192,
   "schema_version": 1,
-  "updated_at": "2026-12-28T12:50:52.079720Z"
+  "updated_at": "2026-12-31T00:38:35.691650Z"
 }

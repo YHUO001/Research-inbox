@@ -1,10 +1,18 @@
 # Research Inbox 长期知识库索引
 
-- 论文数：`191`
-- 更新时间：`2026-12-28T12:50:52.079720Z`
+- 论文数：`192`
+- 更新时间：`2026-12-31T00:38:35.691650Z`
 - 正文原文：`不保存`
 
 ## optical-neural-networks
+
+### A Fully-Programmable Integrated Photonic Processor for Both Domain-Specific and General-Purpose Matrix Computing
+
+- DOI/链接：[10.1021/acsphotonics.6c01246](https://doi.org/10.1021/acsphotonics.6c01246)
+- 期刊/年份：ACS Photonics，2026
+- 摘要日期：`2026-12-31`
+- 候选 ID：`7a8229ccd9eb16c9d9c94ac8`
+- 标签：application:mnist 手写数字分类, application:光学点积, application:图像边缘检测, application:子集和问题求解, application:精确覆盖问题求解, architecture:integrated, hardware_validation:physical_experiment, project:optical-neural-networks
 
 ### How much pure dephasing can a quantum photonic neural network tolerate?
 

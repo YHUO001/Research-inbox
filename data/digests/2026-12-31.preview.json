@@ -1,0 +1,31 @@
+{
+  "built_at": "2026-12-31T00:38:02.301819Z",
+  "digest_date": "2026-12-31",
+  "digest_version": 1,
+  "pending_summary_count": 1,
+  "safety": {
+    "email_enabled": false,
+    "full_text_used": false,
+    "llm_enabled": false,
+    "summary_history_updated": false
+  },
+  "schema_version": 1,
+  "sections": {
+    "must_read": [
+      {
+        "candidate_id": "7a8229ccd9eb16c9d9c94ac8",
+        "landing_page": "https://doi.org/10.1021/acsphotonics.6c01246",
+        "mandatory": false,
+        "score": 0.73,
+        "source_type": "google_scholar_email",
+        "status": "pending_model_summary",
+        "title": "A Fully-Programmable Integrated Photonic Processor for Both Domain-Specific and General-Purpose Matrix Computing",
+        "venue": "ACS Photonics",
+        "year": 2026
+      }
+    ],
+    "next_candidates": []
+  },
+  "status": "preview_pending_model",
+  "summary_count": 0
+}
