@@ -1,178 +1,34 @@
 {
-  "abstract_fallback_candidate_ids": [],
-  "abstract_fallback_count": 0,
-  "architecture_evidence": {
-    "7a8229ccd9eb16c9d9c94ac8": {
-      "changed": false,
-      "free_space_evidence": [],
-      "integrated_evidence": [
-        "Here, we implement a fully-programmable integrated photonic processor that can be configured to tackle both specific computational problems and general-purpose matrix computation."
-      ],
-      "previous_type": "integrated",
-      "resolved_type": "integrated"
-    }
-  },
-  "architecture_repairs": 0,
-  "automatic_history_pending": false,
-  "automatic_queue_candidate_count": 1,
-  "completed_at": "2026-12-31T00:38:35.691650Z",
+  "actual_summary_count": 0,
+  "author_metadata_enriched_count": 0,
+  "author_metadata_fallback_count": 0,
+  "author_metadata_mode": "selected_openalex_work_metadata_with_safe_fallback",
+  "automatic_queue_candidate_count": 0,
+  "built_at": "2027-01-01T00:43:25.846529Z",
   "completed_candidate_filtered_count": 0,
-  "completed_candidate_ids": [
-    "7a8229ccd9eb16c9d9c94ac8"
-  ],
-  "completion_mode": "automatic_daily_batch_after_local_validation",
-  "daily_digest_pending": true,
-  "digest_date": "2026-12-31",
-  "digest_json_file": "runtime-state/data/digests/2026-12-31.generated.json",
-  "digest_markdown_file": "runtime-state/data/digests/2026-12-31.generated.md",
+  "daily_digest_pending": false,
+  "digest_date": "2027-01-01",
+  "digest_json_file": "runtime-state/data/digests/2027-01-01.preview.json",
+  "digest_markdown_file": "runtime-state/data/digests/2027-01-01.preview.md",
   "email_enabled": false,
-  "estimated_cost_cny": 0.028926,
   "execution_mode": "automatic_daily_batch",
-  "failure_count": 0,
-  "failures": [],
-  "full_text_method_contexts": {
-    "7a8229ccd9eb16c9d9c94ac8": {
-      "abstract_available": true,
-      "attempt_count": 1,
-      "candidate_id": "7a8229ccd9eb16c9d9c94ac8",
-      "character_count": 12000,
-      "content_sha256": "a97bd42b590fa57342da4704e4c0819c532b21ac132abcbe614b015cd8ae1b37",
-      "elapsed_seconds": 2.214,
-      "error": null,
-      "fallback_decision": "use_full_text",
-      "media_type": "application/pdf",
-      "section_headings": [
-        "ranging from training trillion-parameter artificial intelligence models to solving intractable NP-",
-        "troller (TEC) and a photodetector (PD) array (see Methods for details). The computing board",
-        "grammable power supply (see Methods for details). Leveraging the full programmability and",
-        "problem instances (see Methods for details). Besides, an addition of adjacent elements in the",
-        "containing the new elements can be mapped to the photonic processor (see Methods for de-",
-        "this is not necessarily the case due to unavoidable environmental noise and fabrication imper-",
-        "have a different-sized target set or a different subset collection (see Methods for details). In all",
-        "(see Methods and Supplementary Section 3 for details), as depicted in Fig. 4a. In optical dot",
-        "Methods",
-        "Fabrication and packaging of the integrated photonic processor. Our photonic chip is",
-        "Experimental setup. The light source is a C-band tunable CW laser with a maximum power"
-      ],
-      "source_url": "https://arxiv.org/pdf/2508.13551",
-      "status": "used",
-      "text_persisted": false
-    }
-  },
-  "full_text_persisted": false,
-  "full_text_used": true,
+  "full_text_used": false,
   "history_path": "runtime-state/state/summary_history.json",
-  "information_basis": "title_metadata_abstract_and_optional_open_full_text_methods",
-  "knowledge_base_pending": true,
-  "model": "deepseek-v4-pro",
-  "newly_completed_candidate_count": 1,
-  "numeric_grounding_scope": "title_abstract_and_open_full_text_loose",
-  "numeric_matching": {
-    "absolute_tolerance": 0.02,
-    "approximation_markers_ignored": true,
-    "evidence_sources": [
-      "title",
-      "abstract",
-      "temporary_open_full_text_methods"
-    ],
-    "full_text_unsupported_sentence_action": "deterministic_redaction",
-    "relative_tolerance": 0.02,
-    "unit_format_ignored": true,
-    "unsupported_claim_policy": "full_evidence_deterministic_redaction_then_reject"
-  },
+  "knowledge_base_pending": false,
+  "llm_enabled": true,
   "output_language": "zh-CN",
-  "prepared_request_count": 1,
-  "provider": "deepseek",
-  "queue_sha256": "c6fb3b09c703e73428fb5262e9f27c7c707f75d7bccb861a9c57b29914f70976",
-  "request_count": 1,
-  "request_file": "runtime-state/data/summary_requests/2026-12-31.jsonl",
-  "request_sha256": "7ef8131449e494456cfe31dab889411cfa383592d6cad70cc4b3729047d217a6",
+  "provider": "not_configured",
+  "queue_candidate_count": 0,
+  "queue_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "request_count": 0,
+  "request_file": "runtime-state/data/summary_requests/2027-01-01.jsonl",
+  "request_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
   "review_required": false,
   "schema_version": 1,
-  "selection_manifest_sha256": "35da9f2fa8cfa08199a19b97a307a2f73f86fb1ee433ba9eb6538aefc2d6f45f",
-  "skipped_no_abstract_candidate_ids": [],
-  "skipped_no_abstract_count": 0,
-  "source_queue_candidate_count": 1,
-  "stage_timings": {
-    "full_text_preparation_seconds": 2.219,
-    "model_api_calls": [
-      {
-        "attempt": 1,
-        "candidate_id": "7a8229ccd9eb16c9d9c94ac8",
-        "elapsed_seconds": 28.5,
-        "status": "response_received",
-        "usage": {
-          "completion_tokens": 2647,
-          "prompt_cache_hit_tokens": 1920,
-          "prompt_cache_miss_tokens": 4332,
-          "prompt_tokens": 6252,
-          "total_tokens": 8899
-        }
-      }
-    ],
-    "model_generation_and_validation_seconds": 28.52
-  },
-  "status": "completed_automatic",
-  "summary_count": 1,
-  "summary_file": "runtime-state/data/summaries/2026-12-31.jsonl",
+  "selection_manifest_sha256": "989f1aee3c025c4edd01ebace44000e34f1d49ddea1ccc70b55749f24f0607bf",
+  "source_queue_candidate_count": 0,
+  "status": "no_candidates",
   "summary_generation_version": 8,
-  "summary_history_updated": true,
-  "summary_slot_count": 1,
-  "thinking_enabled": false,
-  "transport_repairs": {
-    "architecture_evidence": {
-      "7a8229ccd9eb16c9d9c94ac8": {
-        "free_space_evidence": [],
-        "integrated_evidence": [
-          "Here, we implement a fully-programmable integrated photonic processor that can be configured to tackle both specific computational problems and general-purpose matrix computation."
-        ],
-        "model_value": "integrated",
-        "repaired": false,
-        "resolved_type": "integrated"
-      }
-    },
-    "architecture_repairs": 0,
-    "candidate_id_repair_responses": 0,
-    "full_text_method_contexts": {
-      "7a8229ccd9eb16c9d9c94ac8": {
-        "abstract_available": true,
-        "attempt_count": 1,
-        "candidate_id": "7a8229ccd9eb16c9d9c94ac8",
-        "character_count": 12000,
-        "content_sha256": "a97bd42b590fa57342da4704e4c0819c532b21ac132abcbe614b015cd8ae1b37",
-        "elapsed_seconds": 2.214,
-        "error": null,
-        "fallback_decision": "use_full_text",
-        "media_type": "application/pdf",
-        "section_headings": [
-          "ranging from training trillion-parameter artificial intelligence models to solving intractable NP-",
-          "troller (TEC) and a photodetector (PD) array (see Methods for details). The computing board",
-          "grammable power supply (see Methods for details). Leveraging the full programmability and",
-          "problem instances (see Methods for details). Besides, an addition of adjacent elements in the",
-          "containing the new elements can be mapped to the photonic processor (see Methods for de-",
-          "this is not necessarily the case due to unavoidable environmental noise and fabrication imper-",
-          "have a different-sized target set or a different subset collection (see Methods for details). In all",
-          "(see Methods and Supplementary Section 3 for details), as depicted in Fig. 4a. In optical dot",
-          "Methods",
-          "Fabrication and packaging of the integrated photonic processor. Our photonic chip is",
-          "Experimental setup. The light source is a C-band tunable CW laser with a maximum power"
-        ],
-        "source_url": "https://arxiv.org/pdf/2508.13551",
-        "status": "used",
-        "text_persisted": false
-      }
-    },
-    "generation_metadata_repair_responses": 0,
-    "numeric_grounding_repair_responses": 0,
-    "numeric_grounding_repairs": {},
-    "tops_alias_expansions": 51,
-    "unit_format_normalization_responses": 0
-  },
-  "usage": {
-    "completion_tokens": 2647,
-    "prompt_cache_hit_tokens": 1920,
-    "prompt_cache_miss_tokens": 4332,
-    "prompt_tokens": 6252,
-    "total_tokens": 8899
-  }
+  "summary_history_updated": false,
+  "summary_slot_count": 0
 }
