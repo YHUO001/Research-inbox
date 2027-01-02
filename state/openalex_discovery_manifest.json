@@ -1,13 +1,15 @@
 {
-  "accepted_candidate_ids": [],
-  "accepted_count": 0,
-  "built_at": "2027-01-01T00:43:19.156990Z",
+  "accepted_candidate_ids": [
+    "645e08ce36e9190b5a88ee6f"
+  ],
+  "accepted_count": 1,
+  "built_at": "2027-01-02T00:37:38.876424Z",
   "discovery_version": 1,
   "duplicate_count": 1,
   "duplicate_reasons": {
     "openalex_work_id": 1
   },
-  "filtered_count": 85,
+  "filtered_count": 82,
   "invalid_count": 0,
   "query_error_count": 0,
   "query_summaries": [
@@ -72,8 +74,8 @@
       "raw_results": 10
     },
     {
-      "accepted": 0,
-      "duplicates": 1,
+      "accepted": 1,
+      "duplicates": 0,
       "error": null,
       "filtered": 9,
       "invalid": 0,
@@ -93,20 +95,20 @@
     },
     {
       "accepted": 0,
-      "duplicates": 0,
+      "duplicates": 1,
       "error": null,
-      "filtered": 6,
+      "filtered": 3,
       "invalid": 0,
       "project_id": "zeroth-order-optimization",
       "query_id": "zeroth-order-optical",
-      "raw_results": 6
+      "raw_results": 4
     }
   ],
-  "raw_result_count": 86,
-  "registry_candidate_count": 1146,
-  "registry_sha256": "dff893bfdc4d28edf361a1c551c4e37f143482a5866b4452e7b45d4122af695c",
+  "raw_result_count": 84,
+  "registry_candidate_count": 1156,
+  "registry_sha256": "7afff7c1d993229f28f6d3320bf3107ba97a478c7d0de990365c2122e8d3a058",
   "schema_version": 1,
   "status": "completed",
-  "window_end": "2027-01-01",
-  "window_start": "2026-12-28"
+  "window_end": "2027-01-02",
+  "window_start": "2026-12-29"
 }

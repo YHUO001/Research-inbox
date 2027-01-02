@@ -1,7 +1,7 @@
 # Research Inbox 长期知识库索引
 
-- 论文数：`192`
-- 更新时间：`2026-12-31T00:38:35.691650Z`
+- 论文数：`193`
+- 更新时间：`2027-01-02T00:38:19.881919Z`
 - 正文原文：`不保存`
 
 ## optical-neural-networks
@@ -1069,6 +1069,14 @@ Perception
 - 标签：未提供
 
 ## zeroth-order-optimization
+
+### ZO-AIVR: Zeroth-Order Accelerated Incremental Variance Reduction for Composite Finite-Sum Optimization
+
+- DOI/链接：https://arxiv.org/abs/2612.50096
+- 期刊/年份：arXiv，2026
+- 摘要日期：`2027-01-02`
+- 候选 ID：`645e08ce36e9190b5a88ee6f`
+- 标签：project:zeroth-order-optimization, zo:forward_only, zo:low_rank_or_subspace, zo:query_reuse, zo:structured_perturbation, zo:total_query_reduction
 
 ### A One-Point Direct-Search Method for Online Nonconvex Optimization with Zeroth-Order Feedback
 

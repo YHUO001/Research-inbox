@@ -1,34 +1,228 @@
 {
-  "actual_summary_count": 0,
-  "author_metadata_enriched_count": 0,
-  "author_metadata_fallback_count": 0,
-  "author_metadata_mode": "selected_openalex_work_metadata_with_safe_fallback",
-  "automatic_queue_candidate_count": 0,
-  "built_at": "2027-01-01T00:43:25.846529Z",
+  "abstract_fallback_candidate_ids": [],
+  "abstract_fallback_count": 0,
+  "architecture_evidence": {
+    "645e08ce36e9190b5a88ee6f": {
+      "changed": false,
+      "free_space_evidence": [],
+      "integrated_evidence": [],
+      "previous_type": null,
+      "resolved_type": "unclear"
+    }
+  },
+  "architecture_repairs": 0,
+  "automatic_history_pending": false,
+  "automatic_queue_candidate_count": 1,
+  "completed_at": "2027-01-02T00:38:19.881919Z",
   "completed_candidate_filtered_count": 0,
-  "daily_digest_pending": false,
-  "digest_date": "2027-01-01",
-  "digest_json_file": "runtime-state/data/digests/2027-01-01.preview.json",
-  "digest_markdown_file": "runtime-state/data/digests/2027-01-01.preview.md",
+  "completed_candidate_ids": [
+    "645e08ce36e9190b5a88ee6f"
+  ],
+  "completion_mode": "automatic_daily_batch_after_local_validation",
+  "daily_digest_pending": true,
+  "digest_date": "2027-01-02",
+  "digest_json_file": "runtime-state/data/digests/2027-01-02.generated.json",
+  "digest_markdown_file": "runtime-state/data/digests/2027-01-02.generated.md",
   "email_enabled": false,
+  "estimated_cost_cny": 0.02904,
   "execution_mode": "automatic_daily_batch",
-  "full_text_used": false,
+  "failure_count": 0,
+  "failures": [],
+  "full_text_method_contexts": {
+    "645e08ce36e9190b5a88ee6f": {
+      "abstract_available": true,
+      "attempt_count": 1,
+      "candidate_id": "645e08ce36e9190b5a88ee6f",
+      "character_count": 12000,
+      "content_sha256": "2950c1bb401259a757e06b81a76440c68b4543457592bfc08e5c2b5fd291f9e9",
+      "elapsed_seconds": 0.644,
+      "error": null,
+      "fallback_decision": "use_full_text",
+      "media_type": "application/pdf",
+      "section_headings": [
+        "mooth, strongly convex regularizer. The method combines Katyusha-type acceleration with",
+        "For first-order finite-sum optimization, variance-reduction methods such as SVRG and SAGA",
+        "Zeroth-order variance-reduction methods seek to recover these benefits using only function eval-",
+        "direction variance discussed above. Recent methods such as ZPDVR and ZIVR address both sources",
+        "ated zeroth-order methods that combine proximal handling of nonsmooth regularization with the",
+        "method that uses component memory to reduce both sources of variance, refreshes that memory",
+        "convex composite finite-sum optimization. The method combines a Katyusha-type coupling with a",
+        "1. We propose a proximal accelerated zeroth-order method that combines SAGA-style incremen-",
+        "For each component, the method stores a reference point and its coordinate finite-difference",
+        "Nesterov’s accelerated gradient method. Similar estimators have been adapted to stochastic and",
+        "incorporated into variance-reduced proximal methods, notably Katyusha and accelerated SVRG",
+        "refreshes and often lead to simpler algorithms and analyses [13]. Like SSNM [20], our method uses",
+        "mal variance-reduced methods ZO–ProxSVRG and ZO–ProxSAGA for nonconvex nonsmooth fi-",
+        "proximal zeroth-order methods cover stochastic weakly convex objectives without exploiting a",
+        "the present method couples a loopless component memory and a hybrid directional/coordinate es-",
+        "In this section, we present ZO-AIVR, summarized in Algorithm 1. The method combines SAGA-",
+        "Usingg k from Section 3.1, the method updates",
+        "6.2 Comparison Methods and Parameter Choices",
+        "and a deterministic proximal method using full-batch coordinate differences (ZO–FullBatch). We",
+        "step. the convergence guarantees of the original smooth method do not directly apply to this im-",
+        "All methods start from zero and use a fixed finite-difference radiusβ= 10 −6. For ZO-AIVR,",
+        "to apply these smooth methods to our composite problems. Its advantage over the accelerated",
+        "[1] A. Defazio, F. Bach, and S. Lacoste-Julien, “SAGA: A fast incremental gradient method",
+        "[2] Z. Allen-Zhu, “Katyusha: The first direct acceleration of stochastic gradient methods,”Journal",
+        "methods for nonconvex nonsmooth optimization,” inProceedings of the AAAI Conference on",
+        "based black-box attacks to deep neural networks without training substitute models,” inPro-",
+        "“Derivative-free methods for policy optimization: Guarantees for linear quadratic systems,”",
+        "[19] S. Zhang and Y. Tang, “Zeroth-order Katyusha: An accelerated derivative-free method for",
+        "[23] S. Ghadimi and G. Lan, “Stochastic first-and zeroth-order methods for nonconvex stochastic",
+        "[26] V. Kungurtsev and F. Rinaldi, “A zeroth order method for stochastic weakly convex optimiza-",
+        "[27] S. Pougkakiotis and D. Kalogerias, “A zeroth-order proximal stochastic gradient method for",
+        "[29] L. M. Nguyen, J. Liu, K. Scheinberg, and M. Tak´ aˇ c, “SARAH: A novel method for machine"
+      ],
+      "source_url": "https://arxiv.org/pdf/2612.50096",
+      "status": "used",
+      "text_persisted": false
+    }
+  },
+  "full_text_persisted": false,
+  "full_text_used": true,
   "history_path": "runtime-state/state/summary_history.json",
-  "knowledge_base_pending": false,
-  "llm_enabled": true,
+  "information_basis": "title_metadata_abstract_and_optional_open_full_text_methods",
+  "knowledge_base_pending": true,
+  "model": "deepseek-v4-pro",
+  "newly_completed_candidate_count": 1,
+  "numeric_grounding_scope": "title_abstract_and_open_full_text_loose",
+  "numeric_matching": {
+    "absolute_tolerance": 0.02,
+    "approximation_markers_ignored": true,
+    "evidence_sources": [
+      "title",
+      "abstract",
+      "temporary_open_full_text_methods"
+    ],
+    "full_text_unsupported_sentence_action": "deterministic_redaction",
+    "relative_tolerance": 0.02,
+    "unit_format_ignored": true,
+    "unsupported_claim_policy": "full_evidence_deterministic_redaction_then_reject"
+  },
   "output_language": "zh-CN",
-  "provider": "not_configured",
-  "queue_candidate_count": 0,
-  "queue_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
-  "request_count": 0,
-  "request_file": "runtime-state/data/summary_requests/2027-01-01.jsonl",
-  "request_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "prepared_request_count": 1,
+  "provider": "deepseek",
+  "queue_sha256": "6658e4b5c4dcf11b958eb54ac98a3976d57718b54b9cef64a6bedf63f4cec6d2",
+  "request_count": 1,
+  "request_file": "runtime-state/data/summary_requests/2027-01-02.jsonl",
+  "request_sha256": "61b439ddea1d80beddae96a27c1b6d545a5277f816b0f4139c6a49295c50106a",
   "review_required": false,
   "schema_version": 1,
-  "selection_manifest_sha256": "989f1aee3c025c4edd01ebace44000e34f1d49ddea1ccc70b55749f24f0607bf",
-  "source_queue_candidate_count": 0,
-  "status": "no_candidates",
+  "selection_manifest_sha256": "1cca8b6b9c2f0f181032924c90b505a6ab64e3a6603bd3186e3ea844b2ac7746",
+  "skipped_no_abstract_candidate_ids": [],
+  "skipped_no_abstract_count": 0,
+  "source_queue_candidate_count": 1,
+  "stage_timings": {
+    "full_text_preparation_seconds": 0.648,
+    "model_api_calls": [
+      {
+        "attempt": 1,
+        "candidate_id": "645e08ce36e9190b5a88ee6f",
+        "elapsed_seconds": 20.684,
+        "status": "response_received",
+        "usage": {
+          "completion_tokens": 2507,
+          "prompt_cache_hit_tokens": 1920,
+          "prompt_cache_miss_tokens": 4650,
+          "prompt_tokens": 6570,
+          "total_tokens": 9077
+        }
+      }
+    ],
+    "model_generation_and_validation_seconds": 20.693
+  },
+  "status": "completed_automatic",
+  "summary_count": 1,
+  "summary_file": "runtime-state/data/summaries/2027-01-02.jsonl",
   "summary_generation_version": 8,
-  "summary_history_updated": false,
-  "summary_slot_count": 0
+  "summary_history_updated": true,
+  "summary_slot_count": 1,
+  "thinking_enabled": false,
+  "transport_repairs": {
+    "architecture_evidence": {
+      "645e08ce36e9190b5a88ee6f": {
+        "free_space_evidence": [],
+        "integrated_evidence": [],
+        "model_value": null,
+        "repaired": false,
+        "resolved_type": "unclear"
+      }
+    },
+    "architecture_repairs": 0,
+    "candidate_id_repair_responses": 0,
+    "full_text_method_contexts": {
+      "645e08ce36e9190b5a88ee6f": {
+        "abstract_available": true,
+        "attempt_count": 1,
+        "candidate_id": "645e08ce36e9190b5a88ee6f",
+        "character_count": 12000,
+        "content_sha256": "2950c1bb401259a757e06b81a76440c68b4543457592bfc08e5c2b5fd291f9e9",
+        "elapsed_seconds": 0.644,
+        "error": null,
+        "fallback_decision": "use_full_text",
+        "media_type": "application/pdf",
+        "section_headings": [
+          "mooth, strongly convex regularizer. The method combines Katyusha-type acceleration with",
+          "For first-order finite-sum optimization, variance-reduction methods such as SVRG and SAGA",
+          "Zeroth-order variance-reduction methods seek to recover these benefits using only function eval-",
+          "direction variance discussed above. Recent methods such as ZPDVR and ZIVR address both sources",
+          "ated zeroth-order methods that combine proximal handling of nonsmooth regularization with the",
+          "method that uses component memory to reduce both sources of variance, refreshes that memory",
+          "convex composite finite-sum optimization. The method combines a Katyusha-type coupling with a",
+          "1. We propose a proximal accelerated zeroth-order method that combines SAGA-style incremen-",
+          "For each component, the method stores a reference point and its coordinate finite-difference",
+          "Nesterov’s accelerated gradient method. Similar estimators have been adapted to stochastic and",
+          "incorporated into variance-reduced proximal methods, notably Katyusha and accelerated SVRG",
+          "refreshes and often lead to simpler algorithms and analyses [13]. Like SSNM [20], our method uses",
+          "mal variance-reduced methods ZO–ProxSVRG and ZO–ProxSAGA for nonconvex nonsmooth fi-",
+          "proximal zeroth-order methods cover stochastic weakly convex objectives without exploiting a",
+          "the present method couples a loopless component memory and a hybrid directional/coordinate es-",
+          "In this section, we present ZO-AIVR, summarized in Algorithm 1. The method combines SAGA-",
+          "Usingg k from Section 3.1, the method updates",
+          "6.2 Comparison Methods and Parameter Choices",
+          "and a deterministic proximal method using full-batch coordinate differences (ZO–FullBatch). We",
+          "step. the convergence guarantees of the original smooth method do not directly apply to this im-",
+          "All methods start from zero and use a fixed finite-difference radiusβ= 10 −6. For ZO-AIVR,",
+          "to apply these smooth methods to our composite problems. Its advantage over the accelerated",
+          "[1] A. Defazio, F. Bach, and S. Lacoste-Julien, “SAGA: A fast incremental gradient method",
+          "[2] Z. Allen-Zhu, “Katyusha: The first direct acceleration of stochastic gradient methods,”Journal",
+          "methods for nonconvex nonsmooth optimization,” inProceedings of the AAAI Conference on",
+          "based black-box attacks to deep neural networks without training substitute models,” inPro-",
+          "“Derivative-free methods for policy optimization: Guarantees for linear quadratic systems,”",
+          "[19] S. Zhang and Y. Tang, “Zeroth-order Katyusha: An accelerated derivative-free method for",
+          "[23] S. Ghadimi and G. Lan, “Stochastic first-and zeroth-order methods for nonconvex stochastic",
+          "[26] V. Kungurtsev and F. Rinaldi, “A zeroth order method for stochastic weakly convex optimiza-",
+          "[27] S. Pougkakiotis and D. Kalogerias, “A zeroth-order proximal stochastic gradient method for",
+          "[29] L. M. Nguyen, J. Liu, K. Scheinberg, and M. Tak´ aˇ c, “SARAH: A novel method for machine"
+        ],
+        "source_url": "https://arxiv.org/pdf/2612.50096",
+        "status": "used",
+        "text_persisted": false
+      }
+    },
+    "generation_metadata_repair_responses": 2,
+    "numeric_grounding_repair_responses": 1,
+    "numeric_grounding_repairs": {
+      "645e08ce36e9190b5a88ee6f": [
+        {
+          "action": "redacted_unsupported_sentence",
+          "original_excerpt": "在实践中，所有方法从零点初始化，使用固定有限差分半径 β=10^{-6}。",
+          "path": "method_implementation[4]",
+          "replacement": "相关定量细节未在标题、摘要或公开正文方法上下文中提供。",
+          "tokens": [
+            "-6"
+          ]
+        }
+      ]
+    },
+    "tops_alias_expansions": 39,
+    "unit_format_normalization_responses": 0
+  },
+  "usage": {
+    "completion_tokens": 2507,
+    "prompt_cache_hit_tokens": 1920,
+    "prompt_cache_miss_tokens": 4650,
+    "prompt_tokens": 6570,
+    "total_tokens": 9077
+  }
 }
